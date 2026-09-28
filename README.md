@@ -1,5 +1,11 @@
 # SemanticInfoTheory
 
+## E1 — Self-location (completed)
+
+The complete E1 experiment, **original books and per-run data**, frozen inputs, smoke output, audit, and report are collected in **[`E1/`](E1/)**. All 300 planned runs completed without errors and passed the freeze/audit checks. Both learners met the prespecified E1 verdict, **PREDICTION HOLDS; apparatus validated**; neither recovered the derivable C2 control. See [`E1/report.md`](E1/report.md) for the statistics and limitations.
+
+Both shards ran sequentially on one RTX 4060 Ti 8 GB with the owner's authorization, rather than on the two machines in the original spec. The original E1 files also remain at the repository root to preserve verification of the frozen working tree.
+
 ## Block 01 — The Availability Surface
 
 This repository contains a preregistered experiment for measuring where predictive information becomes available in a symbol sequence as two reader budgets increase:

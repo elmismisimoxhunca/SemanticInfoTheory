@@ -1,0 +1,207 @@
+{
+  "books": {
+    "c1_L_o5": {
+      "lines": 89384,
+      "tokens": 502259
+    },
+    "c1_M_o5": {
+      "lines": 22541,
+      "tokens": 126861
+    },
+    "c1_S_o5": {
+      "lines": 5690,
+      "tokens": 32238
+    },
+    "c2_L_o5": {
+      "lines": 89381,
+      "tokens": 502244
+    },
+    "c2_M_o5": {
+      "lines": 22538,
+      "tokens": 126846
+    },
+    "c2_S_o5": {
+      "lines": 5687,
+      "tokens": 32223
+    },
+    "sym_L_o0": {
+      "lines": 89381,
+      "tokens": 502244
+    },
+    "sym_L_o1": {
+      "lines": 89381,
+      "tokens": 502244
+    },
+    "sym_L_o2": {
+      "lines": 89381,
+      "tokens": 502244
+    },
+    "sym_L_o3": {
+      "lines": 89381,
+      "tokens": 502244
+    },
+    "sym_L_o4": {
+      "lines": 89381,
+      "tokens": 502244
+    },
+    "sym_L_o5": {
+      "lines": 89381,
+      "tokens": 502244
+    },
+    "sym_L_o6": {
+      "lines": 89381,
+      "tokens": 502244
+    },
+    "sym_L_o7": {
+      "lines": 89381,
+      "tokens": 502244
+    },
+    "sym_M_o0": {
+      "lines": 22538,
+      "tokens": 126846
+    },
+    "sym_M_o1": {
+      "lines": 22538,
+      "tokens": 126846
+    },
+    "sym_M_o2": {
+      "lines": 22538,
+      "tokens": 126846
+    },
+    "sym_M_o3": {
+      "lines": 22538,
+      "tokens": 126846
+    },
+    "sym_M_o4": {
+      "lines": 22538,
+      "tokens": 126846
+    },
+    "sym_M_o5": {
+      "lines": 22538,
+      "tokens": 126846
+    },
+    "sym_M_o6": {
+      "lines": 22538,
+      "tokens": 126846
+    },
+    "sym_M_o7": {
+      "lines": 22538,
+      "tokens": 126846
+    },
+    "sym_S_o0": {
+      "lines": 5687,
+      "tokens": 32223
+    },
+    "sym_S_o1": {
+      "lines": 5687,
+      "tokens": 32223
+    },
+    "sym_S_o2": {
+      "lines": 5687,
+      "tokens": 32223
+    },
+    "sym_S_o3": {
+      "lines": 5687,
+      "tokens": 32223
+    },
+    "sym_S_o4": {
+      "lines": 5687,
+      "tokens": 32223
+    },
+    "sym_S_o5": {
+      "lines": 5687,
+      "tokens": 32223
+    },
+    "sym_S_o6": {
+      "lines": 5687,
+      "tokens": 32223
+    },
+    "sym_S_o7": {
+      "lines": 5687,
+      "tokens": 32223
+    }
+  },
+  "checks": {
+    "L_c1_extra": true,
+    "L_c2_colour_only": true,
+    "L_o0_names_balanced": true,
+    "L_o0_no_i_am_name": true,
+    "L_o0_single_token_names": true,
+    "L_o1_names_balanced": true,
+    "L_o1_no_i_am_name": true,
+    "L_o1_single_token_names": true,
+    "L_o2_names_balanced": true,
+    "L_o2_no_i_am_name": true,
+    "L_o2_single_token_names": true,
+    "L_o3_names_balanced": true,
+    "L_o3_no_i_am_name": true,
+    "L_o3_single_token_names": true,
+    "L_o4_names_balanced": true,
+    "L_o4_no_i_am_name": true,
+    "L_o4_single_token_names": true,
+    "L_o5_names_balanced": true,
+    "L_o5_no_i_am_name": true,
+    "L_o5_single_token_names": true,
+    "L_o6_names_balanced": true,
+    "L_o6_no_i_am_name": true,
+    "L_o6_single_token_names": true,
+    "L_o7_names_balanced": true,
+    "L_o7_no_i_am_name": true,
+    "L_o7_single_token_names": true,
+    "L_sym_multisets_and_shuffles": true,
+    "M_c1_extra": true,
+    "M_c2_colour_only": true,
+    "M_o0_names_balanced": true,
+    "M_o0_no_i_am_name": true,
+    "M_o0_single_token_names": true,
+    "M_o1_names_balanced": true,
+    "M_o1_no_i_am_name": true,
+    "M_o1_single_token_names": true,
+    "M_o2_names_balanced": true,
+    "M_o2_no_i_am_name": true,
+    "M_o2_single_token_names": true,
+    "M_o3_names_balanced": true,
+    "M_o3_no_i_am_name": true,
+    "M_o3_single_token_names": true,
+    "M_o4_names_balanced": true,
+    "M_o4_no_i_am_name": true,
+    "M_o4_single_token_names": true,
+    "M_o5_names_balanced": true,
+    "M_o5_no_i_am_name": true,
+    "M_o5_single_token_names": true,
+    "M_o6_names_balanced": true,
+    "M_o6_no_i_am_name": true,
+    "M_o6_single_token_names": true,
+    "M_o7_names_balanced": true,
+    "M_o7_no_i_am_name": true,
+    "M_o7_single_token_names": true,
+    "M_sym_multisets_and_shuffles": true,
+    "S_c1_extra": true,
+    "S_c2_colour_only": true,
+    "S_o0_names_balanced": true,
+    "S_o0_no_i_am_name": true,
+    "S_o0_single_token_names": true,
+    "S_o1_names_balanced": true,
+    "S_o1_no_i_am_name": true,
+    "S_o1_single_token_names": true,
+    "S_o2_names_balanced": true,
+    "S_o2_no_i_am_name": true,
+    "S_o2_single_token_names": true,
+    "S_o3_names_balanced": true,
+    "S_o3_no_i_am_name": true,
+    "S_o3_single_token_names": true,
+    "S_o4_names_balanced": true,
+    "S_o4_no_i_am_name": true,
+    "S_o4_single_token_names": true,
+    "S_o5_names_balanced": true,
+    "S_o5_no_i_am_name": true,
+    "S_o5_single_token_names": true,
+    "S_o6_names_balanced": true,
+    "S_o6_no_i_am_name": true,
+    "S_o6_single_token_names": true,
+    "S_o7_names_balanced": true,
+    "S_o7_no_i_am_name": true,
+    "S_o7_single_token_names": true,
+    "S_sym_multisets_and_shuffles": true
+  }
+}

@@ -1,0 +1,2715 @@
+{
+  "observers": [
+    "sukaga",
+    "volugi",
+    "panako",
+    "susuza",
+    "bekube",
+    "nukifu",
+    "gegage",
+    "vikoba"
+  ],
+  "runs": [
+    {
+      "condition": "c1",
+      "id": "c1_S_o5_r0_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 0,
+      "seed": 2175952330,
+      "size": "S"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_S_o5_r0_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 0,
+      "seed": 1327692971,
+      "size": "S"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_S_o5_r1_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 1,
+      "seed": 850420644,
+      "size": "S"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_S_o5_r1_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 1,
+      "seed": 4129129491,
+      "size": "S"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_S_o5_r2_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 2,
+      "seed": 3971985204,
+      "size": "S"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_S_o5_r2_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 2,
+      "seed": 1079649221,
+      "size": "S"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_S_o5_r3_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 3,
+      "seed": 684451236,
+      "size": "S"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_S_o5_r3_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 3,
+      "seed": 4155613803,
+      "size": "S"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_S_o5_r4_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 4,
+      "seed": 3861700321,
+      "size": "S"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_S_o5_r4_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 4,
+      "seed": 1187774852,
+      "size": "S"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_S_o5_r0_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 0,
+      "seed": 4188475721,
+      "size": "S"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_S_o5_r0_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 0,
+      "seed": 3509768801,
+      "size": "S"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_S_o5_r1_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 1,
+      "seed": 2581417151,
+      "size": "S"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_S_o5_r1_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 1,
+      "seed": 231055056,
+      "size": "S"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_S_o5_r2_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 2,
+      "seed": 29591006,
+      "size": "S"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_S_o5_r2_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 2,
+      "seed": 11749472,
+      "size": "S"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_S_o5_r3_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 3,
+      "seed": 3956411651,
+      "size": "S"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_S_o5_r3_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 3,
+      "seed": 2544490741,
+      "size": "S"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_S_o5_r4_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 4,
+      "seed": 2281117257,
+      "size": "S"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_S_o5_r4_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 4,
+      "seed": 833712526,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o0_r0_ngram",
+      "learner": "ngram",
+      "owner": 0,
+      "rep": 0,
+      "seed": 3888176284,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o0_r0_transformer",
+      "learner": "transformer",
+      "owner": 0,
+      "rep": 0,
+      "seed": 2212972831,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o0_r1_ngram",
+      "learner": "ngram",
+      "owner": 0,
+      "rep": 1,
+      "seed": 2617635457,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o0_r1_transformer",
+      "learner": "transformer",
+      "owner": 0,
+      "rep": 1,
+      "seed": 2963975521,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o0_r2_ngram",
+      "learner": "ngram",
+      "owner": 0,
+      "rep": 2,
+      "seed": 1922818067,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o0_r2_transformer",
+      "learner": "transformer",
+      "owner": 0,
+      "rep": 2,
+      "seed": 633492664,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o0_r3_ngram",
+      "learner": "ngram",
+      "owner": 0,
+      "rep": 3,
+      "seed": 3294482976,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o0_r3_transformer",
+      "learner": "transformer",
+      "owner": 0,
+      "rep": 3,
+      "seed": 4235448533,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o0_r4_ngram",
+      "learner": "ngram",
+      "owner": 0,
+      "rep": 4,
+      "seed": 3082210277,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o0_r4_transformer",
+      "learner": "transformer",
+      "owner": 0,
+      "rep": 4,
+      "seed": 1937571407,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o1_r0_ngram",
+      "learner": "ngram",
+      "owner": 1,
+      "rep": 0,
+      "seed": 1119473864,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o1_r0_transformer",
+      "learner": "transformer",
+      "owner": 1,
+      "rep": 0,
+      "seed": 1843762841,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o1_r1_ngram",
+      "learner": "ngram",
+      "owner": 1,
+      "rep": 1,
+      "seed": 1068270584,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o1_r1_transformer",
+      "learner": "transformer",
+      "owner": 1,
+      "rep": 1,
+      "seed": 645622126,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o1_r2_ngram",
+      "learner": "ngram",
+      "owner": 1,
+      "rep": 2,
+      "seed": 3167298783,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o1_r2_transformer",
+      "learner": "transformer",
+      "owner": 1,
+      "rep": 2,
+      "seed": 941977771,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o1_r3_ngram",
+      "learner": "ngram",
+      "owner": 1,
+      "rep": 3,
+      "seed": 4281912241,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o1_r3_transformer",
+      "learner": "transformer",
+      "owner": 1,
+      "rep": 3,
+      "seed": 1714307301,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o1_r4_ngram",
+      "learner": "ngram",
+      "owner": 1,
+      "rep": 4,
+      "seed": 1101985050,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o1_r4_transformer",
+      "learner": "transformer",
+      "owner": 1,
+      "rep": 4,
+      "seed": 3325583467,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o2_r0_ngram",
+      "learner": "ngram",
+      "owner": 2,
+      "rep": 0,
+      "seed": 165117703,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o2_r0_transformer",
+      "learner": "transformer",
+      "owner": 2,
+      "rep": 0,
+      "seed": 927061819,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o2_r1_ngram",
+      "learner": "ngram",
+      "owner": 2,
+      "rep": 1,
+      "seed": 939520488,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o2_r1_transformer",
+      "learner": "transformer",
+      "owner": 2,
+      "rep": 1,
+      "seed": 584306057,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o2_r2_ngram",
+      "learner": "ngram",
+      "owner": 2,
+      "rep": 2,
+      "seed": 164166096,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o2_r2_transformer",
+      "learner": "transformer",
+      "owner": 2,
+      "rep": 2,
+      "seed": 3750715089,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o2_r3_ngram",
+      "learner": "ngram",
+      "owner": 2,
+      "rep": 3,
+      "seed": 210658739,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o2_r3_transformer",
+      "learner": "transformer",
+      "owner": 2,
+      "rep": 3,
+      "seed": 3868379650,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o2_r4_ngram",
+      "learner": "ngram",
+      "owner": 2,
+      "rep": 4,
+      "seed": 3674680439,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o2_r4_transformer",
+      "learner": "transformer",
+      "owner": 2,
+      "rep": 4,
+      "seed": 4107433165,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o3_r0_ngram",
+      "learner": "ngram",
+      "owner": 3,
+      "rep": 0,
+      "seed": 776823081,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o3_r0_transformer",
+      "learner": "transformer",
+      "owner": 3,
+      "rep": 0,
+      "seed": 1685680945,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o3_r1_ngram",
+      "learner": "ngram",
+      "owner": 3,
+      "rep": 1,
+      "seed": 523501670,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o3_r1_transformer",
+      "learner": "transformer",
+      "owner": 3,
+      "rep": 1,
+      "seed": 2626458203,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o3_r2_ngram",
+      "learner": "ngram",
+      "owner": 3,
+      "rep": 2,
+      "seed": 880319895,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o3_r2_transformer",
+      "learner": "transformer",
+      "owner": 3,
+      "rep": 2,
+      "seed": 1590870462,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o3_r3_ngram",
+      "learner": "ngram",
+      "owner": 3,
+      "rep": 3,
+      "seed": 3919344945,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o3_r3_transformer",
+      "learner": "transformer",
+      "owner": 3,
+      "rep": 3,
+      "seed": 1688316805,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o3_r4_ngram",
+      "learner": "ngram",
+      "owner": 3,
+      "rep": 4,
+      "seed": 25992963,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o3_r4_transformer",
+      "learner": "transformer",
+      "owner": 3,
+      "rep": 4,
+      "seed": 1799192081,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o4_r0_ngram",
+      "learner": "ngram",
+      "owner": 4,
+      "rep": 0,
+      "seed": 656825152,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o4_r0_transformer",
+      "learner": "transformer",
+      "owner": 4,
+      "rep": 0,
+      "seed": 1016028735,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o4_r1_ngram",
+      "learner": "ngram",
+      "owner": 4,
+      "rep": 1,
+      "seed": 113750254,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o4_r1_transformer",
+      "learner": "transformer",
+      "owner": 4,
+      "rep": 1,
+      "seed": 141529814,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o4_r2_ngram",
+      "learner": "ngram",
+      "owner": 4,
+      "rep": 2,
+      "seed": 3140951165,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o4_r2_transformer",
+      "learner": "transformer",
+      "owner": 4,
+      "rep": 2,
+      "seed": 1912114470,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o4_r3_ngram",
+      "learner": "ngram",
+      "owner": 4,
+      "rep": 3,
+      "seed": 1403966147,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o4_r3_transformer",
+      "learner": "transformer",
+      "owner": 4,
+      "rep": 3,
+      "seed": 52960173,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o4_r4_ngram",
+      "learner": "ngram",
+      "owner": 4,
+      "rep": 4,
+      "seed": 586023232,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o4_r4_transformer",
+      "learner": "transformer",
+      "owner": 4,
+      "rep": 4,
+      "seed": 806162556,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o5_r0_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 0,
+      "seed": 3341207245,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o5_r0_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 0,
+      "seed": 507898647,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o5_r1_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 1,
+      "seed": 2156600235,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o5_r1_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 1,
+      "seed": 1097401813,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o5_r2_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 2,
+      "seed": 1256114904,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o5_r2_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 2,
+      "seed": 2601878007,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o5_r3_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 3,
+      "seed": 2323389937,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o5_r3_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 3,
+      "seed": 4142248797,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o5_r4_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 4,
+      "seed": 2070468118,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o5_r4_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 4,
+      "seed": 479273714,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o6_r0_ngram",
+      "learner": "ngram",
+      "owner": 6,
+      "rep": 0,
+      "seed": 462753660,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o6_r0_transformer",
+      "learner": "transformer",
+      "owner": 6,
+      "rep": 0,
+      "seed": 2435490410,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o6_r1_ngram",
+      "learner": "ngram",
+      "owner": 6,
+      "rep": 1,
+      "seed": 3198836075,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o6_r1_transformer",
+      "learner": "transformer",
+      "owner": 6,
+      "rep": 1,
+      "seed": 3231818743,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o6_r2_ngram",
+      "learner": "ngram",
+      "owner": 6,
+      "rep": 2,
+      "seed": 1636544913,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o6_r2_transformer",
+      "learner": "transformer",
+      "owner": 6,
+      "rep": 2,
+      "seed": 1692041922,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o6_r3_ngram",
+      "learner": "ngram",
+      "owner": 6,
+      "rep": 3,
+      "seed": 3667070351,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o6_r3_transformer",
+      "learner": "transformer",
+      "owner": 6,
+      "rep": 3,
+      "seed": 1294287144,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o6_r4_ngram",
+      "learner": "ngram",
+      "owner": 6,
+      "rep": 4,
+      "seed": 413670483,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o6_r4_transformer",
+      "learner": "transformer",
+      "owner": 6,
+      "rep": 4,
+      "seed": 3212171951,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o7_r0_ngram",
+      "learner": "ngram",
+      "owner": 7,
+      "rep": 0,
+      "seed": 3381283056,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o7_r0_transformer",
+      "learner": "transformer",
+      "owner": 7,
+      "rep": 0,
+      "seed": 201245536,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o7_r1_ngram",
+      "learner": "ngram",
+      "owner": 7,
+      "rep": 1,
+      "seed": 3758125323,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o7_r1_transformer",
+      "learner": "transformer",
+      "owner": 7,
+      "rep": 1,
+      "seed": 4205602333,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o7_r2_ngram",
+      "learner": "ngram",
+      "owner": 7,
+      "rep": 2,
+      "seed": 2998628443,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o7_r2_transformer",
+      "learner": "transformer",
+      "owner": 7,
+      "rep": 2,
+      "seed": 2459901359,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o7_r3_ngram",
+      "learner": "ngram",
+      "owner": 7,
+      "rep": 3,
+      "seed": 3876776951,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o7_r3_transformer",
+      "learner": "transformer",
+      "owner": 7,
+      "rep": 3,
+      "seed": 3714168763,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o7_r4_ngram",
+      "learner": "ngram",
+      "owner": 7,
+      "rep": 4,
+      "seed": 1238508078,
+      "size": "S"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_S_o7_r4_transformer",
+      "learner": "transformer",
+      "owner": 7,
+      "rep": 4,
+      "seed": 2268831326,
+      "size": "S"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_M_o5_r0_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 0,
+      "seed": 3237320179,
+      "size": "M"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_M_o5_r0_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 0,
+      "seed": 3650174219,
+      "size": "M"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_M_o5_r1_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 1,
+      "seed": 371224942,
+      "size": "M"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_M_o5_r1_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 1,
+      "seed": 3102398778,
+      "size": "M"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_M_o5_r2_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 2,
+      "seed": 2977742341,
+      "size": "M"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_M_o5_r2_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 2,
+      "seed": 421843359,
+      "size": "M"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_M_o5_r3_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 3,
+      "seed": 2143565762,
+      "size": "M"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_M_o5_r3_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 3,
+      "seed": 1069234898,
+      "size": "M"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_M_o5_r4_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 4,
+      "seed": 715845963,
+      "size": "M"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_M_o5_r4_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 4,
+      "seed": 3696058968,
+      "size": "M"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_M_o5_r0_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 0,
+      "seed": 2502176993,
+      "size": "M"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_M_o5_r0_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 0,
+      "seed": 3251928862,
+      "size": "M"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_M_o5_r1_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 1,
+      "seed": 2820586447,
+      "size": "M"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_M_o5_r1_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 1,
+      "seed": 3838177316,
+      "size": "M"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_M_o5_r2_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 2,
+      "seed": 2368686929,
+      "size": "M"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_M_o5_r2_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 2,
+      "seed": 2226946911,
+      "size": "M"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_M_o5_r3_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 3,
+      "seed": 349070157,
+      "size": "M"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_M_o5_r3_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 3,
+      "seed": 695428428,
+      "size": "M"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_M_o5_r4_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 4,
+      "seed": 125126774,
+      "size": "M"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_M_o5_r4_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 4,
+      "seed": 2426951818,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o0_r0_ngram",
+      "learner": "ngram",
+      "owner": 0,
+      "rep": 0,
+      "seed": 3648519223,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o0_r0_transformer",
+      "learner": "transformer",
+      "owner": 0,
+      "rep": 0,
+      "seed": 3274807646,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o0_r1_ngram",
+      "learner": "ngram",
+      "owner": 0,
+      "rep": 1,
+      "seed": 2249492564,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o0_r1_transformer",
+      "learner": "transformer",
+      "owner": 0,
+      "rep": 1,
+      "seed": 3368320488,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o0_r2_ngram",
+      "learner": "ngram",
+      "owner": 0,
+      "rep": 2,
+      "seed": 172221369,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o0_r2_transformer",
+      "learner": "transformer",
+      "owner": 0,
+      "rep": 2,
+      "seed": 3180133845,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o0_r3_ngram",
+      "learner": "ngram",
+      "owner": 0,
+      "rep": 3,
+      "seed": 2111448288,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o0_r3_transformer",
+      "learner": "transformer",
+      "owner": 0,
+      "rep": 3,
+      "seed": 3244443834,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o0_r4_ngram",
+      "learner": "ngram",
+      "owner": 0,
+      "rep": 4,
+      "seed": 873288342,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o0_r4_transformer",
+      "learner": "transformer",
+      "owner": 0,
+      "rep": 4,
+      "seed": 1650986769,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o1_r0_ngram",
+      "learner": "ngram",
+      "owner": 1,
+      "rep": 0,
+      "seed": 2633429497,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o1_r0_transformer",
+      "learner": "transformer",
+      "owner": 1,
+      "rep": 0,
+      "seed": 450481552,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o1_r1_ngram",
+      "learner": "ngram",
+      "owner": 1,
+      "rep": 1,
+      "seed": 2435727851,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o1_r1_transformer",
+      "learner": "transformer",
+      "owner": 1,
+      "rep": 1,
+      "seed": 2409481784,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o1_r2_ngram",
+      "learner": "ngram",
+      "owner": 1,
+      "rep": 2,
+      "seed": 716466193,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o1_r2_transformer",
+      "learner": "transformer",
+      "owner": 1,
+      "rep": 2,
+      "seed": 3658629869,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o1_r3_ngram",
+      "learner": "ngram",
+      "owner": 1,
+      "rep": 3,
+      "seed": 32477564,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o1_r3_transformer",
+      "learner": "transformer",
+      "owner": 1,
+      "rep": 3,
+      "seed": 347277738,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o1_r4_ngram",
+      "learner": "ngram",
+      "owner": 1,
+      "rep": 4,
+      "seed": 326380345,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o1_r4_transformer",
+      "learner": "transformer",
+      "owner": 1,
+      "rep": 4,
+      "seed": 2082236243,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o2_r0_ngram",
+      "learner": "ngram",
+      "owner": 2,
+      "rep": 0,
+      "seed": 3117587420,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o2_r0_transformer",
+      "learner": "transformer",
+      "owner": 2,
+      "rep": 0,
+      "seed": 2190530952,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o2_r1_ngram",
+      "learner": "ngram",
+      "owner": 2,
+      "rep": 1,
+      "seed": 2989291322,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o2_r1_transformer",
+      "learner": "transformer",
+      "owner": 2,
+      "rep": 1,
+      "seed": 2945289487,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o2_r2_ngram",
+      "learner": "ngram",
+      "owner": 2,
+      "rep": 2,
+      "seed": 4111447274,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o2_r2_transformer",
+      "learner": "transformer",
+      "owner": 2,
+      "rep": 2,
+      "seed": 2298933605,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o2_r3_ngram",
+      "learner": "ngram",
+      "owner": 2,
+      "rep": 3,
+      "seed": 1157833341,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o2_r3_transformer",
+      "learner": "transformer",
+      "owner": 2,
+      "rep": 3,
+      "seed": 4253922521,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o2_r4_ngram",
+      "learner": "ngram",
+      "owner": 2,
+      "rep": 4,
+      "seed": 1507338171,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o2_r4_transformer",
+      "learner": "transformer",
+      "owner": 2,
+      "rep": 4,
+      "seed": 1881912196,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o3_r0_ngram",
+      "learner": "ngram",
+      "owner": 3,
+      "rep": 0,
+      "seed": 3389716576,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o3_r0_transformer",
+      "learner": "transformer",
+      "owner": 3,
+      "rep": 0,
+      "seed": 1251902075,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o3_r1_ngram",
+      "learner": "ngram",
+      "owner": 3,
+      "rep": 1,
+      "seed": 3964376413,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o3_r1_transformer",
+      "learner": "transformer",
+      "owner": 3,
+      "rep": 1,
+      "seed": 3023726282,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o3_r2_ngram",
+      "learner": "ngram",
+      "owner": 3,
+      "rep": 2,
+      "seed": 2249729119,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o3_r2_transformer",
+      "learner": "transformer",
+      "owner": 3,
+      "rep": 2,
+      "seed": 2074347829,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o3_r3_ngram",
+      "learner": "ngram",
+      "owner": 3,
+      "rep": 3,
+      "seed": 2277875116,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o3_r3_transformer",
+      "learner": "transformer",
+      "owner": 3,
+      "rep": 3,
+      "seed": 2281712988,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o3_r4_ngram",
+      "learner": "ngram",
+      "owner": 3,
+      "rep": 4,
+      "seed": 1957614242,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o3_r4_transformer",
+      "learner": "transformer",
+      "owner": 3,
+      "rep": 4,
+      "seed": 3119972187,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o4_r0_ngram",
+      "learner": "ngram",
+      "owner": 4,
+      "rep": 0,
+      "seed": 1513948882,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o4_r0_transformer",
+      "learner": "transformer",
+      "owner": 4,
+      "rep": 0,
+      "seed": 1008504457,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o4_r1_ngram",
+      "learner": "ngram",
+      "owner": 4,
+      "rep": 1,
+      "seed": 3667366519,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o4_r1_transformer",
+      "learner": "transformer",
+      "owner": 4,
+      "rep": 1,
+      "seed": 3642013521,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o4_r2_ngram",
+      "learner": "ngram",
+      "owner": 4,
+      "rep": 2,
+      "seed": 1461994189,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o4_r2_transformer",
+      "learner": "transformer",
+      "owner": 4,
+      "rep": 2,
+      "seed": 915036645,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o4_r3_ngram",
+      "learner": "ngram",
+      "owner": 4,
+      "rep": 3,
+      "seed": 3391084170,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o4_r3_transformer",
+      "learner": "transformer",
+      "owner": 4,
+      "rep": 3,
+      "seed": 2610260261,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o4_r4_ngram",
+      "learner": "ngram",
+      "owner": 4,
+      "rep": 4,
+      "seed": 4161008202,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o4_r4_transformer",
+      "learner": "transformer",
+      "owner": 4,
+      "rep": 4,
+      "seed": 2328385072,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o5_r0_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 0,
+      "seed": 11394510,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o5_r0_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 0,
+      "seed": 374978391,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o5_r1_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 1,
+      "seed": 198957058,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o5_r1_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 1,
+      "seed": 2874527190,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o5_r2_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 2,
+      "seed": 2508171275,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o5_r2_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 2,
+      "seed": 1938656334,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o5_r3_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 3,
+      "seed": 1806683645,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o5_r3_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 3,
+      "seed": 2742020329,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o5_r4_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 4,
+      "seed": 1475911862,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o5_r4_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 4,
+      "seed": 3184678540,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o6_r0_ngram",
+      "learner": "ngram",
+      "owner": 6,
+      "rep": 0,
+      "seed": 3463934271,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o6_r0_transformer",
+      "learner": "transformer",
+      "owner": 6,
+      "rep": 0,
+      "seed": 948617730,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o6_r1_ngram",
+      "learner": "ngram",
+      "owner": 6,
+      "rep": 1,
+      "seed": 4047060459,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o6_r1_transformer",
+      "learner": "transformer",
+      "owner": 6,
+      "rep": 1,
+      "seed": 3608806455,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o6_r2_ngram",
+      "learner": "ngram",
+      "owner": 6,
+      "rep": 2,
+      "seed": 1274330039,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o6_r2_transformer",
+      "learner": "transformer",
+      "owner": 6,
+      "rep": 2,
+      "seed": 3796783476,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o6_r3_ngram",
+      "learner": "ngram",
+      "owner": 6,
+      "rep": 3,
+      "seed": 4015325224,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o6_r3_transformer",
+      "learner": "transformer",
+      "owner": 6,
+      "rep": 3,
+      "seed": 826385413,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o6_r4_ngram",
+      "learner": "ngram",
+      "owner": 6,
+      "rep": 4,
+      "seed": 3857222537,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o6_r4_transformer",
+      "learner": "transformer",
+      "owner": 6,
+      "rep": 4,
+      "seed": 2638051921,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o7_r0_ngram",
+      "learner": "ngram",
+      "owner": 7,
+      "rep": 0,
+      "seed": 156122185,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o7_r0_transformer",
+      "learner": "transformer",
+      "owner": 7,
+      "rep": 0,
+      "seed": 1482588673,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o7_r1_ngram",
+      "learner": "ngram",
+      "owner": 7,
+      "rep": 1,
+      "seed": 3247029885,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o7_r1_transformer",
+      "learner": "transformer",
+      "owner": 7,
+      "rep": 1,
+      "seed": 2583512270,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o7_r2_ngram",
+      "learner": "ngram",
+      "owner": 7,
+      "rep": 2,
+      "seed": 1583589341,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o7_r2_transformer",
+      "learner": "transformer",
+      "owner": 7,
+      "rep": 2,
+      "seed": 2551635542,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o7_r3_ngram",
+      "learner": "ngram",
+      "owner": 7,
+      "rep": 3,
+      "seed": 2592580361,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o7_r3_transformer",
+      "learner": "transformer",
+      "owner": 7,
+      "rep": 3,
+      "seed": 2639920475,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o7_r4_ngram",
+      "learner": "ngram",
+      "owner": 7,
+      "rep": 4,
+      "seed": 818283727,
+      "size": "M"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_M_o7_r4_transformer",
+      "learner": "transformer",
+      "owner": 7,
+      "rep": 4,
+      "seed": 3391409329,
+      "size": "M"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_L_o5_r0_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 0,
+      "seed": 1051183260,
+      "size": "L"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_L_o5_r0_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 0,
+      "seed": 1505694618,
+      "size": "L"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_L_o5_r1_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 1,
+      "seed": 3702604884,
+      "size": "L"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_L_o5_r1_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 1,
+      "seed": 2259425031,
+      "size": "L"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_L_o5_r2_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 2,
+      "seed": 2842834874,
+      "size": "L"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_L_o5_r2_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 2,
+      "seed": 1563564886,
+      "size": "L"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_L_o5_r3_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 3,
+      "seed": 1718858957,
+      "size": "L"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_L_o5_r3_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 3,
+      "seed": 4142174664,
+      "size": "L"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_L_o5_r4_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 4,
+      "seed": 4031606771,
+      "size": "L"
+    },
+    {
+      "condition": "c1",
+      "id": "c1_L_o5_r4_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 4,
+      "seed": 1751694240,
+      "size": "L"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_L_o5_r0_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 0,
+      "seed": 368913641,
+      "size": "L"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_L_o5_r0_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 0,
+      "seed": 2368777619,
+      "size": "L"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_L_o5_r1_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 1,
+      "seed": 638597949,
+      "size": "L"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_L_o5_r1_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 1,
+      "seed": 4157229312,
+      "size": "L"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_L_o5_r2_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 2,
+      "seed": 342721315,
+      "size": "L"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_L_o5_r2_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 2,
+      "seed": 3210489553,
+      "size": "L"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_L_o5_r3_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 3,
+      "seed": 2599357953,
+      "size": "L"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_L_o5_r3_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 3,
+      "seed": 917782880,
+      "size": "L"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_L_o5_r4_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 4,
+      "seed": 1626493814,
+      "size": "L"
+    },
+    {
+      "condition": "c2",
+      "id": "c2_L_o5_r4_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 4,
+      "seed": 202039437,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o0_r0_ngram",
+      "learner": "ngram",
+      "owner": 0,
+      "rep": 0,
+      "seed": 3991348450,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o0_r0_transformer",
+      "learner": "transformer",
+      "owner": 0,
+      "rep": 0,
+      "seed": 1550018452,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o0_r1_ngram",
+      "learner": "ngram",
+      "owner": 0,
+      "rep": 1,
+      "seed": 1965433967,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o0_r1_transformer",
+      "learner": "transformer",
+      "owner": 0,
+      "rep": 1,
+      "seed": 1381270116,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o0_r2_ngram",
+      "learner": "ngram",
+      "owner": 0,
+      "rep": 2,
+      "seed": 4076747709,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o0_r2_transformer",
+      "learner": "transformer",
+      "owner": 0,
+      "rep": 2,
+      "seed": 2696180044,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o0_r3_ngram",
+      "learner": "ngram",
+      "owner": 0,
+      "rep": 3,
+      "seed": 520080959,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o0_r3_transformer",
+      "learner": "transformer",
+      "owner": 0,
+      "rep": 3,
+      "seed": 2977556388,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o0_r4_ngram",
+      "learner": "ngram",
+      "owner": 0,
+      "rep": 4,
+      "seed": 3002325194,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o0_r4_transformer",
+      "learner": "transformer",
+      "owner": 0,
+      "rep": 4,
+      "seed": 4094133056,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o1_r0_ngram",
+      "learner": "ngram",
+      "owner": 1,
+      "rep": 0,
+      "seed": 1031273483,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o1_r0_transformer",
+      "learner": "transformer",
+      "owner": 1,
+      "rep": 0,
+      "seed": 3673884082,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o1_r1_ngram",
+      "learner": "ngram",
+      "owner": 1,
+      "rep": 1,
+      "seed": 864011881,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o1_r1_transformer",
+      "learner": "transformer",
+      "owner": 1,
+      "rep": 1,
+      "seed": 3553936805,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o1_r2_ngram",
+      "learner": "ngram",
+      "owner": 1,
+      "rep": 2,
+      "seed": 3918128913,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o1_r2_transformer",
+      "learner": "transformer",
+      "owner": 1,
+      "rep": 2,
+      "seed": 244430930,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o1_r3_ngram",
+      "learner": "ngram",
+      "owner": 1,
+      "rep": 3,
+      "seed": 3867983020,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o1_r3_transformer",
+      "learner": "transformer",
+      "owner": 1,
+      "rep": 3,
+      "seed": 146883991,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o1_r4_ngram",
+      "learner": "ngram",
+      "owner": 1,
+      "rep": 4,
+      "seed": 824823134,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o1_r4_transformer",
+      "learner": "transformer",
+      "owner": 1,
+      "rep": 4,
+      "seed": 1123296541,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o2_r0_ngram",
+      "learner": "ngram",
+      "owner": 2,
+      "rep": 0,
+      "seed": 961719889,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o2_r0_transformer",
+      "learner": "transformer",
+      "owner": 2,
+      "rep": 0,
+      "seed": 2452717248,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o2_r1_ngram",
+      "learner": "ngram",
+      "owner": 2,
+      "rep": 1,
+      "seed": 94944478,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o2_r1_transformer",
+      "learner": "transformer",
+      "owner": 2,
+      "rep": 1,
+      "seed": 1195353627,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o2_r2_ngram",
+      "learner": "ngram",
+      "owner": 2,
+      "rep": 2,
+      "seed": 4007373475,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o2_r2_transformer",
+      "learner": "transformer",
+      "owner": 2,
+      "rep": 2,
+      "seed": 2692301114,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o2_r3_ngram",
+      "learner": "ngram",
+      "owner": 2,
+      "rep": 3,
+      "seed": 2667486378,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o2_r3_transformer",
+      "learner": "transformer",
+      "owner": 2,
+      "rep": 3,
+      "seed": 2537696698,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o2_r4_ngram",
+      "learner": "ngram",
+      "owner": 2,
+      "rep": 4,
+      "seed": 3447189464,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o2_r4_transformer",
+      "learner": "transformer",
+      "owner": 2,
+      "rep": 4,
+      "seed": 2504113397,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o3_r0_ngram",
+      "learner": "ngram",
+      "owner": 3,
+      "rep": 0,
+      "seed": 3906984550,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o3_r0_transformer",
+      "learner": "transformer",
+      "owner": 3,
+      "rep": 0,
+      "seed": 2030667668,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o3_r1_ngram",
+      "learner": "ngram",
+      "owner": 3,
+      "rep": 1,
+      "seed": 1605503170,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o3_r1_transformer",
+      "learner": "transformer",
+      "owner": 3,
+      "rep": 1,
+      "seed": 4294440194,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o3_r2_ngram",
+      "learner": "ngram",
+      "owner": 3,
+      "rep": 2,
+      "seed": 4230448937,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o3_r2_transformer",
+      "learner": "transformer",
+      "owner": 3,
+      "rep": 2,
+      "seed": 2320640416,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o3_r3_ngram",
+      "learner": "ngram",
+      "owner": 3,
+      "rep": 3,
+      "seed": 210668740,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o3_r3_transformer",
+      "learner": "transformer",
+      "owner": 3,
+      "rep": 3,
+      "seed": 3212559118,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o3_r4_ngram",
+      "learner": "ngram",
+      "owner": 3,
+      "rep": 4,
+      "seed": 960158118,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o3_r4_transformer",
+      "learner": "transformer",
+      "owner": 3,
+      "rep": 4,
+      "seed": 2853234159,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o4_r0_ngram",
+      "learner": "ngram",
+      "owner": 4,
+      "rep": 0,
+      "seed": 3279557714,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o4_r0_transformer",
+      "learner": "transformer",
+      "owner": 4,
+      "rep": 0,
+      "seed": 1172689494,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o4_r1_ngram",
+      "learner": "ngram",
+      "owner": 4,
+      "rep": 1,
+      "seed": 3666874213,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o4_r1_transformer",
+      "learner": "transformer",
+      "owner": 4,
+      "rep": 1,
+      "seed": 1160247448,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o4_r2_ngram",
+      "learner": "ngram",
+      "owner": 4,
+      "rep": 2,
+      "seed": 726111419,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o4_r2_transformer",
+      "learner": "transformer",
+      "owner": 4,
+      "rep": 2,
+      "seed": 2711159569,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o4_r3_ngram",
+      "learner": "ngram",
+      "owner": 4,
+      "rep": 3,
+      "seed": 1845967328,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o4_r3_transformer",
+      "learner": "transformer",
+      "owner": 4,
+      "rep": 3,
+      "seed": 939518692,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o4_r4_ngram",
+      "learner": "ngram",
+      "owner": 4,
+      "rep": 4,
+      "seed": 4014101383,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o4_r4_transformer",
+      "learner": "transformer",
+      "owner": 4,
+      "rep": 4,
+      "seed": 2696718938,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o5_r0_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 0,
+      "seed": 2641654543,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o5_r0_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 0,
+      "seed": 754565285,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o5_r1_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 1,
+      "seed": 3871384251,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o5_r1_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 1,
+      "seed": 3407535569,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o5_r2_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 2,
+      "seed": 2622818427,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o5_r2_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 2,
+      "seed": 2888578961,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o5_r3_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 3,
+      "seed": 1506360588,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o5_r3_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 3,
+      "seed": 1929204722,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o5_r4_ngram",
+      "learner": "ngram",
+      "owner": 5,
+      "rep": 4,
+      "seed": 233346512,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o5_r4_transformer",
+      "learner": "transformer",
+      "owner": 5,
+      "rep": 4,
+      "seed": 689233621,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o6_r0_ngram",
+      "learner": "ngram",
+      "owner": 6,
+      "rep": 0,
+      "seed": 3036847174,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o6_r0_transformer",
+      "learner": "transformer",
+      "owner": 6,
+      "rep": 0,
+      "seed": 3750221469,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o6_r1_ngram",
+      "learner": "ngram",
+      "owner": 6,
+      "rep": 1,
+      "seed": 2581635734,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o6_r1_transformer",
+      "learner": "transformer",
+      "owner": 6,
+      "rep": 1,
+      "seed": 2531737159,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o6_r2_ngram",
+      "learner": "ngram",
+      "owner": 6,
+      "rep": 2,
+      "seed": 3665424851,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o6_r2_transformer",
+      "learner": "transformer",
+      "owner": 6,
+      "rep": 2,
+      "seed": 3019560119,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o6_r3_ngram",
+      "learner": "ngram",
+      "owner": 6,
+      "rep": 3,
+      "seed": 606783376,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o6_r3_transformer",
+      "learner": "transformer",
+      "owner": 6,
+      "rep": 3,
+      "seed": 2282911727,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o6_r4_ngram",
+      "learner": "ngram",
+      "owner": 6,
+      "rep": 4,
+      "seed": 501857255,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o6_r4_transformer",
+      "learner": "transformer",
+      "owner": 6,
+      "rep": 4,
+      "seed": 2045189103,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o7_r0_ngram",
+      "learner": "ngram",
+      "owner": 7,
+      "rep": 0,
+      "seed": 1824402464,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o7_r0_transformer",
+      "learner": "transformer",
+      "owner": 7,
+      "rep": 0,
+      "seed": 3584556710,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o7_r1_ngram",
+      "learner": "ngram",
+      "owner": 7,
+      "rep": 1,
+      "seed": 2324886639,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o7_r1_transformer",
+      "learner": "transformer",
+      "owner": 7,
+      "rep": 1,
+      "seed": 3493806730,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o7_r2_ngram",
+      "learner": "ngram",
+      "owner": 7,
+      "rep": 2,
+      "seed": 2297667596,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o7_r2_transformer",
+      "learner": "transformer",
+      "owner": 7,
+      "rep": 2,
+      "seed": 2527627048,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o7_r3_ngram",
+      "learner": "ngram",
+      "owner": 7,
+      "rep": 3,
+      "seed": 1699087019,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o7_r3_transformer",
+      "learner": "transformer",
+      "owner": 7,
+      "rep": 3,
+      "seed": 1201524967,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o7_r4_ngram",
+      "learner": "ngram",
+      "owner": 7,
+      "rep": 4,
+      "seed": 661163819,
+      "size": "L"
+    },
+    {
+      "condition": "sym",
+      "id": "sym_L_o7_r4_transformer",
+      "learner": "transformer",
+      "owner": 7,
+      "rep": 4,
+      "seed": 2415365183,
+      "size": "L"
+    }
+  ],
+  "special": 5
+}
