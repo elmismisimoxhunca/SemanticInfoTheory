@@ -1,0 +1,87 @@
+{
+  "observers": [
+    "sukaga",
+    "volugi",
+    "panako",
+    "susuza",
+    "bekube",
+    "nukifu",
+    "gegage",
+    "vikoba"
+  ],
+  "runs": [
+    {
+      "condition": "k128",
+      "id": "k128_S_r0_transformer",
+      "learner": "transformer",
+      "rep": 0,
+      "seed": 451874216,
+      "size": "S"
+    },
+    {
+      "condition": "s128",
+      "id": "s128_S_r0_transformer",
+      "learner": "transformer",
+      "rep": 0,
+      "seed": 1400209008,
+      "size": "S"
+    },
+    {
+      "condition": "c1a",
+      "id": "c1a_S_r0_transformer",
+      "learner": "transformer",
+      "rep": 0,
+      "seed": 747819281,
+      "size": "S"
+    },
+    {
+      "condition": "k128",
+      "id": "k128_S_r1_transformer",
+      "learner": "transformer",
+      "rep": 1,
+      "seed": 4050482548,
+      "size": "S"
+    },
+    {
+      "condition": "s128",
+      "id": "s128_S_r1_transformer",
+      "learner": "transformer",
+      "rep": 1,
+      "seed": 1914866798,
+      "size": "S"
+    },
+    {
+      "condition": "c1a",
+      "id": "c1a_S_r1_transformer",
+      "learner": "transformer",
+      "rep": 1,
+      "seed": 333397300,
+      "size": "S"
+    },
+    {
+      "condition": "k128",
+      "id": "k128_S_r2_transformer",
+      "learner": "transformer",
+      "rep": 2,
+      "seed": 2229999090,
+      "size": "S"
+    },
+    {
+      "condition": "s128",
+      "id": "s128_S_r2_transformer",
+      "learner": "transformer",
+      "rep": 2,
+      "seed": 748106735,
+      "size": "S"
+    },
+    {
+      "condition": "c1a",
+      "id": "c1a_S_r2_transformer",
+      "learner": "transformer",
+      "rep": 2,
+      "seed": 4169925913,
+      "size": "S"
+    }
+  ],
+  "special": 5
+}

@@ -1,0 +1,21 @@
+{
+  "digest": "c014dcffeb50d3bdeca2322a27bd1d167c10b46017b77ba18cd82e71b520e198",
+  "files": {
+    "E1a_long_SPEC.md": "afbf6c64ec48dbe20d2ab3d099bb491ec7b9e158385236f228f8747772719489",
+    "analyze.py": "b709d5caf352253500cca9f4975c89e787ed0d29a72b5b0a6d17680daaf72217",
+    "audit_inputs.json": "da9f14dee070b279c82e8840fc72e3ac75cb19a75c36252cf4c31cdbb1411055",
+    "books/c1a_S.txt": "65c3b505e02aae63cc0c3bd8a875176ea9b3c91f6ac8c6c4d0446c84895174af",
+    "books/k128_S.txt": "874998eb00a3c2b5784bd0dace5ce186deeb7b6415c6ea93279d0062094ce3bd",
+    "books/s128_S.txt": "d1f2d2f8444561e10b38663bda87c98b8111cd15f1745b432d4447b8a87caf56",
+    "common.py": "dc6484b0b4d5f68e96d27dbcdf89d667ce81bbff166e98dfcba7102d1350e8c0",
+    "config.json": "255b44a8b77f11c722537f1e0a391de888656993124e9eb8f85f5b5d71151d86",
+    "freeze.py": "78ed84595792994cf1bc6f7bb1bb16d3fc33531b597baa0c3d6219d54bdfb208",
+    "inputs.py": "19271f9dc57f4bbd0d0e03601cfb36c37d4cd9d3170c2db611aa1f5ccdecde22",
+    "learners.py": "ab291f3e7c9221d806a9d0d5a1508e8cbab98f14082be33b628678363deba66b",
+    "plan.json": "8dba6813b5dbf7d3a0575cf3a44fdb5578c598f57134969ce28e8fc5e7f6c118",
+    "probes.json": "c0d9b57ce321fd8f0ea2366ceefc71952afa57f7113ceb2f8340df2045a8c4b2",
+    "run.py": "2560aa21ef77039d3774943c07b7a20683190c5dffb50f78c9070d3c1768bc9c",
+    "tests/test_e1a_long.py": "ee0be5fb4c64003a98880e6d070dc357a26fae9809e71644a5ad814cfc4da42d",
+    "vocab.json": "7d7dcfe2def2c2da77e982565cfe7de8fe7dd7a11249a2e9004e5e8d4f52f6c1"
+  }
+}

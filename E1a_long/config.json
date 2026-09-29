@@ -1,0 +1,11 @@
+{
+  "experiment": "E1a_long", "revision": 1, "base_seed": 20260928,
+  "conditions": ["k128", "s128", "c1a"], "size": "S", "n_reps": 3,
+  "alpha": 0.01,
+  "transformer": {
+    "d_model": 384, "n_layer": 6, "n_head": 6, "ctx": 64,
+    "dropout": 0.1, "batch": 64, "lr": 0.0003, "weight_decay": 0.1,
+    "warmup_steps": 200, "steps": 60000, "eval_every": 2000,
+    "grad_clip": 1.0
+  }
+}

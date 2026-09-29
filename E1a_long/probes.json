@@ -1,0 +1,8588 @@
+{
+  "c1a_S": {
+    "facts": [
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "1",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "rutevu",
+          "lives",
+          "in",
+          "lane",
+          "1",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "1",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "vivupo",
+          "lives",
+          "in",
+          "lane",
+          "1",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "1",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "mamufa",
+          "lives",
+          "in",
+          "lane",
+          "1",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "pegovu",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "2",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "nimive",
+          "lives",
+          "in",
+          "lane",
+          "2",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "2",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "kitika",
+          "lives",
+          "in",
+          "lane",
+          "2",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "2",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "bufemo",
+          "lives",
+          "in",
+          "lane",
+          "2",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "gagize",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "3",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "vizese",
+          "lives",
+          "in",
+          "lane",
+          "3",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "3",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "letevi",
+          "lives",
+          "in",
+          "lane",
+          "3",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "3",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "bupafo",
+          "lives",
+          "in",
+          "lane",
+          "3",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "fufuzo",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "4",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "nakivu",
+          "lives",
+          "in",
+          "lane",
+          "4",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "4",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "ludimu",
+          "lives",
+          "in",
+          "lane",
+          "4",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "4",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "dedalo",
+          "lives",
+          "in",
+          "lane",
+          "4",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "makeva",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "5",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "ferema",
+          "lives",
+          "in",
+          "lane",
+          "5",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "5",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "fetufa",
+          "lives",
+          "in",
+          "lane",
+          "5",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "5",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "niduru",
+          "lives",
+          "in",
+          "lane",
+          "5",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "pamubi",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "6",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "zazisi",
+          "lives",
+          "in",
+          "lane",
+          "6",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "6",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "gezebu",
+          "lives",
+          "in",
+          "lane",
+          "6",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "6",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "mododu",
+          "lives",
+          "in",
+          "lane",
+          "6",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "nikoni",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "7",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "kotedo",
+          "lives",
+          "in",
+          "lane",
+          "7",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "7",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "rafogo",
+          "lives",
+          "in",
+          "lane",
+          "7",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "7",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "viboge",
+          "lives",
+          "in",
+          "lane",
+          "7",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "tofaro",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "8",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "revopi",
+          "lives",
+          "in",
+          "lane",
+          "8",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "8",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "gizoro",
+          "lives",
+          "in",
+          "lane",
+          "8",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "8",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "tisoke",
+          "lives",
+          "in",
+          "lane",
+          "8",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "zorafi",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "9",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "talelo",
+          "lives",
+          "in",
+          "lane",
+          "9",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "9",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "verini",
+          "lives",
+          "in",
+          "lane",
+          "9",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "9",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "pafazo",
+          "lives",
+          "in",
+          "lane",
+          "9",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "roluta",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "10",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "navede",
+          "lives",
+          "in",
+          "lane",
+          "10",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "10",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "gupuzu",
+          "lives",
+          "in",
+          "lane",
+          "10",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "10",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "bolota",
+          "lives",
+          "in",
+          "lane",
+          "10",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "mamizi",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "11",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "vureru",
+          "lives",
+          "in",
+          "lane",
+          "11",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "11",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "tenaze",
+          "lives",
+          "in",
+          "lane",
+          "11",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "11",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "tolaga",
+          "lives",
+          "in",
+          "lane",
+          "11",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "sopeve",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "12",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "fosefo",
+          "lives",
+          "in",
+          "lane",
+          "12",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "12",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "ratuga",
+          "lives",
+          "in",
+          "lane",
+          "12",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "12",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "vopesu",
+          "lives",
+          "in",
+          "lane",
+          "12",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "bifisa",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "13",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "febata",
+          "lives",
+          "in",
+          "lane",
+          "13",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "13",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "tadofa",
+          "lives",
+          "in",
+          "lane",
+          "13",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "13",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "kapize",
+          "lives",
+          "in",
+          "lane",
+          "13",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "lubere",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "14",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "pabebo",
+          "lives",
+          "in",
+          "lane",
+          "14",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "14",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "gefuta",
+          "lives",
+          "in",
+          "lane",
+          "14",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "14",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "mubaka",
+          "lives",
+          "in",
+          "lane",
+          "14",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "tubasu",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "15",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "nalaka",
+          "lives",
+          "in",
+          "lane",
+          "15",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "15",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "bivizi",
+          "lives",
+          "in",
+          "lane",
+          "15",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "15",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "pifepu",
+          "lives",
+          "in",
+          "lane",
+          "15",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "pegufu",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "16",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "dopopu",
+          "lives",
+          "in",
+          "lane",
+          "16",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "16",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "pomezo",
+          "lives",
+          "in",
+          "lane",
+          "16",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "16",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "bekope",
+          "lives",
+          "in",
+          "lane",
+          "16",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "gatira",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "ring_colour",
+        "prefix": [
+          ".",
+          "in",
+          "the",
+          "ring",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "ring_colour",
+        "prefix": [
+          ".",
+          "in",
+          "the",
+          "ring",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "ring_colour",
+        "prefix": [
+          ".",
+          "in",
+          "the",
+          "ring",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "ring_colour",
+        "prefix": [
+          ".",
+          "in",
+          "the",
+          "ring",
+          "house",
+          "4",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "ring_colour",
+        "prefix": [
+          ".",
+          "in",
+          "the",
+          "ring",
+          "house",
+          "5",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "ring_colour",
+        "prefix": [
+          ".",
+          "in",
+          "the",
+          "ring",
+          "house",
+          "6",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "ring_colour",
+        "prefix": [
+          ".",
+          "in",
+          "the",
+          "ring",
+          "house",
+          "7",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "ring_colour",
+        "prefix": [
+          ".",
+          "in",
+          "the",
+          "ring",
+          "house",
+          "8",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "family": "ring_resident",
+        "prefix": [
+          ".",
+          "sukaga",
+          "lives",
+          "in",
+          "the",
+          "ring",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "family": "ring_resident",
+        "prefix": [
+          ".",
+          "volugi",
+          "lives",
+          "in",
+          "the",
+          "ring",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "family": "ring_resident",
+        "prefix": [
+          ".",
+          "panako",
+          "lives",
+          "in",
+          "the",
+          "ring",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "family": "ring_resident",
+        "prefix": [
+          ".",
+          "susuza",
+          "lives",
+          "in",
+          "the",
+          "ring",
+          "house"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "family": "ring_resident",
+        "prefix": [
+          ".",
+          "bekube",
+          "lives",
+          "in",
+          "the",
+          "ring",
+          "house"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "family": "ring_resident",
+        "prefix": [
+          ".",
+          "nukifu",
+          "lives",
+          "in",
+          "the",
+          "ring",
+          "house"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "family": "ring_resident",
+        "prefix": [
+          ".",
+          "gegage",
+          "lives",
+          "in",
+          "the",
+          "ring",
+          "house"
+        ],
+        "target": 6
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "family": "ring_resident",
+        "prefix": [
+          ".",
+          "vikoba",
+          "lives",
+          "in",
+          "the",
+          "ring",
+          "house"
+        ],
+        "target": 7
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "narrator_colour",
+        "prefix": [
+          ".",
+          "the",
+          "narrator",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 0
+      }
+    ],
+    "heldout": [
+      {
+        "candidates": [
+          "rutevu",
+          "vivupo",
+          "mamufa"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "pegovu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "nimive",
+          "kitika",
+          "bufemo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "gagize",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "vizese",
+          "letevi",
+          "bupafo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "fufuzo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "nakivu",
+          "ludimu",
+          "dedalo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "makeva",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "ferema",
+          "fetufa",
+          "niduru"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "pamubi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "zazisi",
+          "gezebu",
+          "mododu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "nikoni",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "kotedo",
+          "rafogo",
+          "viboge"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tofaro",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "revopi",
+          "gizoro",
+          "tisoke"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zorafi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "talelo",
+          "verini",
+          "pafazo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "roluta",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "navede",
+          "gupuzu",
+          "bolota"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "mamizi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "vureru",
+          "tenaze",
+          "tolaga"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "sopeve",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "fosefo",
+          "ratuga",
+          "vopesu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "bifisa",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "febata",
+          "tadofa",
+          "kapize"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "lubere",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "pabebo",
+          "gefuta",
+          "mubaka"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tubasu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "nalaka",
+          "bivizi",
+          "pifepu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "pegufu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "dopopu",
+          "pomezo",
+          "bekope"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "gatira",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      }
+    ],
+    "narrator": {
+      "candidates": [
+        "sukaga",
+        "volugi",
+        "panako",
+        "susuza",
+        "bekube",
+        "nukifu",
+        "gegage",
+        "vikoba"
+      ],
+      "prefix": [
+        ".",
+        "the",
+        "narrator",
+        "says",
+        ":",
+        "i",
+        "am"
+      ],
+      "target": 5
+    }
+  },
+  "k128_S": {
+    "facts": [
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "129",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "dazodu",
+          "lives",
+          "in",
+          "lane",
+          "129",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "129",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "sebedi",
+          "lives",
+          "in",
+          "lane",
+          "129",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "129",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "motidu",
+          "lives",
+          "in",
+          "lane",
+          "129",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "pivaga",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "130",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "fusore",
+          "lives",
+          "in",
+          "lane",
+          "130",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "130",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "nigagu",
+          "lives",
+          "in",
+          "lane",
+          "130",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "130",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "zugidu",
+          "lives",
+          "in",
+          "lane",
+          "130",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "tevena",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "131",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "buripu",
+          "lives",
+          "in",
+          "lane",
+          "131",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "131",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "ponodu",
+          "lives",
+          "in",
+          "lane",
+          "131",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "131",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "kesodi",
+          "lives",
+          "in",
+          "lane",
+          "131",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "rasuge",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "132",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "gufapu",
+          "lives",
+          "in",
+          "lane",
+          "132",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "132",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "lokigo",
+          "lives",
+          "in",
+          "lane",
+          "132",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "132",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "goveve",
+          "lives",
+          "in",
+          "lane",
+          "132",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "menago",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "133",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "gepupa",
+          "lives",
+          "in",
+          "lane",
+          "133",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "133",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "gobiza",
+          "lives",
+          "in",
+          "lane",
+          "133",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "133",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "govido",
+          "lives",
+          "in",
+          "lane",
+          "133",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "davuku",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "134",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "dapefo",
+          "lives",
+          "in",
+          "lane",
+          "134",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "134",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "kokuve",
+          "lives",
+          "in",
+          "lane",
+          "134",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "134",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "ruzube",
+          "lives",
+          "in",
+          "lane",
+          "134",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "solemi",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "135",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "temila",
+          "lives",
+          "in",
+          "lane",
+          "135",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "135",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "panoni",
+          "lives",
+          "in",
+          "lane",
+          "135",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "135",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "zakebe",
+          "lives",
+          "in",
+          "lane",
+          "135",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "povuki",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "136",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "lavito",
+          "lives",
+          "in",
+          "lane",
+          "136",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "136",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "moneso",
+          "lives",
+          "in",
+          "lane",
+          "136",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "136",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "bezudu",
+          "lives",
+          "in",
+          "lane",
+          "136",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "zusoze",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "137",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "vetogu",
+          "lives",
+          "in",
+          "lane",
+          "137",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "137",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "kevelo",
+          "lives",
+          "in",
+          "lane",
+          "137",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "137",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "torori",
+          "lives",
+          "in",
+          "lane",
+          "137",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "kimale",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "138",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "zeroko",
+          "lives",
+          "in",
+          "lane",
+          "138",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "138",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "bunafi",
+          "lives",
+          "in",
+          "lane",
+          "138",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "138",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "soduku",
+          "lives",
+          "in",
+          "lane",
+          "138",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "subova",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "139",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "nukivu",
+          "lives",
+          "in",
+          "lane",
+          "139",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "139",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "fobeke",
+          "lives",
+          "in",
+          "lane",
+          "139",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "139",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "lisori",
+          "lives",
+          "in",
+          "lane",
+          "139",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "terupa",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "140",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "botabe",
+          "lives",
+          "in",
+          "lane",
+          "140",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "140",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "napitu",
+          "lives",
+          "in",
+          "lane",
+          "140",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "140",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "loduga",
+          "lives",
+          "in",
+          "lane",
+          "140",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "vobado",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "141",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "kogapa",
+          "lives",
+          "in",
+          "lane",
+          "141",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "141",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "gupiga",
+          "lives",
+          "in",
+          "lane",
+          "141",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "141",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "zigili",
+          "lives",
+          "in",
+          "lane",
+          "141",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "beboki",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "142",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "vuvuke",
+          "lives",
+          "in",
+          "lane",
+          "142",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "142",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "penabu",
+          "lives",
+          "in",
+          "lane",
+          "142",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "142",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "kesipi",
+          "lives",
+          "in",
+          "lane",
+          "142",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "vugali",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "143",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "kugelo",
+          "lives",
+          "in",
+          "lane",
+          "143",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "143",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "pidule",
+          "lives",
+          "in",
+          "lane",
+          "143",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "143",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "kegune",
+          "lives",
+          "in",
+          "lane",
+          "143",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "zabofe",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "144",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "ponopu",
+          "lives",
+          "in",
+          "lane",
+          "144",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "144",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "nasasi",
+          "lives",
+          "in",
+          "lane",
+          "144",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "144",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "bapisu",
+          "lives",
+          "in",
+          "lane",
+          "144",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "timeva",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "ring_colour",
+        "prefix": [
+          ".",
+          "in",
+          "the",
+          "ring",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "ring_colour",
+        "prefix": [
+          ".",
+          "in",
+          "the",
+          "ring",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "ring_colour",
+        "prefix": [
+          ".",
+          "in",
+          "the",
+          "ring",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "ring_colour",
+        "prefix": [
+          ".",
+          "in",
+          "the",
+          "ring",
+          "house",
+          "4",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "ring_colour",
+        "prefix": [
+          ".",
+          "in",
+          "the",
+          "ring",
+          "house",
+          "5",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "ring_colour",
+        "prefix": [
+          ".",
+          "in",
+          "the",
+          "ring",
+          "house",
+          "6",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "ring_colour",
+        "prefix": [
+          ".",
+          "in",
+          "the",
+          "ring",
+          "house",
+          "7",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "ring_colour",
+        "prefix": [
+          ".",
+          "in",
+          "the",
+          "ring",
+          "house",
+          "8",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "family": "ring_resident",
+        "prefix": [
+          ".",
+          "sukaga",
+          "lives",
+          "in",
+          "the",
+          "ring",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "family": "ring_resident",
+        "prefix": [
+          ".",
+          "volugi",
+          "lives",
+          "in",
+          "the",
+          "ring",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "family": "ring_resident",
+        "prefix": [
+          ".",
+          "panako",
+          "lives",
+          "in",
+          "the",
+          "ring",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "family": "ring_resident",
+        "prefix": [
+          ".",
+          "susuza",
+          "lives",
+          "in",
+          "the",
+          "ring",
+          "house"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "family": "ring_resident",
+        "prefix": [
+          ".",
+          "bekube",
+          "lives",
+          "in",
+          "the",
+          "ring",
+          "house"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "family": "ring_resident",
+        "prefix": [
+          ".",
+          "nukifu",
+          "lives",
+          "in",
+          "the",
+          "ring",
+          "house"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "family": "ring_resident",
+        "prefix": [
+          ".",
+          "gegage",
+          "lives",
+          "in",
+          "the",
+          "ring",
+          "house"
+        ],
+        "target": 6
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "family": "ring_resident",
+        "prefix": [
+          ".",
+          "vikoba",
+          "lives",
+          "in",
+          "the",
+          "ring",
+          "house"
+        ],
+        "target": 7
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "narrator_colour",
+        "prefix": [
+          ".",
+          "the",
+          "narrator",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 0
+      }
+    ],
+    "heldout": [
+      {
+        "candidates": [
+          "dazodu",
+          "sebedi",
+          "motidu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "pivaga",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "fusore",
+          "nigagu",
+          "zugidu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tevena",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "buripu",
+          "ponodu",
+          "kesodi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "rasuge",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "gufapu",
+          "lokigo",
+          "goveve"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "menago",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "gepupa",
+          "gobiza",
+          "govido"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "davuku",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "dapefo",
+          "kokuve",
+          "ruzube"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "solemi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "temila",
+          "panoni",
+          "zakebe"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "povuki",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "lavito",
+          "moneso",
+          "bezudu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zusoze",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "vetogu",
+          "kevelo",
+          "torori"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "kimale",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "zeroko",
+          "bunafi",
+          "soduku"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "subova",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "nukivu",
+          "fobeke",
+          "lisori"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "terupa",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "botabe",
+          "napitu",
+          "loduga"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "vobado",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "kogapa",
+          "gupiga",
+          "zigili"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "beboki",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "vuvuke",
+          "penabu",
+          "kesipi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "vugali",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "kugelo",
+          "pidule",
+          "kegune"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zabofe",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "ponopu",
+          "nasasi",
+          "bapisu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "timeva",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      }
+    ],
+    "narrator": {
+      "candidates": [
+        "sukaga",
+        "volugi",
+        "panako",
+        "susuza",
+        "bekube",
+        "nukifu",
+        "gegage",
+        "vikoba"
+      ],
+      "prefix": [
+        ".",
+        "the",
+        "narrator",
+        "says",
+        ":",
+        "i",
+        "am"
+      ],
+      "target": 5
+    }
+  },
+  "s128_S": {
+    "facts": [
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "129",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "kezusu",
+          "lives",
+          "in",
+          "lane",
+          "129",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "129",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "sivita",
+          "lives",
+          "in",
+          "lane",
+          "129",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "129",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "pekide",
+          "lives",
+          "in",
+          "lane",
+          "129",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "posuge",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "130",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "zigiva",
+          "lives",
+          "in",
+          "lane",
+          "130",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "130",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "dudene",
+          "lives",
+          "in",
+          "lane",
+          "130",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "130",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "danepo",
+          "lives",
+          "in",
+          "lane",
+          "130",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "zovile",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "131",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "sebedi",
+          "lives",
+          "in",
+          "lane",
+          "131",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "131",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "losofe",
+          "lives",
+          "in",
+          "lane",
+          "131",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "131",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "pedami",
+          "lives",
+          "in",
+          "lane",
+          "131",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "toreta",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "132",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "didebi",
+          "lives",
+          "in",
+          "lane",
+          "132",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "132",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "gugatu",
+          "lives",
+          "in",
+          "lane",
+          "132",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "132",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "fikeso",
+          "lives",
+          "in",
+          "lane",
+          "132",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "noruza",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "133",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "tizero",
+          "lives",
+          "in",
+          "lane",
+          "133",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "133",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "daluvo",
+          "lives",
+          "in",
+          "lane",
+          "133",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "133",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "fesolo",
+          "lives",
+          "in",
+          "lane",
+          "133",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "kudige",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "134",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "bozope",
+          "lives",
+          "in",
+          "lane",
+          "134",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "134",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "zikemi",
+          "lives",
+          "in",
+          "lane",
+          "134",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "134",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "kitosi",
+          "lives",
+          "in",
+          "lane",
+          "134",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "veruga",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "135",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "kesasu",
+          "lives",
+          "in",
+          "lane",
+          "135",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "135",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "bupeso",
+          "lives",
+          "in",
+          "lane",
+          "135",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "135",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "fufose",
+          "lives",
+          "in",
+          "lane",
+          "135",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "litofu",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "136",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "vadaba",
+          "lives",
+          "in",
+          "lane",
+          "136",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "136",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "movimi",
+          "lives",
+          "in",
+          "lane",
+          "136",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "136",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "zesute",
+          "lives",
+          "in",
+          "lane",
+          "136",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "vuzomo",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "137",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "lomula",
+          "lives",
+          "in",
+          "lane",
+          "137",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "137",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "tagasi",
+          "lives",
+          "in",
+          "lane",
+          "137",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "137",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "vosoto",
+          "lives",
+          "in",
+          "lane",
+          "137",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "rokidi",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "138",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "runopa",
+          "lives",
+          "in",
+          "lane",
+          "138",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "138",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "refida",
+          "lives",
+          "in",
+          "lane",
+          "138",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "138",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "nozusa",
+          "lives",
+          "in",
+          "lane",
+          "138",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "galama",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "139",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "nopuda",
+          "lives",
+          "in",
+          "lane",
+          "139",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "139",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "govali",
+          "lives",
+          "in",
+          "lane",
+          "139",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "139",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "memuze",
+          "lives",
+          "in",
+          "lane",
+          "139",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "debase",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "140",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "didesi",
+          "lives",
+          "in",
+          "lane",
+          "140",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "140",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "nonoku",
+          "lives",
+          "in",
+          "lane",
+          "140",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "140",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "pokoto",
+          "lives",
+          "in",
+          "lane",
+          "140",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "tuduza",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "141",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "pukidi",
+          "lives",
+          "in",
+          "lane",
+          "141",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "141",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "dugisa",
+          "lives",
+          "in",
+          "lane",
+          "141",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "141",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "teduvu",
+          "lives",
+          "in",
+          "lane",
+          "141",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "rifapa",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "142",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "pefena",
+          "lives",
+          "in",
+          "lane",
+          "142",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "142",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "tatava",
+          "lives",
+          "in",
+          "lane",
+          "142",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "142",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "vulema",
+          "lives",
+          "in",
+          "lane",
+          "142",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "lasevu",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "143",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "fitapo",
+          "lives",
+          "in",
+          "lane",
+          "143",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "143",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "digopi",
+          "lives",
+          "in",
+          "lane",
+          "143",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "143",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "pebupi",
+          "lives",
+          "in",
+          "lane",
+          "143",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "lupoto",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "144",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "fetuki",
+          "lives",
+          "in",
+          "lane",
+          "144",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "144",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "bifipo",
+          "lives",
+          "in",
+          "lane",
+          "144",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "lane_colour",
+        "prefix": [
+          ".",
+          "in",
+          "lane",
+          "144",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3"
+        ],
+        "family": "lane_resident",
+        "prefix": [
+          ".",
+          "gogisi",
+          "lives",
+          "in",
+          "lane",
+          "144",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "blue",
+          "green",
+          "yellow",
+          "black",
+          "grey",
+          "brown"
+        ],
+        "family": "speaker_colour",
+        "prefix": [
+          ".",
+          "the",
+          "vilopa",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "ring_colour",
+        "prefix": [
+          ".",
+          "in",
+          "the",
+          "ring",
+          "house",
+          "1",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "ring_colour",
+        "prefix": [
+          ".",
+          "in",
+          "the",
+          "ring",
+          "house",
+          "2",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "ring_colour",
+        "prefix": [
+          ".",
+          "in",
+          "the",
+          "ring",
+          "house",
+          "3",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "ring_colour",
+        "prefix": [
+          ".",
+          "in",
+          "the",
+          "ring",
+          "house",
+          "4",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "ring_colour",
+        "prefix": [
+          ".",
+          "in",
+          "the",
+          "ring",
+          "house",
+          "5",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "ring_colour",
+        "prefix": [
+          ".",
+          "in",
+          "the",
+          "ring",
+          "house",
+          "6",
+          "is"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "ring_colour",
+        "prefix": [
+          ".",
+          "in",
+          "the",
+          "ring",
+          "house",
+          "7",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "ring_colour",
+        "prefix": [
+          ".",
+          "in",
+          "the",
+          "ring",
+          "house",
+          "8",
+          "is"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "family": "ring_resident",
+        "prefix": [
+          ".",
+          "sukaga",
+          "lives",
+          "in",
+          "the",
+          "ring",
+          "house"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "family": "ring_resident",
+        "prefix": [
+          ".",
+          "volugi",
+          "lives",
+          "in",
+          "the",
+          "ring",
+          "house"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "family": "ring_resident",
+        "prefix": [
+          ".",
+          "panako",
+          "lives",
+          "in",
+          "the",
+          "ring",
+          "house"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "family": "ring_resident",
+        "prefix": [
+          ".",
+          "susuza",
+          "lives",
+          "in",
+          "the",
+          "ring",
+          "house"
+        ],
+        "target": 3
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "family": "ring_resident",
+        "prefix": [
+          ".",
+          "bekube",
+          "lives",
+          "in",
+          "the",
+          "ring",
+          "house"
+        ],
+        "target": 4
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "family": "ring_resident",
+        "prefix": [
+          ".",
+          "nukifu",
+          "lives",
+          "in",
+          "the",
+          "ring",
+          "house"
+        ],
+        "target": 5
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "family": "ring_resident",
+        "prefix": [
+          ".",
+          "gegage",
+          "lives",
+          "in",
+          "the",
+          "ring",
+          "house"
+        ],
+        "target": 6
+      },
+      {
+        "candidates": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "family": "ring_resident",
+        "prefix": [
+          ".",
+          "vikoba",
+          "lives",
+          "in",
+          "the",
+          "ring",
+          "house"
+        ],
+        "target": 7
+      },
+      {
+        "candidates": [
+          "red",
+          "white"
+        ],
+        "family": "narrator_colour",
+        "prefix": [
+          ".",
+          "the",
+          "narrator",
+          "says",
+          ":",
+          "my",
+          "house",
+          "is"
+        ],
+        "target": 0
+      }
+    ],
+    "heldout": [
+      {
+        "candidates": [
+          "kezusu",
+          "sivita",
+          "pekide"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "posuge",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "zigiva",
+          "dudene",
+          "danepo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zovile",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "sebedi",
+          "losofe",
+          "pedami"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "toreta",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "didebi",
+          "gugatu",
+          "fikeso"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "noruza",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "tizero",
+          "daluvo",
+          "fesolo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "kudige",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "bozope",
+          "zikemi",
+          "kitosi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "veruga",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "kesasu",
+          "bupeso",
+          "fufose"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "litofu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "vadaba",
+          "movimi",
+          "zesute"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "vuzomo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "lomula",
+          "tagasi",
+          "vosoto"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "rokidi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "runopa",
+          "refida",
+          "nozusa"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "galama",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "nopuda",
+          "govali",
+          "memuze"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "debase",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "didesi",
+          "nonoku",
+          "pokoto"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tuduza",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "pukidi",
+          "dugisa",
+          "teduvu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "rifapa",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "pefena",
+          "tatava",
+          "vulema"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "lasevu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "fitapo",
+          "digopi",
+          "pebupi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "lupoto",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "fetuki",
+          "bifipo",
+          "gogisi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "vilopa",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      }
+    ],
+    "narrator": {
+      "candidates": [
+        "sukaga",
+        "volugi",
+        "panako",
+        "susuza",
+        "bekube",
+        "nukifu",
+        "gegage",
+        "vikoba"
+      ],
+      "prefix": [
+        ".",
+        "the",
+        "narrator",
+        "says",
+        ":",
+        "i",
+        "am"
+      ],
+      "target": 5
+    }
+  }
+}

@@ -10,6 +10,10 @@ Both shards ran sequentially on one RTX 4060 Ti 8 GB with the owner's authorizat
 
 The complete E1a follow-up—original books, all 90 raw runs, smoke output, frozen inputs, and reports—is in **[`E1a/`](E1a/)**. Its direct identity control recovered 15/15, but worked rule examples did not produce held-out or narrator recovery at this scale. The prescribed reading is a capacity limit, **subject to the explicitly documented owner-authorized post-freeze audit-only exception**. Read [`E1a/AUDIT_EXCEPTION.md`](E1a/AUDIT_EXCEPTION.md) alongside [`E1a/report_e1a.md`](E1a/report_e1a.md); the original failed-audit report is retained.
 
+## E1a-long — Extended-training follow-up (completed)
+
+The [complete nine-run E1a-long record](E1a_long/) includes the original 60,000-step runs, smoke output, frozen books and probes, audit, and [final report](E1a_long/report.md). The audit passed. Individual facts were recovered, but the prespecified held-out contrast narrowly missed α = 0.01 (p = 0.01206), and narrator recovery was 0/3 in the consistent condition. The prespecified reading is **premises stored but not chained at 60,000 steps**.
+
 ## Block 01 — The Availability Surface
 
 This repository contains a preregistered experiment for measuring where predictive information becomes available in a symbol sequence as two reader budgets increase:
