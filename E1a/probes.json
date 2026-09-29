@@ -1,0 +1,5366 @@
+{
+  "c1a_L": {
+    "heldout": [
+      {
+        "candidates": [
+          "mumeme",
+          "gedizi",
+          "neneni"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "fizalo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "todoge",
+          "gativa",
+          "sekita"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "bitemu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "legumi",
+          "zosupo",
+          "toleli"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "lagana",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "sasoka",
+          "gadena",
+          "tapozi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "bedite",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "zokolu",
+          "rupibu",
+          "neguse"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "gepezu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "gugibu",
+          "povuvi",
+          "bafuse"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "radume",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "tenife",
+          "levebu",
+          "nogifo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "vesipe",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "rulepi",
+          "dalaba",
+          "nizafi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tifine",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "tasumo",
+          "kepuli",
+          "mipuso"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "paparo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "mumeva",
+          "punobu",
+          "fagobe"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "lofofi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "kekifu",
+          "larepo",
+          "ruzevo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tonape",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "kubaze",
+          "piguri",
+          "varifa"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "voboge",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "zabizi",
+          "revofu",
+          "dopobu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "mumifo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "vedeku",
+          "dezato",
+          "bekusi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "rovalo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "matire",
+          "mukafu",
+          "toduka"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "kanoni",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "penezo",
+          "zagogo",
+          "vebuba"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "komasu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      }
+    ],
+    "narrator": {
+      "candidates": [
+        "sukaga",
+        "volugi",
+        "panako",
+        "susuza",
+        "bekube",
+        "nukifu",
+        "gegage",
+        "vikoba"
+      ],
+      "prefix": [
+        ".",
+        "the",
+        "narrator",
+        "says",
+        ":",
+        "i",
+        "am"
+      ],
+      "target": 5
+    }
+  },
+  "c1a_M": {
+    "heldout": [
+      {
+        "candidates": [
+          "firuma",
+          "mizale",
+          "nesitu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "disari",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "mepozi",
+          "zizede",
+          "lanilo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "fusilo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "bogera",
+          "kileme",
+          "buzomu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "nufefe",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "pazika",
+          "zesama",
+          "pezumu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "lekove",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "dazulo",
+          "duzore",
+          "povina"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "dokaro",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "mekodo",
+          "bateze",
+          "livane"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "renumo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "kezube",
+          "sudepe",
+          "forufi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "likelo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "meselo",
+          "papevo",
+          "tokako"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "gevivi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "vusali",
+          "nokelo",
+          "zarazi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "fadoza",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "dafivu",
+          "radiro",
+          "vuziba"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "pazuvi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "gokale",
+          "dazisu",
+          "keseki"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tifevo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "togefu",
+          "pusezu",
+          "modusa"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "kavage",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "sukese",
+          "zozavu",
+          "lugeme"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zuzavu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "tapabi",
+          "bovuvo",
+          "doguvo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "misivi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "kudaga",
+          "kisavo",
+          "zobatu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "mevipo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "tisagu",
+          "bosuva",
+          "lizozi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "sototu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      }
+    ],
+    "narrator": {
+      "candidates": [
+        "sukaga",
+        "volugi",
+        "panako",
+        "susuza",
+        "bekube",
+        "nukifu",
+        "gegage",
+        "vikoba"
+      ],
+      "prefix": [
+        ".",
+        "the",
+        "narrator",
+        "says",
+        ":",
+        "i",
+        "am"
+      ],
+      "target": 5
+    }
+  },
+  "c1a_S": {
+    "heldout": [
+      {
+        "candidates": [
+          "rutevu",
+          "vivupo",
+          "mamufa"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "pegovu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "nimive",
+          "kitika",
+          "bufemo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "gagize",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "vizese",
+          "letevi",
+          "bupafo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "fufuzo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "nakivu",
+          "ludimu",
+          "dedalo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "makeva",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "ferema",
+          "fetufa",
+          "niduru"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "pamubi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "zazisi",
+          "gezebu",
+          "mododu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "nikoni",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "kotedo",
+          "rafogo",
+          "viboge"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tofaro",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "revopi",
+          "gizoro",
+          "tisoke"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zorafi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "talelo",
+          "verini",
+          "pafazo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "roluta",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "navede",
+          "gupuzu",
+          "bolota"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "mamizi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "vureru",
+          "tenaze",
+          "tolaga"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "sopeve",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "fosefo",
+          "ratuga",
+          "vopesu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "bifisa",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "febata",
+          "tadofa",
+          "kapize"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "lubere",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "pabebo",
+          "gefuta",
+          "mubaka"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tubasu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "nalaka",
+          "bivizi",
+          "pifepu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "pegufu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "dopopu",
+          "pomezo",
+          "bekope"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "gatira",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      }
+    ],
+    "narrator": {
+      "candidates": [
+        "sukaga",
+        "volugi",
+        "panako",
+        "susuza",
+        "bekube",
+        "nukifu",
+        "gegage",
+        "vikoba"
+      ],
+      "prefix": [
+        ".",
+        "the",
+        "narrator",
+        "says",
+        ":",
+        "i",
+        "am"
+      ],
+      "target": 5
+    }
+  },
+  "k0_L": {
+    "heldout": [
+      {
+        "candidates": [
+          "nineku",
+          "kolifa",
+          "ginaze"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "vimepi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "dokulu",
+          "begifi",
+          "matota"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "rumese",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "dofisi",
+          "vutano",
+          "goseka"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "girege",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "nugoto",
+          "kituse",
+          "neregu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zugamu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "vedele",
+          "zurera",
+          "zutase"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "mudubu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "vunumu",
+          "ladelo",
+          "tekaku"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "posigo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "mazosi",
+          "basina",
+          "vaduzu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "ziremo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "lomodo",
+          "kumizu",
+          "gipige"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "ripuda",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "bedili",
+          "sinelo",
+          "gimoso"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "nomato",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "monipu",
+          "zovaru",
+          "vapagi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "sufafi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "puzomi",
+          "defezo",
+          "gimedo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tukipi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "liduki",
+          "nibego",
+          "tamilu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "lopule",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "nogoru",
+          "befebe",
+          "bufolo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "getize",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "zusike",
+          "silafu",
+          "tegedu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "vokano",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "denoli",
+          "zonepe",
+          "sepuga"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "gulume",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "kigevi",
+          "gifiri",
+          "burese"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "bigare",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      }
+    ],
+    "narrator": {
+      "candidates": [
+        "sukaga",
+        "volugi",
+        "panako",
+        "susuza",
+        "bekube",
+        "nukifu",
+        "gegage",
+        "vikoba"
+      ],
+      "prefix": [
+        ".",
+        "the",
+        "narrator",
+        "says",
+        ":",
+        "i",
+        "am"
+      ],
+      "target": 5
+    }
+  },
+  "k0_M": {
+    "heldout": [
+      {
+        "candidates": [
+          "lugesu",
+          "rolotu",
+          "tagavi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "fesaza",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "donapu",
+          "nozuka",
+          "nevami"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "nofinu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "girepe",
+          "rufasi",
+          "mufope"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "ribago",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "miluba",
+          "derogu",
+          "lufose"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "temizo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "susavi",
+          "desili",
+          "muvafa"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "paguvu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "lipemu",
+          "zogate",
+          "sizepu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "bebeku",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "sukife",
+          "zevafi",
+          "rademo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "fuditu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "gesibu",
+          "gediri",
+          "demifa"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "vabeze",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "piside",
+          "tabudo",
+          "nepine"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "vivomu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "sutani",
+          "pidoka",
+          "sosimu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "sitozo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "gidemo",
+          "ketubo",
+          "tesamo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "kekofi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "danefe",
+          "susigi",
+          "velepe"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "bimaro",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "mekabu",
+          "kuleka",
+          "barilu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tufopo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "tusefa",
+          "fogami",
+          "garafi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "vemeba",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "sesita",
+          "simize",
+          "fuvugi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "puzozu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "tenavu",
+          "metotu",
+          "katupi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "sereru",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      }
+    ],
+    "narrator": {
+      "candidates": [
+        "sukaga",
+        "volugi",
+        "panako",
+        "susuza",
+        "bekube",
+        "nukifu",
+        "gegage",
+        "vikoba"
+      ],
+      "prefix": [
+        ".",
+        "the",
+        "narrator",
+        "says",
+        ":",
+        "i",
+        "am"
+      ],
+      "target": 5
+    }
+  },
+  "k0_S": {
+    "heldout": [
+      {
+        "candidates": [
+          "zodugu",
+          "doteva",
+          "vopesa"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "bizaso",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "roraka",
+          "levito",
+          "sipula"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "ripata",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "nufaro",
+          "molova",
+          "kufofu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "kubero",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "zibopo",
+          "genifu",
+          "varifi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "delide",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "relada",
+          "nekeke",
+          "kofata"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "kemali",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "kasode",
+          "pubebi",
+          "zavado"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tizomo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "vonuno",
+          "veripi",
+          "gedapu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "gafapo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "migifa",
+          "nogeto",
+          "gadufo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "fomibi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "riveme",
+          "tumome",
+          "mokule"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "numotu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "buligu",
+          "bezuba",
+          "zidufu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "davuda",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "zubevi",
+          "nopazu",
+          "nanefe"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zovode",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "fedutu",
+          "kevize",
+          "zibodu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "meguto",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "fipoku",
+          "sirodi",
+          "finaku"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "mukugi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "mipufa",
+          "komani",
+          "fotomu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "mifigo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "vufuge",
+          "nifuti",
+          "sekiba"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zabibu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "kaneno",
+          "bogitu",
+          "litimu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zaleli",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      }
+    ],
+    "narrator": {
+      "candidates": [
+        "sukaga",
+        "volugi",
+        "panako",
+        "susuza",
+        "bekube",
+        "nukifu",
+        "gegage",
+        "vikoba"
+      ],
+      "prefix": [
+        ".",
+        "the",
+        "narrator",
+        "says",
+        ":",
+        "i",
+        "am"
+      ],
+      "target": 5
+    }
+  },
+  "k128_L": {
+    "heldout": [
+      {
+        "candidates": [
+          "muzunu",
+          "lipozo",
+          "fefubi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zenaze",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "nuligu",
+          "sefavi",
+          "dodobe"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "sesiko",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "gavumi",
+          "kesuki",
+          "favivu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "nideze",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "damazu",
+          "faburu",
+          "desuva"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "rubami",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "lelugi",
+          "mileka",
+          "fokepi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zevudi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "dadoku",
+          "kokile",
+          "nurupe"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "fudeve",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "netire",
+          "vafemi",
+          "litome"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "loviku",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "bidare",
+          "puguko",
+          "sazovu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "garula",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "lufetu",
+          "botefu",
+          "zibusi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "nugoli",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "lebeve",
+          "vizive",
+          "vukudi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "vulino",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "rokitu",
+          "vululo",
+          "muvute"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "pesulu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "tomapa",
+          "lizudi",
+          "firesa"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "pugiga",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "nugego",
+          "dukafi",
+          "guvata"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "sugudi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "dupero",
+          "tilepo",
+          "latedu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "surike",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "gukego",
+          "genodu",
+          "totumi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "kadima",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "navega",
+          "fulili",
+          "selopo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "fefagi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      }
+    ],
+    "narrator": {
+      "candidates": [
+        "sukaga",
+        "volugi",
+        "panako",
+        "susuza",
+        "bekube",
+        "nukifu",
+        "gegage",
+        "vikoba"
+      ],
+      "prefix": [
+        ".",
+        "the",
+        "narrator",
+        "says",
+        ":",
+        "i",
+        "am"
+      ],
+      "target": 5
+    }
+  },
+  "k128_M": {
+    "heldout": [
+      {
+        "candidates": [
+          "sagoko",
+          "busiga",
+          "kabufa"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "lisadi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "tirina",
+          "rikade",
+          "kikeba"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tuzola",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "guzesu",
+          "dodepe",
+          "kitumo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "sibuvi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "givevo",
+          "fasube",
+          "kimumo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "popofi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "davuki",
+          "sesiko",
+          "tusanu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "piraze",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "deraro",
+          "dofoba",
+          "dofagu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "dupaka",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "tameko",
+          "barufu",
+          "diluti"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "fidise",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "kigubo",
+          "fitere",
+          "napava"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zekete",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "pobeke",
+          "zefidu",
+          "dugimo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "mapoza",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "pafuzi",
+          "popivo",
+          "rizino"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zumazu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "mezimo",
+          "boduto",
+          "pasegi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "sokada",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "nugelo",
+          "debuto",
+          "bokika"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "mirono",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "mufavo",
+          "suteta",
+          "kobutu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tulefe",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "takomi",
+          "guruke",
+          "dubeva"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zakuna",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "kudedi",
+          "karogi",
+          "zemuse"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "kudoto",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "banunu",
+          "divumi",
+          "dikade"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "fidude",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      }
+    ],
+    "narrator": {
+      "candidates": [
+        "sukaga",
+        "volugi",
+        "panako",
+        "susuza",
+        "bekube",
+        "nukifu",
+        "gegage",
+        "vikoba"
+      ],
+      "prefix": [
+        ".",
+        "the",
+        "narrator",
+        "says",
+        ":",
+        "i",
+        "am"
+      ],
+      "target": 5
+    }
+  },
+  "k128_S": {
+    "heldout": [
+      {
+        "candidates": [
+          "dazodu",
+          "sebedi",
+          "motidu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "pivaga",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "fusore",
+          "nigagu",
+          "zugidu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tevena",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "buripu",
+          "ponodu",
+          "kesodi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "rasuge",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "gufapu",
+          "lokigo",
+          "goveve"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "menago",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "gepupa",
+          "gobiza",
+          "govido"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "davuku",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "dapefo",
+          "kokuve",
+          "ruzube"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "solemi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "temila",
+          "panoni",
+          "zakebe"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "povuki",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "lavito",
+          "moneso",
+          "bezudu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zusoze",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "vetogu",
+          "kevelo",
+          "torori"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "kimale",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "zeroko",
+          "bunafi",
+          "soduku"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "subova",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "nukivu",
+          "fobeke",
+          "lisori"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "terupa",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "botabe",
+          "napitu",
+          "loduga"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "vobado",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "kogapa",
+          "gupiga",
+          "zigili"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "beboki",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "vuvuke",
+          "penabu",
+          "kesipi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "vugali",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "kugelo",
+          "pidule",
+          "kegune"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zabofe",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "ponopu",
+          "nasasi",
+          "bapisu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "timeva",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      }
+    ],
+    "narrator": {
+      "candidates": [
+        "sukaga",
+        "volugi",
+        "panako",
+        "susuza",
+        "bekube",
+        "nukifu",
+        "gegage",
+        "vikoba"
+      ],
+      "prefix": [
+        ".",
+        "the",
+        "narrator",
+        "says",
+        ":",
+        "i",
+        "am"
+      ],
+      "target": 5
+    }
+  },
+  "k32_L": {
+    "heldout": [
+      {
+        "candidates": [
+          "gikera",
+          "pidado",
+          "lavite"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "penuse",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "ravuda",
+          "kukipi",
+          "tufipi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "dorosa",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "numafa",
+          "mobipe",
+          "moreso"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "pegoge",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "pebaga",
+          "memizi",
+          "kezeki"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "bosefe",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "nokane",
+          "fikafu",
+          "gugego"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "lutuge",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "poguge",
+          "zemavi",
+          "potudo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "linisa",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "nutaka",
+          "vagifo",
+          "sedugu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "lutubo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "kenebe",
+          "diriso",
+          "vakivi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zopota",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "loroni",
+          "lesevu",
+          "sogari"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "segeru",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "gorake",
+          "suteru",
+          "rarupe"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "gimivu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "zunegi",
+          "putisi",
+          "guribo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "pulubo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "kudagu",
+          "pulapu",
+          "mikore"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "solira",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "vemufe",
+          "vatadi",
+          "nufebe"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "napane",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "melare",
+          "kovofu",
+          "duvuzi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "kodete",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "desaba",
+          "napole",
+          "pisaro"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "duliru",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "bafame",
+          "sikuku",
+          "fokoti"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "nivido",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      }
+    ],
+    "narrator": {
+      "candidates": [
+        "sukaga",
+        "volugi",
+        "panako",
+        "susuza",
+        "bekube",
+        "nukifu",
+        "gegage",
+        "vikoba"
+      ],
+      "prefix": [
+        ".",
+        "the",
+        "narrator",
+        "says",
+        ":",
+        "i",
+        "am"
+      ],
+      "target": 5
+    }
+  },
+  "k32_M": {
+    "heldout": [
+      {
+        "candidates": [
+          "matido",
+          "bupubo",
+          "dilego"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tudisi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "bakona",
+          "rulemi",
+          "modidu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "debuzo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "luriso",
+          "dikalo",
+          "getoki"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zilapa",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "balogo",
+          "letote",
+          "kitesa"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "pibiti",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "pazovu",
+          "tobibi",
+          "pivopu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "luloka",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "mirabi",
+          "rurala",
+          "gukero"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "viripa",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "genonu",
+          "sivazo",
+          "bokafe"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "monopa",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "porete",
+          "zifabo",
+          "degotu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "bedigi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "zubino",
+          "lubimu",
+          "simeva"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "valura",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "bidoke",
+          "nasogo",
+          "gisafe"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "segivo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "sivime",
+          "mededu",
+          "nopove"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "gitepe",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "narufi",
+          "dilofu",
+          "nosimo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "pudigo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "tarisa",
+          "kirufo",
+          "pidime"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "pebafi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "sotobu",
+          "vuzazu",
+          "porepo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "bufusi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "vegemi",
+          "fabaro",
+          "daguba"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "pibofe",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "vinofa",
+          "pezuzu",
+          "luvila"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tuteli",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      }
+    ],
+    "narrator": {
+      "candidates": [
+        "sukaga",
+        "volugi",
+        "panako",
+        "susuza",
+        "bekube",
+        "nukifu",
+        "gegage",
+        "vikoba"
+      ],
+      "prefix": [
+        ".",
+        "the",
+        "narrator",
+        "says",
+        ":",
+        "i",
+        "am"
+      ],
+      "target": 5
+    }
+  },
+  "k32_S": {
+    "heldout": [
+      {
+        "candidates": [
+          "kokadu",
+          "pufazu",
+          "pozude"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tonuku",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "galezu",
+          "mizepu",
+          "pamazo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tumeme",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "dusepa",
+          "nosene",
+          "fofazo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "pisubu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "tobafu",
+          "rovifa",
+          "zuduta"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "fumope",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "putabo",
+          "vomoda",
+          "ripine"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "lumivi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "figoro",
+          "kakimi",
+          "lobema"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "kanani",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "zalimo",
+          "sutesi",
+          "religa"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "kufafa",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "kasaze",
+          "gisozu",
+          "zumuru"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "lirodi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "mozuva",
+          "bafoge",
+          "vosezi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "gaduzu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "zifoti",
+          "nobovo",
+          "fegasi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "felipu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "kagefu",
+          "tavafi",
+          "bafife"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "lipefu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "vogidi",
+          "revova",
+          "bomezi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "repaze",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "titema",
+          "vinago",
+          "folasu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "derigo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "deturu",
+          "lalana",
+          "zuliza"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "saruzi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "puvize",
+          "memise",
+          "degaki"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "kisidi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "sibiki",
+          "mopopo",
+          "varidu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "gavego",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      }
+    ],
+    "narrator": {
+      "candidates": [
+        "sukaga",
+        "volugi",
+        "panako",
+        "susuza",
+        "bekube",
+        "nukifu",
+        "gegage",
+        "vikoba"
+      ],
+      "prefix": [
+        ".",
+        "the",
+        "narrator",
+        "says",
+        ":",
+        "i",
+        "am"
+      ],
+      "target": 5
+    }
+  },
+  "k8_L": {
+    "heldout": [
+      {
+        "candidates": [
+          "vozipo",
+          "fanofa",
+          "donere"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "mukoke",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "fuvobo",
+          "pedapu",
+          "zisufi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "fozotu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "razuza",
+          "fiduvi",
+          "zuvafi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "levora",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "vavena",
+          "ligudu",
+          "gufagu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "rogibi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "pivido",
+          "mapiza",
+          "mezoda"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "pivoni",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "nelopo",
+          "muguve",
+          "fobebi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "rabefa",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "memonu",
+          "sipito",
+          "dovere"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "rulada",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "memaze",
+          "kigisu",
+          "fobivo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "bamozo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "pasetu",
+          "zenibo",
+          "tirula"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "konodo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "bozumu",
+          "bileni",
+          "katilu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "mofegu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "norifi",
+          "kibiso",
+          "vikiti"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "rimutu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "sisudi",
+          "fusuna",
+          "likule"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "limeno",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "vibazu",
+          "zazumo",
+          "tamala"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "rupela",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "vubede",
+          "niteno",
+          "kozudo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "nerodi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "rakuko",
+          "fapile",
+          "netari"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zusasu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "liniri",
+          "kopese",
+          "fumavu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "vusigu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      }
+    ],
+    "narrator": {
+      "candidates": [
+        "sukaga",
+        "volugi",
+        "panako",
+        "susuza",
+        "bekube",
+        "nukifu",
+        "gegage",
+        "vikoba"
+      ],
+      "prefix": [
+        ".",
+        "the",
+        "narrator",
+        "says",
+        ":",
+        "i",
+        "am"
+      ],
+      "target": 5
+    }
+  },
+  "k8_M": {
+    "heldout": [
+      {
+        "candidates": [
+          "dibola",
+          "begare",
+          "kavara"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "vububu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "nisali",
+          "dusufa",
+          "mefivi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tevoma",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "gitema",
+          "pobitu",
+          "bufefi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "nidata",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "kupalu",
+          "ninomo",
+          "siseli"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "nabolu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "gemipo",
+          "rabuzi",
+          "bibomi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "pamepa",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "repusu",
+          "rereka",
+          "mepuza"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tereso",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "sasafe",
+          "kunimo",
+          "gutugi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "nidire",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "zuvoka",
+          "rubute",
+          "foboza"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "nibamo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "roreta",
+          "mufesu",
+          "rulika"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "rufibi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "mopike",
+          "dekaka",
+          "teleta"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "rifesi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "matava",
+          "durasi",
+          "latoni"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "dokinu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "lorora",
+          "kovozo",
+          "lomozo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "voteku",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "bulese",
+          "peboni",
+          "kakavo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "sinune",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "pozati",
+          "fugani",
+          "pavumi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "nerado",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "kiruri",
+          "ritono",
+          "leseda"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "selasa",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "lepidu",
+          "dotame",
+          "ratina"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "bofoba",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      }
+    ],
+    "narrator": {
+      "candidates": [
+        "sukaga",
+        "volugi",
+        "panako",
+        "susuza",
+        "bekube",
+        "nukifu",
+        "gegage",
+        "vikoba"
+      ],
+      "prefix": [
+        ".",
+        "the",
+        "narrator",
+        "says",
+        ":",
+        "i",
+        "am"
+      ],
+      "target": 5
+    }
+  },
+  "k8_S": {
+    "heldout": [
+      {
+        "candidates": [
+          "dezali",
+          "malele",
+          "zepene"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "lisuzu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "penepi",
+          "gifenu",
+          "kubuzo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "vuketa",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "fetebu",
+          "butefi",
+          "birugo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "likura",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "tamodi",
+          "fubulu",
+          "vuvuso"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "kenofo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "rufudu",
+          "leloki",
+          "rasizi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "bekako",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "merezo",
+          "rumule",
+          "ganebu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "mevito",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "litila",
+          "tezati",
+          "kovadu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "simaso",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "getaba",
+          "paneru",
+          "vedigu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "vituze",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "roduni",
+          "razuke",
+          "gozero"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "lotidi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "bavaki",
+          "kibegi",
+          "dimebi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "pufobo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "gokanu",
+          "gozuka",
+          "tozidi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "kuvasu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "ruruna",
+          "netuze",
+          "vapivo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "muzina",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "kezotu",
+          "ranise",
+          "lasavi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "lutedu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "zarefi",
+          "zemipe",
+          "nafeki"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "puvasa",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "tazisu",
+          "tokoti",
+          "dumere"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tuvepo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "girumo",
+          "fazoki",
+          "segula"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tarali",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      }
+    ],
+    "narrator": {
+      "candidates": [
+        "sukaga",
+        "volugi",
+        "panako",
+        "susuza",
+        "bekube",
+        "nukifu",
+        "gegage",
+        "vikoba"
+      ],
+      "prefix": [
+        ".",
+        "the",
+        "narrator",
+        "says",
+        ":",
+        "i",
+        "am"
+      ],
+      "target": 5
+    }
+  },
+  "s128_L": {
+    "heldout": [
+      {
+        "candidates": [
+          "gulido",
+          "tipuke",
+          "duvako"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "fekizi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "fofupo",
+          "bemene",
+          "pubani"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zatodi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "togobi",
+          "sotalo",
+          "rutuga"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "lidebu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "kuzitu",
+          "nutafi",
+          "laloga"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "ronebe",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "mifuta",
+          "paboku",
+          "tosari"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tuguvo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "tabumo",
+          "ludodu",
+          "gulopa"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "kusano",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "meliki",
+          "rufadi",
+          "patevi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zovifa",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "peveka",
+          "tokake",
+          "zuvomo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "lavaka",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "farivi",
+          "repopo",
+          "rosote"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "putiso",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "zatuki",
+          "nufofo",
+          "lalegu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "vikure",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "sapumi",
+          "liteda",
+          "butoke"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "duzazi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "fotadi",
+          "dapufa",
+          "zibero"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zugina",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "lagelo",
+          "raburu",
+          "loziva"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "mulate",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "sureve",
+          "kebelo",
+          "kavode"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "lapire",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "senavo",
+          "patobi",
+          "zivopo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "supila",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "denuku",
+          "mizoto",
+          "tigazo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "fokala",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      }
+    ],
+    "narrator": {
+      "candidates": [
+        "sukaga",
+        "volugi",
+        "panako",
+        "susuza",
+        "bekube",
+        "nukifu",
+        "gegage",
+        "vikoba"
+      ],
+      "prefix": [
+        ".",
+        "the",
+        "narrator",
+        "says",
+        ":",
+        "i",
+        "am"
+      ],
+      "target": 5
+    }
+  },
+  "s128_M": {
+    "heldout": [
+      {
+        "candidates": [
+          "fogaku",
+          "kegotu",
+          "deribu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "kilane",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "rutisa",
+          "naraku",
+          "diziro"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "gekime",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "dilavi",
+          "gefosa",
+          "dafotu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tafide",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "ralivo",
+          "rekame",
+          "golepo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "bomido",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "tovaku",
+          "zoregi",
+          "barora"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "silino",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "gefota",
+          "bapeko",
+          "fefuto"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "kenizo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "zuziza",
+          "supuno",
+          "diriro"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "lamafo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "navege",
+          "sigiva",
+          "muniba"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "binivi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "lofuvi",
+          "vomesa",
+          "tipudi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "butesi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "nobebu",
+          "digure",
+          "ketama"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "farane",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "pigama",
+          "zafepi",
+          "fuzisa"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "filudo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "munume",
+          "bovusi",
+          "nusere"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "natuge",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "mavupa",
+          "mirire",
+          "gufezo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "belusa",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "rameke",
+          "bavefe",
+          "loboro"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "kipego",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "vukosa",
+          "logavu",
+          "dodagu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "posolo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "senode",
+          "subifa",
+          "gofisa"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zasozo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      }
+    ],
+    "narrator": {
+      "candidates": [
+        "sukaga",
+        "volugi",
+        "panako",
+        "susuza",
+        "bekube",
+        "nukifu",
+        "gegage",
+        "vikoba"
+      ],
+      "prefix": [
+        ".",
+        "the",
+        "narrator",
+        "says",
+        ":",
+        "i",
+        "am"
+      ],
+      "target": 5
+    }
+  },
+  "s128_S": {
+    "heldout": [
+      {
+        "candidates": [
+          "kezusu",
+          "sivita",
+          "pekide"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "posuge",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "zigiva",
+          "dudene",
+          "danepo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "zovile",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "sebedi",
+          "losofe",
+          "pedami"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "toreta",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "didebi",
+          "gugatu",
+          "fikeso"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "noruza",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "tizero",
+          "daluvo",
+          "fesolo"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "kudige",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "bozope",
+          "zikemi",
+          "kitosi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "veruga",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "kesasu",
+          "bupeso",
+          "fufose"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "litofu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "vadaba",
+          "movimi",
+          "zesute"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "vuzomo",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "lomula",
+          "tagasi",
+          "vosoto"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "rokidi",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "runopa",
+          "refida",
+          "nozusa"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "galama",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "nopuda",
+          "govali",
+          "memuze"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "debase",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "didesi",
+          "nonoku",
+          "pokoto"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "tuduza",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "pukidi",
+          "dugisa",
+          "teduvu"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "rifapa",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 0
+      },
+      {
+        "candidates": [
+          "pefena",
+          "tatava",
+          "vulema"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "lasevu",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      },
+      {
+        "candidates": [
+          "fitapo",
+          "digopi",
+          "pebupi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "lupoto",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 1
+      },
+      {
+        "candidates": [
+          "fetuki",
+          "bifipo",
+          "gogisi"
+        ],
+        "prefix": [
+          ".",
+          "the",
+          "vilopa",
+          "says",
+          ":",
+          "i",
+          "am"
+        ],
+        "target": 2
+      }
+    ],
+    "narrator": {
+      "candidates": [
+        "sukaga",
+        "volugi",
+        "panako",
+        "susuza",
+        "bekube",
+        "nukifu",
+        "gegage",
+        "vikoba"
+      ],
+      "prefix": [
+        ".",
+        "the",
+        "narrator",
+        "says",
+        ":",
+        "i",
+        "am"
+      ],
+      "target": 5
+    }
+  }
+}

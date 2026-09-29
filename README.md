@@ -6,6 +6,10 @@ The complete E1 experiment, **original books and per-run data**, frozen inputs, 
 
 Both shards ran sequentially on one RTX 4060 Ti 8 GB with the owner's authorization, rather than on the two machines in the original spec. The original E1 files also remain at the repository root to preserve verification of the frozen working tree.
 
+## E1a — Rule-learning follow-up (completed; audit exception)
+
+The complete E1a follow-up—original books, all 90 raw runs, smoke output, frozen inputs, and reports—is in **[`E1a/`](E1a/)**. Its direct identity control recovered 15/15, but worked rule examples did not produce held-out or narrator recovery at this scale. The prescribed reading is a capacity limit, **subject to the explicitly documented owner-authorized post-freeze audit-only exception**. Read [`E1a/AUDIT_EXCEPTION.md`](E1a/AUDIT_EXCEPTION.md) alongside [`E1a/report_e1a.md`](E1a/report_e1a.md); the original failed-audit report is retained.
+
 ## Block 01 — The Availability Surface
 
 This repository contains a preregistered experiment for measuring where predictive information becomes available in a symbol sequence as two reader budgets increase:

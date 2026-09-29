@@ -1,0 +1,15 @@
+{
+  "experiment": "E1a", "revision": 1, "base_seed": 20260928,
+  "n_observers": 8, "n_reps": 5,
+  "sizes": {"S": 240, "M": 960, "L": 3840},
+  "learners": ["ngram", "transformer"],
+  "alpha": 0.01, "mi_permutations": 10000, "probe_permutations": 1000,
+  "ngram": {"add_k": 0.1, "lambdas": [0.6, 0.3, 0.1]},
+  "transformer": {
+    "d_model": 384, "n_layer": 6, "n_head": 6, "ctx": 64,
+    "dropout": 0.1, "batch": 64, "lr": 0.0003, "weight_decay": 0.1,
+    "warmup_steps": 200, "epochs": 20, "min_steps": 500, "max_steps": 20000,
+    "grad_clip": 1.0
+  },
+  "shard_weights": [2, 1]
+}

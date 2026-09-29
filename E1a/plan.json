@@ -1,0 +1,735 @@
+{
+  "observers": [
+    "sukaga",
+    "volugi",
+    "panako",
+    "susuza",
+    "bekube",
+    "nukifu",
+    "gegage",
+    "vikoba"
+  ],
+  "runs": [
+    {
+      "condition": "k0",
+      "id": "k0_S_r0_transformer",
+      "learner": "transformer",
+      "rep": 0,
+      "seed": 2627093412,
+      "size": "S"
+    },
+    {
+      "condition": "k0",
+      "id": "k0_S_r1_transformer",
+      "learner": "transformer",
+      "rep": 1,
+      "seed": 2100890832,
+      "size": "S"
+    },
+    {
+      "condition": "k0",
+      "id": "k0_S_r2_transformer",
+      "learner": "transformer",
+      "rep": 2,
+      "seed": 216873391,
+      "size": "S"
+    },
+    {
+      "condition": "k0",
+      "id": "k0_S_r3_transformer",
+      "learner": "transformer",
+      "rep": 3,
+      "seed": 4087602504,
+      "size": "S"
+    },
+    {
+      "condition": "k0",
+      "id": "k0_S_r4_transformer",
+      "learner": "transformer",
+      "rep": 4,
+      "seed": 3982656403,
+      "size": "S"
+    },
+    {
+      "condition": "k8",
+      "id": "k8_S_r0_transformer",
+      "learner": "transformer",
+      "rep": 0,
+      "seed": 1630051063,
+      "size": "S"
+    },
+    {
+      "condition": "k8",
+      "id": "k8_S_r1_transformer",
+      "learner": "transformer",
+      "rep": 1,
+      "seed": 3348191520,
+      "size": "S"
+    },
+    {
+      "condition": "k8",
+      "id": "k8_S_r2_transformer",
+      "learner": "transformer",
+      "rep": 2,
+      "seed": 627588908,
+      "size": "S"
+    },
+    {
+      "condition": "k8",
+      "id": "k8_S_r3_transformer",
+      "learner": "transformer",
+      "rep": 3,
+      "seed": 413393305,
+      "size": "S"
+    },
+    {
+      "condition": "k8",
+      "id": "k8_S_r4_transformer",
+      "learner": "transformer",
+      "rep": 4,
+      "seed": 1271485060,
+      "size": "S"
+    },
+    {
+      "condition": "k32",
+      "id": "k32_S_r0_transformer",
+      "learner": "transformer",
+      "rep": 0,
+      "seed": 84060397,
+      "size": "S"
+    },
+    {
+      "condition": "k32",
+      "id": "k32_S_r1_transformer",
+      "learner": "transformer",
+      "rep": 1,
+      "seed": 995511877,
+      "size": "S"
+    },
+    {
+      "condition": "k32",
+      "id": "k32_S_r2_transformer",
+      "learner": "transformer",
+      "rep": 2,
+      "seed": 2023125540,
+      "size": "S"
+    },
+    {
+      "condition": "k32",
+      "id": "k32_S_r3_transformer",
+      "learner": "transformer",
+      "rep": 3,
+      "seed": 3989595001,
+      "size": "S"
+    },
+    {
+      "condition": "k32",
+      "id": "k32_S_r4_transformer",
+      "learner": "transformer",
+      "rep": 4,
+      "seed": 1624135140,
+      "size": "S"
+    },
+    {
+      "condition": "k128",
+      "id": "k128_S_r0_transformer",
+      "learner": "transformer",
+      "rep": 0,
+      "seed": 4072995779,
+      "size": "S"
+    },
+    {
+      "condition": "k128",
+      "id": "k128_S_r1_transformer",
+      "learner": "transformer",
+      "rep": 1,
+      "seed": 3091543049,
+      "size": "S"
+    },
+    {
+      "condition": "k128",
+      "id": "k128_S_r2_transformer",
+      "learner": "transformer",
+      "rep": 2,
+      "seed": 278214095,
+      "size": "S"
+    },
+    {
+      "condition": "k128",
+      "id": "k128_S_r3_transformer",
+      "learner": "transformer",
+      "rep": 3,
+      "seed": 2850662846,
+      "size": "S"
+    },
+    {
+      "condition": "k128",
+      "id": "k128_S_r4_transformer",
+      "learner": "transformer",
+      "rep": 4,
+      "seed": 4074410956,
+      "size": "S"
+    },
+    {
+      "condition": "s128",
+      "id": "s128_S_r0_transformer",
+      "learner": "transformer",
+      "rep": 0,
+      "seed": 788628217,
+      "size": "S"
+    },
+    {
+      "condition": "s128",
+      "id": "s128_S_r1_transformer",
+      "learner": "transformer",
+      "rep": 1,
+      "seed": 2020879213,
+      "size": "S"
+    },
+    {
+      "condition": "s128",
+      "id": "s128_S_r2_transformer",
+      "learner": "transformer",
+      "rep": 2,
+      "seed": 2582647999,
+      "size": "S"
+    },
+    {
+      "condition": "s128",
+      "id": "s128_S_r3_transformer",
+      "learner": "transformer",
+      "rep": 3,
+      "seed": 1453326033,
+      "size": "S"
+    },
+    {
+      "condition": "s128",
+      "id": "s128_S_r4_transformer",
+      "learner": "transformer",
+      "rep": 4,
+      "seed": 2611363227,
+      "size": "S"
+    },
+    {
+      "condition": "c1a",
+      "id": "c1a_S_r0_transformer",
+      "learner": "transformer",
+      "rep": 0,
+      "seed": 2447174154,
+      "size": "S"
+    },
+    {
+      "condition": "c1a",
+      "id": "c1a_S_r1_transformer",
+      "learner": "transformer",
+      "rep": 1,
+      "seed": 1451216001,
+      "size": "S"
+    },
+    {
+      "condition": "c1a",
+      "id": "c1a_S_r2_transformer",
+      "learner": "transformer",
+      "rep": 2,
+      "seed": 2132307490,
+      "size": "S"
+    },
+    {
+      "condition": "c1a",
+      "id": "c1a_S_r3_transformer",
+      "learner": "transformer",
+      "rep": 3,
+      "seed": 1991716713,
+      "size": "S"
+    },
+    {
+      "condition": "c1a",
+      "id": "c1a_S_r4_transformer",
+      "learner": "transformer",
+      "rep": 4,
+      "seed": 1341597648,
+      "size": "S"
+    },
+    {
+      "condition": "k0",
+      "id": "k0_M_r0_transformer",
+      "learner": "transformer",
+      "rep": 0,
+      "seed": 3801232567,
+      "size": "M"
+    },
+    {
+      "condition": "k0",
+      "id": "k0_M_r1_transformer",
+      "learner": "transformer",
+      "rep": 1,
+      "seed": 390925092,
+      "size": "M"
+    },
+    {
+      "condition": "k0",
+      "id": "k0_M_r2_transformer",
+      "learner": "transformer",
+      "rep": 2,
+      "seed": 3350780669,
+      "size": "M"
+    },
+    {
+      "condition": "k0",
+      "id": "k0_M_r3_transformer",
+      "learner": "transformer",
+      "rep": 3,
+      "seed": 2654865649,
+      "size": "M"
+    },
+    {
+      "condition": "k0",
+      "id": "k0_M_r4_transformer",
+      "learner": "transformer",
+      "rep": 4,
+      "seed": 2087151965,
+      "size": "M"
+    },
+    {
+      "condition": "k8",
+      "id": "k8_M_r0_transformer",
+      "learner": "transformer",
+      "rep": 0,
+      "seed": 1186006883,
+      "size": "M"
+    },
+    {
+      "condition": "k8",
+      "id": "k8_M_r1_transformer",
+      "learner": "transformer",
+      "rep": 1,
+      "seed": 267649962,
+      "size": "M"
+    },
+    {
+      "condition": "k8",
+      "id": "k8_M_r2_transformer",
+      "learner": "transformer",
+      "rep": 2,
+      "seed": 3135158321,
+      "size": "M"
+    },
+    {
+      "condition": "k8",
+      "id": "k8_M_r3_transformer",
+      "learner": "transformer",
+      "rep": 3,
+      "seed": 3091899726,
+      "size": "M"
+    },
+    {
+      "condition": "k8",
+      "id": "k8_M_r4_transformer",
+      "learner": "transformer",
+      "rep": 4,
+      "seed": 583685475,
+      "size": "M"
+    },
+    {
+      "condition": "k32",
+      "id": "k32_M_r0_transformer",
+      "learner": "transformer",
+      "rep": 0,
+      "seed": 1480349647,
+      "size": "M"
+    },
+    {
+      "condition": "k32",
+      "id": "k32_M_r1_transformer",
+      "learner": "transformer",
+      "rep": 1,
+      "seed": 3090510198,
+      "size": "M"
+    },
+    {
+      "condition": "k32",
+      "id": "k32_M_r2_transformer",
+      "learner": "transformer",
+      "rep": 2,
+      "seed": 3181318330,
+      "size": "M"
+    },
+    {
+      "condition": "k32",
+      "id": "k32_M_r3_transformer",
+      "learner": "transformer",
+      "rep": 3,
+      "seed": 3774432951,
+      "size": "M"
+    },
+    {
+      "condition": "k32",
+      "id": "k32_M_r4_transformer",
+      "learner": "transformer",
+      "rep": 4,
+      "seed": 2045406499,
+      "size": "M"
+    },
+    {
+      "condition": "k128",
+      "id": "k128_M_r0_transformer",
+      "learner": "transformer",
+      "rep": 0,
+      "seed": 1242566411,
+      "size": "M"
+    },
+    {
+      "condition": "k128",
+      "id": "k128_M_r1_transformer",
+      "learner": "transformer",
+      "rep": 1,
+      "seed": 2695516326,
+      "size": "M"
+    },
+    {
+      "condition": "k128",
+      "id": "k128_M_r2_transformer",
+      "learner": "transformer",
+      "rep": 2,
+      "seed": 1074728847,
+      "size": "M"
+    },
+    {
+      "condition": "k128",
+      "id": "k128_M_r3_transformer",
+      "learner": "transformer",
+      "rep": 3,
+      "seed": 4043433970,
+      "size": "M"
+    },
+    {
+      "condition": "k128",
+      "id": "k128_M_r4_transformer",
+      "learner": "transformer",
+      "rep": 4,
+      "seed": 77821203,
+      "size": "M"
+    },
+    {
+      "condition": "s128",
+      "id": "s128_M_r0_transformer",
+      "learner": "transformer",
+      "rep": 0,
+      "seed": 1938734303,
+      "size": "M"
+    },
+    {
+      "condition": "s128",
+      "id": "s128_M_r1_transformer",
+      "learner": "transformer",
+      "rep": 1,
+      "seed": 2738293231,
+      "size": "M"
+    },
+    {
+      "condition": "s128",
+      "id": "s128_M_r2_transformer",
+      "learner": "transformer",
+      "rep": 2,
+      "seed": 1541754136,
+      "size": "M"
+    },
+    {
+      "condition": "s128",
+      "id": "s128_M_r3_transformer",
+      "learner": "transformer",
+      "rep": 3,
+      "seed": 3833268501,
+      "size": "M"
+    },
+    {
+      "condition": "s128",
+      "id": "s128_M_r4_transformer",
+      "learner": "transformer",
+      "rep": 4,
+      "seed": 2569852248,
+      "size": "M"
+    },
+    {
+      "condition": "c1a",
+      "id": "c1a_M_r0_transformer",
+      "learner": "transformer",
+      "rep": 0,
+      "seed": 2616806053,
+      "size": "M"
+    },
+    {
+      "condition": "c1a",
+      "id": "c1a_M_r1_transformer",
+      "learner": "transformer",
+      "rep": 1,
+      "seed": 404684460,
+      "size": "M"
+    },
+    {
+      "condition": "c1a",
+      "id": "c1a_M_r2_transformer",
+      "learner": "transformer",
+      "rep": 2,
+      "seed": 3174836006,
+      "size": "M"
+    },
+    {
+      "condition": "c1a",
+      "id": "c1a_M_r3_transformer",
+      "learner": "transformer",
+      "rep": 3,
+      "seed": 2472236611,
+      "size": "M"
+    },
+    {
+      "condition": "c1a",
+      "id": "c1a_M_r4_transformer",
+      "learner": "transformer",
+      "rep": 4,
+      "seed": 1761715993,
+      "size": "M"
+    },
+    {
+      "condition": "k0",
+      "id": "k0_L_r0_transformer",
+      "learner": "transformer",
+      "rep": 0,
+      "seed": 35568796,
+      "size": "L"
+    },
+    {
+      "condition": "k0",
+      "id": "k0_L_r1_transformer",
+      "learner": "transformer",
+      "rep": 1,
+      "seed": 1759998878,
+      "size": "L"
+    },
+    {
+      "condition": "k0",
+      "id": "k0_L_r2_transformer",
+      "learner": "transformer",
+      "rep": 2,
+      "seed": 2052677676,
+      "size": "L"
+    },
+    {
+      "condition": "k0",
+      "id": "k0_L_r3_transformer",
+      "learner": "transformer",
+      "rep": 3,
+      "seed": 3918379871,
+      "size": "L"
+    },
+    {
+      "condition": "k0",
+      "id": "k0_L_r4_transformer",
+      "learner": "transformer",
+      "rep": 4,
+      "seed": 1876602718,
+      "size": "L"
+    },
+    {
+      "condition": "k8",
+      "id": "k8_L_r0_transformer",
+      "learner": "transformer",
+      "rep": 0,
+      "seed": 3298857746,
+      "size": "L"
+    },
+    {
+      "condition": "k8",
+      "id": "k8_L_r1_transformer",
+      "learner": "transformer",
+      "rep": 1,
+      "seed": 2356086618,
+      "size": "L"
+    },
+    {
+      "condition": "k8",
+      "id": "k8_L_r2_transformer",
+      "learner": "transformer",
+      "rep": 2,
+      "seed": 655340250,
+      "size": "L"
+    },
+    {
+      "condition": "k8",
+      "id": "k8_L_r3_transformer",
+      "learner": "transformer",
+      "rep": 3,
+      "seed": 3577514865,
+      "size": "L"
+    },
+    {
+      "condition": "k8",
+      "id": "k8_L_r4_transformer",
+      "learner": "transformer",
+      "rep": 4,
+      "seed": 1831281241,
+      "size": "L"
+    },
+    {
+      "condition": "k32",
+      "id": "k32_L_r0_transformer",
+      "learner": "transformer",
+      "rep": 0,
+      "seed": 818333732,
+      "size": "L"
+    },
+    {
+      "condition": "k32",
+      "id": "k32_L_r1_transformer",
+      "learner": "transformer",
+      "rep": 1,
+      "seed": 4130418706,
+      "size": "L"
+    },
+    {
+      "condition": "k32",
+      "id": "k32_L_r2_transformer",
+      "learner": "transformer",
+      "rep": 2,
+      "seed": 2098027361,
+      "size": "L"
+    },
+    {
+      "condition": "k32",
+      "id": "k32_L_r3_transformer",
+      "learner": "transformer",
+      "rep": 3,
+      "seed": 3323616390,
+      "size": "L"
+    },
+    {
+      "condition": "k32",
+      "id": "k32_L_r4_transformer",
+      "learner": "transformer",
+      "rep": 4,
+      "seed": 3953153571,
+      "size": "L"
+    },
+    {
+      "condition": "k128",
+      "id": "k128_L_r0_transformer",
+      "learner": "transformer",
+      "rep": 0,
+      "seed": 615298987,
+      "size": "L"
+    },
+    {
+      "condition": "k128",
+      "id": "k128_L_r1_transformer",
+      "learner": "transformer",
+      "rep": 1,
+      "seed": 3085948895,
+      "size": "L"
+    },
+    {
+      "condition": "k128",
+      "id": "k128_L_r2_transformer",
+      "learner": "transformer",
+      "rep": 2,
+      "seed": 1101066445,
+      "size": "L"
+    },
+    {
+      "condition": "k128",
+      "id": "k128_L_r3_transformer",
+      "learner": "transformer",
+      "rep": 3,
+      "seed": 2406872666,
+      "size": "L"
+    },
+    {
+      "condition": "k128",
+      "id": "k128_L_r4_transformer",
+      "learner": "transformer",
+      "rep": 4,
+      "seed": 2445366788,
+      "size": "L"
+    },
+    {
+      "condition": "s128",
+      "id": "s128_L_r0_transformer",
+      "learner": "transformer",
+      "rep": 0,
+      "seed": 1650702157,
+      "size": "L"
+    },
+    {
+      "condition": "s128",
+      "id": "s128_L_r1_transformer",
+      "learner": "transformer",
+      "rep": 1,
+      "seed": 825170203,
+      "size": "L"
+    },
+    {
+      "condition": "s128",
+      "id": "s128_L_r2_transformer",
+      "learner": "transformer",
+      "rep": 2,
+      "seed": 574391895,
+      "size": "L"
+    },
+    {
+      "condition": "s128",
+      "id": "s128_L_r3_transformer",
+      "learner": "transformer",
+      "rep": 3,
+      "seed": 3052902343,
+      "size": "L"
+    },
+    {
+      "condition": "s128",
+      "id": "s128_L_r4_transformer",
+      "learner": "transformer",
+      "rep": 4,
+      "seed": 2952815853,
+      "size": "L"
+    },
+    {
+      "condition": "c1a",
+      "id": "c1a_L_r0_transformer",
+      "learner": "transformer",
+      "rep": 0,
+      "seed": 2598143345,
+      "size": "L"
+    },
+    {
+      "condition": "c1a",
+      "id": "c1a_L_r1_transformer",
+      "learner": "transformer",
+      "rep": 1,
+      "seed": 3465122904,
+      "size": "L"
+    },
+    {
+      "condition": "c1a",
+      "id": "c1a_L_r2_transformer",
+      "learner": "transformer",
+      "rep": 2,
+      "seed": 606747282,
+      "size": "L"
+    },
+    {
+      "condition": "c1a",
+      "id": "c1a_L_r3_transformer",
+      "learner": "transformer",
+      "rep": 3,
+      "seed": 3288306841,
+      "size": "L"
+    },
+    {
+      "condition": "c1a",
+      "id": "c1a_L_r4_transformer",
+      "learner": "transformer",
+      "rep": 4,
+      "seed": 729161103,
+      "size": "L"
+    }
+  ],
+  "special": 5
+}
