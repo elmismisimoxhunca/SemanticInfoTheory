@@ -1,0 +1,115 @@
+{
+  "worlds": 16,
+  "simulations": 20000,
+  "alpha": 0.01,
+  "assumptions": "Normal iid world differences; normal iid independent-world accuracy. Not guaranteed power.",
+  "paired_superiority": [
+    {
+      "mean_gain": 0.0,
+      "world_difference_sd": 0.05,
+      "rejection_rate": 0.0104
+    },
+    {
+      "mean_gain": 0.05,
+      "world_difference_sd": 0.05,
+      "rejection_rate": 0.9061
+    },
+    {
+      "mean_gain": 0.1,
+      "world_difference_sd": 0.05,
+      "rejection_rate": 1.0
+    },
+    {
+      "mean_gain": 0.15,
+      "world_difference_sd": 0.05,
+      "rejection_rate": 1.0
+    },
+    {
+      "mean_gain": 0.0,
+      "world_difference_sd": 0.1,
+      "rejection_rate": 0.0099
+    },
+    {
+      "mean_gain": 0.05,
+      "world_difference_sd": 0.1,
+      "rejection_rate": 0.30775
+    },
+    {
+      "mean_gain": 0.1,
+      "world_difference_sd": 0.1,
+      "rejection_rate": 0.9054
+    },
+    {
+      "mean_gain": 0.15,
+      "world_difference_sd": 0.1,
+      "rejection_rate": 0.9992
+    },
+    {
+      "mean_gain": 0.0,
+      "world_difference_sd": 0.15,
+      "rejection_rate": 0.0109
+    },
+    {
+      "mean_gain": 0.05,
+      "world_difference_sd": 0.15,
+      "rejection_rate": 0.13335
+    },
+    {
+      "mean_gain": 0.1,
+      "world_difference_sd": 0.15,
+      "rejection_rate": 0.541
+    },
+    {
+      "mean_gain": 0.15,
+      "world_difference_sd": 0.15,
+      "rejection_rate": 0.9058
+    }
+  ],
+  "independent_equivalence": [
+    {
+      "mean_accuracy": 0.5,
+      "world_sd": 0.04,
+      "equivalence_rate": 1.0
+    },
+    {
+      "mean_accuracy": 0.55,
+      "world_sd": 0.04,
+      "equivalence_rate": 0.986
+    },
+    {
+      "mean_accuracy": 0.6,
+      "world_sd": 0.04,
+      "equivalence_rate": 0.00965
+    },
+    {
+      "mean_accuracy": 0.5,
+      "world_sd": 0.08,
+      "equivalence_rate": 0.9726
+    },
+    {
+      "mean_accuracy": 0.55,
+      "world_sd": 0.08,
+      "equivalence_rate": 0.483
+    },
+    {
+      "mean_accuracy": 0.6,
+      "world_sd": 0.08,
+      "equivalence_rate": 0.00965
+    },
+    {
+      "mean_accuracy": 0.5,
+      "world_sd": 0.12,
+      "equivalence_rate": 0.5272
+    },
+    {
+      "mean_accuracy": 0.55,
+      "world_sd": 0.12,
+      "equivalence_rate": 0.2015
+    },
+    {
+      "mean_accuracy": 0.6,
+      "world_sd": 0.12,
+      "equivalence_rate": 0.0093
+    }
+  ]
+}

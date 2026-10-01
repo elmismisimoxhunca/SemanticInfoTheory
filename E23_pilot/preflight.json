@@ -1,0 +1,35 @@
+{
+  "acceptance_tests": 14,
+  "bb_terminal": "term_9furvw9a5t",
+  "freeze_digest": "406a898e0d9907447560bc26ed7c8966b8041a36e98bfc8d158e31f90a9038c6",
+  "local_llama_service": "stopped, not disabled; no active slot at stop; not automatically restored",
+  "pid": 2547,
+  "planned_models": 32,
+  "planned_worlds": 16,
+  "reason": null,
+  "smoke_passed": true,
+  "status": "frozen_and_launched",
+  "steps_per_model": 60000,
+  "timing_with_contention": {
+    "calibration_steps": 300,
+    "estimated_production_hours": 46.0,
+    "evaluation_seconds": [
+      4.851332010999613,
+      5.13049726600002,
+      5.122225774000981
+    ],
+    "total_seconds": 40.210059683999134,
+    "training_seconds_per_step": 0.08368668210999507
+  },
+  "uncontended_runtime": {
+    "calibration_world": -1,
+    "estimated_hours": 23.3479644297779,
+    "gpu": "NVIDIA GeForce RTX 4060 Ti",
+    "mean_evaluation_seconds": 0.23252070833344382,
+    "note": "Timing only. No outcome rates examined; no parameter selection from calibration recovery.",
+    "steps": 600,
+    "training_seconds_per_step": 0.043661172951666834,
+    "utc": "2026-09-29T14:45:09.869868+00:00"
+  },
+  "warning": "Historical contended timing retained. Use uncontended_runtime for current estimate."
+}

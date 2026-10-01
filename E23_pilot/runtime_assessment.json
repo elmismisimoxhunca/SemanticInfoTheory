@@ -1,0 +1,10 @@
+{
+  "calibration_world": -1,
+  "estimated_hours": 23.3479644297779,
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "mean_evaluation_seconds": 0.23252070833344382,
+  "note": "Timing only. No outcome rates examined; no parameter selection from calibration recovery.",
+  "steps": 600,
+  "training_seconds_per_step": 0.043661172951666834,
+  "utc": "2026-09-29T14:45:09.869868+00:00"
+}

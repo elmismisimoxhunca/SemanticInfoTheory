@@ -14,6 +14,10 @@ The complete E1a follow-up—original books, all 90 raw runs, smoke output, froz
 
 The [complete nine-run E1a-long record](E1a_long/) includes the original 60,000-step runs, smoke output, frozen books and probes, audit, and [final report](E1a_long/report.md). The audit passed. Individual facts were recovered, but the prespecified held-out contrast narrowly missed α = 0.01 (p = 0.01206), and narrator recovery was 0/3 in the consistent condition. The prespecified reading is **premises stored but not chained at 60,000 steps**.
 
+## E2/E3 exploratory pilot with E4 diagnostics (completed)
+
+The [complete, audited pilot record](E23_pilot/) contains all 32 original runs, 16 paired worlds, frozen inputs, calibration smoke output, and the [final report](E23_pilot/report.md). Stated facts were recovered, but **direct recovery of derivable Neptune marks was not established** (50.635% consistent versus 50.439% scrambled). External stepwise scaffolding recovered the marks; it does not demonstrate unprompted rule induction. This pilot is not a substitute for the unavailable full E2/E3 charters.
+
 ## Block 01 — The Availability Surface
 
 This repository contains a preregistered experiment for measuring where predictive information becomes available in a symbol sequence as two reader budgets increase:

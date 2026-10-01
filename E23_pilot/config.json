@@ -1,0 +1,12 @@
+{
+  "experiment": "E23_pilot", "revision": 1, "base_seed": 20260929,
+  "worlds": 16, "examples": 128, "neptunes": 128, "independent": 128,
+  "conditions": ["consistent", "scrambled"], "alpha": 0.01,
+  "equivalence_bounds": [0.4, 0.6], "capability_gate": 0.9,
+  "transformer": {
+    "d_model": 384, "n_layer": 6, "n_head": 6, "ctx": 64,
+    "dropout": 0.1, "batch": 64, "lr": 0.0003, "weight_decay": 0.1,
+    "warmup_steps": 200, "steps": 60000, "eval_every": 2000,
+    "grad_clip": 1.0
+  }
+}

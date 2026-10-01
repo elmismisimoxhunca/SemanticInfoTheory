@@ -1,0 +1,2375 @@
+{
+  "flips": [
+    1,
+    5,
+    6,
+    10,
+    11,
+    13,
+    14,
+    15,
+    18,
+    20,
+    26,
+    28,
+    30,
+    33,
+    34,
+    37,
+    40,
+    41,
+    44,
+    45,
+    46,
+    50,
+    56,
+    57,
+    59,
+    61,
+    62,
+    64,
+    70,
+    74,
+    75,
+    76,
+    77,
+    79,
+    81,
+    82,
+    83,
+    84,
+    86,
+    87,
+    89,
+    90,
+    91,
+    94,
+    96,
+    98,
+    100,
+    101,
+    102,
+    103,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    113,
+    114,
+    116,
+    117,
+    119,
+    121,
+    125,
+    127
+  ],
+  "items": [
+    {
+      "colour": "green",
+      "entity": "bominu",
+      "family": "stated",
+      "kind": "podenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "sarunu",
+      "family": "stated",
+      "kind": "piganu"
+    },
+    {
+      "colour": "blue",
+      "entity": "mubonu",
+      "family": "stated",
+      "kind": "nikenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "bivinu",
+      "family": "stated",
+      "kind": "rifunu"
+    },
+    {
+      "colour": "green",
+      "entity": "nuvunu",
+      "family": "stated",
+      "kind": "sorunu"
+    },
+    {
+      "colour": "green",
+      "entity": "novonu",
+      "family": "stated",
+      "kind": "bisenu"
+    },
+    {
+      "colour": "green",
+      "entity": "dezinu",
+      "family": "stated",
+      "kind": "tumunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "nutenu",
+      "family": "stated",
+      "kind": "tegunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "mitanu",
+      "family": "stated",
+      "kind": "keganu"
+    },
+    {
+      "colour": "blue",
+      "entity": "kifenu",
+      "family": "stated",
+      "kind": "puvenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "kezanu",
+      "family": "stated",
+      "kind": "redanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "fumunu",
+      "family": "stated",
+      "kind": "pedenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "vabinu",
+      "family": "stated",
+      "kind": "vifunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "rovunu",
+      "family": "stated",
+      "kind": "lepunu"
+    },
+    {
+      "colour": "green",
+      "entity": "gasunu",
+      "family": "stated",
+      "kind": "dizanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "fidanu",
+      "family": "stated",
+      "kind": "vedunu"
+    },
+    {
+      "colour": "green",
+      "entity": "zinanu",
+      "family": "stated",
+      "kind": "pezenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "siganu",
+      "family": "stated",
+      "kind": "movanu"
+    },
+    {
+      "colour": "green",
+      "entity": "damanu",
+      "family": "stated",
+      "kind": "vagenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "pipenu",
+      "family": "stated",
+      "kind": "kimunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "gevonu",
+      "family": "stated",
+      "kind": "nelanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "tukinu",
+      "family": "stated",
+      "kind": "dusenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "tesinu",
+      "family": "stated",
+      "kind": "buvanu"
+    },
+    {
+      "colour": "green",
+      "entity": "voponu",
+      "family": "stated",
+      "kind": "bitanu"
+    },
+    {
+      "colour": "green",
+      "entity": "zigonu",
+      "family": "stated",
+      "kind": "rekenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "kiponu",
+      "family": "stated",
+      "kind": "zagunu"
+    },
+    {
+      "colour": "green",
+      "entity": "sobenu",
+      "family": "stated",
+      "kind": "natanu"
+    },
+    {
+      "colour": "green",
+      "entity": "feranu",
+      "family": "stated",
+      "kind": "nutinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "digenu",
+      "family": "stated",
+      "kind": "mufenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "puzenu",
+      "family": "stated",
+      "kind": "kuzonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "pobonu",
+      "family": "stated",
+      "kind": "zeronu"
+    },
+    {
+      "colour": "blue",
+      "entity": "gifanu",
+      "family": "stated",
+      "kind": "nibenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "pufinu",
+      "family": "stated",
+      "kind": "gomenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "derunu",
+      "family": "stated",
+      "kind": "tazonu"
+    },
+    {
+      "colour": "green",
+      "entity": "kumanu",
+      "family": "stated",
+      "kind": "zamunu"
+    },
+    {
+      "colour": "green",
+      "entity": "ninunu",
+      "family": "stated",
+      "kind": "bomunu"
+    },
+    {
+      "colour": "green",
+      "entity": "givinu",
+      "family": "stated",
+      "kind": "pedinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "bukanu",
+      "family": "stated",
+      "kind": "zukunu"
+    },
+    {
+      "colour": "green",
+      "entity": "midinu",
+      "family": "stated",
+      "kind": "kokinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "nutanu",
+      "family": "stated",
+      "kind": "bemonu"
+    },
+    {
+      "colour": "green",
+      "entity": "mepunu",
+      "family": "stated",
+      "kind": "kabenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "balanu",
+      "family": "stated",
+      "kind": "neninu"
+    },
+    {
+      "colour": "blue",
+      "entity": "zutenu",
+      "family": "stated",
+      "kind": "titanu"
+    },
+    {
+      "colour": "green",
+      "entity": "zeponu",
+      "family": "stated",
+      "kind": "lisinu"
+    },
+    {
+      "colour": "green",
+      "entity": "ropunu",
+      "family": "stated",
+      "kind": "fulanu"
+    },
+    {
+      "colour": "green",
+      "entity": "tekenu",
+      "family": "stated",
+      "kind": "kosinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "pepinu",
+      "family": "stated",
+      "kind": "zovinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "bitenu",
+      "family": "stated",
+      "kind": "lesanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "nisunu",
+      "family": "stated",
+      "kind": "tanunu"
+    },
+    {
+      "colour": "green",
+      "entity": "nitenu",
+      "family": "stated",
+      "kind": "lazunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "zonenu",
+      "family": "stated",
+      "kind": "bibanu"
+    },
+    {
+      "colour": "green",
+      "entity": "tidonu",
+      "family": "stated",
+      "kind": "kizenu"
+    },
+    {
+      "colour": "green",
+      "entity": "sakanu",
+      "family": "stated",
+      "kind": "lokanu"
+    },
+    {
+      "colour": "green",
+      "entity": "teninu",
+      "family": "stated",
+      "kind": "tazinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "pazonu",
+      "family": "stated",
+      "kind": "kezonu"
+    },
+    {
+      "colour": "green",
+      "entity": "depunu",
+      "family": "stated",
+      "kind": "nusunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "gebunu",
+      "family": "stated",
+      "kind": "pusinu"
+    },
+    {
+      "colour": "green",
+      "entity": "zipenu",
+      "family": "stated",
+      "kind": "detonu"
+    },
+    {
+      "colour": "green",
+      "entity": "lekanu",
+      "family": "stated",
+      "kind": "palanu"
+    },
+    {
+      "colour": "green",
+      "entity": "sigonu",
+      "family": "stated",
+      "kind": "pedunu"
+    },
+    {
+      "colour": "green",
+      "entity": "fokanu",
+      "family": "stated",
+      "kind": "gelanu"
+    },
+    {
+      "colour": "green",
+      "entity": "zosunu",
+      "family": "stated",
+      "kind": "lafanu"
+    },
+    {
+      "colour": "green",
+      "entity": "mimenu",
+      "family": "stated",
+      "kind": "bononu"
+    },
+    {
+      "colour": "blue",
+      "entity": "bikenu",
+      "family": "stated",
+      "kind": "zevenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "demonu",
+      "family": "stated",
+      "kind": "nafonu"
+    },
+    {
+      "colour": "green",
+      "entity": "varenu",
+      "family": "stated",
+      "kind": "lulinu"
+    },
+    {
+      "colour": "green",
+      "entity": "putenu",
+      "family": "stated",
+      "kind": "sefinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "begonu",
+      "family": "stated",
+      "kind": "metanu"
+    },
+    {
+      "colour": "green",
+      "entity": "bapinu",
+      "family": "stated",
+      "kind": "zinenu"
+    },
+    {
+      "colour": "green",
+      "entity": "lilonu",
+      "family": "stated",
+      "kind": "dobanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "tebunu",
+      "family": "stated",
+      "kind": "fufinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "revanu",
+      "family": "stated",
+      "kind": "mafunu"
+    },
+    {
+      "colour": "green",
+      "entity": "nizonu",
+      "family": "stated",
+      "kind": "belonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "mavunu",
+      "family": "stated",
+      "kind": "nominu"
+    },
+    {
+      "colour": "green",
+      "entity": "zekunu",
+      "family": "stated",
+      "kind": "gutunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "zizunu",
+      "family": "stated",
+      "kind": "nivanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "tikonu",
+      "family": "stated",
+      "kind": "labunu"
+    },
+    {
+      "colour": "green",
+      "entity": "tetenu",
+      "family": "stated",
+      "kind": "navinu"
+    },
+    {
+      "colour": "green",
+      "entity": "zigunu",
+      "family": "stated",
+      "kind": "dudinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "luzonu",
+      "family": "stated",
+      "kind": "lepanu"
+    },
+    {
+      "colour": "green",
+      "entity": "nozenu",
+      "family": "stated",
+      "kind": "tiganu"
+    },
+    {
+      "colour": "green",
+      "entity": "dafenu",
+      "family": "stated",
+      "kind": "lodanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "bamunu",
+      "family": "stated",
+      "kind": "zulanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "kofenu",
+      "family": "stated",
+      "kind": "nepinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "bugunu",
+      "family": "stated",
+      "kind": "deninu"
+    },
+    {
+      "colour": "green",
+      "entity": "tolinu",
+      "family": "stated",
+      "kind": "nazunu"
+    },
+    {
+      "colour": "green",
+      "entity": "voronu",
+      "family": "stated",
+      "kind": "vifinu"
+    },
+    {
+      "colour": "green",
+      "entity": "vatinu",
+      "family": "stated",
+      "kind": "pesinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "dirinu",
+      "family": "stated",
+      "kind": "giginu"
+    },
+    {
+      "colour": "green",
+      "entity": "nilenu",
+      "family": "stated",
+      "kind": "modinu"
+    },
+    {
+      "colour": "green",
+      "entity": "sufenu",
+      "family": "stated",
+      "kind": "tafinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "sazanu",
+      "family": "stated",
+      "kind": "vubenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "tobanu",
+      "family": "stated",
+      "kind": "miponu"
+    },
+    {
+      "colour": "blue",
+      "entity": "vevonu",
+      "family": "stated",
+      "kind": "vosunu"
+    },
+    {
+      "colour": "green",
+      "entity": "sikonu",
+      "family": "stated",
+      "kind": "bigunu"
+    },
+    {
+      "colour": "green",
+      "entity": "mazenu",
+      "family": "stated",
+      "kind": "robinu"
+    },
+    {
+      "colour": "green",
+      "entity": "tusonu",
+      "family": "stated",
+      "kind": "gudunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "totonu",
+      "family": "stated",
+      "kind": "kapunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "musanu",
+      "family": "stated",
+      "kind": "bufanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "fasonu",
+      "family": "stated",
+      "kind": "bufonu"
+    },
+    {
+      "colour": "green",
+      "entity": "gitunu",
+      "family": "stated",
+      "kind": "kuranu"
+    },
+    {
+      "colour": "green",
+      "entity": "patunu",
+      "family": "stated",
+      "kind": "mosinu"
+    },
+    {
+      "colour": "green",
+      "entity": "sikanu",
+      "family": "stated",
+      "kind": "gadanu"
+    },
+    {
+      "colour": "green",
+      "entity": "tebinu",
+      "family": "stated",
+      "kind": "povunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "gudanu",
+      "family": "stated",
+      "kind": "solonu"
+    },
+    {
+      "colour": "green",
+      "entity": "bafanu",
+      "family": "stated",
+      "kind": "domunu"
+    },
+    {
+      "colour": "green",
+      "entity": "zotenu",
+      "family": "stated",
+      "kind": "rozenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "titonu",
+      "family": "stated",
+      "kind": "fafonu"
+    },
+    {
+      "colour": "green",
+      "entity": "gazinu",
+      "family": "stated",
+      "kind": "misonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "zupanu",
+      "family": "stated",
+      "kind": "mogunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "kisonu",
+      "family": "stated",
+      "kind": "kurenu"
+    },
+    {
+      "colour": "green",
+      "entity": "savanu",
+      "family": "stated",
+      "kind": "mukinu"
+    },
+    {
+      "colour": "green",
+      "entity": "tononu",
+      "family": "stated",
+      "kind": "kasenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "vikonu",
+      "family": "stated",
+      "kind": "fosenu"
+    },
+    {
+      "colour": "green",
+      "entity": "zopunu",
+      "family": "stated",
+      "kind": "rinenu"
+    },
+    {
+      "colour": "green",
+      "entity": "ravanu",
+      "family": "stated",
+      "kind": "dibonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "kokanu",
+      "family": "stated",
+      "kind": "lufinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "boninu",
+      "family": "stated",
+      "kind": "lidanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "bovenu",
+      "family": "stated",
+      "kind": "fodonu"
+    },
+    {
+      "colour": "green",
+      "entity": "podinu",
+      "family": "stated",
+      "kind": "refinu"
+    },
+    {
+      "colour": "green",
+      "entity": "nevonu",
+      "family": "stated",
+      "kind": "vupunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "mabanu",
+      "family": "stated",
+      "kind": "vopenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "govanu",
+      "family": "stated",
+      "kind": "bidanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "lopunu",
+      "family": "stated",
+      "kind": "rakanu"
+    },
+    {
+      "colour": "green",
+      "entity": "mupunu",
+      "family": "stated",
+      "kind": "bapunu"
+    },
+    {
+      "colour": "green",
+      "entity": "dudanu",
+      "family": "stated",
+      "kind": "sezunu"
+    },
+    {
+      "colour": "green",
+      "entity": "betenu",
+      "family": "stated",
+      "kind": "vivonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "bivunu",
+      "family": "stated",
+      "kind": "vetunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "zisinu",
+      "family": "neptune",
+      "kind": "dizinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "zarunu",
+      "family": "neptune",
+      "kind": "vuninu"
+    },
+    {
+      "colour": "green",
+      "entity": "logenu",
+      "family": "neptune",
+      "kind": "vubinu"
+    },
+    {
+      "colour": "green",
+      "entity": "mubunu",
+      "family": "neptune",
+      "kind": "medenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "teponu",
+      "family": "neptune",
+      "kind": "sunonu"
+    },
+    {
+      "colour": "green",
+      "entity": "tulonu",
+      "family": "neptune",
+      "kind": "kilanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "nusonu",
+      "family": "neptune",
+      "kind": "baranu"
+    },
+    {
+      "colour": "green",
+      "entity": "muzinu",
+      "family": "neptune",
+      "kind": "daranu"
+    },
+    {
+      "colour": "blue",
+      "entity": "sezonu",
+      "family": "neptune",
+      "kind": "fuzonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "pegonu",
+      "family": "neptune",
+      "kind": "vomanu"
+    },
+    {
+      "colour": "green",
+      "entity": "fironu",
+      "family": "neptune",
+      "kind": "revonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "padanu",
+      "family": "neptune",
+      "kind": "misunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "ralenu",
+      "family": "neptune",
+      "kind": "romenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "rofenu",
+      "family": "neptune",
+      "kind": "fetonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "gupunu",
+      "family": "neptune",
+      "kind": "ligonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "basenu",
+      "family": "neptune",
+      "kind": "limenu"
+    },
+    {
+      "colour": "green",
+      "entity": "pivanu",
+      "family": "neptune",
+      "kind": "gisunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "bavenu",
+      "family": "neptune",
+      "kind": "kapanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "nivunu",
+      "family": "neptune",
+      "kind": "zutonu"
+    },
+    {
+      "colour": "green",
+      "entity": "vezanu",
+      "family": "neptune",
+      "kind": "zakunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "vuvanu",
+      "family": "neptune",
+      "kind": "kumunu"
+    },
+    {
+      "colour": "green",
+      "entity": "ramenu",
+      "family": "neptune",
+      "kind": "likonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "labanu",
+      "family": "neptune",
+      "kind": "verenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "kuzanu",
+      "family": "neptune",
+      "kind": "sevunu"
+    },
+    {
+      "colour": "green",
+      "entity": "malenu",
+      "family": "neptune",
+      "kind": "medonu"
+    },
+    {
+      "colour": "green",
+      "entity": "deminu",
+      "family": "neptune",
+      "kind": "selinu"
+    },
+    {
+      "colour": "green",
+      "entity": "pilinu",
+      "family": "neptune",
+      "kind": "fusenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "lininu",
+      "family": "neptune",
+      "kind": "vigenu"
+    },
+    {
+      "colour": "green",
+      "entity": "sabinu",
+      "family": "neptune",
+      "kind": "nasanu"
+    },
+    {
+      "colour": "green",
+      "entity": "gitanu",
+      "family": "neptune",
+      "kind": "filanu"
+    },
+    {
+      "colour": "green",
+      "entity": "digunu",
+      "family": "neptune",
+      "kind": "mumunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "bosinu",
+      "family": "neptune",
+      "kind": "ribonu"
+    },
+    {
+      "colour": "green",
+      "entity": "zanenu",
+      "family": "neptune",
+      "kind": "nidenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "sosunu",
+      "family": "neptune",
+      "kind": "favonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "kodenu",
+      "family": "neptune",
+      "kind": "razinu"
+    },
+    {
+      "colour": "green",
+      "entity": "pezunu",
+      "family": "neptune",
+      "kind": "latonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "bavunu",
+      "family": "neptune",
+      "kind": "ritanu"
+    },
+    {
+      "colour": "green",
+      "entity": "gapenu",
+      "family": "neptune",
+      "kind": "lepinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "tuponu",
+      "family": "neptune",
+      "kind": "roninu"
+    },
+    {
+      "colour": "green",
+      "entity": "firunu",
+      "family": "neptune",
+      "kind": "fusanu"
+    },
+    {
+      "colour": "green",
+      "entity": "rirunu",
+      "family": "neptune",
+      "kind": "tabanu"
+    },
+    {
+      "colour": "green",
+      "entity": "koranu",
+      "family": "neptune",
+      "kind": "sivinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "migonu",
+      "family": "neptune",
+      "kind": "sorenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "fezanu",
+      "family": "neptune",
+      "kind": "birinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "ketonu",
+      "family": "neptune",
+      "kind": "vufanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "sovenu",
+      "family": "neptune",
+      "kind": "tidanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "kibunu",
+      "family": "neptune",
+      "kind": "zakenu"
+    },
+    {
+      "colour": "green",
+      "entity": "vegenu",
+      "family": "neptune",
+      "kind": "divunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "depenu",
+      "family": "neptune",
+      "kind": "noganu"
+    },
+    {
+      "colour": "green",
+      "entity": "koganu",
+      "family": "neptune",
+      "kind": "kuninu"
+    },
+    {
+      "colour": "green",
+      "entity": "fosinu",
+      "family": "neptune",
+      "kind": "zarenu"
+    },
+    {
+      "colour": "green",
+      "entity": "rolunu",
+      "family": "neptune",
+      "kind": "gilinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "tiponu",
+      "family": "neptune",
+      "kind": "gagonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "nemenu",
+      "family": "neptune",
+      "kind": "ledonu"
+    },
+    {
+      "colour": "green",
+      "entity": "taganu",
+      "family": "neptune",
+      "kind": "radenu"
+    },
+    {
+      "colour": "green",
+      "entity": "ravonu",
+      "family": "neptune",
+      "kind": "ludinu"
+    },
+    {
+      "colour": "green",
+      "entity": "kimenu",
+      "family": "neptune",
+      "kind": "rukinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "balunu",
+      "family": "neptune",
+      "kind": "detunu"
+    },
+    {
+      "colour": "green",
+      "entity": "putonu",
+      "family": "neptune",
+      "kind": "ridanu"
+    },
+    {
+      "colour": "green",
+      "entity": "zelunu",
+      "family": "neptune",
+      "kind": "suranu"
+    },
+    {
+      "colour": "blue",
+      "entity": "bisunu",
+      "family": "neptune",
+      "kind": "vesonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "nekenu",
+      "family": "neptune",
+      "kind": "dumenu"
+    },
+    {
+      "colour": "green",
+      "entity": "pemunu",
+      "family": "neptune",
+      "kind": "silenu"
+    },
+    {
+      "colour": "green",
+      "entity": "padonu",
+      "family": "neptune",
+      "kind": "bulanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "migunu",
+      "family": "neptune",
+      "kind": "ragonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "rumonu",
+      "family": "neptune",
+      "kind": "sefunu"
+    },
+    {
+      "colour": "green",
+      "entity": "desenu",
+      "family": "neptune",
+      "kind": "numunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "lusonu",
+      "family": "neptune",
+      "kind": "devonu"
+    },
+    {
+      "colour": "green",
+      "entity": "labenu",
+      "family": "neptune",
+      "kind": "fudanu"
+    },
+    {
+      "colour": "green",
+      "entity": "bolonu",
+      "family": "neptune",
+      "kind": "neginu"
+    },
+    {
+      "colour": "blue",
+      "entity": "lotonu",
+      "family": "neptune",
+      "kind": "fibunu"
+    },
+    {
+      "colour": "green",
+      "entity": "takanu",
+      "family": "neptune",
+      "kind": "kudinu"
+    },
+    {
+      "colour": "green",
+      "entity": "pinenu",
+      "family": "neptune",
+      "kind": "mevunu"
+    },
+    {
+      "colour": "green",
+      "entity": "natunu",
+      "family": "neptune",
+      "kind": "vemenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "sobonu",
+      "family": "neptune",
+      "kind": "volinu"
+    },
+    {
+      "colour": "green",
+      "entity": "kerunu",
+      "family": "neptune",
+      "kind": "zagenu"
+    },
+    {
+      "colour": "green",
+      "entity": "sironu",
+      "family": "neptune",
+      "kind": "gatenu"
+    },
+    {
+      "colour": "green",
+      "entity": "nagonu",
+      "family": "neptune",
+      "kind": "feganu"
+    },
+    {
+      "colour": "blue",
+      "entity": "vulonu",
+      "family": "neptune",
+      "kind": "mofonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "musonu",
+      "family": "neptune",
+      "kind": "gudinu"
+    },
+    {
+      "colour": "green",
+      "entity": "zuzenu",
+      "family": "neptune",
+      "kind": "lokenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "totenu",
+      "family": "neptune",
+      "kind": "vepanu"
+    },
+    {
+      "colour": "green",
+      "entity": "mironu",
+      "family": "neptune",
+      "kind": "rebanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "kunenu",
+      "family": "neptune",
+      "kind": "dofenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "dubanu",
+      "family": "neptune",
+      "kind": "fenonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "rofinu",
+      "family": "neptune",
+      "kind": "sipanu"
+    },
+    {
+      "colour": "green",
+      "entity": "paranu",
+      "family": "neptune",
+      "kind": "zininu"
+    },
+    {
+      "colour": "green",
+      "entity": "zesinu",
+      "family": "neptune",
+      "kind": "navonu"
+    },
+    {
+      "colour": "green",
+      "entity": "mepinu",
+      "family": "neptune",
+      "kind": "saponu"
+    },
+    {
+      "colour": "blue",
+      "entity": "kekinu",
+      "family": "neptune",
+      "kind": "lobunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "pununu",
+      "family": "neptune",
+      "kind": "gubenu"
+    },
+    {
+      "colour": "green",
+      "entity": "lesenu",
+      "family": "neptune",
+      "kind": "gobonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "dasunu",
+      "family": "neptune",
+      "kind": "dimunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "navunu",
+      "family": "neptune",
+      "kind": "mezanu"
+    },
+    {
+      "colour": "green",
+      "entity": "gononu",
+      "family": "neptune",
+      "kind": "dezonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "rovanu",
+      "family": "neptune",
+      "kind": "tamanu"
+    },
+    {
+      "colour": "green",
+      "entity": "kemunu",
+      "family": "neptune",
+      "kind": "sisunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "katunu",
+      "family": "neptune",
+      "kind": "gadunu"
+    },
+    {
+      "colour": "green",
+      "entity": "sarinu",
+      "family": "neptune",
+      "kind": "tefunu"
+    },
+    {
+      "colour": "green",
+      "entity": "gorenu",
+      "family": "neptune",
+      "kind": "matinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "kebonu",
+      "family": "neptune",
+      "kind": "raganu"
+    },
+    {
+      "colour": "green",
+      "entity": "sisenu",
+      "family": "neptune",
+      "kind": "pizanu"
+    },
+    {
+      "colour": "green",
+      "entity": "vutenu",
+      "family": "neptune",
+      "kind": "nepenu"
+    },
+    {
+      "colour": "green",
+      "entity": "gusenu",
+      "family": "neptune",
+      "kind": "mivonu"
+    },
+    {
+      "colour": "green",
+      "entity": "pevanu",
+      "family": "neptune",
+      "kind": "givunu"
+    },
+    {
+      "colour": "green",
+      "entity": "minanu",
+      "family": "neptune",
+      "kind": "febenu"
+    },
+    {
+      "colour": "green",
+      "entity": "metonu",
+      "family": "neptune",
+      "kind": "melonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "bagunu",
+      "family": "neptune",
+      "kind": "rozonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "fononu",
+      "family": "neptune",
+      "kind": "gidunu"
+    },
+    {
+      "colour": "green",
+      "entity": "tikanu",
+      "family": "neptune",
+      "kind": "fedenu"
+    },
+    {
+      "colour": "green",
+      "entity": "giranu",
+      "family": "neptune",
+      "kind": "betanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "razenu",
+      "family": "neptune",
+      "kind": "ratanu"
+    },
+    {
+      "colour": "green",
+      "entity": "fizunu",
+      "family": "neptune",
+      "kind": "mikinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "vizunu",
+      "family": "neptune",
+      "kind": "nuninu"
+    },
+    {
+      "colour": "blue",
+      "entity": "repenu",
+      "family": "neptune",
+      "kind": "nufunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "gasenu",
+      "family": "neptune",
+      "kind": "banunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "vazunu",
+      "family": "neptune",
+      "kind": "vonenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "fipanu",
+      "family": "neptune",
+      "kind": "doranu"
+    },
+    {
+      "colour": "green",
+      "entity": "mibonu",
+      "family": "neptune",
+      "kind": "ledunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "nazenu",
+      "family": "neptune",
+      "kind": "bufinu"
+    },
+    {
+      "colour": "green",
+      "entity": "loganu",
+      "family": "neptune",
+      "kind": "gemonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "megenu",
+      "family": "neptune",
+      "kind": "pabinu"
+    },
+    {
+      "colour": "green",
+      "entity": "sifinu",
+      "family": "neptune",
+      "kind": "lakinu"
+    },
+    {
+      "colour": "green",
+      "entity": "todunu",
+      "family": "neptune",
+      "kind": "lumanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "tafunu",
+      "family": "neptune",
+      "kind": "lasinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "zavinu",
+      "family": "neptune",
+      "kind": "mikanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "bekonu",
+      "family": "neptune",
+      "kind": "buganu"
+    },
+    {
+      "colour": "green",
+      "entity": "nufanu",
+      "family": "neptune",
+      "kind": "kofunu"
+    },
+    {
+      "colour": "green",
+      "entity": "nofunu",
+      "family": "independent",
+      "kind": "tufanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "tovunu",
+      "family": "independent",
+      "kind": "lizanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "lurenu",
+      "family": "independent",
+      "kind": "kikinu"
+    },
+    {
+      "colour": "green",
+      "entity": "fomenu",
+      "family": "independent",
+      "kind": "rofunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "tilenu",
+      "family": "independent",
+      "kind": "gapinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "vozanu",
+      "family": "independent",
+      "kind": "zopinu"
+    },
+    {
+      "colour": "green",
+      "entity": "kotenu",
+      "family": "independent",
+      "kind": "posonu"
+    },
+    {
+      "colour": "green",
+      "entity": "zomanu",
+      "family": "independent",
+      "kind": "risenu"
+    },
+    {
+      "colour": "green",
+      "entity": "bezanu",
+      "family": "independent",
+      "kind": "buronu"
+    },
+    {
+      "colour": "blue",
+      "entity": "kobonu",
+      "family": "independent",
+      "kind": "vigonu"
+    },
+    {
+      "colour": "green",
+      "entity": "gofunu",
+      "family": "independent",
+      "kind": "somenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "nifunu",
+      "family": "independent",
+      "kind": "kisenu"
+    },
+    {
+      "colour": "green",
+      "entity": "sodenu",
+      "family": "independent",
+      "kind": "darinu"
+    },
+    {
+      "colour": "green",
+      "entity": "nolinu",
+      "family": "independent",
+      "kind": "kofonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "nibinu",
+      "family": "independent",
+      "kind": "ferenu"
+    },
+    {
+      "colour": "green",
+      "entity": "vavanu",
+      "family": "independent",
+      "kind": "bimunu"
+    },
+    {
+      "colour": "green",
+      "entity": "zivinu",
+      "family": "independent",
+      "kind": "fifinu"
+    },
+    {
+      "colour": "green",
+      "entity": "gizunu",
+      "family": "independent",
+      "kind": "boginu"
+    },
+    {
+      "colour": "green",
+      "entity": "ninenu",
+      "family": "independent",
+      "kind": "leginu"
+    },
+    {
+      "colour": "blue",
+      "entity": "finanu",
+      "family": "independent",
+      "kind": "nogunu"
+    },
+    {
+      "colour": "green",
+      "entity": "gakenu",
+      "family": "independent",
+      "kind": "bevinu"
+    },
+    {
+      "colour": "green",
+      "entity": "mefonu",
+      "family": "independent",
+      "kind": "bibunu"
+    },
+    {
+      "colour": "green",
+      "entity": "keminu",
+      "family": "independent",
+      "kind": "guronu"
+    },
+    {
+      "colour": "green",
+      "entity": "nunonu",
+      "family": "independent",
+      "kind": "babenu"
+    },
+    {
+      "colour": "green",
+      "entity": "zefonu",
+      "family": "independent",
+      "kind": "rapinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "kiginu",
+      "family": "independent",
+      "kind": "zamenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "selenu",
+      "family": "independent",
+      "kind": "fugunu"
+    },
+    {
+      "colour": "green",
+      "entity": "teranu",
+      "family": "independent",
+      "kind": "katinu"
+    },
+    {
+      "colour": "green",
+      "entity": "gifonu",
+      "family": "independent",
+      "kind": "zisanu"
+    },
+    {
+      "colour": "green",
+      "entity": "vaminu",
+      "family": "independent",
+      "kind": "govonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "ditanu",
+      "family": "independent",
+      "kind": "zurenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "ruminu",
+      "family": "independent",
+      "kind": "teronu"
+    },
+    {
+      "colour": "green",
+      "entity": "mibunu",
+      "family": "independent",
+      "kind": "kovinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "tifunu",
+      "family": "independent",
+      "kind": "rulonu"
+    },
+    {
+      "colour": "green",
+      "entity": "muminu",
+      "family": "independent",
+      "kind": "muronu"
+    },
+    {
+      "colour": "green",
+      "entity": "nanenu",
+      "family": "independent",
+      "kind": "ripunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "pavonu",
+      "family": "independent",
+      "kind": "lovanu"
+    },
+    {
+      "colour": "green",
+      "entity": "kidenu",
+      "family": "independent",
+      "kind": "sakunu"
+    },
+    {
+      "colour": "green",
+      "entity": "nipenu",
+      "family": "independent",
+      "kind": "lomunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "ramanu",
+      "family": "independent",
+      "kind": "kenenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "mikenu",
+      "family": "independent",
+      "kind": "dilenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "gosenu",
+      "family": "independent",
+      "kind": "vimanu"
+    },
+    {
+      "colour": "green",
+      "entity": "miginu",
+      "family": "independent",
+      "kind": "peganu"
+    },
+    {
+      "colour": "green",
+      "entity": "bizinu",
+      "family": "independent",
+      "kind": "deganu"
+    },
+    {
+      "colour": "blue",
+      "entity": "misinu",
+      "family": "independent",
+      "kind": "melanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "nenanu",
+      "family": "independent",
+      "kind": "terunu"
+    },
+    {
+      "colour": "green",
+      "entity": "pinanu",
+      "family": "independent",
+      "kind": "nupanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "beminu",
+      "family": "independent",
+      "kind": "zogunu"
+    },
+    {
+      "colour": "green",
+      "entity": "gipunu",
+      "family": "independent",
+      "kind": "tenunu"
+    },
+    {
+      "colour": "green",
+      "entity": "demenu",
+      "family": "independent",
+      "kind": "gekinu"
+    },
+    {
+      "colour": "green",
+      "entity": "ravunu",
+      "family": "independent",
+      "kind": "tifenu"
+    },
+    {
+      "colour": "green",
+      "entity": "pufonu",
+      "family": "independent",
+      "kind": "sununu"
+    },
+    {
+      "colour": "blue",
+      "entity": "kufonu",
+      "family": "independent",
+      "kind": "zalanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "godunu",
+      "family": "independent",
+      "kind": "radinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "mufunu",
+      "family": "independent",
+      "kind": "simunu"
+    },
+    {
+      "colour": "green",
+      "entity": "gepinu",
+      "family": "independent",
+      "kind": "gasanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "sinunu",
+      "family": "independent",
+      "kind": "bukinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "vedonu",
+      "family": "independent",
+      "kind": "sesunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "pidenu",
+      "family": "independent",
+      "kind": "luzunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "kivunu",
+      "family": "independent",
+      "kind": "kefinu"
+    },
+    {
+      "colour": "green",
+      "entity": "makonu",
+      "family": "independent",
+      "kind": "suvanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "dekunu",
+      "family": "independent",
+      "kind": "netinu"
+    },
+    {
+      "colour": "green",
+      "entity": "nosunu",
+      "family": "independent",
+      "kind": "lezenu"
+    },
+    {
+      "colour": "green",
+      "entity": "kukenu",
+      "family": "independent",
+      "kind": "gatunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "nodanu",
+      "family": "independent",
+      "kind": "bevanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "puranu",
+      "family": "independent",
+      "kind": "gobunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "temonu",
+      "family": "independent",
+      "kind": "fumonu"
+    },
+    {
+      "colour": "green",
+      "entity": "subanu",
+      "family": "independent",
+      "kind": "dutonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "sizenu",
+      "family": "independent",
+      "kind": "remunu"
+    },
+    {
+      "colour": "green",
+      "entity": "vokunu",
+      "family": "independent",
+      "kind": "gukanu"
+    },
+    {
+      "colour": "green",
+      "entity": "lalinu",
+      "family": "independent",
+      "kind": "kofinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "kolonu",
+      "family": "independent",
+      "kind": "fozunu"
+    },
+    {
+      "colour": "green",
+      "entity": "vakinu",
+      "family": "independent",
+      "kind": "busanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "dogenu",
+      "family": "independent",
+      "kind": "koronu"
+    },
+    {
+      "colour": "blue",
+      "entity": "nabanu",
+      "family": "independent",
+      "kind": "pikinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "safonu",
+      "family": "independent",
+      "kind": "fudinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "fesonu",
+      "family": "independent",
+      "kind": "lukanu"
+    },
+    {
+      "colour": "green",
+      "entity": "biginu",
+      "family": "independent",
+      "kind": "mibinu"
+    },
+    {
+      "colour": "green",
+      "entity": "kavanu",
+      "family": "independent",
+      "kind": "tevunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "lotinu",
+      "family": "independent",
+      "kind": "zerinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "lemenu",
+      "family": "independent",
+      "kind": "disinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "nadanu",
+      "family": "independent",
+      "kind": "kaginu"
+    },
+    {
+      "colour": "blue",
+      "entity": "fefonu",
+      "family": "independent",
+      "kind": "dofonu"
+    },
+    {
+      "colour": "green",
+      "entity": "zetonu",
+      "family": "independent",
+      "kind": "mesanu"
+    },
+    {
+      "colour": "green",
+      "entity": "betinu",
+      "family": "independent",
+      "kind": "nomonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "matenu",
+      "family": "independent",
+      "kind": "sufanu"
+    },
+    {
+      "colour": "green",
+      "entity": "kopinu",
+      "family": "independent",
+      "kind": "rarenu"
+    },
+    {
+      "colour": "green",
+      "entity": "menanu",
+      "family": "independent",
+      "kind": "mokinu"
+    },
+    {
+      "colour": "green",
+      "entity": "konanu",
+      "family": "independent",
+      "kind": "mavanu"
+    },
+    {
+      "colour": "green",
+      "entity": "gapunu",
+      "family": "independent",
+      "kind": "gokinu"
+    },
+    {
+      "colour": "green",
+      "entity": "gikinu",
+      "family": "independent",
+      "kind": "susinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "letanu",
+      "family": "independent",
+      "kind": "fapenu"
+    },
+    {
+      "colour": "green",
+      "entity": "mebonu",
+      "family": "independent",
+      "kind": "nofonu"
+    },
+    {
+      "colour": "green",
+      "entity": "fadanu",
+      "family": "independent",
+      "kind": "tepinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "vovanu",
+      "family": "independent",
+      "kind": "mosanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "moponu",
+      "family": "independent",
+      "kind": "lonanu"
+    },
+    {
+      "colour": "green",
+      "entity": "kalinu",
+      "family": "independent",
+      "kind": "binunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "sudinu",
+      "family": "independent",
+      "kind": "seginu"
+    },
+    {
+      "colour": "blue",
+      "entity": "zatenu",
+      "family": "independent",
+      "kind": "seninu"
+    },
+    {
+      "colour": "green",
+      "entity": "nuganu",
+      "family": "independent",
+      "kind": "tadinu"
+    },
+    {
+      "colour": "blue",
+      "entity": "votanu",
+      "family": "independent",
+      "kind": "kufanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "kasinu",
+      "family": "independent",
+      "kind": "zolunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "segenu",
+      "family": "independent",
+      "kind": "tetunu"
+    },
+    {
+      "colour": "green",
+      "entity": "leganu",
+      "family": "independent",
+      "kind": "fetunu"
+    },
+    {
+      "colour": "green",
+      "entity": "zizonu",
+      "family": "independent",
+      "kind": "nunenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "tipenu",
+      "family": "independent",
+      "kind": "sepanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "diranu",
+      "family": "independent",
+      "kind": "sisonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "lurinu",
+      "family": "independent",
+      "kind": "tulunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "berenu",
+      "family": "independent",
+      "kind": "fisunu"
+    },
+    {
+      "colour": "green",
+      "entity": "zoginu",
+      "family": "independent",
+      "kind": "tegenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "mapunu",
+      "family": "independent",
+      "kind": "guzenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "nurenu",
+      "family": "independent",
+      "kind": "vumenu"
+    },
+    {
+      "colour": "green",
+      "entity": "lakunu",
+      "family": "independent",
+      "kind": "sukanu"
+    },
+    {
+      "colour": "green",
+      "entity": "galinu",
+      "family": "independent",
+      "kind": "fukanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "sukunu",
+      "family": "independent",
+      "kind": "bukenu"
+    },
+    {
+      "colour": "green",
+      "entity": "ridinu",
+      "family": "independent",
+      "kind": "fozanu"
+    },
+    {
+      "colour": "green",
+      "entity": "fovenu",
+      "family": "independent",
+      "kind": "dikonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "gagunu",
+      "family": "independent",
+      "kind": "valenu"
+    },
+    {
+      "colour": "green",
+      "entity": "vadanu",
+      "family": "independent",
+      "kind": "gogonu"
+    },
+    {
+      "colour": "green",
+      "entity": "betunu",
+      "family": "independent",
+      "kind": "lipinu"
+    },
+    {
+      "colour": "green",
+      "entity": "sumunu",
+      "family": "independent",
+      "kind": "molanu"
+    },
+    {
+      "colour": "green",
+      "entity": "mutunu",
+      "family": "independent",
+      "kind": "dovanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "kininu",
+      "family": "independent",
+      "kind": "dupunu"
+    },
+    {
+      "colour": "blue",
+      "entity": "momanu",
+      "family": "independent",
+      "kind": "pesonu"
+    },
+    {
+      "colour": "blue",
+      "entity": "ritunu",
+      "family": "independent",
+      "kind": "bovonu"
+    },
+    {
+      "colour": "green",
+      "entity": "lalunu",
+      "family": "independent",
+      "kind": "dapanu"
+    },
+    {
+      "colour": "blue",
+      "entity": "tipinu",
+      "family": "independent",
+      "kind": "gurenu"
+    },
+    {
+      "colour": "blue",
+      "entity": "zumunu",
+      "family": "independent",
+      "kind": "vuzinu"
+    }
+  ],
+  "number": 4
+}

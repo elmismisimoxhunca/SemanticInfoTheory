@@ -1,0 +1,7 @@
+{
+  "command": "../.venv/bin/python -m unittest discover -s tests -v",
+  "exit_code": 0,
+  "status": "passed",
+  "test_file_sha256": "1c48131c513b6681016d6d34c0ca78befb5130d4867befa85cc472ec76df8acb",
+  "utc": "2026-09-29T14:45:43.287702+00:00"
+}

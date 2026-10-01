@@ -1,0 +1,155 @@
+{
+  "-1": {
+    "counterfactual_same_records": true,
+    "matched_token_counts": true,
+    "matched_token_histograms": true,
+    "names_unique": true,
+    "neptune_unstated": true,
+    "reference_classes": true,
+    "same_premises": true
+  },
+  "0": {
+    "counterfactual_same_records": true,
+    "matched_token_counts": true,
+    "matched_token_histograms": true,
+    "names_unique": true,
+    "neptune_unstated": true,
+    "reference_classes": true,
+    "same_premises": true
+  },
+  "1": {
+    "counterfactual_same_records": true,
+    "matched_token_counts": true,
+    "matched_token_histograms": true,
+    "names_unique": true,
+    "neptune_unstated": true,
+    "reference_classes": true,
+    "same_premises": true
+  },
+  "10": {
+    "counterfactual_same_records": true,
+    "matched_token_counts": true,
+    "matched_token_histograms": true,
+    "names_unique": true,
+    "neptune_unstated": true,
+    "reference_classes": true,
+    "same_premises": true
+  },
+  "11": {
+    "counterfactual_same_records": true,
+    "matched_token_counts": true,
+    "matched_token_histograms": true,
+    "names_unique": true,
+    "neptune_unstated": true,
+    "reference_classes": true,
+    "same_premises": true
+  },
+  "12": {
+    "counterfactual_same_records": true,
+    "matched_token_counts": true,
+    "matched_token_histograms": true,
+    "names_unique": true,
+    "neptune_unstated": true,
+    "reference_classes": true,
+    "same_premises": true
+  },
+  "13": {
+    "counterfactual_same_records": true,
+    "matched_token_counts": true,
+    "matched_token_histograms": true,
+    "names_unique": true,
+    "neptune_unstated": true,
+    "reference_classes": true,
+    "same_premises": true
+  },
+  "14": {
+    "counterfactual_same_records": true,
+    "matched_token_counts": true,
+    "matched_token_histograms": true,
+    "names_unique": true,
+    "neptune_unstated": true,
+    "reference_classes": true,
+    "same_premises": true
+  },
+  "15": {
+    "counterfactual_same_records": true,
+    "matched_token_counts": true,
+    "matched_token_histograms": true,
+    "names_unique": true,
+    "neptune_unstated": true,
+    "reference_classes": true,
+    "same_premises": true
+  },
+  "2": {
+    "counterfactual_same_records": true,
+    "matched_token_counts": true,
+    "matched_token_histograms": true,
+    "names_unique": true,
+    "neptune_unstated": true,
+    "reference_classes": true,
+    "same_premises": true
+  },
+  "3": {
+    "counterfactual_same_records": true,
+    "matched_token_counts": true,
+    "matched_token_histograms": true,
+    "names_unique": true,
+    "neptune_unstated": true,
+    "reference_classes": true,
+    "same_premises": true
+  },
+  "4": {
+    "counterfactual_same_records": true,
+    "matched_token_counts": true,
+    "matched_token_histograms": true,
+    "names_unique": true,
+    "neptune_unstated": true,
+    "reference_classes": true,
+    "same_premises": true
+  },
+  "5": {
+    "counterfactual_same_records": true,
+    "matched_token_counts": true,
+    "matched_token_histograms": true,
+    "names_unique": true,
+    "neptune_unstated": true,
+    "reference_classes": true,
+    "same_premises": true
+  },
+  "6": {
+    "counterfactual_same_records": true,
+    "matched_token_counts": true,
+    "matched_token_histograms": true,
+    "names_unique": true,
+    "neptune_unstated": true,
+    "reference_classes": true,
+    "same_premises": true
+  },
+  "7": {
+    "counterfactual_same_records": true,
+    "matched_token_counts": true,
+    "matched_token_histograms": true,
+    "names_unique": true,
+    "neptune_unstated": true,
+    "reference_classes": true,
+    "same_premises": true
+  },
+  "8": {
+    "counterfactual_same_records": true,
+    "matched_token_counts": true,
+    "matched_token_histograms": true,
+    "names_unique": true,
+    "neptune_unstated": true,
+    "reference_classes": true,
+    "same_premises": true
+  },
+  "9": {
+    "counterfactual_same_records": true,
+    "matched_token_counts": true,
+    "matched_token_histograms": true,
+    "names_unique": true,
+    "neptune_unstated": true,
+    "reference_classes": true,
+    "same_premises": true
+  }
+}
