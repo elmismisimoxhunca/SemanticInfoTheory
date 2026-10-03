@@ -1,0 +1,405 @@
+{
+  "alpha": 0.01,
+  "scenarios": [
+    {
+      "R_S_correlation": 0.0,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        0.01095,
+        0.0102,
+        0.00985,
+        0.0107
+      ],
+      "joint_pass_probability_conditional_on_gates": 0.0,
+      "structured_mean_gain": 0.0,
+      "structured_world_sd": 0.05
+    },
+    {
+      "R_S_correlation": 0.0,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        0.9021,
+        0.8975,
+        0.5953,
+        0.58435
+      ],
+      "joint_pass_probability_conditional_on_gates": 0.28275,
+      "structured_mean_gain": 0.05,
+      "structured_world_sd": 0.05
+    },
+    {
+      "R_S_correlation": 0.0,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        1.0,
+        1.0,
+        0.9969,
+        0.99725
+      ],
+      "joint_pass_probability_conditional_on_gates": 0.99415,
+      "structured_mean_gain": 0.1,
+      "structured_world_sd": 0.05
+    },
+    {
+      "R_S_correlation": 0.0,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_pass_probability_conditional_on_gates": 1.0,
+      "structured_mean_gain": 0.15,
+      "structured_world_sd": 0.05
+    },
+    {
+      "R_S_correlation": 0.0,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_pass_probability_conditional_on_gates": 1.0,
+      "structured_mean_gain": 0.25,
+      "structured_world_sd": 0.05
+    },
+    {
+      "R_S_correlation": 0.0,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        0.0096,
+        0.01055,
+        0.00935,
+        0.0109
+      ],
+      "joint_pass_probability_conditional_on_gates": 0.0,
+      "structured_mean_gain": 0.0,
+      "structured_world_sd": 0.1
+    },
+    {
+      "R_S_correlation": 0.0,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        0.3033,
+        0.30325,
+        0.24015,
+        0.23995
+      ],
+      "joint_pass_probability_conditional_on_gates": 0.0354,
+      "structured_mean_gain": 0.05,
+      "structured_world_sd": 0.1
+    },
+    {
+      "R_S_correlation": 0.0,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        0.9002,
+        0.90425,
+        0.8227,
+        0.8211
+      ],
+      "joint_pass_probability_conditional_on_gates": 0.64715,
+      "structured_mean_gain": 0.1,
+      "structured_world_sd": 0.1
+    },
+    {
+      "R_S_correlation": 0.0,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        0.99885,
+        0.9991,
+        0.99315,
+        0.99455
+      ],
+      "joint_pass_probability_conditional_on_gates": 0.98745,
+      "structured_mean_gain": 0.15,
+      "structured_world_sd": 0.1
+    },
+    {
+      "R_S_correlation": 0.0,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_pass_probability_conditional_on_gates": 1.0,
+      "structured_mean_gain": 0.25,
+      "structured_world_sd": 0.1
+    },
+    {
+      "R_S_correlation": 0.0,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        0.00955,
+        0.01,
+        0.00905,
+        0.01015
+      ],
+      "joint_pass_probability_conditional_on_gates": 0.0,
+      "structured_mean_gain": 0.0,
+      "structured_world_sd": 0.15
+    },
+    {
+      "R_S_correlation": 0.0,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        0.13285,
+        0.13905,
+        0.1225,
+        0.123
+      ],
+      "joint_pass_probability_conditional_on_gates": 0.0096,
+      "structured_mean_gain": 0.05,
+      "structured_world_sd": 0.15
+    },
+    {
+      "R_S_correlation": 0.0,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        0.53815,
+        0.53865,
+        0.48875,
+        0.49285
+      ],
+      "joint_pass_probability_conditional_on_gates": 0.204,
+      "structured_mean_gain": 0.1,
+      "structured_world_sd": 0.15
+    },
+    {
+      "R_S_correlation": 0.0,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        0.90375,
+        0.90505,
+        0.86915,
+        0.8701
+      ],
+      "joint_pass_probability_conditional_on_gates": 0.73165,
+      "structured_mean_gain": 0.15,
+      "structured_world_sd": 0.15
+    },
+    {
+      "R_S_correlation": 0.0,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        0.9999,
+        0.99995,
+        0.99975,
+        0.99985
+      ],
+      "joint_pass_probability_conditional_on_gates": 0.99955,
+      "structured_mean_gain": 0.25,
+      "structured_world_sd": 0.15
+    },
+    {
+      "R_S_correlation": 0.5,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        0.00805,
+        0.00915,
+        0.0099,
+        0.01
+      ],
+      "joint_pass_probability_conditional_on_gates": 0.0,
+      "structured_mean_gain": 0.0,
+      "structured_world_sd": 0.05
+    },
+    {
+      "R_S_correlation": 0.5,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        0.9039,
+        0.90535,
+        0.604,
+        0.59035
+      ],
+      "joint_pass_probability_conditional_on_gates": 0.32665,
+      "structured_mean_gain": 0.05,
+      "structured_world_sd": 0.05
+    },
+    {
+      "R_S_correlation": 0.5,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        1.0,
+        1.0,
+        0.99755,
+        0.9974
+      ],
+      "joint_pass_probability_conditional_on_gates": 0.99495,
+      "structured_mean_gain": 0.1,
+      "structured_world_sd": 0.05
+    },
+    {
+      "R_S_correlation": 0.5,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_pass_probability_conditional_on_gates": 1.0,
+      "structured_mean_gain": 0.15,
+      "structured_world_sd": 0.05
+    },
+    {
+      "R_S_correlation": 0.5,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_pass_probability_conditional_on_gates": 1.0,
+      "structured_mean_gain": 0.25,
+      "structured_world_sd": 0.05
+    },
+    {
+      "R_S_correlation": 0.5,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        0.01115,
+        0.00975,
+        0.0116,
+        0.0094
+      ],
+      "joint_pass_probability_conditional_on_gates": 0.00025,
+      "structured_mean_gain": 0.0,
+      "structured_world_sd": 0.1
+    },
+    {
+      "R_S_correlation": 0.5,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        0.3047,
+        0.30735,
+        0.24125,
+        0.24445
+      ],
+      "joint_pass_probability_conditional_on_gates": 0.06815,
+      "structured_mean_gain": 0.05,
+      "structured_world_sd": 0.1
+    },
+    {
+      "R_S_correlation": 0.5,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        0.90415,
+        0.9031,
+        0.8185,
+        0.8214
+      ],
+      "joint_pass_probability_conditional_on_gates": 0.6711,
+      "structured_mean_gain": 0.1,
+      "structured_world_sd": 0.1
+    },
+    {
+      "R_S_correlation": 0.5,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        0.9993,
+        0.999,
+        0.995,
+        0.994
+      ],
+      "joint_pass_probability_conditional_on_gates": 0.98885,
+      "structured_mean_gain": 0.15,
+      "structured_world_sd": 0.1
+    },
+    {
+      "R_S_correlation": 0.5,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "joint_pass_probability_conditional_on_gates": 1.0,
+      "structured_mean_gain": 0.25,
+      "structured_world_sd": 0.1
+    },
+    {
+      "R_S_correlation": 0.5,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        0.0083,
+        0.00875,
+        0.00835,
+        0.00905
+      ],
+      "joint_pass_probability_conditional_on_gates": 0.0003,
+      "structured_mean_gain": 0.0,
+      "structured_world_sd": 0.15
+    },
+    {
+      "R_S_correlation": 0.5,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        0.13445,
+        0.13615,
+        0.1194,
+        0.12605
+      ],
+      "joint_pass_probability_conditional_on_gates": 0.02605,
+      "structured_mean_gain": 0.05,
+      "structured_world_sd": 0.15
+    },
+    {
+      "R_S_correlation": 0.5,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        0.54435,
+        0.5478,
+        0.4902,
+        0.49655
+      ],
+      "joint_pass_probability_conditional_on_gates": 0.2778,
+      "structured_mean_gain": 0.1,
+      "structured_world_sd": 0.15
+    },
+    {
+      "R_S_correlation": 0.5,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        0.90345,
+        0.9057,
+        0.86805,
+        0.87035
+      ],
+      "joint_pass_probability_conditional_on_gates": 0.75865,
+      "structured_mean_gain": 0.15,
+      "structured_world_sd": 0.15
+    },
+    {
+      "R_S_correlation": 0.5,
+      "U_world_sd": 0.05,
+      "individual_pass_probabilities": [
+        0.99985,
+        0.99995,
+        0.9996,
+        0.99975
+      ],
+      "joint_pass_probability_conditional_on_gates": 0.99935,
+      "structured_mean_gain": 0.25,
+      "structured_world_sd": 0.15
+    }
+  ],
+  "scope": "Hypothetical joint world-rate scenarios, not model outcomes or guaranteed power. Gates assumed passed; unconditional success can only be lower. No world-count adaptation after outcomes.",
+  "seed": 2026100107,
+  "simulations_per_scenario": 20000,
+  "tests": [
+    "R>.5",
+    "S>.5",
+    "R-U_R>0",
+    "S-U_S>0"
+  ],
+  "worlds": 16
+}

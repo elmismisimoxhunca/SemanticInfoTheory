@@ -1,0 +1,27 @@
+test_all_proposed_worlds (test_reference.ReferenceTests.test_all_proposed_worlds) ... ok
+test_corruption_breaks_identifiability (test_reference.ReferenceTests.test_corruption_breaks_identifiability) ... ok
+test_deterministic (test_reference.ReferenceTests.test_deterministic) ... ok
+test_full_record_parse_neptune_recovery_relative_to_H (test_reference.ReferenceTests.test_full_record_parse_neptune_recovery_relative_to_H) ... ok
+test_premises_match_at_every_line_position (test_reference.ReferenceTests.test_premises_match_at_every_line_position) ... ok
+test_queries_no_answers_or_arm (test_reference.ReferenceTests.test_queries_no_answers_or_arm) ... ok
+test_analysis_end_to_end_synthetic_only (test_pipeline.PipelineTests.test_analysis_end_to_end_synthetic_only) ... ok
+test_atomic_and_exclusive_lock (test_pipeline.PipelineTests.test_atomic_and_exclusive_lock) ... ok
+test_freeze_detects_altered_file (test_pipeline.PipelineTests.test_freeze_detects_altered_file) ... ok
+test_inputs_regenerate_and_labels_separate (test_pipeline.PipelineTests.test_inputs_regenerate_and_labels_separate) ... ok
+test_joint_tests_and_capability (test_pipeline.PipelineTests.test_joint_tests_and_capability) ... ok
+test_padding_and_no_rng_change (test_pipeline.PipelineTests.test_padding_and_no_rng_change) ... ok
+test_resume (test_pipeline.PipelineTests.test_resume) ... 0/2 complete
+Starting w0_R at 2026-10-01T20:07:35.292529+00:00
+1/2 complete at 2026-10-01T20:07:35.292709+00:00
+Starting w0_S at 2026-10-01T20:07:35.292724+00:00
+1/2 complete
+Starting w0_S at 2026-10-01T20:07:35.293203+00:00
+2/2 complete at 2026-10-01T20:07:35.293343+00:00
+All planned runs saved; audit and analysis may now run.
+ok
+test_short_training_repeatable_and_eval_schedule_inert (test_pipeline.PipelineTests.test_short_training_repeatable_and_eval_schedule_inert) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 3.102s
+
+OK

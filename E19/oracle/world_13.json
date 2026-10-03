@@ -1,0 +1,1948 @@
+{
+  "control": {
+    "0": 0,
+    "1": 0,
+    "2": 1,
+    "3": 1,
+    "4": 0,
+    "5": 1,
+    "6": 0,
+    "7": 1,
+    "8": 0,
+    "9": 1,
+    "10": 1,
+    "11": 1,
+    "12": 1,
+    "13": 1,
+    "14": 0,
+    "15": 1,
+    "16": 0,
+    "17": 1,
+    "18": 0,
+    "19": 1,
+    "20": 1,
+    "21": 1,
+    "22": 0,
+    "23": 0,
+    "24": 1,
+    "25": 0,
+    "26": 0,
+    "27": 0,
+    "28": 1,
+    "29": 0,
+    "30": 0,
+    "31": 1,
+    "32": 0,
+    "33": 1,
+    "34": 1,
+    "35": 0,
+    "36": 1,
+    "37": 1,
+    "38": 1,
+    "39": 0,
+    "40": 0,
+    "41": 1,
+    "42": 1,
+    "43": 0,
+    "44": 0,
+    "45": 1,
+    "46": 1,
+    "47": 1,
+    "48": 0,
+    "49": 1,
+    "50": 0,
+    "51": 0,
+    "52": 1,
+    "53": 1,
+    "54": 0,
+    "55": 0,
+    "56": 0,
+    "57": 1,
+    "58": 0,
+    "59": 0,
+    "60": 1,
+    "61": 0,
+    "62": 0,
+    "63": 0,
+    "64": 1,
+    "65": 0,
+    "66": 1,
+    "67": 1,
+    "68": 1,
+    "69": 1,
+    "70": 1,
+    "71": 1,
+    "72": 1,
+    "73": 0,
+    "74": 1,
+    "75": 0,
+    "76": 0,
+    "77": 1,
+    "78": 1,
+    "79": 1,
+    "80": 1,
+    "81": 1,
+    "82": 0,
+    "83": 0,
+    "84": 1,
+    "85": 1,
+    "86": 0,
+    "87": 1,
+    "88": 0,
+    "89": 1,
+    "90": 1,
+    "91": 1,
+    "92": 0,
+    "93": 0,
+    "94": 0,
+    "95": 1,
+    "96": 0,
+    "97": 0,
+    "98": 0,
+    "99": 1,
+    "100": 0,
+    "101": 0,
+    "102": 0,
+    "103": 0,
+    "104": 0,
+    "105": 1,
+    "106": 0,
+    "107": 1,
+    "108": 0,
+    "109": 1,
+    "110": 1,
+    "111": 1,
+    "112": 0,
+    "113": 0,
+    "114": 1,
+    "115": 0,
+    "116": 1,
+    "117": 0,
+    "118": 0,
+    "119": 1,
+    "120": 0,
+    "121": 0,
+    "122": 0,
+    "123": 1,
+    "124": 0,
+    "125": 1,
+    "126": 0,
+    "127": 0
+  },
+  "items": [
+    {
+      "cell": 3,
+      "entity": "zarinu",
+      "family": "worked",
+      "kind": "pezanu"
+    },
+    {
+      "cell": 1,
+      "entity": "nolenu",
+      "family": "worked",
+      "kind": "pesinu"
+    },
+    {
+      "cell": 1,
+      "entity": "miginu",
+      "family": "worked",
+      "kind": "pasanu"
+    },
+    {
+      "cell": 1,
+      "entity": "ribinu",
+      "family": "worked",
+      "kind": "povanu"
+    },
+    {
+      "cell": 3,
+      "entity": "zozonu",
+      "family": "worked",
+      "kind": "vesunu"
+    },
+    {
+      "cell": 1,
+      "entity": "movonu",
+      "family": "worked",
+      "kind": "siranu"
+    },
+    {
+      "cell": 2,
+      "entity": "kavanu",
+      "family": "worked",
+      "kind": "pofonu"
+    },
+    {
+      "cell": 1,
+      "entity": "tufinu",
+      "family": "worked",
+      "kind": "faminu"
+    },
+    {
+      "cell": 1,
+      "entity": "vinenu",
+      "family": "worked",
+      "kind": "sofanu"
+    },
+    {
+      "cell": 2,
+      "entity": "nuzanu",
+      "family": "worked",
+      "kind": "rekanu"
+    },
+    {
+      "cell": 2,
+      "entity": "sitonu",
+      "family": "worked",
+      "kind": "disinu"
+    },
+    {
+      "cell": 2,
+      "entity": "febunu",
+      "family": "worked",
+      "kind": "pokinu"
+    },
+    {
+      "cell": 1,
+      "entity": "sinanu",
+      "family": "worked",
+      "kind": "peponu"
+    },
+    {
+      "cell": 0,
+      "entity": "bimonu",
+      "family": "worked",
+      "kind": "fatanu"
+    },
+    {
+      "cell": 0,
+      "entity": "rafinu",
+      "family": "worked",
+      "kind": "bekonu"
+    },
+    {
+      "cell": 2,
+      "entity": "bononu",
+      "family": "worked",
+      "kind": "fabenu"
+    },
+    {
+      "cell": 0,
+      "entity": "vosinu",
+      "family": "worked",
+      "kind": "rizanu"
+    },
+    {
+      "cell": 1,
+      "entity": "belinu",
+      "family": "worked",
+      "kind": "tenenu"
+    },
+    {
+      "cell": 1,
+      "entity": "veronu",
+      "family": "worked",
+      "kind": "sipinu"
+    },
+    {
+      "cell": 0,
+      "entity": "dobonu",
+      "family": "worked",
+      "kind": "bogonu"
+    },
+    {
+      "cell": 3,
+      "entity": "litonu",
+      "family": "worked",
+      "kind": "satanu"
+    },
+    {
+      "cell": 3,
+      "entity": "kuninu",
+      "family": "worked",
+      "kind": "zisonu"
+    },
+    {
+      "cell": 3,
+      "entity": "lekunu",
+      "family": "worked",
+      "kind": "dovonu"
+    },
+    {
+      "cell": 3,
+      "entity": "puvinu",
+      "family": "worked",
+      "kind": "vukenu"
+    },
+    {
+      "cell": 2,
+      "entity": "mivinu",
+      "family": "worked",
+      "kind": "sinenu"
+    },
+    {
+      "cell": 0,
+      "entity": "mirinu",
+      "family": "worked",
+      "kind": "polanu"
+    },
+    {
+      "cell": 3,
+      "entity": "fumenu",
+      "family": "worked",
+      "kind": "salonu"
+    },
+    {
+      "cell": 2,
+      "entity": "dagenu",
+      "family": "worked",
+      "kind": "tazinu"
+    },
+    {
+      "cell": 2,
+      "entity": "sasinu",
+      "family": "worked",
+      "kind": "dolonu"
+    },
+    {
+      "cell": 1,
+      "entity": "fabunu",
+      "family": "worked",
+      "kind": "miminu"
+    },
+    {
+      "cell": 3,
+      "entity": "zukonu",
+      "family": "worked",
+      "kind": "kuvenu"
+    },
+    {
+      "cell": 1,
+      "entity": "sapinu",
+      "family": "worked",
+      "kind": "tatonu"
+    },
+    {
+      "cell": 1,
+      "entity": "sezinu",
+      "family": "worked",
+      "kind": "megonu"
+    },
+    {
+      "cell": 2,
+      "entity": "bibenu",
+      "family": "worked",
+      "kind": "pisenu"
+    },
+    {
+      "cell": 3,
+      "entity": "bubenu",
+      "family": "worked",
+      "kind": "luzunu"
+    },
+    {
+      "cell": 0,
+      "entity": "valanu",
+      "family": "worked",
+      "kind": "nazonu"
+    },
+    {
+      "cell": 3,
+      "entity": "likunu",
+      "family": "worked",
+      "kind": "vudenu"
+    },
+    {
+      "cell": 0,
+      "entity": "zomonu",
+      "family": "worked",
+      "kind": "beninu"
+    },
+    {
+      "cell": 3,
+      "entity": "pusunu",
+      "family": "worked",
+      "kind": "belonu"
+    },
+    {
+      "cell": 0,
+      "entity": "sobanu",
+      "family": "worked",
+      "kind": "nuzenu"
+    },
+    {
+      "cell": 2,
+      "entity": "ropunu",
+      "family": "worked",
+      "kind": "pebonu"
+    },
+    {
+      "cell": 1,
+      "entity": "tidunu",
+      "family": "worked",
+      "kind": "tezunu"
+    },
+    {
+      "cell": 2,
+      "entity": "tigenu",
+      "family": "worked",
+      "kind": "rovonu"
+    },
+    {
+      "cell": 1,
+      "entity": "rilenu",
+      "family": "worked",
+      "kind": "nidunu"
+    },
+    {
+      "cell": 3,
+      "entity": "silonu",
+      "family": "worked",
+      "kind": "ruganu"
+    },
+    {
+      "cell": 2,
+      "entity": "votenu",
+      "family": "worked",
+      "kind": "folonu"
+    },
+    {
+      "cell": 2,
+      "entity": "lipinu",
+      "family": "worked",
+      "kind": "guvonu"
+    },
+    {
+      "cell": 1,
+      "entity": "zazunu",
+      "family": "worked",
+      "kind": "kibunu"
+    },
+    {
+      "cell": 2,
+      "entity": "totinu",
+      "family": "worked",
+      "kind": "zadanu"
+    },
+    {
+      "cell": 0,
+      "entity": "gudenu",
+      "family": "worked",
+      "kind": "kipanu"
+    },
+    {
+      "cell": 0,
+      "entity": "ginanu",
+      "family": "worked",
+      "kind": "felinu"
+    },
+    {
+      "cell": 3,
+      "entity": "zosunu",
+      "family": "worked",
+      "kind": "polunu"
+    },
+    {
+      "cell": 1,
+      "entity": "mifinu",
+      "family": "worked",
+      "kind": "vurunu"
+    },
+    {
+      "cell": 2,
+      "entity": "tuponu",
+      "family": "worked",
+      "kind": "ridanu"
+    },
+    {
+      "cell": 3,
+      "entity": "vovanu",
+      "family": "worked",
+      "kind": "putonu"
+    },
+    {
+      "cell": 3,
+      "entity": "sobunu",
+      "family": "worked",
+      "kind": "bimunu"
+    },
+    {
+      "cell": 2,
+      "entity": "dozenu",
+      "family": "worked",
+      "kind": "bakanu"
+    },
+    {
+      "cell": 3,
+      "entity": "vulunu",
+      "family": "worked",
+      "kind": "lisenu"
+    },
+    {
+      "cell": 2,
+      "entity": "bufonu",
+      "family": "worked",
+      "kind": "zalanu"
+    },
+    {
+      "cell": 0,
+      "entity": "zakonu",
+      "family": "worked",
+      "kind": "moranu"
+    },
+    {
+      "cell": 0,
+      "entity": "vafunu",
+      "family": "worked",
+      "kind": "kisanu"
+    },
+    {
+      "cell": 0,
+      "entity": "poginu",
+      "family": "worked",
+      "kind": "fazinu"
+    },
+    {
+      "cell": 0,
+      "entity": "gukunu",
+      "family": "worked",
+      "kind": "zidenu"
+    },
+    {
+      "cell": 3,
+      "entity": "kofenu",
+      "family": "worked",
+      "kind": "lagenu"
+    },
+    {
+      "cell": 2,
+      "entity": "kadunu",
+      "family": "worked",
+      "kind": "zetonu"
+    },
+    {
+      "cell": 0,
+      "entity": "peninu",
+      "family": "worked",
+      "kind": "nugenu"
+    },
+    {
+      "cell": 3,
+      "entity": "kikunu",
+      "family": "worked",
+      "kind": "furinu"
+    },
+    {
+      "cell": 3,
+      "entity": "turinu",
+      "family": "worked",
+      "kind": "kotenu"
+    },
+    {
+      "cell": 0,
+      "entity": "dutenu",
+      "family": "worked",
+      "kind": "firinu"
+    },
+    {
+      "cell": 2,
+      "entity": "denanu",
+      "family": "worked",
+      "kind": "lubunu"
+    },
+    {
+      "cell": 1,
+      "entity": "zuvunu",
+      "family": "worked",
+      "kind": "dubonu"
+    },
+    {
+      "cell": 3,
+      "entity": "meminu",
+      "family": "worked",
+      "kind": "tokunu"
+    },
+    {
+      "cell": 0,
+      "entity": "nazunu",
+      "family": "worked",
+      "kind": "lobunu"
+    },
+    {
+      "cell": 1,
+      "entity": "robonu",
+      "family": "worked",
+      "kind": "vemonu"
+    },
+    {
+      "cell": 0,
+      "entity": "fofanu",
+      "family": "worked",
+      "kind": "zirunu"
+    },
+    {
+      "cell": 2,
+      "entity": "ginunu",
+      "family": "worked",
+      "kind": "vudunu"
+    },
+    {
+      "cell": 0,
+      "entity": "talunu",
+      "family": "worked",
+      "kind": "rufinu"
+    },
+    {
+      "cell": 2,
+      "entity": "dokunu",
+      "family": "worked",
+      "kind": "retinu"
+    },
+    {
+      "cell": 0,
+      "entity": "rugunu",
+      "family": "worked",
+      "kind": "pizinu"
+    },
+    {
+      "cell": 2,
+      "entity": "supenu",
+      "family": "worked",
+      "kind": "virenu"
+    },
+    {
+      "cell": 3,
+      "entity": "poninu",
+      "family": "worked",
+      "kind": "botunu"
+    },
+    {
+      "cell": 0,
+      "entity": "gaganu",
+      "family": "worked",
+      "kind": "tizanu"
+    },
+    {
+      "cell": 1,
+      "entity": "kezinu",
+      "family": "worked",
+      "kind": "nudinu"
+    },
+    {
+      "cell": 1,
+      "entity": "donanu",
+      "family": "worked",
+      "kind": "befenu"
+    },
+    {
+      "cell": 1,
+      "entity": "rusinu",
+      "family": "worked",
+      "kind": "sakenu"
+    },
+    {
+      "cell": 3,
+      "entity": "duvanu",
+      "family": "worked",
+      "kind": "perunu"
+    },
+    {
+      "cell": 3,
+      "entity": "vutonu",
+      "family": "worked",
+      "kind": "zilinu"
+    },
+    {
+      "cell": 3,
+      "entity": "letunu",
+      "family": "worked",
+      "kind": "boponu"
+    },
+    {
+      "cell": 1,
+      "entity": "rununu",
+      "family": "worked",
+      "kind": "luzenu"
+    },
+    {
+      "cell": 0,
+      "entity": "tumonu",
+      "family": "worked",
+      "kind": "gevonu"
+    },
+    {
+      "cell": 0,
+      "entity": "pavonu",
+      "family": "worked",
+      "kind": "fagenu"
+    },
+    {
+      "cell": 3,
+      "entity": "mukanu",
+      "family": "worked",
+      "kind": "pulinu"
+    },
+    {
+      "cell": 2,
+      "entity": "mebinu",
+      "family": "worked",
+      "kind": "dosinu"
+    },
+    {
+      "cell": 1,
+      "entity": "dilonu",
+      "family": "worked",
+      "kind": "dabanu"
+    },
+    {
+      "cell": 0,
+      "entity": "vapunu",
+      "family": "worked",
+      "kind": "bilenu"
+    },
+    {
+      "cell": 0,
+      "entity": "letanu",
+      "family": "worked",
+      "kind": "buvunu"
+    },
+    {
+      "cell": 0,
+      "entity": "lapanu",
+      "family": "worked",
+      "kind": "tibanu"
+    },
+    {
+      "cell": 1,
+      "entity": "nutunu",
+      "family": "worked",
+      "kind": "kabinu"
+    },
+    {
+      "cell": 1,
+      "entity": "bavenu",
+      "family": "worked",
+      "kind": "magunu"
+    },
+    {
+      "cell": 2,
+      "entity": "bafunu",
+      "family": "worked",
+      "kind": "zimenu"
+    },
+    {
+      "cell": 2,
+      "entity": "fukanu",
+      "family": "worked",
+      "kind": "puzanu"
+    },
+    {
+      "cell": 2,
+      "entity": "ratonu",
+      "family": "worked",
+      "kind": "detinu"
+    },
+    {
+      "cell": 0,
+      "entity": "falinu",
+      "family": "worked",
+      "kind": "kukonu"
+    },
+    {
+      "cell": 3,
+      "entity": "barinu",
+      "family": "worked",
+      "kind": "fakenu"
+    },
+    {
+      "cell": 0,
+      "entity": "pekunu",
+      "family": "worked",
+      "kind": "lilunu"
+    },
+    {
+      "cell": 3,
+      "entity": "pebenu",
+      "family": "worked",
+      "kind": "kudunu"
+    },
+    {
+      "cell": 2,
+      "entity": "tabanu",
+      "family": "worked",
+      "kind": "poponu"
+    },
+    {
+      "cell": 0,
+      "entity": "kozonu",
+      "family": "worked",
+      "kind": "filinu"
+    },
+    {
+      "cell": 1,
+      "entity": "nubenu",
+      "family": "worked",
+      "kind": "makanu"
+    },
+    {
+      "cell": 3,
+      "entity": "fesanu",
+      "family": "worked",
+      "kind": "remunu"
+    },
+    {
+      "cell": 0,
+      "entity": "vazinu",
+      "family": "worked",
+      "kind": "gilinu"
+    },
+    {
+      "cell": 1,
+      "entity": "zefinu",
+      "family": "worked",
+      "kind": "novanu"
+    },
+    {
+      "cell": 2,
+      "entity": "runenu",
+      "family": "worked",
+      "kind": "gasunu"
+    },
+    {
+      "cell": 3,
+      "entity": "sarinu",
+      "family": "worked",
+      "kind": "rumonu"
+    },
+    {
+      "cell": 0,
+      "entity": "vobenu",
+      "family": "worked",
+      "kind": "gegenu"
+    },
+    {
+      "cell": 2,
+      "entity": "satonu",
+      "family": "worked",
+      "kind": "sapenu"
+    },
+    {
+      "cell": 1,
+      "entity": "venenu",
+      "family": "worked",
+      "kind": "likonu"
+    },
+    {
+      "cell": 2,
+      "entity": "mezanu",
+      "family": "worked",
+      "kind": "zevonu"
+    },
+    {
+      "cell": 3,
+      "entity": "pelenu",
+      "family": "worked",
+      "kind": "tamonu"
+    },
+    {
+      "cell": 3,
+      "entity": "zulenu",
+      "family": "worked",
+      "kind": "mupunu"
+    },
+    {
+      "cell": 1,
+      "entity": "figenu",
+      "family": "worked",
+      "kind": "niganu"
+    },
+    {
+      "cell": 1,
+      "entity": "gadunu",
+      "family": "worked",
+      "kind": "fibunu"
+    },
+    {
+      "cell": 3,
+      "entity": "lopenu",
+      "family": "worked",
+      "kind": "masanu"
+    },
+    {
+      "cell": 1,
+      "entity": "dadinu",
+      "family": "worked",
+      "kind": "givunu"
+    },
+    {
+      "cell": 0,
+      "entity": "pamunu",
+      "family": "worked",
+      "kind": "relonu"
+    },
+    {
+      "cell": 1,
+      "entity": "vebunu",
+      "family": "worked",
+      "kind": "vamanu"
+    },
+    {
+      "cell": 2,
+      "entity": "gavanu",
+      "family": "worked",
+      "kind": "tepunu"
+    },
+    {
+      "cell": 2,
+      "entity": "zufenu",
+      "family": "worked",
+      "kind": "regunu"
+    },
+    {
+      "cell": 1,
+      "entity": "pigenu",
+      "family": "withheld",
+      "kind": "duninu"
+    },
+    {
+      "cell": 0,
+      "entity": "solanu",
+      "family": "withheld",
+      "kind": "sizunu"
+    },
+    {
+      "cell": 2,
+      "entity": "zunanu",
+      "family": "withheld",
+      "kind": "natonu"
+    },
+    {
+      "cell": 3,
+      "entity": "paginu",
+      "family": "withheld",
+      "kind": "zuronu"
+    },
+    {
+      "cell": 2,
+      "entity": "rasanu",
+      "family": "withheld",
+      "kind": "nezonu"
+    },
+    {
+      "cell": 3,
+      "entity": "zodunu",
+      "family": "withheld",
+      "kind": "bazanu"
+    },
+    {
+      "cell": 3,
+      "entity": "gulunu",
+      "family": "withheld",
+      "kind": "susonu"
+    },
+    {
+      "cell": 2,
+      "entity": "govunu",
+      "family": "withheld",
+      "kind": "nofanu"
+    },
+    {
+      "cell": 1,
+      "entity": "zapanu",
+      "family": "withheld",
+      "kind": "sisinu"
+    },
+    {
+      "cell": 0,
+      "entity": "guminu",
+      "family": "withheld",
+      "kind": "dogonu"
+    },
+    {
+      "cell": 3,
+      "entity": "mukonu",
+      "family": "withheld",
+      "kind": "togenu"
+    },
+    {
+      "cell": 2,
+      "entity": "zinonu",
+      "family": "withheld",
+      "kind": "zisenu"
+    },
+    {
+      "cell": 0,
+      "entity": "kodenu",
+      "family": "withheld",
+      "kind": "puzinu"
+    },
+    {
+      "cell": 0,
+      "entity": "zegonu",
+      "family": "withheld",
+      "kind": "koronu"
+    },
+    {
+      "cell": 1,
+      "entity": "bebunu",
+      "family": "withheld",
+      "kind": "lironu"
+    },
+    {
+      "cell": 0,
+      "entity": "raponu",
+      "family": "withheld",
+      "kind": "kimunu"
+    },
+    {
+      "cell": 0,
+      "entity": "basunu",
+      "family": "withheld",
+      "kind": "mesonu"
+    },
+    {
+      "cell": 0,
+      "entity": "tukanu",
+      "family": "withheld",
+      "kind": "levonu"
+    },
+    {
+      "cell": 0,
+      "entity": "zabenu",
+      "family": "withheld",
+      "kind": "nelunu"
+    },
+    {
+      "cell": 2,
+      "entity": "fenanu",
+      "family": "withheld",
+      "kind": "fufenu"
+    },
+    {
+      "cell": 3,
+      "entity": "bizunu",
+      "family": "withheld",
+      "kind": "gusonu"
+    },
+    {
+      "cell": 0,
+      "entity": "vubenu",
+      "family": "withheld",
+      "kind": "zotunu"
+    },
+    {
+      "cell": 2,
+      "entity": "dezenu",
+      "family": "withheld",
+      "kind": "fibinu"
+    },
+    {
+      "cell": 3,
+      "entity": "diponu",
+      "family": "withheld",
+      "kind": "pedenu"
+    },
+    {
+      "cell": 2,
+      "entity": "gunenu",
+      "family": "withheld",
+      "kind": "gamenu"
+    },
+    {
+      "cell": 3,
+      "entity": "latunu",
+      "family": "withheld",
+      "kind": "vozunu"
+    },
+    {
+      "cell": 3,
+      "entity": "ninanu",
+      "family": "withheld",
+      "kind": "zikunu"
+    },
+    {
+      "cell": 1,
+      "entity": "fatenu",
+      "family": "withheld",
+      "kind": "fibanu"
+    },
+    {
+      "cell": 2,
+      "entity": "sununu",
+      "family": "withheld",
+      "kind": "kinanu"
+    },
+    {
+      "cell": 2,
+      "entity": "lokenu",
+      "family": "withheld",
+      "kind": "gobanu"
+    },
+    {
+      "cell": 3,
+      "entity": "sazunu",
+      "family": "withheld",
+      "kind": "gibinu"
+    },
+    {
+      "cell": 0,
+      "entity": "giranu",
+      "family": "withheld",
+      "kind": "gelunu"
+    },
+    {
+      "cell": 1,
+      "entity": "gononu",
+      "family": "withheld",
+      "kind": "zelunu"
+    },
+    {
+      "cell": 1,
+      "entity": "nuponu",
+      "family": "withheld",
+      "kind": "vasanu"
+    },
+    {
+      "cell": 0,
+      "entity": "lalanu",
+      "family": "withheld",
+      "kind": "rofonu"
+    },
+    {
+      "cell": 1,
+      "entity": "mulanu",
+      "family": "withheld",
+      "kind": "lirinu"
+    },
+    {
+      "cell": 1,
+      "entity": "gazunu",
+      "family": "withheld",
+      "kind": "geninu"
+    },
+    {
+      "cell": 2,
+      "entity": "zobenu",
+      "family": "withheld",
+      "kind": "pusonu"
+    },
+    {
+      "cell": 2,
+      "entity": "mukunu",
+      "family": "withheld",
+      "kind": "durinu"
+    },
+    {
+      "cell": 3,
+      "entity": "mofonu",
+      "family": "withheld",
+      "kind": "sofonu"
+    },
+    {
+      "cell": 2,
+      "entity": "gubanu",
+      "family": "withheld",
+      "kind": "karunu"
+    },
+    {
+      "cell": 0,
+      "entity": "begunu",
+      "family": "withheld",
+      "kind": "gikinu"
+    },
+    {
+      "cell": 3,
+      "entity": "gamunu",
+      "family": "withheld",
+      "kind": "dedonu"
+    },
+    {
+      "cell": 3,
+      "entity": "vobinu",
+      "family": "withheld",
+      "kind": "sumunu"
+    },
+    {
+      "cell": 1,
+      "entity": "zidinu",
+      "family": "withheld",
+      "kind": "mabinu"
+    },
+    {
+      "cell": 2,
+      "entity": "mopenu",
+      "family": "withheld",
+      "kind": "tofinu"
+    },
+    {
+      "cell": 0,
+      "entity": "mananu",
+      "family": "withheld",
+      "kind": "rugonu"
+    },
+    {
+      "cell": 2,
+      "entity": "tovanu",
+      "family": "withheld",
+      "kind": "nifinu"
+    },
+    {
+      "cell": 3,
+      "entity": "gozenu",
+      "family": "withheld",
+      "kind": "teranu"
+    },
+    {
+      "cell": 0,
+      "entity": "monenu",
+      "family": "withheld",
+      "kind": "vonenu"
+    },
+    {
+      "cell": 0,
+      "entity": "nomonu",
+      "family": "withheld",
+      "kind": "vefonu"
+    },
+    {
+      "cell": 1,
+      "entity": "kabanu",
+      "family": "withheld",
+      "kind": "dagonu"
+    },
+    {
+      "cell": 3,
+      "entity": "desenu",
+      "family": "withheld",
+      "kind": "nokanu"
+    },
+    {
+      "cell": 3,
+      "entity": "raninu",
+      "family": "withheld",
+      "kind": "zosanu"
+    },
+    {
+      "cell": 1,
+      "entity": "punenu",
+      "family": "withheld",
+      "kind": "gafunu"
+    },
+    {
+      "cell": 1,
+      "entity": "dukunu",
+      "family": "withheld",
+      "kind": "dumenu"
+    },
+    {
+      "cell": 0,
+      "entity": "rimanu",
+      "family": "withheld",
+      "kind": "noponu"
+    },
+    {
+      "cell": 1,
+      "entity": "zurunu",
+      "family": "withheld",
+      "kind": "gifinu"
+    },
+    {
+      "cell": 1,
+      "entity": "vamunu",
+      "family": "withheld",
+      "kind": "gebanu"
+    },
+    {
+      "cell": 0,
+      "entity": "nokenu",
+      "family": "withheld",
+      "kind": "vuganu"
+    },
+    {
+      "cell": 3,
+      "entity": "vosanu",
+      "family": "withheld",
+      "kind": "fefanu"
+    },
+    {
+      "cell": 1,
+      "entity": "pofenu",
+      "family": "withheld",
+      "kind": "gikanu"
+    },
+    {
+      "cell": 0,
+      "entity": "muvanu",
+      "family": "withheld",
+      "kind": "gasenu"
+    },
+    {
+      "cell": 2,
+      "entity": "kinunu",
+      "family": "withheld",
+      "kind": "fogonu"
+    },
+    {
+      "cell": 2,
+      "entity": "tezonu",
+      "family": "withheld",
+      "kind": "bozunu"
+    },
+    {
+      "cell": 0,
+      "entity": "sikonu",
+      "family": "withheld",
+      "kind": "gavunu"
+    },
+    {
+      "cell": 1,
+      "entity": "samonu",
+      "family": "withheld",
+      "kind": "derunu"
+    },
+    {
+      "cell": 2,
+      "entity": "rapanu",
+      "family": "withheld",
+      "kind": "lutonu"
+    },
+    {
+      "cell": 2,
+      "entity": "vominu",
+      "family": "withheld",
+      "kind": "pukenu"
+    },
+    {
+      "cell": 0,
+      "entity": "talanu",
+      "family": "withheld",
+      "kind": "vironu"
+    },
+    {
+      "cell": 2,
+      "entity": "tuvunu",
+      "family": "withheld",
+      "kind": "logunu"
+    },
+    {
+      "cell": 1,
+      "entity": "suminu",
+      "family": "withheld",
+      "kind": "kifonu"
+    },
+    {
+      "cell": 0,
+      "entity": "gavenu",
+      "family": "withheld",
+      "kind": "robenu"
+    },
+    {
+      "cell": 1,
+      "entity": "bosenu",
+      "family": "withheld",
+      "kind": "ratinu"
+    },
+    {
+      "cell": 3,
+      "entity": "mabenu",
+      "family": "withheld",
+      "kind": "zilonu"
+    },
+    {
+      "cell": 3,
+      "entity": "molonu",
+      "family": "withheld",
+      "kind": "varunu"
+    },
+    {
+      "cell": 3,
+      "entity": "kotanu",
+      "family": "withheld",
+      "kind": "zusanu"
+    },
+    {
+      "cell": 1,
+      "entity": "depunu",
+      "family": "withheld",
+      "kind": "kulanu"
+    },
+    {
+      "cell": 2,
+      "entity": "zevunu",
+      "family": "withheld",
+      "kind": "pibunu"
+    },
+    {
+      "cell": 2,
+      "entity": "nufunu",
+      "family": "withheld",
+      "kind": "pokunu"
+    },
+    {
+      "cell": 0,
+      "entity": "pipunu",
+      "family": "withheld",
+      "kind": "dipanu"
+    },
+    {
+      "cell": 0,
+      "entity": "kubanu",
+      "family": "withheld",
+      "kind": "masunu"
+    },
+    {
+      "cell": 0,
+      "entity": "begenu",
+      "family": "withheld",
+      "kind": "pomunu"
+    },
+    {
+      "cell": 1,
+      "entity": "nafunu",
+      "family": "withheld",
+      "kind": "nirunu"
+    },
+    {
+      "cell": 0,
+      "entity": "mafinu",
+      "family": "withheld",
+      "kind": "zedonu"
+    },
+    {
+      "cell": 3,
+      "entity": "galinu",
+      "family": "withheld",
+      "kind": "rorinu"
+    },
+    {
+      "cell": 1,
+      "entity": "gozunu",
+      "family": "withheld",
+      "kind": "keginu"
+    },
+    {
+      "cell": 3,
+      "entity": "posanu",
+      "family": "withheld",
+      "kind": "rirunu"
+    },
+    {
+      "cell": 3,
+      "entity": "loginu",
+      "family": "withheld",
+      "kind": "susanu"
+    },
+    {
+      "cell": 3,
+      "entity": "tapinu",
+      "family": "withheld",
+      "kind": "tikanu"
+    },
+    {
+      "cell": 1,
+      "entity": "tebinu",
+      "family": "withheld",
+      "kind": "dodinu"
+    },
+    {
+      "cell": 1,
+      "entity": "musonu",
+      "family": "withheld",
+      "kind": "nutenu"
+    },
+    {
+      "cell": 2,
+      "entity": "liginu",
+      "family": "withheld",
+      "kind": "verinu"
+    },
+    {
+      "cell": 2,
+      "entity": "mobunu",
+      "family": "withheld",
+      "kind": "samunu"
+    },
+    {
+      "cell": 0,
+      "entity": "soponu",
+      "family": "withheld",
+      "kind": "telunu"
+    },
+    {
+      "cell": 3,
+      "entity": "buzunu",
+      "family": "withheld",
+      "kind": "popinu"
+    },
+    {
+      "cell": 1,
+      "entity": "nifonu",
+      "family": "withheld",
+      "kind": "lasanu"
+    },
+    {
+      "cell": 2,
+      "entity": "tonenu",
+      "family": "withheld",
+      "kind": "difanu"
+    },
+    {
+      "cell": 2,
+      "entity": "likinu",
+      "family": "withheld",
+      "kind": "sevonu"
+    },
+    {
+      "cell": 1,
+      "entity": "pefinu",
+      "family": "withheld",
+      "kind": "mikinu"
+    },
+    {
+      "cell": 0,
+      "entity": "nofonu",
+      "family": "withheld",
+      "kind": "gakenu"
+    },
+    {
+      "cell": 3,
+      "entity": "gafinu",
+      "family": "withheld",
+      "kind": "nufonu"
+    },
+    {
+      "cell": 2,
+      "entity": "figinu",
+      "family": "withheld",
+      "kind": "bimanu"
+    },
+    {
+      "cell": 2,
+      "entity": "lusenu",
+      "family": "withheld",
+      "kind": "dusinu"
+    },
+    {
+      "cell": 3,
+      "entity": "gakonu",
+      "family": "withheld",
+      "kind": "penunu"
+    },
+    {
+      "cell": 3,
+      "entity": "sutunu",
+      "family": "withheld",
+      "kind": "vatonu"
+    },
+    {
+      "cell": 3,
+      "entity": "nitunu",
+      "family": "withheld",
+      "kind": "gusanu"
+    },
+    {
+      "cell": 2,
+      "entity": "keminu",
+      "family": "withheld",
+      "kind": "mekunu"
+    },
+    {
+      "cell": 2,
+      "entity": "vilunu",
+      "family": "withheld",
+      "kind": "vabenu"
+    },
+    {
+      "cell": 2,
+      "entity": "nekonu",
+      "family": "withheld",
+      "kind": "vemunu"
+    },
+    {
+      "cell": 0,
+      "entity": "nikenu",
+      "family": "withheld",
+      "kind": "zoninu"
+    },
+    {
+      "cell": 0,
+      "entity": "rarenu",
+      "family": "withheld",
+      "kind": "fovenu"
+    },
+    {
+      "cell": 0,
+      "entity": "roninu",
+      "family": "withheld",
+      "kind": "gutonu"
+    },
+    {
+      "cell": 3,
+      "entity": "ditinu",
+      "family": "withheld",
+      "kind": "pikanu"
+    },
+    {
+      "cell": 0,
+      "entity": "tovinu",
+      "family": "withheld",
+      "kind": "satinu"
+    },
+    {
+      "cell": 1,
+      "entity": "pilanu",
+      "family": "withheld",
+      "kind": "vezonu"
+    },
+    {
+      "cell": 2,
+      "entity": "nobonu",
+      "family": "withheld",
+      "kind": "zoronu"
+    },
+    {
+      "cell": 3,
+      "entity": "sedunu",
+      "family": "withheld",
+      "kind": "gipunu"
+    },
+    {
+      "cell": 3,
+      "entity": "sironu",
+      "family": "withheld",
+      "kind": "disunu"
+    },
+    {
+      "cell": 1,
+      "entity": "sibinu",
+      "family": "withheld",
+      "kind": "gezenu"
+    },
+    {
+      "cell": 0,
+      "entity": "tepenu",
+      "family": "withheld",
+      "kind": "dazunu"
+    },
+    {
+      "cell": 1,
+      "entity": "luvinu",
+      "family": "withheld",
+      "kind": "larenu"
+    },
+    {
+      "cell": 2,
+      "entity": "lomenu",
+      "family": "withheld",
+      "kind": "setonu"
+    },
+    {
+      "cell": 1,
+      "entity": "fovonu",
+      "family": "withheld",
+      "kind": "niponu"
+    },
+    {
+      "cell": 3,
+      "entity": "mininu",
+      "family": "withheld",
+      "kind": "sadonu"
+    },
+    {
+      "cell": 1,
+      "entity": "pukunu",
+      "family": "withheld",
+      "kind": "zutenu"
+    },
+    {
+      "cell": 1,
+      "entity": "nedenu",
+      "family": "withheld",
+      "kind": "sekanu"
+    },
+    {
+      "cell": 1,
+      "entity": "dezonu",
+      "family": "withheld",
+      "kind": "kasonu"
+    }
+  ],
+  "marks": [
+    [
+      "kakanu",
+      "neponu"
+    ],
+    [
+      "nukunu",
+      "bukanu"
+    ],
+    [
+      "boranu",
+      "pifinu"
+    ]
+  ],
+  "number": 13,
+  "order": [
+    185,
+    127,
+    43,
+    202,
+    15,
+    251,
+    68,
+    21,
+    250,
+    159,
+    40,
+    129,
+    169,
+    131,
+    5,
+    245,
+    60,
+    187,
+    101,
+    157,
+    247,
+    210,
+    234,
+    204,
+    105,
+    172,
+    67,
+    137,
+    64,
+    231,
+    200,
+    145,
+    163,
+    156,
+    214,
+    110,
+    147,
+    142,
+    225,
+    165,
+    120,
+    146,
+    237,
+    222,
+    239,
+    2,
+    173,
+    209,
+    98,
+    168,
+    244,
+    27,
+    188,
+    180,
+    33,
+    152,
+    184,
+    160,
+    49,
+    201,
+    100,
+    39,
+    102,
+    203,
+    206,
+    218,
+    45,
+    254,
+    18,
+    50,
+    37,
+    125,
+    99,
+    255,
+    58,
+    30,
+    13,
+    48,
+    221,
+    220,
+    236,
+    76,
+    207,
+    176,
+    80,
+    6,
+    70,
+    75,
+    114,
+    113,
+    17,
+    136,
+    36,
+    24,
+    90,
+    57,
+    197,
+    141,
+    154,
+    89,
+    12,
+    243,
+    134,
+    164,
+    246,
+    107,
+    198,
+    62,
+    124,
+    161,
+    186,
+    11,
+    140,
+    229,
+    59,
+    77,
+    82,
+    230,
+    29,
+    182,
+    162,
+    97,
+    65,
+    248,
+    212,
+    174,
+    47,
+    56,
+    51,
+    20,
+    88,
+    66,
+    55,
+    69,
+    78,
+    108,
+    117,
+    116,
+    133,
+    179,
+    153,
+    14,
+    41,
+    170,
+    181,
+    106,
+    25,
+    139,
+    35,
+    196,
+    167,
+    93,
+    155,
+    31,
+    193,
+    175,
+    104,
+    26,
+    86,
+    158,
+    199,
+    61,
+    144,
+    190,
+    54,
+    22,
+    178,
+    53,
+    227,
+    130,
+    150,
+    216,
+    223,
+    177,
+    228,
+    1,
+    194,
+    115,
+    121,
+    109,
+    135,
+    96,
+    71,
+    183,
+    171,
+    103,
+    226,
+    52,
+    23,
+    189,
+    166,
+    215,
+    32,
+    119,
+    34,
+    73,
+    92,
+    44,
+    112,
+    235,
+    123,
+    79,
+    42,
+    7,
+    19,
+    211,
+    122,
+    87,
+    28,
+    83,
+    38,
+    217,
+    9,
+    10,
+    3,
+    143,
+    138,
+    252,
+    8,
+    242,
+    81,
+    151,
+    192,
+    72,
+    233,
+    232,
+    118,
+    91,
+    16,
+    253,
+    205,
+    148,
+    132,
+    128,
+    94,
+    238,
+    224,
+    219,
+    4,
+    126,
+    63,
+    213,
+    0,
+    191,
+    149,
+    240,
+    249,
+    74,
+    85,
+    95,
+    195,
+    111,
+    46,
+    84,
+    241,
+    208
+  ],
+  "roles": [
+    "vepunu",
+    "pivenu",
+    "pekenu"
+  ]
+}

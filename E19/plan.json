@@ -1,0 +1,290 @@
+[
+  {
+    "condition": "R",
+    "id": "w0_R",
+    "seed": 1633569567,
+    "world": 0
+  },
+  {
+    "condition": "S",
+    "id": "w0_S",
+    "seed": 1633569567,
+    "world": 0
+  },
+  {
+    "condition": "U",
+    "id": "w0_U",
+    "seed": 1633569567,
+    "world": 0
+  },
+  {
+    "condition": "R",
+    "id": "w1_R",
+    "seed": 4119033414,
+    "world": 1
+  },
+  {
+    "condition": "U",
+    "id": "w1_U",
+    "seed": 4119033414,
+    "world": 1
+  },
+  {
+    "condition": "S",
+    "id": "w1_S",
+    "seed": 4119033414,
+    "world": 1
+  },
+  {
+    "condition": "S",
+    "id": "w2_S",
+    "seed": 744833837,
+    "world": 2
+  },
+  {
+    "condition": "R",
+    "id": "w2_R",
+    "seed": 744833837,
+    "world": 2
+  },
+  {
+    "condition": "U",
+    "id": "w2_U",
+    "seed": 744833837,
+    "world": 2
+  },
+  {
+    "condition": "S",
+    "id": "w3_S",
+    "seed": 2809118177,
+    "world": 3
+  },
+  {
+    "condition": "U",
+    "id": "w3_U",
+    "seed": 2809118177,
+    "world": 3
+  },
+  {
+    "condition": "R",
+    "id": "w3_R",
+    "seed": 2809118177,
+    "world": 3
+  },
+  {
+    "condition": "U",
+    "id": "w4_U",
+    "seed": 2582667100,
+    "world": 4
+  },
+  {
+    "condition": "R",
+    "id": "w4_R",
+    "seed": 2582667100,
+    "world": 4
+  },
+  {
+    "condition": "S",
+    "id": "w4_S",
+    "seed": 2582667100,
+    "world": 4
+  },
+  {
+    "condition": "U",
+    "id": "w5_U",
+    "seed": 684949430,
+    "world": 5
+  },
+  {
+    "condition": "S",
+    "id": "w5_S",
+    "seed": 684949430,
+    "world": 5
+  },
+  {
+    "condition": "R",
+    "id": "w5_R",
+    "seed": 684949430,
+    "world": 5
+  },
+  {
+    "condition": "R",
+    "id": "w6_R",
+    "seed": 3446958869,
+    "world": 6
+  },
+  {
+    "condition": "S",
+    "id": "w6_S",
+    "seed": 3446958869,
+    "world": 6
+  },
+  {
+    "condition": "U",
+    "id": "w6_U",
+    "seed": 3446958869,
+    "world": 6
+  },
+  {
+    "condition": "R",
+    "id": "w7_R",
+    "seed": 472735702,
+    "world": 7
+  },
+  {
+    "condition": "U",
+    "id": "w7_U",
+    "seed": 472735702,
+    "world": 7
+  },
+  {
+    "condition": "S",
+    "id": "w7_S",
+    "seed": 472735702,
+    "world": 7
+  },
+  {
+    "condition": "S",
+    "id": "w8_S",
+    "seed": 4202351314,
+    "world": 8
+  },
+  {
+    "condition": "R",
+    "id": "w8_R",
+    "seed": 4202351314,
+    "world": 8
+  },
+  {
+    "condition": "U",
+    "id": "w8_U",
+    "seed": 4202351314,
+    "world": 8
+  },
+  {
+    "condition": "S",
+    "id": "w9_S",
+    "seed": 2351607269,
+    "world": 9
+  },
+  {
+    "condition": "U",
+    "id": "w9_U",
+    "seed": 2351607269,
+    "world": 9
+  },
+  {
+    "condition": "R",
+    "id": "w9_R",
+    "seed": 2351607269,
+    "world": 9
+  },
+  {
+    "condition": "U",
+    "id": "w10_U",
+    "seed": 408943271,
+    "world": 10
+  },
+  {
+    "condition": "R",
+    "id": "w10_R",
+    "seed": 408943271,
+    "world": 10
+  },
+  {
+    "condition": "S",
+    "id": "w10_S",
+    "seed": 408943271,
+    "world": 10
+  },
+  {
+    "condition": "U",
+    "id": "w11_U",
+    "seed": 2600337857,
+    "world": 11
+  },
+  {
+    "condition": "S",
+    "id": "w11_S",
+    "seed": 2600337857,
+    "world": 11
+  },
+  {
+    "condition": "R",
+    "id": "w11_R",
+    "seed": 2600337857,
+    "world": 11
+  },
+  {
+    "condition": "R",
+    "id": "w12_R",
+    "seed": 3298968224,
+    "world": 12
+  },
+  {
+    "condition": "S",
+    "id": "w12_S",
+    "seed": 3298968224,
+    "world": 12
+  },
+  {
+    "condition": "U",
+    "id": "w12_U",
+    "seed": 3298968224,
+    "world": 12
+  },
+  {
+    "condition": "R",
+    "id": "w13_R",
+    "seed": 89969473,
+    "world": 13
+  },
+  {
+    "condition": "U",
+    "id": "w13_U",
+    "seed": 89969473,
+    "world": 13
+  },
+  {
+    "condition": "S",
+    "id": "w13_S",
+    "seed": 89969473,
+    "world": 13
+  },
+  {
+    "condition": "S",
+    "id": "w14_S",
+    "seed": 103020593,
+    "world": 14
+  },
+  {
+    "condition": "R",
+    "id": "w14_R",
+    "seed": 103020593,
+    "world": 14
+  },
+  {
+    "condition": "U",
+    "id": "w14_U",
+    "seed": 103020593,
+    "world": 14
+  },
+  {
+    "condition": "S",
+    "id": "w15_S",
+    "seed": 3525793608,
+    "world": 15
+  },
+  {
+    "condition": "U",
+    "id": "w15_U",
+    "seed": 3525793608,
+    "world": 15
+  },
+  {
+    "condition": "R",
+    "id": "w15_R",
+    "seed": 3525793608,
+    "world": 15
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "exit_code": 0,
+  "source_hashes": {
+    "analyze.py": "693d13f6a3f0e725646d34323da20ce09c747a2990c6ffe5b1f7de114d00fac5",
+    "build.py": "30a4ec1251ea21db7ed1eb770a4574208b5e260044b941939bad90f2b166fdc0",
+    "common.py": "0d3d91ed53bc22950228c2ce136e26f87f69abe78f34cc85bd9aa8d5c88dab74",
+    "freeze.py": "87ad63cc67994d7e9604c571042216afba2d24e965b3988ce494b5f5819c79d2",
+    "launch.py": "614d4c3cdbb796806638c40a456b59428e2159a26920ce04f15f0e0f55a2e532",
+    "learner.py": "ca358389d925b56164e74547752ccd478084ffcf37672b574cc564471dc753ea",
+    "model.py": "d724386a41668b44e775e5d8530fa3a097e2896039627b30d546f9849251c44c",
+    "power.py": "d1db14aee8e6317f57c149e90ac0faa961b9bdb0f322bf7bc510a464b985cc0e",
+    "reference.py": "c13106237dcc4b910f1daf4ee70365463099172c46c86d5ebc1ef00773614293",
+    "run.py": "76fe6d04b85caafa04941c680132a2f6f4399cac32d959b033c9e2eb1aa1ff68",
+    "statistics_plan.py": "855aa2bd330b4562259f18bffd239c1a67cf49c3edcbd8a8e2bb116127140770",
+    "test_reference.py": "d2f4411966e482263c800246e36d4e9256b557b9e1249f71179be5d6810e1fe5",
+    "tests/test_pipeline.py": "17e399c5d9521052c7d9ec0e7aecaedd611d72b05669d42623dad6050c402ac2"
+  },
+  "status": "passed",
+  "tests": 14,
+  "utc": "2026-10-01T20:07:36.185967+00:00"
+}

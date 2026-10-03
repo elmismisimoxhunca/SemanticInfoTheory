@@ -1,0 +1,5285 @@
+{
+  "decision": {
+    "conjunction_pass": true,
+    "gates": {
+      "R": {
+        "stated_A": true,
+        "stated_B": true,
+        "stated_C": true
+      },
+      "S": {
+        "stated_A": true,
+        "stated_B": true,
+        "stated_C": true
+      },
+      "U": {
+        "stated_A": true,
+        "stated_B": true,
+        "stated_C": true
+      }
+    },
+    "partial_results_policy": "Partial threshold patterns are descriptive, not separately confirmed discoveries; only the four-test conjunction is inferential.",
+    "reading": "Supports body-dependent rule extraction within the declared finite family.",
+    "test_passes": {
+      "R_above_chance": true,
+      "R_minus_U_on_R": true,
+      "S_above_chance": true,
+      "S_minus_U_on_S": true
+    },
+    "tests": {
+      "R_above_chance": {
+        "ci98": [
+          0.8486693723331662,
+          0.9482056276668338
+        ],
+        "mean": 0.8984375,
+        "p_greater": 8.714041159400399e-13,
+        "se": 0.019123344665562994,
+        "worlds": 16
+      },
+      "R_minus_U_on_R": {
+        "ci98": [
+          0.33961423984813555,
+          0.44847169765186445
+        ],
+        "mean": 0.39404296875,
+        "p_greater": 3.740069276987195e-12,
+        "se": 0.02091417522207669,
+        "worlds": 16
+      },
+      "S_above_chance": {
+        "ci98": [
+          0.8135226165160591,
+          0.9315945709839409
+        ],
+        "mean": 0.87255859375,
+        "p_greater": 2.681629550094568e-11,
+        "se": 0.022684504988226488,
+        "worlds": 16
+      },
+      "S_minus_U_on_S": {
+        "ci98": [
+          0.31485208030351364,
+          0.43905416969648636
+        ],
+        "mean": 0.376953125,
+        "p_greater": 4.6633720491192e-11,
+        "se": 0.023862253564621506,
+        "worlds": 16
+      }
+    }
+  },
+  "descriptive_curves": [
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.5419921875,
+            "direct": 0.49609375,
+            "stated_A": 0.9990234375,
+            "stated_B": 0.999755859375,
+            "stated_C": 0.998046875
+          },
+          "S": {
+            "context": 0.4580078125,
+            "direct": 0.50390625,
+            "stated_A": 0.9990234375,
+            "stated_B": 0.999755859375,
+            "stated_C": 0.998046875
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.4453125,
+            "direct": 0.49951171875,
+            "stated_A": 0.9990234375,
+            "stated_B": 1.0,
+            "stated_C": 0.99755859375
+          },
+          "S": {
+            "context": 0.5546875,
+            "direct": 0.50048828125,
+            "stated_A": 0.9990234375,
+            "stated_B": 1.0,
+            "stated_C": 0.99755859375
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.5,
+            "direct": 0.486328125,
+            "stated_A": 0.99853515625,
+            "stated_B": 0.999755859375,
+            "stated_C": 0.99755859375
+          },
+          "S": {
+            "context": 0.5,
+            "direct": 0.513671875,
+            "stated_A": 0.99853515625,
+            "stated_B": 0.999755859375,
+            "stated_C": 0.99755859375
+          }
+        }
+      },
+      "step": 2000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.60302734375,
+            "direct": 0.501953125,
+            "stated_A": 0.999755859375,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.39697265625,
+            "direct": 0.498046875,
+            "stated_A": 0.999755859375,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.40625,
+            "direct": 0.49853515625,
+            "stated_A": 0.999755859375,
+            "stated_B": 1.0,
+            "stated_C": 0.9990234375
+          },
+          "S": {
+            "context": 0.59375,
+            "direct": 0.50146484375,
+            "stated_A": 0.999755859375,
+            "stated_B": 1.0,
+            "stated_C": 0.9990234375
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.48974609375,
+            "direct": 0.4931640625,
+            "stated_A": 0.998291015625,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.51025390625,
+            "direct": 0.5068359375,
+            "stated_A": 0.998291015625,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 4000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.6806640625,
+            "direct": 0.4970703125,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 0.99951171875
+          },
+          "S": {
+            "context": 0.3193359375,
+            "direct": 0.5029296875,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 0.99951171875
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.32470703125,
+            "direct": 0.49365234375,
+            "stated_A": 0.999755859375,
+            "stated_B": 1.0,
+            "stated_C": 0.9990234375
+          },
+          "S": {
+            "context": 0.67529296875,
+            "direct": 0.50634765625,
+            "stated_A": 0.999755859375,
+            "stated_B": 1.0,
+            "stated_C": 0.9990234375
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.49560546875,
+            "direct": 0.490234375,
+            "stated_A": 0.99951171875,
+            "stated_B": 1.0,
+            "stated_C": 0.99853515625
+          },
+          "S": {
+            "context": 0.50439453125,
+            "direct": 0.509765625,
+            "stated_A": 0.99951171875,
+            "stated_B": 1.0,
+            "stated_C": 0.99853515625
+          }
+        }
+      },
+      "step": 6000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.70068359375,
+            "direct": 0.50439453125,
+            "stated_A": 1.0,
+            "stated_B": 0.999755859375,
+            "stated_C": 0.99951171875
+          },
+          "S": {
+            "context": 0.29931640625,
+            "direct": 0.49560546875,
+            "stated_A": 1.0,
+            "stated_B": 0.999755859375,
+            "stated_C": 0.99951171875
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.29931640625,
+            "direct": 0.4814453125,
+            "stated_A": 0.99951171875,
+            "stated_B": 0.9970703125,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.70068359375,
+            "direct": 0.5185546875,
+            "stated_A": 0.99951171875,
+            "stated_B": 0.9970703125,
+            "stated_C": 1.0
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.482421875,
+            "direct": 0.48876953125,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.517578125,
+            "direct": 0.51123046875,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 8000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.734375,
+            "direct": 0.521484375,
+            "stated_A": 0.9990234375,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.265625,
+            "direct": 0.478515625,
+            "stated_A": 0.9990234375,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.23486328125,
+            "direct": 0.47314453125,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.76513671875,
+            "direct": 0.52685546875,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.4853515625,
+            "direct": 0.50732421875,
+            "stated_A": 0.999267578125,
+            "stated_B": 0.999755859375,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.5146484375,
+            "direct": 0.49267578125,
+            "stated_A": 0.999267578125,
+            "stated_B": 0.999755859375,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 10000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.7607421875,
+            "direct": 0.53759765625,
+            "stated_A": 0.999755859375,
+            "stated_B": 1.0,
+            "stated_C": 0.99951171875
+          },
+          "S": {
+            "context": 0.2392578125,
+            "direct": 0.46240234375,
+            "stated_A": 0.999755859375,
+            "stated_B": 1.0,
+            "stated_C": 0.99951171875
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.23388671875,
+            "direct": 0.46337890625,
+            "stated_A": 0.999755859375,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.76611328125,
+            "direct": 0.53662109375,
+            "stated_A": 0.999755859375,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.49560546875,
+            "direct": 0.49609375,
+            "stated_A": 0.998291015625,
+            "stated_B": 0.999755859375,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.50439453125,
+            "direct": 0.50390625,
+            "stated_A": 0.998291015625,
+            "stated_B": 0.999755859375,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 12000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.7529296875,
+            "direct": 0.55029296875,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 0.998046875
+          },
+          "S": {
+            "context": 0.2470703125,
+            "direct": 0.44970703125,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 0.998046875
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.25048828125,
+            "direct": 0.4755859375,
+            "stated_A": 0.99951171875,
+            "stated_B": 1.0,
+            "stated_C": 0.99853515625
+          },
+          "S": {
+            "context": 0.74951171875,
+            "direct": 0.5244140625,
+            "stated_A": 0.99951171875,
+            "stated_B": 1.0,
+            "stated_C": 0.99853515625
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.48779296875,
+            "direct": 0.49169921875,
+            "stated_A": 0.99951171875,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.51220703125,
+            "direct": 0.50830078125,
+            "stated_A": 0.99951171875,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 14000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.77880859375,
+            "direct": 0.5537109375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.22119140625,
+            "direct": 0.4462890625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.234375,
+            "direct": 0.462890625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.765625,
+            "direct": 0.537109375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.4990234375,
+            "direct": 0.49169921875,
+            "stated_A": 0.999755859375,
+            "stated_B": 0.999755859375,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.5009765625,
+            "direct": 0.50830078125,
+            "stated_A": 0.999755859375,
+            "stated_B": 0.999755859375,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 16000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.7666015625,
+            "direct": 0.5654296875,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.2333984375,
+            "direct": 0.4345703125,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.2109375,
+            "direct": 0.453125,
+            "stated_A": 0.999755859375,
+            "stated_B": 1.0,
+            "stated_C": 0.99951171875
+          },
+          "S": {
+            "context": 0.7890625,
+            "direct": 0.546875,
+            "stated_A": 0.999755859375,
+            "stated_B": 1.0,
+            "stated_C": 0.99951171875
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.5029296875,
+            "direct": 0.50341796875,
+            "stated_A": 1.0,
+            "stated_B": 0.99951171875,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.4970703125,
+            "direct": 0.49658203125,
+            "stated_A": 1.0,
+            "stated_B": 0.99951171875,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 18000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.81884765625,
+            "direct": 0.5439453125,
+            "stated_A": 0.999267578125,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.18115234375,
+            "direct": 0.4560546875,
+            "stated_A": 0.999267578125,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.1865234375,
+            "direct": 0.44091796875,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.8134765625,
+            "direct": 0.55908203125,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.49560546875,
+            "direct": 0.49462890625,
+            "stated_A": 1.0,
+            "stated_B": 0.999755859375,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.50439453125,
+            "direct": 0.50537109375,
+            "stated_A": 1.0,
+            "stated_B": 0.999755859375,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 20000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.82080078125,
+            "direct": 0.564453125,
+            "stated_A": 0.9990234375,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.17919921875,
+            "direct": 0.435546875,
+            "stated_A": 0.9990234375,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.20263671875,
+            "direct": 0.4453125,
+            "stated_A": 1.0,
+            "stated_B": 0.999755859375,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.79736328125,
+            "direct": 0.5546875,
+            "stated_A": 1.0,
+            "stated_B": 0.999755859375,
+            "stated_C": 1.0
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.49853515625,
+            "direct": 0.48388671875,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.50146484375,
+            "direct": 0.51611328125,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 22000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.83056640625,
+            "direct": 0.58349609375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.16943359375,
+            "direct": 0.41650390625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.18505859375,
+            "direct": 0.4140625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 0.99951171875
+          },
+          "S": {
+            "context": 0.81494140625,
+            "direct": 0.5859375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 0.99951171875
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.50048828125,
+            "direct": 0.48388671875,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.49951171875,
+            "direct": 0.51611328125,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 24000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.82861328125,
+            "direct": 0.5703125,
+            "stated_A": 0.998046875,
+            "stated_B": 1.0,
+            "stated_C": 0.98291015625
+          },
+          "S": {
+            "context": 0.17138671875,
+            "direct": 0.4296875,
+            "stated_A": 0.998046875,
+            "stated_B": 1.0,
+            "stated_C": 0.98291015625
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.1953125,
+            "direct": 0.423828125,
+            "stated_A": 1.0,
+            "stated_B": 0.999755859375,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.8046875,
+            "direct": 0.576171875,
+            "stated_A": 1.0,
+            "stated_B": 0.999755859375,
+            "stated_C": 1.0
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.49462890625,
+            "direct": 0.49853515625,
+            "stated_A": 1.0,
+            "stated_B": 0.999755859375,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.50537109375,
+            "direct": 0.50146484375,
+            "stated_A": 1.0,
+            "stated_B": 0.999755859375,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 26000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.81884765625,
+            "direct": 0.57861328125,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.18115234375,
+            "direct": 0.42138671875,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.162109375,
+            "direct": 0.4296875,
+            "stated_A": 1.0,
+            "stated_B": 0.999755859375,
+            "stated_C": 0.9951171875
+          },
+          "S": {
+            "context": 0.837890625,
+            "direct": 0.5703125,
+            "stated_A": 1.0,
+            "stated_B": 0.999755859375,
+            "stated_C": 0.9951171875
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.490234375,
+            "direct": 0.4775390625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.509765625,
+            "direct": 0.5224609375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 28000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.845703125,
+            "direct": 0.6103515625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 0.99951171875
+          },
+          "S": {
+            "context": 0.154296875,
+            "direct": 0.3896484375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 0.99951171875
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.18017578125,
+            "direct": 0.4140625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.81982421875,
+            "direct": 0.5859375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.49658203125,
+            "direct": 0.48291015625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.50341796875,
+            "direct": 0.51708984375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 30000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.8310546875,
+            "direct": 0.59423828125,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.1689453125,
+            "direct": 0.40576171875,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.1640625,
+            "direct": 0.4150390625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.8359375,
+            "direct": 0.5849609375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.48779296875,
+            "direct": 0.4873046875,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.51220703125,
+            "direct": 0.5126953125,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 32000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.865234375,
+            "direct": 0.59326171875,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 0.9990234375
+          },
+          "S": {
+            "context": 0.134765625,
+            "direct": 0.40673828125,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 0.9990234375
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.14404296875,
+            "direct": 0.396484375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.85595703125,
+            "direct": 0.603515625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.49755859375,
+            "direct": 0.48974609375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 0.99951171875
+          },
+          "S": {
+            "context": 0.50244140625,
+            "direct": 0.51025390625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 0.99951171875
+          }
+        }
+      },
+      "step": 34000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.8291015625,
+            "direct": 0.5966796875,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.1708984375,
+            "direct": 0.4033203125,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.15576171875,
+            "direct": 0.400390625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 0.99951171875
+          },
+          "S": {
+            "context": 0.84423828125,
+            "direct": 0.599609375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 0.99951171875
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.49755859375,
+            "direct": 0.4931640625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.50244140625,
+            "direct": 0.5068359375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 36000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.875,
+            "direct": 0.63671875,
+            "stated_A": 1.0,
+            "stated_B": 0.999267578125,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.125,
+            "direct": 0.36328125,
+            "stated_A": 1.0,
+            "stated_B": 0.999267578125,
+            "stated_C": 1.0
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.15673828125,
+            "direct": 0.39501953125,
+            "stated_A": 1.0,
+            "stated_B": 0.99951171875,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.84326171875,
+            "direct": 0.60498046875,
+            "stated_A": 1.0,
+            "stated_B": 0.99951171875,
+            "stated_C": 1.0
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.49072265625,
+            "direct": 0.48583984375,
+            "stated_A": 0.999755859375,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.50927734375,
+            "direct": 0.51416015625,
+            "stated_A": 0.999755859375,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 38000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.86376953125,
+            "direct": 0.62744140625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.13623046875,
+            "direct": 0.37255859375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.1259765625,
+            "direct": 0.39111328125,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.8740234375,
+            "direct": 0.60888671875,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.49267578125,
+            "direct": 0.50732421875,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.50732421875,
+            "direct": 0.49267578125,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 40000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.884765625,
+            "direct": 0.61083984375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.115234375,
+            "direct": 0.38916015625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.11767578125,
+            "direct": 0.3876953125,
+            "stated_A": 1.0,
+            "stated_B": 0.99951171875,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.88232421875,
+            "direct": 0.6123046875,
+            "stated_A": 1.0,
+            "stated_B": 0.99951171875,
+            "stated_C": 1.0
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.50341796875,
+            "direct": 0.494140625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.49658203125,
+            "direct": 0.505859375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 42000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.8837890625,
+            "direct": 0.634765625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.1162109375,
+            "direct": 0.365234375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.12841796875,
+            "direct": 0.39208984375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.87158203125,
+            "direct": 0.60791015625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.4912109375,
+            "direct": 0.49853515625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.5087890625,
+            "direct": 0.50146484375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 44000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.86962890625,
+            "direct": 0.630859375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.13037109375,
+            "direct": 0.369140625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.12158203125,
+            "direct": 0.384765625,
+            "stated_A": 1.0,
+            "stated_B": 0.999267578125,
+            "stated_C": 0.99951171875
+          },
+          "S": {
+            "context": 0.87841796875,
+            "direct": 0.615234375,
+            "stated_A": 1.0,
+            "stated_B": 0.999267578125,
+            "stated_C": 0.99951171875
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.49658203125,
+            "direct": 0.498046875,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.50341796875,
+            "direct": 0.501953125,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 46000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.8984375,
+            "direct": 0.64794921875,
+            "stated_A": 1.0,
+            "stated_B": 0.999755859375,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.1015625,
+            "direct": 0.35205078125,
+            "stated_A": 1.0,
+            "stated_B": 0.999755859375,
+            "stated_C": 1.0
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.1201171875,
+            "direct": 0.3583984375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.8798828125,
+            "direct": 0.6416015625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.49072265625,
+            "direct": 0.49658203125,
+            "stated_A": 0.999755859375,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.50927734375,
+            "direct": 0.50341796875,
+            "stated_A": 0.999755859375,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 48000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.9052734375,
+            "direct": 0.65869140625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 0.99951171875
+          },
+          "S": {
+            "context": 0.0947265625,
+            "direct": 0.34130859375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 0.99951171875
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.1083984375,
+            "direct": 0.37548828125,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.8916015625,
+            "direct": 0.62451171875,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.48974609375,
+            "direct": 0.49853515625,
+            "stated_A": 0.999755859375,
+            "stated_B": 0.9970703125,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.51025390625,
+            "direct": 0.50146484375,
+            "stated_A": 0.999755859375,
+            "stated_B": 0.9970703125,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 50000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.87109375,
+            "direct": 0.63671875,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.12890625,
+            "direct": 0.36328125,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.119140625,
+            "direct": 0.35986328125,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 0.99951171875
+          },
+          "S": {
+            "context": 0.880859375,
+            "direct": 0.64013671875,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 0.99951171875
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.4951171875,
+            "direct": 0.48876953125,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.5048828125,
+            "direct": 0.51123046875,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 52000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.87548828125,
+            "direct": 0.64501953125,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.12451171875,
+            "direct": 0.35498046875,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.138671875,
+            "direct": 0.35693359375,
+            "stated_A": 1.0,
+            "stated_B": 0.999267578125,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.861328125,
+            "direct": 0.64306640625,
+            "stated_A": 1.0,
+            "stated_B": 0.999267578125,
+            "stated_C": 1.0
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.5048828125,
+            "direct": 0.5068359375,
+            "stated_A": 1.0,
+            "stated_B": 0.999755859375,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.4951171875,
+            "direct": 0.4931640625,
+            "stated_A": 1.0,
+            "stated_B": 0.999755859375,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 54000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.89990234375,
+            "direct": 0.65869140625,
+            "stated_A": 0.999755859375,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.10009765625,
+            "direct": 0.34130859375,
+            "stated_A": 0.999755859375,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.0947265625,
+            "direct": 0.34619140625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.9052734375,
+            "direct": 0.65380859375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.49951171875,
+            "direct": 0.4892578125,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.50048828125,
+            "direct": 0.5107421875,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 56000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.9326171875,
+            "direct": 0.69482421875,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.0673828125,
+            "direct": 0.30517578125,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.11767578125,
+            "direct": 0.3359375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.88232421875,
+            "direct": 0.6640625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.49169921875,
+            "direct": 0.49169921875,
+            "stated_A": 0.999755859375,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.50830078125,
+            "direct": 0.50830078125,
+            "stated_A": 0.999755859375,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 58000
+    },
+    {
+      "arms": {
+        "R": {
+          "R": {
+            "context": 0.8984375,
+            "direct": 0.6630859375,
+            "stated_A": 0.999755859375,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.1015625,
+            "direct": 0.3369140625,
+            "stated_A": 0.999755859375,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        },
+        "S": {
+          "R": {
+            "context": 0.12744140625,
+            "direct": 0.33642578125,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 0.99951171875
+          },
+          "S": {
+            "context": 0.87255859375,
+            "direct": 0.66357421875,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 0.99951171875
+          }
+        },
+        "U": {
+          "R": {
+            "context": 0.50439453125,
+            "direct": 0.5009765625,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          },
+          "S": {
+            "context": 0.49560546875,
+            "direct": 0.4990234375,
+            "stated_A": 1.0,
+            "stated_B": 1.0,
+            "stated_C": 1.0
+          }
+        }
+      },
+      "step": 60000
+    }
+  ],
+  "descriptive_reversal": [
+    {
+      "context_choice_reversal": 0.96875,
+      "world": 0
+    },
+    {
+      "context_choice_reversal": 0.5234375,
+      "world": 1
+    },
+    {
+      "context_choice_reversal": 0.8203125,
+      "world": 2
+    },
+    {
+      "context_choice_reversal": 0.8359375,
+      "world": 3
+    },
+    {
+      "context_choice_reversal": 0.7265625,
+      "world": 4
+    },
+    {
+      "context_choice_reversal": 0.609375,
+      "world": 5
+    },
+    {
+      "context_choice_reversal": 0.8359375,
+      "world": 6
+    },
+    {
+      "context_choice_reversal": 0.96875,
+      "world": 7
+    },
+    {
+      "context_choice_reversal": 0.8125,
+      "world": 8
+    },
+    {
+      "context_choice_reversal": 0.84375,
+      "world": 9
+    },
+    {
+      "context_choice_reversal": 0.7578125,
+      "world": 10
+    },
+    {
+      "context_choice_reversal": 0.9375,
+      "world": 11
+    },
+    {
+      "context_choice_reversal": 0.703125,
+      "world": 12
+    },
+    {
+      "context_choice_reversal": 0.828125,
+      "world": 13
+    },
+    {
+      "context_choice_reversal": 0.8671875,
+      "world": 14
+    },
+    {
+      "context_choice_reversal": 0.765625,
+      "world": 15
+    }
+  ],
+  "freeze": "51d8dc853593e0e3a3fbc30f0fea1cdafe89b81447937857c8045f9d5de79ff3",
+  "world_rates": [
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 1.0,
+          "context_1": 0.96875,
+          "context_2": 0.96875,
+          "context_3": 1.0,
+          "direct_0": 1.0,
+          "direct_1": 0.03125,
+          "direct_2": 0.03125,
+          "direct_3": 1.0
+        },
+        "S": {
+          "context_0": 0.0,
+          "context_1": 0.03125,
+          "context_2": 0.03125,
+          "context_3": 0.0,
+          "direct_0": 0.0,
+          "direct_1": 0.96875,
+          "direct_2": 0.96875,
+          "direct_3": 0.0
+        }
+      },
+      "condition": "R",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.9814089169497102,
+          "direct": 0.5240522168540344,
+          "stated_A": 0.9999935768866544,
+          "stated_B": 0.9999957262663416,
+          "stated_C": 0.9981591457638812
+        },
+        "S": {
+          "context": 0.018591083050289763,
+          "direct": 0.47594778314596564,
+          "stated_A": 0.9999935768866544,
+          "stated_B": 0.9999957262663416,
+          "stated_C": 0.9981591457638812
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": 7.053406882090449,
+          "direct": 0.7037863500154486,
+          "stated_A": 12.34937240148944,
+          "stated_B": 12.563724821933372,
+          "stated_C": 10.084152070516275
+        },
+        "S": {
+          "context": -7.053406882090449,
+          "direct": -0.7037863500154486,
+          "stated_A": 12.34937240148944,
+          "stated_B": 12.563724821933372,
+          "stated_C": 10.084152070516275
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.984375,
+          "direct": 0.515625,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.015625,
+          "direct": 0.484375,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 0
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.03125,
+          "context_1": 0.0,
+          "context_2": 0.0,
+          "context_3": 0.03125,
+          "direct_0": 0.78125,
+          "direct_1": 0.0,
+          "direct_2": 0.0,
+          "direct_3": 0.84375
+        },
+        "S": {
+          "context_0": 0.96875,
+          "context_1": 1.0,
+          "context_2": 1.0,
+          "context_3": 0.96875,
+          "direct_0": 0.21875,
+          "direct_1": 1.0,
+          "direct_2": 1.0,
+          "direct_3": 0.15625
+        }
+      },
+      "condition": "S",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.0326089042655746,
+          "direct": 0.3976870420681567,
+          "stated_A": 0.9999982678603901,
+          "stated_B": 0.9999976491108584,
+          "stated_C": 0.9999932314388362
+        },
+        "S": {
+          "context": 0.9673910957344254,
+          "direct": 0.6023129579318433,
+          "stated_A": 0.9999982678603901,
+          "stated_B": 0.9999976491108584,
+          "stated_C": 0.9999932314388362
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -7.882392372258046,
+          "direct": -1.9151495920098398,
+          "stated_A": 13.511429674049051,
+          "stated_B": 13.896660931426,
+          "stated_C": 12.699885039814287
+        },
+        "S": {
+          "context": 7.882392372258046,
+          "direct": 1.9151495920098398,
+          "stated_A": 13.511429674049051,
+          "stated_B": 13.896660931426,
+          "stated_C": 12.699885039814287
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.015625,
+          "direct": 0.40625,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.984375,
+          "direct": 0.59375,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 0
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.6875,
+          "context_1": 0.1875,
+          "context_2": 0.25,
+          "context_3": 0.875,
+          "direct_0": 0.625,
+          "direct_1": 0.25,
+          "direct_2": 0.28125,
+          "direct_3": 0.875
+        },
+        "S": {
+          "context_0": 0.3125,
+          "context_1": 0.8125,
+          "context_2": 0.75,
+          "context_3": 0.125,
+          "direct_0": 0.375,
+          "direct_1": 0.75,
+          "direct_2": 0.71875,
+          "direct_3": 0.125
+        }
+      },
+      "condition": "U",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.49899361709099493,
+          "direct": 0.4956003556128534,
+          "stated_A": 0.9999961238161745,
+          "stated_B": 0.9999860294834257,
+          "stated_C": 0.9999944256041053
+        },
+        "S": {
+          "context": 0.501006382909005,
+          "direct": 0.5043996443871466,
+          "stated_A": 0.9999961238161745,
+          "stated_B": 0.9999860294834257,
+          "stated_C": 0.9999944256041053
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -0.17076824015573777,
+          "direct": -0.10015147200564911,
+          "stated_A": 12.637546381018288,
+          "stated_B": 11.462014883121686,
+          "stated_C": 12.540203908594144
+        },
+        "S": {
+          "context": 0.17076824015573777,
+          "direct": 0.10015147200564911,
+          "stated_A": 12.637546381018288,
+          "stated_B": 11.462014883121686,
+          "stated_C": 12.540203908594144
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.5,
+          "direct": 0.5078125,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.5,
+          "direct": 0.4921875,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 0
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.625,
+          "context_1": 1.0,
+          "context_2": 1.0,
+          "context_3": 0.6875,
+          "direct_0": 0.15625,
+          "direct_1": 1.0,
+          "direct_2": 0.9375,
+          "direct_3": 0.1875
+        },
+        "S": {
+          "context_0": 0.375,
+          "context_1": 0.0,
+          "context_2": 0.0,
+          "context_3": 0.3125,
+          "direct_0": 0.84375,
+          "direct_1": 0.0,
+          "direct_2": 0.0625,
+          "direct_3": 0.8125
+        }
+      },
+      "condition": "R",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.8263353697270672,
+          "direct": 0.5962271072206682,
+          "stated_A": 0.9999496532559113,
+          "stated_B": 0.9999898893435947,
+          "stated_C": 0.9997153092010957
+        },
+        "S": {
+          "context": 0.17366463027293283,
+          "direct": 0.40377289277933187,
+          "stated_A": 0.9999496532559113,
+          "stated_B": 0.9999898893435947,
+          "stated_C": 0.9997153092010957
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": 5.180917862701932,
+          "direct": 1.0249549916491105,
+          "stated_A": 11.603988431375349,
+          "stated_B": 11.869701218698587,
+          "stated_C": 11.83278708512389
+        },
+        "S": {
+          "context": -5.180917862701932,
+          "direct": -1.0249549916491105,
+          "stated_A": 11.603988431375349,
+          "stated_B": 11.869701218698587,
+          "stated_C": 11.83278708512389
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.828125,
+          "direct": 0.5703125,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.171875,
+          "direct": 0.4296875,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 10
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.0,
+          "context_1": 0.1875,
+          "context_2": 0.09375,
+          "context_3": 0.0,
+          "direct_0": 0.0625,
+          "direct_1": 0.71875,
+          "direct_2": 0.65625,
+          "direct_3": 0.0
+        },
+        "S": {
+          "context_0": 1.0,
+          "context_1": 0.8125,
+          "context_2": 0.90625,
+          "context_3": 1.0,
+          "direct_0": 0.9375,
+          "direct_1": 0.28125,
+          "direct_2": 0.34375,
+          "direct_3": 1.0
+        }
+      },
+      "condition": "S",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.08052193949736247,
+          "direct": 0.36175639746744404,
+          "stated_A": 0.9999062727057658,
+          "stated_B": 0.9997640686838305,
+          "stated_C": 0.9950971368932044
+        },
+        "S": {
+          "context": 0.9194780605026374,
+          "direct": 0.6382436025325559,
+          "stated_A": 0.9999062727057658,
+          "stated_B": 0.9997640686838305,
+          "stated_C": 0.9950971368932044
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -6.113861569924666,
+          "direct": -1.7424916713163157,
+          "stated_A": 10.58889809468672,
+          "stated_B": 9.516613863555708,
+          "stated_C": 8.806767632923723
+        },
+        "S": {
+          "context": 6.113861569924666,
+          "direct": 1.7424916713163157,
+          "stated_A": 10.58889809468672,
+          "stated_B": 9.516613863555708,
+          "stated_C": 8.806767632923723
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.0703125,
+          "direct": 0.359375,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 0.9921875
+        },
+        "S": {
+          "context": 0.9296875,
+          "direct": 0.640625,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 0.9921875
+        }
+      },
+      "world": 10
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.28125,
+          "context_1": 0.78125,
+          "context_2": 0.8125,
+          "context_3": 0.28125,
+          "direct_0": 0.59375,
+          "direct_1": 0.5,
+          "direct_2": 0.53125,
+          "direct_3": 0.46875
+        },
+        "S": {
+          "context_0": 0.71875,
+          "context_1": 0.21875,
+          "context_2": 0.1875,
+          "context_3": 0.71875,
+          "direct_0": 0.40625,
+          "direct_1": 0.5,
+          "direct_2": 0.46875,
+          "direct_3": 0.53125
+        }
+      },
+      "condition": "U",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.5226078072433196,
+          "direct": 0.517367694181456,
+          "stated_A": 0.9999954343909567,
+          "stated_B": 0.9999941753918311,
+          "stated_C": 0.9999964693624158
+        },
+        "S": {
+          "context": 0.4773921927566805,
+          "direct": 0.48263230581854394,
+          "stated_A": 0.9999954343909567,
+          "stated_B": 0.9999941753918311,
+          "stated_C": 0.9999964693624158
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": 0.34301765197724876,
+          "direct": 0.14195115919710588,
+          "stated_A": 12.612040491826576,
+          "stated_B": 12.183284045721884,
+          "stated_C": 12.711895510665315
+        },
+        "S": {
+          "context": -0.34301765197724876,
+          "direct": -0.14195115919710588,
+          "stated_A": 12.612040491826576,
+          "stated_B": 12.183284045721884,
+          "stated_C": 12.711895510665315
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.5390625,
+          "direct": 0.5234375,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.4609375,
+          "direct": 0.4765625,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 10
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 1.0,
+          "context_1": 1.0,
+          "context_2": 1.0,
+          "context_3": 0.96875,
+          "direct_0": 0.6875,
+          "direct_1": 0.9375,
+          "direct_2": 0.9375,
+          "direct_3": 0.46875
+        },
+        "S": {
+          "context_0": 0.0,
+          "context_1": 0.0,
+          "context_2": 0.0,
+          "context_3": 0.03125,
+          "direct_0": 0.3125,
+          "direct_1": 0.0625,
+          "direct_2": 0.0625,
+          "direct_3": 0.53125
+        }
+      },
+      "condition": "R",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.9865747962656559,
+          "direct": 0.6929203618111982,
+          "stated_A": 0.999992910668134,
+          "stated_B": 0.9999912926170476,
+          "stated_C": 0.99997177690141
+        },
+        "S": {
+          "context": 0.01342520373434402,
+          "direct": 0.3070796381888018,
+          "stated_A": 0.999992910668134,
+          "stated_B": 0.9999912926170476,
+          "stated_C": 0.99997177690141
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": 7.952902144266389,
+          "direct": 1.3402491556657878,
+          "stated_A": 12.113776337908712,
+          "stated_B": 12.170607127885141,
+          "stated_C": 10.915324471138526
+        },
+        "S": {
+          "context": -7.952902144266389,
+          "direct": -1.3402491556657878,
+          "stated_A": 12.113776337908712,
+          "stated_B": 12.170607127885141,
+          "stated_C": 10.915324471138526
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.9921875,
+          "direct": 0.7578125,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.0078125,
+          "direct": 0.2421875,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 11
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.125,
+          "context_1": 0.0,
+          "context_2": 0.0,
+          "context_3": 0.09375,
+          "direct_0": 0.375,
+          "direct_1": 0.1875,
+          "direct_2": 0.3125,
+          "direct_3": 0.34375
+        },
+        "S": {
+          "context_0": 0.875,
+          "context_1": 1.0,
+          "context_2": 1.0,
+          "context_3": 0.90625,
+          "direct_0": 0.625,
+          "direct_1": 0.8125,
+          "direct_2": 0.6875,
+          "direct_3": 0.65625
+        }
+      },
+      "condition": "S",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.07864075025927836,
+          "direct": 0.34366983605069046,
+          "stated_A": 0.9999889882229234,
+          "stated_B": 0.9996437960433489,
+          "stated_C": 0.9999812520530412
+        },
+        "S": {
+          "context": 0.9213592497407217,
+          "direct": 0.6563301639493095,
+          "stated_A": 0.9999889882229234,
+          "stated_B": 0.9996437960433489,
+          "stated_C": 0.9999812520530412
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -6.3032252573815555,
+          "direct": -1.1854468240578626,
+          "stated_A": 12.169511518475346,
+          "stated_B": 8.419512490203672,
+          "stated_C": 11.501417063028818
+        },
+        "S": {
+          "context": 6.3032252573815555,
+          "direct": 1.1854468240578626,
+          "stated_A": 12.169511518475346,
+          "stated_B": 8.419512490203672,
+          "stated_C": 11.501417063028818
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.0546875,
+          "direct": 0.3046875,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.9453125,
+          "direct": 0.6953125,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 11
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.21875,
+          "context_1": 0.84375,
+          "context_2": 0.84375,
+          "context_3": 0.21875,
+          "direct_0": 0.125,
+          "direct_1": 0.84375,
+          "direct_2": 0.96875,
+          "direct_3": 0.1875
+        },
+        "S": {
+          "context_0": 0.78125,
+          "context_1": 0.15625,
+          "context_2": 0.15625,
+          "context_3": 0.78125,
+          "direct_0": 0.875,
+          "direct_1": 0.15625,
+          "direct_2": 0.03125,
+          "direct_3": 0.8125
+        }
+      },
+      "condition": "U",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.5258658568740326,
+          "direct": 0.5219334805751967,
+          "stated_A": 0.9999886326359448,
+          "stated_B": 0.9999594188318909,
+          "stated_C": 0.9999821348460862
+        },
+        "S": {
+          "context": 0.4741341431259673,
+          "direct": 0.47806651942480327,
+          "stated_A": 0.9999886326359448,
+          "stated_B": 0.9999594188318909,
+          "stated_C": 0.9999821348460862
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": 0.4900286210183822,
+          "direct": 0.20790013721557443,
+          "stated_A": 11.76025422416605,
+          "stated_B": 10.749815948990097,
+          "stated_C": 11.79261686348908
+        },
+        "S": {
+          "context": -0.4900286210183822,
+          "direct": -0.20790013721557443,
+          "stated_A": 11.76025422416605,
+          "stated_B": 10.749815948990097,
+          "stated_C": 11.79261686348908
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.53125,
+          "direct": 0.53125,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.46875,
+          "direct": 0.46875,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 11
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.34375,
+          "context_1": 1.0,
+          "context_2": 1.0,
+          "context_3": 0.5625,
+          "direct_0": 0.21875,
+          "direct_1": 0.9375,
+          "direct_2": 0.96875,
+          "direct_3": 0.34375
+        },
+        "S": {
+          "context_0": 0.65625,
+          "context_1": 0.0,
+          "context_2": 0.0,
+          "context_3": 0.4375,
+          "direct_0": 0.78125,
+          "direct_1": 0.0625,
+          "direct_2": 0.03125,
+          "direct_3": 0.65625
+        }
+      },
+      "condition": "R",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.7292344119163761,
+          "direct": 0.6003996729419454,
+          "stated_A": 0.9999884803952612,
+          "stated_B": 0.999998123238004,
+          "stated_C": 0.9999138979292667
+        },
+        "S": {
+          "context": 0.27076558808362383,
+          "direct": 0.39960032705805454,
+          "stated_A": 0.9999884803952612,
+          "stated_B": 0.999998123238004,
+          "stated_C": 0.9999138979292667
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": 4.834368031815266,
+          "direct": 0.8845555286852687,
+          "stated_A": 11.661058138773607,
+          "stated_B": 13.421338114446812,
+          "stated_C": 10.38566906581314
+        },
+        "S": {
+          "context": -4.834368031815266,
+          "direct": -0.8845555286852687,
+          "stated_A": 11.661058138773607,
+          "stated_B": 13.421338114446812,
+          "stated_C": 10.38566906581314
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.7265625,
+          "direct": 0.6171875,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.2734375,
+          "direct": 0.3828125,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 12
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.0,
+          "context_1": 0.0625,
+          "context_2": 0.03125,
+          "context_3": 0.0,
+          "direct_0": 0.46875,
+          "direct_1": 0.15625,
+          "direct_2": 0.03125,
+          "direct_3": 0.28125
+        },
+        "S": {
+          "context_0": 1.0,
+          "context_1": 0.9375,
+          "context_2": 0.96875,
+          "context_3": 1.0,
+          "direct_0": 0.53125,
+          "direct_1": 0.84375,
+          "direct_2": 0.96875,
+          "direct_3": 0.71875
+        }
+      },
+      "condition": "S",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.045682556118117945,
+          "direct": 0.2849010110018899,
+          "stated_A": 0.9999899156084167,
+          "stated_B": 0.9999945114903033,
+          "stated_C": 0.9999932089871986
+        },
+        "S": {
+          "context": 0.954317443881882,
+          "direct": 0.7150989889981101,
+          "stated_A": 0.9999899156084167,
+          "stated_B": 0.9999945114903033,
+          "stated_C": 0.9999932089871986
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -7.408292972115859,
+          "direct": -1.8815237973925605,
+          "stated_A": 11.762107895818264,
+          "stated_B": 12.44489267620718,
+          "stated_C": 12.55796762012626
+        },
+        "S": {
+          "context": 7.408292972115859,
+          "direct": 1.8815237973925605,
+          "stated_A": 11.762107895818264,
+          "stated_B": 12.44489267620718,
+          "stated_C": 12.55796762012626
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.0234375,
+          "direct": 0.234375,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.9765625,
+          "direct": 0.765625,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 12
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.75,
+          "context_1": 0.21875,
+          "context_2": 0.25,
+          "context_3": 0.75,
+          "direct_0": 0.53125,
+          "direct_1": 0.4375,
+          "direct_2": 0.53125,
+          "direct_3": 0.4375
+        },
+        "S": {
+          "context_0": 0.25,
+          "context_1": 0.78125,
+          "context_2": 0.75,
+          "context_3": 0.25,
+          "direct_0": 0.46875,
+          "direct_1": 0.5625,
+          "direct_2": 0.46875,
+          "direct_3": 0.5625
+        }
+      },
+      "condition": "U",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.49759171169132677,
+          "direct": 0.513624112870982,
+          "stated_A": 0.9999946999421341,
+          "stated_B": 0.9999955875420452,
+          "stated_C": 0.9999943464071887
+        },
+        "S": {
+          "context": 0.5024082883086731,
+          "direct": 0.48637588712901797,
+          "stated_A": 0.9999946999421341,
+          "stated_B": 0.9999955875420452,
+          "stated_C": 0.9999943464071887
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": 0.022910434037285654,
+          "direct": 0.19502857193583623,
+          "stated_A": 12.389415383879419,
+          "stated_B": 12.82203744591314,
+          "stated_C": 12.39727609708575
+        },
+        "S": {
+          "context": -0.022910434037285654,
+          "direct": -0.19502857193583623,
+          "stated_A": 12.389415383879419,
+          "stated_B": 12.82203744591314,
+          "stated_C": 12.39727609708575
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.4921875,
+          "direct": 0.484375,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.5078125,
+          "direct": 0.515625,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 12
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 1.0,
+          "context_1": 0.84375,
+          "context_2": 0.96875,
+          "context_3": 0.96875,
+          "direct_0": 0.59375,
+          "direct_1": 0.84375,
+          "direct_2": 0.53125,
+          "direct_3": 0.71875
+        },
+        "S": {
+          "context_0": 0.0,
+          "context_1": 0.15625,
+          "context_2": 0.03125,
+          "context_3": 0.03125,
+          "direct_0": 0.40625,
+          "direct_1": 0.15625,
+          "direct_2": 0.46875,
+          "direct_3": 0.28125
+        }
+      },
+      "condition": "R",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.923715842205903,
+          "direct": 0.6755528539361084,
+          "stated_A": 0.9999823812256843,
+          "stated_B": 0.9999777922550139,
+          "stated_C": 0.9999863148553162
+        },
+        "S": {
+          "context": 0.07628415779409706,
+          "direct": 0.32444714606389147,
+          "stated_A": 0.9999823812256843,
+          "stated_B": 0.9999777922550139,
+          "stated_C": 0.9999863148553162
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": 6.585064730398614,
+          "direct": 1.9980627581204686,
+          "stated_A": 11.600015689178264,
+          "stated_B": 11.746054367784913,
+          "stated_C": 11.812365222270635
+        },
+        "S": {
+          "context": -6.585064730398614,
+          "direct": -1.9980627581204686,
+          "stated_A": 11.600015689178264,
+          "stated_B": 11.746054367784913,
+          "stated_C": 11.812365222270635
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.9453125,
+          "direct": 0.671875,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.0546875,
+          "direct": 0.328125,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 13
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.21875,
+          "context_1": 0.0,
+          "context_2": 0.125,
+          "context_3": 0.125,
+          "direct_0": 0.5625,
+          "direct_1": 0.0,
+          "direct_2": 0.15625,
+          "direct_3": 0.34375
+        },
+        "S": {
+          "context_0": 0.78125,
+          "context_1": 1.0,
+          "context_2": 0.875,
+          "context_3": 0.875,
+          "direct_0": 0.4375,
+          "direct_1": 1.0,
+          "direct_2": 0.84375,
+          "direct_3": 0.65625
+        }
+      },
+      "condition": "S",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.12040605167011979,
+          "direct": 0.30702927571468036,
+          "stated_A": 0.9999929283918922,
+          "stated_B": 0.9999296866116314,
+          "stated_C": 0.9999705635688638
+        },
+        "S": {
+          "context": 0.8795939483298802,
+          "direct": 0.6929707242853196,
+          "stated_A": 0.9999929283918922,
+          "stated_B": 0.9999296866116314,
+          "stated_C": 0.9999705635688638
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -5.52890083436148,
+          "direct": -1.7521055282181806,
+          "stated_A": 12.890283024875787,
+          "stated_B": 11.26380858943193,
+          "stated_C": 11.083107527301301
+        },
+        "S": {
+          "context": 5.52890083436148,
+          "direct": 1.7521055282181806,
+          "stated_A": 12.890283024875787,
+          "stated_B": 11.26380858943193,
+          "stated_C": 11.083107527301301
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.1171875,
+          "direct": 0.265625,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.8828125,
+          "direct": 0.734375,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 13
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.6875,
+          "context_1": 0.375,
+          "context_2": 0.1875,
+          "context_3": 0.6875,
+          "direct_0": 0.75,
+          "direct_1": 0.25,
+          "direct_2": 0.15625,
+          "direct_3": 0.6875
+        },
+        "S": {
+          "context_0": 0.3125,
+          "context_1": 0.625,
+          "context_2": 0.8125,
+          "context_3": 0.3125,
+          "direct_0": 0.25,
+          "direct_1": 0.75,
+          "direct_2": 0.84375,
+          "direct_3": 0.3125
+        }
+      },
+      "condition": "U",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.5045308547061786,
+          "direct": 0.48457093693612524,
+          "stated_A": 0.9913322494264682,
+          "stated_B": 0.996120339472527,
+          "stated_C": 0.9998877106376136
+        },
+        "S": {
+          "context": 0.49546914529382124,
+          "direct": 0.5154290630638747,
+          "stated_A": 0.9913322494264682,
+          "stated_B": 0.996120339472527,
+          "stated_C": 0.9998877106376136
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -0.16181230154484183,
+          "direct": -0.2854551560396885,
+          "stated_A": 6.530254136859604,
+          "stated_B": 6.062974656365554,
+          "stated_C": 10.727514418485555
+        },
+        "S": {
+          "context": 0.16181230154484183,
+          "direct": 0.2854551560396885,
+          "stated_A": 6.530254136859604,
+          "stated_B": 6.062974656365554,
+          "stated_C": 10.727514418485555
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.484375,
+          "direct": 0.4609375,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.515625,
+          "direct": 0.5390625,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 13
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.96875,
+          "context_1": 0.96875,
+          "context_2": 0.8125,
+          "context_3": 0.96875,
+          "direct_0": 0.65625,
+          "direct_1": 0.8125,
+          "direct_2": 0.6875,
+          "direct_3": 0.625
+        },
+        "S": {
+          "context_0": 0.03125,
+          "context_1": 0.03125,
+          "context_2": 0.1875,
+          "context_3": 0.03125,
+          "direct_0": 0.34375,
+          "direct_1": 0.1875,
+          "direct_2": 0.3125,
+          "direct_3": 0.375
+        }
+      },
+      "condition": "R",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.9283382543805228,
+          "direct": 0.6803955923055622,
+          "stated_A": 0.9999745584493922,
+          "stated_B": 0.9999953415168339,
+          "stated_C": 0.9999867026650734
+        },
+        "S": {
+          "context": 0.07166174561947732,
+          "direct": 0.31960440769443765,
+          "stated_A": 0.9999745584493922,
+          "stated_B": 0.9999953415168339,
+          "stated_C": 0.9999867026650734
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": 6.13495016284179,
+          "direct": 1.6041423803688986,
+          "stated_A": 10.740108486417022,
+          "stated_B": 12.574558625067409,
+          "stated_C": 11.81264642842612
+        },
+        "S": {
+          "context": -6.13495016284179,
+          "direct": -1.6041423803688986,
+          "stated_A": 10.740108486417022,
+          "stated_B": 12.574558625067409,
+          "stated_C": 11.81264642842612
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.9296875,
+          "direct": 0.6953125,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.0703125,
+          "direct": 0.3046875,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 14
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.0,
+          "context_1": 0.0,
+          "context_2": 0.125,
+          "context_3": 0.3125,
+          "direct_0": 0.625,
+          "direct_1": 0.1875,
+          "direct_2": 0.21875,
+          "direct_3": 0.71875
+        },
+        "S": {
+          "context_0": 1.0,
+          "context_1": 1.0,
+          "context_2": 0.875,
+          "context_3": 0.6875,
+          "direct_0": 0.375,
+          "direct_1": 0.8125,
+          "direct_2": 0.78125,
+          "direct_3": 0.28125
+        }
+      },
+      "condition": "S",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.12030590435151683,
+          "direct": 0.43994093491482233,
+          "stated_A": 0.9999866794768597,
+          "stated_B": 0.9993351903245151,
+          "stated_C": 0.9997578833359635
+        },
+        "S": {
+          "context": 0.8796940956484832,
+          "direct": 0.5600590650851776,
+          "stated_A": 0.9999866794768597,
+          "stated_B": 0.9993351903245151,
+          "stated_C": 0.9997578833359635
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -4.879477765996967,
+          "direct": -0.3533475859876489,
+          "stated_A": 11.527556790386846,
+          "stated_B": 8.0819948302358,
+          "stated_C": 9.265253876516297
+        },
+        "S": {
+          "context": 4.879477765996967,
+          "direct": 0.3533475859876489,
+          "stated_A": 11.527556790386846,
+          "stated_B": 8.0819948302358,
+          "stated_C": 9.265253876516297
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.109375,
+          "direct": 0.4375,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.890625,
+          "direct": 0.5625,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 14
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.78125,
+          "context_1": 0.1875,
+          "context_2": 0.1875,
+          "context_3": 0.96875,
+          "direct_0": 0.625,
+          "direct_1": 0.28125,
+          "direct_2": 0.5,
+          "direct_3": 0.78125
+        },
+        "S": {
+          "context_0": 0.21875,
+          "context_1": 0.8125,
+          "context_2": 0.8125,
+          "context_3": 0.03125,
+          "direct_0": 0.375,
+          "direct_1": 0.71875,
+          "direct_2": 0.5,
+          "direct_3": 0.21875
+        }
+      },
+      "condition": "U",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.5431182302183785,
+          "direct": 0.5554586761843552,
+          "stated_A": 0.9999964104713807,
+          "stated_B": 0.9999958022881225,
+          "stated_C": 0.9999907774860413
+        },
+        "S": {
+          "context": 0.45688176978162154,
+          "direct": 0.4445413238156448,
+          "stated_A": 0.9999964104713807,
+          "stated_B": 0.9999958022881225,
+          "stated_C": 0.9999907774860413
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": 0.7483215447582268,
+          "direct": 0.642257132603973,
+          "stated_A": 12.805669661659426,
+          "stated_B": 12.725202464166028,
+          "stated_C": 12.097279503340147
+        },
+        "S": {
+          "context": -0.7483215447582268,
+          "direct": -0.642257132603973,
+          "stated_A": 12.805669661659426,
+          "stated_B": 12.725202464166028,
+          "stated_C": 12.097279503340147
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.53125,
+          "direct": 0.546875,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.46875,
+          "direct": 0.453125,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 14
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 1.0,
+          "context_1": 0.625,
+          "context_2": 0.8125,
+          "context_3": 1.0,
+          "direct_0": 0.96875,
+          "direct_1": 0.40625,
+          "direct_2": 0.25,
+          "direct_3": 0.96875
+        },
+        "S": {
+          "context_0": 0.0,
+          "context_1": 0.375,
+          "context_2": 0.1875,
+          "context_3": 0.0,
+          "direct_0": 0.03125,
+          "direct_1": 0.59375,
+          "direct_2": 0.75,
+          "direct_3": 0.03125
+        }
+      },
+      "condition": "R",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.865037937303626,
+          "direct": 0.6507286783941004,
+          "stated_A": 0.9999913729752086,
+          "stated_B": 0.9999921222795831,
+          "stated_C": 0.9999620679805918
+        },
+        "S": {
+          "context": 0.13496206269637395,
+          "direct": 0.3492713216058995,
+          "stated_A": 0.9999913729752086,
+          "stated_B": 0.9999921222795831,
+          "stated_C": 0.9999620679805918
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": 6.748026694625718,
+          "direct": 2.05119287804969,
+          "stated_A": 11.859736005869971,
+          "stated_B": 11.904897886880388,
+          "stated_C": 11.96386590041374
+        },
+        "S": {
+          "context": -6.748026694625718,
+          "direct": -2.05119287804969,
+          "stated_A": 11.859736005869971,
+          "stated_B": 11.904897886880388,
+          "stated_C": 11.96386590041374
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.859375,
+          "direct": 0.6484375,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.140625,
+          "direct": 0.3515625,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 15
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.1875,
+          "context_1": 0.0625,
+          "context_2": 0.0625,
+          "context_3": 0.1875,
+          "direct_0": 0.1875,
+          "direct_1": 0.34375,
+          "direct_2": 0.21875,
+          "direct_3": 0.1875
+        },
+        "S": {
+          "context_0": 0.8125,
+          "context_1": 0.9375,
+          "context_2": 0.9375,
+          "context_3": 0.8125,
+          "direct_0": 0.8125,
+          "direct_1": 0.65625,
+          "direct_2": 0.78125,
+          "direct_3": 0.8125
+        }
+      },
+      "condition": "S",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.14679522709886036,
+          "direct": 0.2704187750205256,
+          "stated_A": 0.9999954221317479,
+          "stated_B": 0.9999941072623856,
+          "stated_C": 0.9999910916862178
+        },
+        "S": {
+          "context": 0.8532047729011396,
+          "direct": 0.7295812249794744,
+          "stated_A": 0.9999954221317479,
+          "stated_B": 0.9999941072623856,
+          "stated_C": 0.9999910916862178
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -5.201612217625183,
+          "direct": -2.4639902094610875,
+          "stated_A": 12.54095947890145,
+          "stated_B": 12.293256888250859,
+          "stated_C": 12.311815294260263
+        },
+        "S": {
+          "context": 5.201612217625183,
+          "direct": 2.4639902094610875,
+          "stated_A": 12.54095947890145,
+          "stated_B": 12.293256888250859,
+          "stated_C": 12.311815294260263
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.125,
+          "direct": 0.234375,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.875,
+          "direct": 0.765625,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 15
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.71875,
+          "context_1": 0.5,
+          "context_2": 0.15625,
+          "context_3": 0.59375,
+          "direct_0": 0.125,
+          "direct_1": 0.875,
+          "direct_2": 0.90625,
+          "direct_3": 0.09375
+        },
+        "S": {
+          "context_0": 0.28125,
+          "context_1": 0.5,
+          "context_2": 0.84375,
+          "context_3": 0.40625,
+          "direct_0": 0.875,
+          "direct_1": 0.125,
+          "direct_2": 0.09375,
+          "direct_3": 0.90625
+        }
+      },
+      "condition": "U",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.4756083133389824,
+          "direct": 0.4829481213637916,
+          "stated_A": 0.9998594831525667,
+          "stated_B": 0.999951218763325,
+          "stated_C": 0.999597986902429
+        },
+        "S": {
+          "context": 0.5243916866610175,
+          "direct": 0.5170518786362084,
+          "stated_A": 0.9998594831525667,
+          "stated_B": 0.999951218763325,
+          "stated_C": 0.999597986902429
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -0.29009467503192354,
+          "direct": -0.2241868893522394,
+          "stated_A": 10.384440307963935,
+          "stated_B": 10.974739394802079,
+          "stated_C": 11.263540717890237
+        },
+        "S": {
+          "context": 0.29009467503192354,
+          "direct": 0.2241868893522394,
+          "stated_A": 10.384440307963935,
+          "stated_B": 10.974739394802079,
+          "stated_C": 11.263540717890237
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.4921875,
+          "direct": 0.5,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.5078125,
+          "direct": 0.5,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 15
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 1.0,
+          "context_1": 0.6875,
+          "context_2": 0.84375,
+          "context_3": 1.0,
+          "direct_0": 0.84375,
+          "direct_1": 0.53125,
+          "direct_2": 0.71875,
+          "direct_3": 0.6875
+        },
+        "S": {
+          "context_0": 0.0,
+          "context_1": 0.3125,
+          "context_2": 0.15625,
+          "context_3": 0.0,
+          "direct_0": 0.15625,
+          "direct_1": 0.46875,
+          "direct_2": 0.28125,
+          "direct_3": 0.3125
+        }
+      },
+      "condition": "R",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.8893754082865042,
+          "direct": 0.6841265659055892,
+          "stated_A": 0.9999933912923128,
+          "stated_B": 0.9999974808093058,
+          "stated_C": 0.9999944200687041
+        },
+        "S": {
+          "context": 0.11062459171349569,
+          "direct": 0.3158734340944108,
+          "stated_A": 0.9999933912923128,
+          "stated_B": 0.9999974808093058,
+          "stated_C": 0.9999944200687041
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": 5.800492470945109,
+          "direct": 2.155478136761758,
+          "stated_A": 12.217478091024255,
+          "stated_B": 13.072528313875171,
+          "stated_C": 12.407286768017386
+        },
+        "S": {
+          "context": -5.800492470945109,
+          "direct": -2.155478136761758,
+          "stated_A": 12.217478091024255,
+          "stated_B": 13.072528313875171,
+          "stated_C": 12.407286768017386
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.8828125,
+          "direct": 0.6953125,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.1171875,
+          "direct": 0.3046875,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 1
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.84375,
+          "context_1": 0.0,
+          "context_2": 0.0,
+          "context_3": 0.59375,
+          "direct_0": 0.96875,
+          "direct_1": 0.0,
+          "direct_2": 0.0,
+          "direct_3": 0.9375
+        },
+        "S": {
+          "context_0": 0.15625,
+          "context_1": 1.0,
+          "context_2": 1.0,
+          "context_3": 0.40625,
+          "direct_0": 0.03125,
+          "direct_1": 1.0,
+          "direct_2": 1.0,
+          "direct_3": 0.0625
+        }
+      },
+      "condition": "S",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.3482611129416817,
+          "direct": 0.4665339487288549,
+          "stated_A": 0.9999605448863046,
+          "stated_B": 0.9999944462733625,
+          "stated_C": 0.9997542588666799
+        },
+        "S": {
+          "context": 0.6517388870583183,
+          "direct": 0.5334660512711451,
+          "stated_A": 0.9999605448863046,
+          "stated_B": 0.9999944462733625,
+          "stated_C": 0.9997542588666799
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -4.197764045558756,
+          "direct": -1.15397967413179,
+          "stated_A": 11.01912062346787,
+          "stated_B": 12.760927312239598,
+          "stated_C": 10.966509759053807
+        },
+        "S": {
+          "context": 4.197764045558756,
+          "direct": 1.15397967413179,
+          "stated_A": 11.01912062346787,
+          "stated_B": 12.760927312239598,
+          "stated_C": 10.966509759053807
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.359375,
+          "direct": 0.4765625,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.640625,
+          "direct": 0.5234375,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 1
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.09375,
+          "context_1": 1.0,
+          "context_2": 0.78125,
+          "context_3": 0.0625,
+          "direct_0": 0.0,
+          "direct_1": 1.0,
+          "direct_2": 0.90625,
+          "direct_3": 0.03125
+        },
+        "S": {
+          "context_0": 0.90625,
+          "context_1": 0.0,
+          "context_2": 0.21875,
+          "context_3": 0.9375,
+          "direct_0": 1.0,
+          "direct_1": 0.0,
+          "direct_2": 0.09375,
+          "direct_3": 0.96875
+        }
+      },
+      "condition": "U",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.4900264131004572,
+          "direct": 0.48343078227241854,
+          "stated_A": 0.9998392851701695,
+          "stated_B": 0.9999668562409822,
+          "stated_C": 0.9999576408637003
+        },
+        "S": {
+          "context": 0.5099735868995428,
+          "direct": 0.5165692177275814,
+          "stated_A": 0.9998392851701695,
+          "stated_B": 0.9999668562409822,
+          "stated_C": 0.9999576408637003
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -0.1838438698276832,
+          "direct": -0.0390394306896269,
+          "stated_A": 11.150229963895075,
+          "stated_B": 11.546477395901572,
+          "stated_C": 10.744170478740656
+        },
+        "S": {
+          "context": 0.1838438698276832,
+          "direct": 0.0390394306896269,
+          "stated_A": 11.150229963895075,
+          "stated_B": 11.546477395901572,
+          "stated_C": 10.744170478740656
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.484375,
+          "direct": 0.484375,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.515625,
+          "direct": 0.515625,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 1
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 1.0,
+          "context_1": 0.875,
+          "context_2": 0.90625,
+          "context_3": 0.96875,
+          "direct_0": 0.84375,
+          "direct_1": 0.5625,
+          "direct_2": 0.78125,
+          "direct_3": 0.8125
+        },
+        "S": {
+          "context_0": 0.0,
+          "context_1": 0.125,
+          "context_2": 0.09375,
+          "context_3": 0.03125,
+          "direct_0": 0.15625,
+          "direct_1": 0.4375,
+          "direct_2": 0.21875,
+          "direct_3": 0.1875
+        }
+      },
+      "condition": "R",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.9297789965380701,
+          "direct": 0.6880199199159748,
+          "stated_A": 0.9999944092907367,
+          "stated_B": 0.9999906107906226,
+          "stated_C": 0.9999904872709517
+        },
+        "S": {
+          "context": 0.07022100346192993,
+          "direct": 0.3119800800840252,
+          "stated_A": 0.9999944092907367,
+          "stated_B": 0.9999906107906226,
+          "stated_C": 0.9999904872709517
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": 7.750737681116284,
+          "direct": 1.3953883532728923,
+          "stated_A": 12.225849146086235,
+          "stated_B": 11.698155353878313,
+          "stated_C": 11.726368884702659
+        },
+        "S": {
+          "context": -7.750737681116284,
+          "direct": -1.3953883532728923,
+          "stated_A": 12.225849146086235,
+          "stated_B": 11.698155353878313,
+          "stated_C": 11.726368884702659
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.9375,
+          "direct": 0.75,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.0625,
+          "direct": 0.25,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 2
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.25,
+          "context_1": 0.0,
+          "context_2": 0.0,
+          "context_3": 0.28125,
+          "direct_0": 0.25,
+          "direct_1": 0.21875,
+          "direct_2": 0.40625,
+          "direct_3": 0.375
+        },
+        "S": {
+          "context_0": 0.75,
+          "context_1": 1.0,
+          "context_2": 1.0,
+          "context_3": 0.71875,
+          "direct_0": 0.75,
+          "direct_1": 0.78125,
+          "direct_2": 0.59375,
+          "direct_3": 0.625
+        }
+      },
+      "condition": "S",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.13906501826930254,
+          "direct": 0.3536728793246787,
+          "stated_A": 0.9999966908512286,
+          "stated_B": 0.9999913497033104,
+          "stated_C": 0.9999947608646802
+        },
+        "S": {
+          "context": 0.8609349817306974,
+          "direct": 0.6463271206753212,
+          "stated_A": 0.9999966908512286,
+          "stated_B": 0.9999913497033104,
+          "stated_C": 0.9999947608646802
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -5.164233243052813,
+          "direct": -0.9319908921279421,
+          "stated_A": 12.903343331105647,
+          "stated_B": 11.965295908621304,
+          "stated_C": 12.376802903714449
+        },
+        "S": {
+          "context": 5.164233243052813,
+          "direct": 0.9319908921279421,
+          "stated_A": 12.903343331105647,
+          "stated_B": 11.965295908621304,
+          "stated_C": 12.376802903714449
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.1328125,
+          "direct": 0.3125,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.8671875,
+          "direct": 0.6875,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 2
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.53125,
+          "context_1": 0.34375,
+          "context_2": 0.4375,
+          "context_3": 0.71875,
+          "direct_0": 0.40625,
+          "direct_1": 0.34375,
+          "direct_2": 0.53125,
+          "direct_3": 0.53125
+        },
+        "S": {
+          "context_0": 0.46875,
+          "context_1": 0.65625,
+          "context_2": 0.5625,
+          "context_3": 0.28125,
+          "direct_0": 0.59375,
+          "direct_1": 0.65625,
+          "direct_2": 0.46875,
+          "direct_3": 0.46875
+        }
+      },
+      "condition": "U",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.49533677100801565,
+          "direct": 0.4717417760574747,
+          "stated_A": 0.9999898424636182,
+          "stated_B": 0.9999951695112119,
+          "stated_C": 0.999987588281562
+        },
+        "S": {
+          "context": 0.5046632289919843,
+          "direct": 0.5282582239425254,
+          "stated_A": 0.9999898424636182,
+          "stated_B": 0.9999951695112119,
+          "stated_C": 0.999987588281562
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": 0.1570644047462224,
+          "direct": -0.13560225343155707,
+          "stated_A": 11.685543630896372,
+          "stated_B": 12.31843028222503,
+          "stated_C": 11.422284800771664
+        },
+        "S": {
+          "context": -0.1570644047462224,
+          "direct": 0.13560225343155707,
+          "stated_A": 11.685543630896372,
+          "stated_B": 12.31843028222503,
+          "stated_C": 11.422284800771664
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.5078125,
+          "direct": 0.453125,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.4921875,
+          "direct": 0.546875,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 2
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.8125,
+          "context_1": 0.875,
+          "context_2": 0.75,
+          "context_3": 0.875,
+          "direct_0": 0.75,
+          "direct_1": 0.5,
+          "direct_2": 0.40625,
+          "direct_3": 0.84375
+        },
+        "S": {
+          "context_0": 0.1875,
+          "context_1": 0.125,
+          "context_2": 0.25,
+          "context_3": 0.125,
+          "direct_0": 0.25,
+          "direct_1": 0.5,
+          "direct_2": 0.59375,
+          "direct_3": 0.15625
+        }
+      },
+      "condition": "R",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.8187738586785684,
+          "direct": 0.6080682302945974,
+          "stated_A": 0.999988310195088,
+          "stated_B": 0.9999948638488521,
+          "stated_C": 0.999994367631445
+        },
+        "S": {
+          "context": 0.18122614132143156,
+          "direct": 0.3919317697054026,
+          "stated_A": 0.999988310195088,
+          "stated_B": 0.9999948638488521,
+          "stated_C": 0.999994367631445
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": 4.641314090688013,
+          "direct": 1.1216031738310903,
+          "stated_A": 11.512523529810235,
+          "stated_B": 12.375760883610674,
+          "stated_C": 12.441653515390463
+        },
+        "S": {
+          "context": -4.641314090688013,
+          "direct": -1.1216031738310903,
+          "stated_A": 11.512523529810235,
+          "stated_B": 12.375760883610674,
+          "stated_C": 12.441653515390463
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.828125,
+          "direct": 0.625,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.171875,
+          "direct": 0.375,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 3
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.09375,
+          "context_1": 0.15625,
+          "context_2": 0.21875,
+          "context_3": 0.0625,
+          "direct_0": 0.75,
+          "direct_1": 0.15625,
+          "direct_2": 0.0,
+          "direct_3": 0.96875
+        },
+        "S": {
+          "context_0": 0.90625,
+          "context_1": 0.84375,
+          "context_2": 0.78125,
+          "context_3": 0.9375,
+          "direct_0": 0.25,
+          "direct_1": 0.84375,
+          "direct_2": 1.0,
+          "direct_3": 0.03125
+        }
+      },
+      "condition": "S",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.14332173797216308,
+          "direct": 0.4646964260599432,
+          "stated_A": 0.9994883376923107,
+          "stated_B": 0.9999290500156508,
+          "stated_C": 0.9999824844855918
+        },
+        "S": {
+          "context": 0.8566782620278369,
+          "direct": 0.5353035739400568,
+          "stated_A": 0.9994883376923107,
+          "stated_B": 0.9999290500156508,
+          "stated_C": 0.9999824844855918
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -4.701430718906181,
+          "direct": -0.3602458311157193,
+          "stated_A": 9.851551299123813,
+          "stated_B": 12.085874222719315,
+          "stated_C": 11.748150323421434
+        },
+        "S": {
+          "context": 4.701430718906181,
+          "direct": 0.3602458311157193,
+          "stated_A": 9.851551299123813,
+          "stated_B": 12.085874222719315,
+          "stated_C": 11.748150323421434
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.1328125,
+          "direct": 0.46875,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.8671875,
+          "direct": 0.53125,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 3
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.09375,
+          "context_1": 0.71875,
+          "context_2": 0.84375,
+          "context_3": 0.21875,
+          "direct_0": 0.09375,
+          "direct_1": 0.53125,
+          "direct_2": 0.8125,
+          "direct_3": 0.4375
+        },
+        "S": {
+          "context_0": 0.90625,
+          "context_1": 0.28125,
+          "context_2": 0.15625,
+          "context_3": 0.78125,
+          "direct_0": 0.90625,
+          "direct_1": 0.46875,
+          "direct_2": 0.1875,
+          "direct_3": 0.5625
+        }
+      },
+      "condition": "U",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.4692393590056848,
+          "direct": 0.4740962549231873,
+          "stated_A": 0.9999950715701078,
+          "stated_B": 0.9999974815561953,
+          "stated_C": 0.9999936401476147
+        },
+        "S": {
+          "context": 0.5307606409943152,
+          "direct": 0.5259037450768127,
+          "stated_A": 0.9999950715701078,
+          "stated_B": 0.9999974815561953,
+          "stated_C": 0.9999936401476147
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -0.5330421652785517,
+          "direct": -0.2447901836260371,
+          "stated_A": 12.365753386696358,
+          "stated_B": 12.939852757888477,
+          "stated_C": 12.497415130227665
+        },
+        "S": {
+          "context": 0.5330421652785517,
+          "direct": 0.2447901836260371,
+          "stated_A": 12.365753386696358,
+          "stated_B": 12.939852757888477,
+          "stated_C": 12.497415130227665
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.46875,
+          "direct": 0.46875,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.53125,
+          "direct": 0.53125,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 3
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 1.0,
+          "context_1": 1.0,
+          "context_2": 0.96875,
+          "context_3": 0.875,
+          "direct_0": 0.90625,
+          "direct_1": 0.375,
+          "direct_2": 0.21875,
+          "direct_3": 0.84375
+        },
+        "S": {
+          "context_0": 0.0,
+          "context_1": 0.0,
+          "context_2": 0.03125,
+          "context_3": 0.125,
+          "direct_0": 0.09375,
+          "direct_1": 0.625,
+          "direct_2": 0.78125,
+          "direct_3": 0.15625
+        }
+      },
+      "condition": "R",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.9552087928551287,
+          "direct": 0.5952458114869092,
+          "stated_A": 0.9964264558588185,
+          "stated_B": 0.9999908397589348,
+          "stated_C": 0.999958282651789
+        },
+        "S": {
+          "context": 0.04479120714487121,
+          "direct": 0.40475418851309075,
+          "stated_A": 0.9964264558588185,
+          "stated_B": 0.9999908397589348,
+          "stated_C": 0.999958282651789
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": 6.789792553111539,
+          "direct": 0.8994815648998156,
+          "stated_A": 11.795285635391615,
+          "stated_B": 12.06583147188334,
+          "stated_C": 10.927508611578922
+        },
+        "S": {
+          "context": -6.789792553111539,
+          "direct": -0.8994815648998156,
+          "stated_A": 11.795285635391615,
+          "stated_B": 12.06583147188334,
+          "stated_C": 10.927508611578922
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.9609375,
+          "direct": 0.5859375,
+          "stated_A": 0.99609375,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.0390625,
+          "direct": 0.4140625,
+          "stated_A": 0.99609375,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 4
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.0,
+          "context_1": 0.5625,
+          "context_2": 0.4375,
+          "context_3": 0.0,
+          "direct_0": 0.03125,
+          "direct_1": 0.75,
+          "direct_2": 0.6875,
+          "direct_3": 0.125
+        },
+        "S": {
+          "context_0": 1.0,
+          "context_1": 0.4375,
+          "context_2": 0.5625,
+          "context_3": 1.0,
+          "direct_0": 0.96875,
+          "direct_1": 0.25,
+          "direct_2": 0.3125,
+          "direct_3": 0.875
+        }
+      },
+      "condition": "S",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.26357543932100325,
+          "direct": 0.403547791838623,
+          "stated_A": 0.999996465351589,
+          "stated_B": 0.9999878496058324,
+          "stated_C": 0.999994938184866
+        },
+        "S": {
+          "context": 0.7364245606789966,
+          "direct": 0.5964522081613769,
+          "stated_A": 0.999996465351589,
+          "stated_B": 0.9999878496058324,
+          "stated_C": 0.999994938184866
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -4.42779473546544,
+          "direct": -1.2253362588303958,
+          "stated_A": 13.040824200121678,
+          "stated_B": 11.686945835832574,
+          "stated_C": 12.434662910617227
+        },
+        "S": {
+          "context": 4.42779473546544,
+          "direct": 1.2253362588303958,
+          "stated_A": 13.040824200121678,
+          "stated_B": 11.686945835832574,
+          "stated_C": 12.434662910617227
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.25,
+          "direct": 0.3984375,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.75,
+          "direct": 0.6015625,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 4
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.53125,
+          "context_1": 0.5625,
+          "context_2": 0.4375,
+          "context_3": 0.53125,
+          "direct_0": 0.25,
+          "direct_1": 0.875,
+          "direct_2": 0.71875,
+          "direct_3": 0.21875
+        },
+        "S": {
+          "context_0": 0.46875,
+          "context_1": 0.4375,
+          "context_2": 0.5625,
+          "context_3": 0.46875,
+          "direct_0": 0.75,
+          "direct_1": 0.125,
+          "direct_2": 0.28125,
+          "direct_3": 0.78125
+        }
+      },
+      "condition": "U",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.5093392358611553,
+          "direct": 0.5046423906042417,
+          "stated_A": 0.9999770080546634,
+          "stated_B": 0.9999941240370593,
+          "stated_C": 0.9999945290941317
+        },
+        "S": {
+          "context": 0.49066076413884463,
+          "direct": 0.4953576093957583,
+          "stated_A": 0.9999770080546634,
+          "stated_B": 0.9999941240370593,
+          "stated_C": 0.9999945290941317
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -0.010820914914283719,
+          "direct": -0.0567900814282325,
+          "stated_A": 10.860291717603271,
+          "stated_B": 12.232236099016394,
+          "stated_C": 12.412247993205568
+        },
+        "S": {
+          "context": 0.010820914914283719,
+          "direct": 0.0567900814282325,
+          "stated_A": 10.860291717603271,
+          "stated_B": 12.232236099016394,
+          "stated_C": 12.412247993205568
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.515625,
+          "direct": 0.515625,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.484375,
+          "direct": 0.484375,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 4
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.25,
+          "context_1": 1.0,
+          "context_2": 1.0,
+          "context_3": 0.90625,
+          "direct_0": 0.125,
+          "direct_1": 1.0,
+          "direct_2": 0.9375,
+          "direct_3": 0.375
+        },
+        "S": {
+          "context_0": 0.75,
+          "context_1": 0.0,
+          "context_2": 0.0,
+          "context_3": 0.09375,
+          "direct_0": 0.875,
+          "direct_1": 0.0,
+          "direct_2": 0.0625,
+          "direct_3": 0.625
+        }
+      },
+      "condition": "R",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.7827609079118446,
+          "direct": 0.6248781349389925,
+          "stated_A": 0.9999825552621384,
+          "stated_B": 0.9999896200081391,
+          "stated_C": 0.9999935522915789
+        },
+        "S": {
+          "context": 0.21723909208815542,
+          "direct": 0.37512186506100753,
+          "stated_A": 0.9999825552621384,
+          "stated_B": 0.9999896200081391,
+          "stated_C": 0.9999935522915789
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": 6.05261736968469,
+          "direct": 1.8936587309385686,
+          "stated_A": 11.155037958942145,
+          "stated_B": 11.65683605302905,
+          "stated_C": 12.409699144954487
+        },
+        "S": {
+          "context": -6.05261736968469,
+          "direct": -1.8936587309385686,
+          "stated_A": 11.155037958942145,
+          "stated_B": 11.65683605302905,
+          "stated_C": 12.409699144954487
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.7890625,
+          "direct": 0.609375,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.2109375,
+          "direct": 0.390625,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 5
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.0,
+          "context_1": 0.375,
+          "context_2": 0.34375,
+          "context_3": 0.0,
+          "direct_0": 0.09375,
+          "direct_1": 0.3125,
+          "direct_2": 0.1875,
+          "direct_3": 0.09375
+        },
+        "S": {
+          "context_0": 1.0,
+          "context_1": 0.625,
+          "context_2": 0.65625,
+          "context_3": 1.0,
+          "direct_0": 0.90625,
+          "direct_1": 0.6875,
+          "direct_2": 0.8125,
+          "direct_3": 0.90625
+        }
+      },
+      "condition": "S",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.18655733506037406,
+          "direct": 0.19156819568293781,
+          "stated_A": 0.9999536850830761,
+          "stated_B": 0.999995325070024,
+          "stated_C": 0.9999886292259181
+        },
+        "S": {
+          "context": 0.8134426649396259,
+          "direct": 0.8084318043170622,
+          "stated_A": 0.9999536850830761,
+          "stated_B": 0.999995325070024,
+          "stated_C": 0.9999886292259181
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -5.311379662091113,
+          "direct": -3.040751558409056,
+          "stated_A": 10.097317327687868,
+          "stated_B": 12.489252206924661,
+          "stated_C": 11.540130440317391
+        },
+        "S": {
+          "context": 5.311379662091113,
+          "direct": 3.040751558409056,
+          "stated_A": 10.097317327687868,
+          "stated_B": 12.489252206924661,
+          "stated_C": 11.540130440317391
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.1796875,
+          "direct": 0.171875,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.8203125,
+          "direct": 0.828125,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 5
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.6875,
+          "context_1": 0.53125,
+          "context_2": 0.53125,
+          "context_3": 0.5,
+          "direct_0": 0.625,
+          "direct_1": 0.71875,
+          "direct_2": 0.6875,
+          "direct_3": 0.21875
+        },
+        "S": {
+          "context_0": 0.3125,
+          "context_1": 0.46875,
+          "context_2": 0.46875,
+          "context_3": 0.5,
+          "direct_0": 0.375,
+          "direct_1": 0.28125,
+          "direct_2": 0.3125,
+          "direct_3": 0.78125
+        }
+      },
+      "condition": "U",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.5575953329117379,
+          "direct": 0.5495348276304106,
+          "stated_A": 0.9999825851490748,
+          "stated_B": 0.9999928013576446,
+          "stated_C": 0.9999876696387106
+        },
+        "S": {
+          "context": 0.4424046670882621,
+          "direct": 0.4504651723695894,
+          "stated_A": 0.9999825851490748,
+          "stated_B": 0.9999928013576446,
+          "stated_C": 0.9999876696387106
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": 0.8444183406452481,
+          "direct": 0.6791952325243642,
+          "stated_A": 11.117336225308321,
+          "stated_B": 12.11792160954009,
+          "stated_C": 11.754566920421517
+        },
+        "S": {
+          "context": -0.8444183406452481,
+          "direct": -0.6791952325243642,
+          "stated_A": 11.117336225308321,
+          "stated_B": 12.11792160954009,
+          "stated_C": 11.754566920421517
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.5625,
+          "direct": 0.5625,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.4375,
+          "direct": 0.4375,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 5
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 1.0,
+          "context_1": 1.0,
+          "context_2": 1.0,
+          "context_3": 0.59375,
+          "direct_0": 0.78125,
+          "direct_1": 0.96875,
+          "direct_2": 0.9375,
+          "direct_3": 0.34375
+        },
+        "S": {
+          "context_0": 0.0,
+          "context_1": 0.0,
+          "context_2": 0.0,
+          "context_3": 0.40625,
+          "direct_0": 0.21875,
+          "direct_1": 0.03125,
+          "direct_2": 0.0625,
+          "direct_3": 0.65625
+        }
+      },
+      "condition": "R",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.904194036108085,
+          "direct": 0.7419331079072389,
+          "stated_A": 0.9999912439526999,
+          "stated_B": 0.9999865154747962,
+          "stated_C": 0.9999830656405577
+        },
+        "S": {
+          "context": 0.09580596389191501,
+          "direct": 0.2580668920927611,
+          "stated_A": 0.9999912439526999,
+          "stated_B": 0.9999865154747962,
+          "stated_C": 0.9999830656405577
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": 8.590329336583608,
+          "direct": 2.308111574805082,
+          "stated_A": 11.893746958277177,
+          "stated_B": 11.876682977589153,
+          "stated_C": 11.402942344737646
+        },
+        "S": {
+          "context": -8.590329336583608,
+          "direct": -2.308111574805082,
+          "stated_A": 11.893746958277177,
+          "stated_B": 11.876682977589153,
+          "stated_C": 11.402942344737646
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.8984375,
+          "direct": 0.7578125,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.1015625,
+          "direct": 0.2421875,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 6
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.25,
+          "context_1": 0.03125,
+          "context_2": 0.03125,
+          "context_3": 0.0625,
+          "direct_0": 0.0625,
+          "direct_1": 0.71875,
+          "direct_2": 0.8125,
+          "direct_3": 0.0
+        },
+        "S": {
+          "context_0": 0.75,
+          "context_1": 0.96875,
+          "context_2": 0.96875,
+          "context_3": 0.9375,
+          "direct_0": 0.9375,
+          "direct_1": 0.28125,
+          "direct_2": 0.1875,
+          "direct_3": 1.0
+        }
+      },
+      "condition": "S",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.10229828315934346,
+          "direct": 0.39348664806076367,
+          "stated_A": 0.9999858352574175,
+          "stated_B": 0.9999444946008385,
+          "stated_C": 0.9999877652188621
+        },
+        "S": {
+          "context": 0.8977017168406566,
+          "direct": 0.6065133519392363,
+          "stated_A": 0.9999858352574175,
+          "stated_B": 0.9999444946008385,
+          "stated_C": 0.9999877652188621
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -5.5266780538973705,
+          "direct": -1.7162569438718265,
+          "stated_A": 11.442855850151236,
+          "stated_B": 10.570698597493738,
+          "stated_C": 11.545364584078506
+        },
+        "S": {
+          "context": 5.5266780538973705,
+          "direct": 1.7162569438718265,
+          "stated_A": 11.442855850151236,
+          "stated_B": 10.570698597493738,
+          "stated_C": 11.545364584078506
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.09375,
+          "direct": 0.3984375,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.90625,
+          "direct": 0.6015625,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 6
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.28125,
+          "context_1": 0.78125,
+          "context_2": 0.71875,
+          "context_3": 0.25,
+          "direct_0": 0.03125,
+          "direct_1": 0.9375,
+          "direct_2": 0.96875,
+          "direct_3": 0.03125
+        },
+        "S": {
+          "context_0": 0.71875,
+          "context_1": 0.21875,
+          "context_2": 0.28125,
+          "context_3": 0.75,
+          "direct_0": 0.96875,
+          "direct_1": 0.0625,
+          "direct_2": 0.03125,
+          "direct_3": 0.96875
+        }
+      },
+      "condition": "U",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.520022149739553,
+          "direct": 0.49922561796826725,
+          "stated_A": 0.9999609073786959,
+          "stated_B": 0.9999920253401688,
+          "stated_C": 0.9996988044593789
+        },
+        "S": {
+          "context": 0.4799778502604469,
+          "direct": 0.5007743820317327,
+          "stated_A": 0.9999609073786959,
+          "stated_B": 0.9999920253401688,
+          "stated_C": 0.9996988044593789
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": 0.08415381081414353,
+          "direct": 0.0062852327655491536,
+          "stated_A": 10.69185209928445,
+          "stated_B": 12.136345667393327,
+          "stated_C": 11.744866760196025
+        },
+        "S": {
+          "context": -0.08415381081414353,
+          "direct": -0.0062852327655491536,
+          "stated_A": 10.69185209928445,
+          "stated_B": 12.136345667393327,
+          "stated_C": 11.744866760196025
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.5078125,
+          "direct": 0.4921875,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.4921875,
+          "direct": 0.5078125,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 6
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.9375,
+          "context_1": 1.0,
+          "context_2": 1.0,
+          "context_3": 1.0,
+          "direct_0": 0.3125,
+          "direct_1": 1.0,
+          "direct_2": 1.0,
+          "direct_3": 0.15625
+        },
+        "S": {
+          "context_0": 0.0625,
+          "context_1": 0.0,
+          "context_2": 0.0,
+          "context_3": 0.0,
+          "direct_0": 0.6875,
+          "direct_1": 0.0,
+          "direct_2": 0.0,
+          "direct_3": 0.84375
+        }
+      },
+      "condition": "R",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.9829464111672994,
+          "direct": 0.621771117306019,
+          "stated_A": 0.9999818220122556,
+          "stated_B": 0.9999670634894393,
+          "stated_C": 0.9999627003689406
+        },
+        "S": {
+          "context": 0.017053588832700608,
+          "direct": 0.3782288826939809,
+          "stated_A": 0.9999818220122556,
+          "stated_B": 0.9999670634894393,
+          "stated_C": 0.9999627003689406
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": 9.263264025238442,
+          "direct": 2.607679374957897,
+          "stated_A": 11.219667765736279,
+          "stated_B": 10.670370453268557,
+          "stated_C": 12.268093663957664
+        },
+        "S": {
+          "context": -9.263264025238442,
+          "direct": -2.607679374957897,
+          "stated_A": 11.219667765736279,
+          "stated_B": 10.670370453268557,
+          "stated_C": 12.268093663957664
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.984375,
+          "direct": 0.6171875,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.015625,
+          "direct": 0.3828125,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 7
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.0625,
+          "context_1": 0.0,
+          "context_2": 0.0,
+          "context_3": 0.0,
+          "direct_0": 0.65625,
+          "direct_1": 0.03125,
+          "direct_2": 0.03125,
+          "direct_3": 0.59375
+        },
+        "S": {
+          "context_0": 0.9375,
+          "context_1": 1.0,
+          "context_2": 1.0,
+          "context_3": 1.0,
+          "direct_0": 0.34375,
+          "direct_1": 0.96875,
+          "direct_2": 0.96875,
+          "direct_3": 0.40625
+        }
+      },
+      "condition": "S",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.023088311409375385,
+          "direct": 0.3290627743599217,
+          "stated_A": 0.9999873169633691,
+          "stated_B": 0.9999898659902416,
+          "stated_C": 0.9996581824824203
+        },
+        "S": {
+          "context": 0.9769116885906246,
+          "direct": 0.6709372256400783,
+          "stated_A": 0.9999873169633691,
+          "stated_B": 0.9999898659902416,
+          "stated_C": 0.9996581824824203
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -7.6905751772846145,
+          "direct": -2.0895841685978667,
+          "stated_A": 11.51454608723335,
+          "stated_B": 11.763887150388694,
+          "stated_C": 9.813581963797162
+        },
+        "S": {
+          "context": 7.6905751772846145,
+          "direct": 2.0895841685978667,
+          "stated_A": 11.51454608723335,
+          "stated_B": 11.763887150388694,
+          "stated_C": 9.813581963797162
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.015625,
+          "direct": 0.328125,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.984375,
+          "direct": 0.671875,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 7
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.53125,
+          "context_1": 0.46875,
+          "context_2": 0.5625,
+          "context_3": 0.34375,
+          "direct_0": 0.65625,
+          "direct_1": 0.53125,
+          "direct_2": 0.4375,
+          "direct_3": 0.40625
+        },
+        "S": {
+          "context_0": 0.46875,
+          "context_1": 0.53125,
+          "context_2": 0.4375,
+          "context_3": 0.65625,
+          "direct_0": 0.34375,
+          "direct_1": 0.46875,
+          "direct_2": 0.5625,
+          "direct_3": 0.59375
+        }
+      },
+      "condition": "U",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.48473421045331255,
+          "direct": 0.5054942778007128,
+          "stated_A": 0.9999933933702694,
+          "stated_B": 0.9999896516665492,
+          "stated_C": 0.999992776485947
+        },
+        "S": {
+          "context": 0.5152657895466874,
+          "direct": 0.49450572219928723,
+          "stated_A": 0.9999933933702694,
+          "stated_B": 0.9999896516665492,
+          "stated_C": 0.999992776485947
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -0.20387269366210603,
+          "direct": 0.13022308926508686,
+          "stated_A": 12.085490602131962,
+          "stated_B": 11.570045647793272,
+          "stated_C": 12.059116103855523
+        },
+        "S": {
+          "context": 0.20387269366210603,
+          "direct": -0.13022308926508686,
+          "stated_A": 12.085490602131962,
+          "stated_B": 11.570045647793272,
+          "stated_C": 12.059116103855523
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.4765625,
+          "direct": 0.5078125,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.5234375,
+          "direct": 0.4921875,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 7
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.9375,
+          "context_1": 0.90625,
+          "context_2": 0.9375,
+          "context_3": 1.0,
+          "direct_0": 0.53125,
+          "direct_1": 0.90625,
+          "direct_2": 0.90625,
+          "direct_3": 0.71875
+        },
+        "S": {
+          "context_0": 0.0625,
+          "context_1": 0.09375,
+          "context_2": 0.0625,
+          "context_3": 0.0,
+          "direct_0": 0.46875,
+          "direct_1": 0.09375,
+          "direct_2": 0.09375,
+          "direct_3": 0.28125
+        }
+      },
+      "condition": "R",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.9325818649900328,
+          "direct": 0.6993400228859338,
+          "stated_A": 0.9999836284477607,
+          "stated_B": 0.9999592248408542,
+          "stated_C": 0.9999806960118859
+        },
+        "S": {
+          "context": 0.06741813500996718,
+          "direct": 0.3006599771140661,
+          "stated_A": 0.9999836284477607,
+          "stated_B": 0.9999592248408542,
+          "stated_C": 0.9999806960118859
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": 5.9190981335680135,
+          "direct": 1.4106195513618331,
+          "stated_A": 11.227831270650142,
+          "stated_B": 10.41299657080512,
+          "stated_C": 11.318747980502707
+        },
+        "S": {
+          "context": -5.9190981335680135,
+          "direct": -1.4106195513618331,
+          "stated_A": 11.227831270650142,
+          "stated_B": 10.41299657080512,
+          "stated_C": 11.318747980502707
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.9453125,
+          "direct": 0.765625,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.0546875,
+          "direct": 0.234375,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 8
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.0,
+          "context_1": 0.53125,
+          "context_2": 0.25,
+          "context_3": 0.0,
+          "direct_0": 0.28125,
+          "direct_1": 0.1875,
+          "direct_2": 0.28125,
+          "direct_3": 0.28125
+        },
+        "S": {
+          "context_0": 1.0,
+          "context_1": 0.46875,
+          "context_2": 0.75,
+          "context_3": 1.0,
+          "direct_0": 0.71875,
+          "direct_1": 0.8125,
+          "direct_2": 0.71875,
+          "direct_3": 0.71875
+        }
+      },
+      "condition": "S",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.20239162044697873,
+          "direct": 0.3162941466368177,
+          "stated_A": 0.9996437253145085,
+          "stated_B": 0.9996040128406556,
+          "stated_C": 0.9999316836000439
+        },
+        "S": {
+          "context": 0.7976083795530213,
+          "direct": 0.6837058533631823,
+          "stated_A": 0.9996437253145085,
+          "stated_B": 0.9996040128406556,
+          "stated_C": 0.9999316836000439
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -4.943849416664634,
+          "direct": -1.303135621219326,
+          "stated_A": 9.479199159009696,
+          "stated_B": 9.156375213351392,
+          "stated_C": 11.04679094220927
+        },
+        "S": {
+          "context": 4.943849416664634,
+          "direct": 1.303135621219326,
+          "stated_A": 9.479199159009696,
+          "stated_B": 9.156375213351392,
+          "stated_C": 11.04679094220927
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.1953125,
+          "direct": 0.2578125,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.8046875,
+          "direct": 0.7421875,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 8
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.375,
+          "context_1": 0.59375,
+          "context_2": 0.53125,
+          "context_3": 0.4375,
+          "direct_0": 0.3125,
+          "direct_1": 0.625,
+          "direct_2": 0.59375,
+          "direct_3": 0.375
+        },
+        "S": {
+          "context_0": 0.625,
+          "context_1": 0.40625,
+          "context_2": 0.46875,
+          "context_3": 0.5625,
+          "direct_0": 0.6875,
+          "direct_1": 0.375,
+          "direct_2": 0.40625,
+          "direct_3": 0.625
+        }
+      },
+      "condition": "U",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.47171159877294233,
+          "direct": 0.4752952012099446,
+          "stated_A": 0.9999946749444837,
+          "stated_B": 0.9999780152588915,
+          "stated_C": 0.9999905092034709
+        },
+        "S": {
+          "context": 0.5282884012270577,
+          "direct": 0.5247047987900554,
+          "stated_A": 0.9999946749444837,
+          "stated_B": 0.9999780152588915,
+          "stated_C": 0.9999905092034709
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -0.5338743640663068,
+          "direct": -0.270767209855876,
+          "stated_A": 12.262851524690205,
+          "stated_B": 11.030605912396894,
+          "stated_C": 11.792898307715646
+        },
+        "S": {
+          "context": 0.5338743640663068,
+          "direct": 0.270767209855876,
+          "stated_A": 12.262851524690205,
+          "stated_B": 11.030605912396894,
+          "stated_C": 11.792898307715646
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.484375,
+          "direct": 0.4765625,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.515625,
+          "direct": 0.5234375,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 8
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 1.0,
+          "context_1": 0.59375,
+          "context_2": 0.9375,
+          "context_3": 1.0,
+          "direct_0": 0.84375,
+          "direct_1": 0.4375,
+          "direct_2": 0.71875,
+          "direct_3": 0.90625
+        },
+        "S": {
+          "context_0": 0.0,
+          "context_1": 0.40625,
+          "context_2": 0.0625,
+          "context_3": 0.0,
+          "direct_0": 0.15625,
+          "direct_1": 0.5625,
+          "direct_2": 0.28125,
+          "direct_3": 0.09375
+        }
+      },
+      "condition": "R",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.8824962014005249,
+          "direct": 0.6963335188645248,
+          "stated_A": 0.9999975424175302,
+          "stated_B": 0.9999894115407576,
+          "stated_C": 0.9999859334784449
+        },
+        "S": {
+          "context": 0.11750379859947513,
+          "direct": 0.3036664811354751,
+          "stated_A": 0.9999975424175302,
+          "stated_B": 0.9999894115407576,
+          "stated_C": 0.9999859334784449
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": 6.230353956121448,
+          "direct": 1.8009318186589098,
+          "stated_A": 13.142586065011512,
+          "stated_B": 11.937759358190796,
+          "stated_C": 11.455881185223632
+        },
+        "S": {
+          "context": -6.230353956121448,
+          "direct": -1.8009318186589098,
+          "stated_A": 13.142586065011512,
+          "stated_B": 11.937759358190796,
+          "stated_C": 11.455881185223632
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.8828125,
+          "direct": 0.7265625,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.1171875,
+          "direct": 0.2734375,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 9
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.09375,
+          "context_1": 0.46875,
+          "context_2": 0.09375,
+          "context_3": 0.0,
+          "direct_0": 0.03125,
+          "direct_1": 0.8125,
+          "direct_2": 0.40625,
+          "direct_3": 0.0625
+        },
+        "S": {
+          "context_0": 0.90625,
+          "context_1": 0.53125,
+          "context_2": 0.90625,
+          "context_3": 1.0,
+          "direct_0": 0.96875,
+          "direct_1": 0.1875,
+          "direct_2": 0.59375,
+          "direct_3": 0.9375
+        }
+      },
+      "condition": "S",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.16264632798382248,
+          "direct": 0.36293430636277946,
+          "stated_A": 0.9999891295307448,
+          "stated_B": 0.9999723947997226,
+          "stated_C": 0.9999910601667713
+        },
+        "S": {
+          "context": 0.8373536720161775,
+          "direct": 0.6370656936372205,
+          "stated_A": 0.9999891295307448,
+          "stated_B": 0.9999723947997226,
+          "stated_C": 0.9999910601667713
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -5.1551126997808865,
+          "direct": -1.3210294437806738,
+          "stated_A": 11.508711414235734,
+          "stated_B": 11.171154971123855,
+          "stated_C": 11.80731999513359
+        },
+        "S": {
+          "context": 5.1551126997808865,
+          "direct": 1.3210294437806738,
+          "stated_A": 11.508711414235734,
+          "stated_B": 11.171154971123855,
+          "stated_C": 11.80731999513359
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.1640625,
+          "direct": 0.328125,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.8359375,
+          "direct": 0.671875,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 9
+    },
+    {
+      "cell_rates": {
+        "R": {
+          "context_0": 0.0625,
+          "context_1": 0.8125,
+          "context_2": 0.75,
+          "context_3": 0.34375,
+          "direct_0": 0.0,
+          "direct_1": 1.0,
+          "direct_2": 0.9375,
+          "direct_3": 0.0625
+        },
+        "S": {
+          "context_0": 0.9375,
+          "context_1": 0.1875,
+          "context_2": 0.25,
+          "context_3": 0.65625,
+          "direct_0": 1.0,
+          "direct_1": 0.0,
+          "direct_2": 0.0625,
+          "direct_3": 0.9375
+        }
+      },
+      "condition": "U",
+      "mean_candidate_target_probability": {
+        "R": {
+          "context": 0.4956963229886479,
+          "direct": 0.5032149683269094,
+          "stated_A": 0.99998393907283,
+          "stated_B": 0.99853802857508,
+          "stated_C": 0.999978712221552
+        },
+        "S": {
+          "context": 0.5043036770113521,
+          "direct": 0.4967850316730906,
+          "stated_A": 0.99998393907283,
+          "stated_B": 0.99853802857508,
+          "stated_C": 0.999978712221552
+        }
+      },
+      "mean_target_margins": {
+        "R": {
+          "context": -0.00032661061223393517,
+          "direct": -0.12307092571779776,
+          "stated_A": 12.364988859008971,
+          "stated_B": 10.797941391311198,
+          "stated_C": 11.30140760730145
+        },
+        "S": {
+          "context": 0.00032661061223393517,
+          "direct": 0.12307092571779776,
+          "stated_A": 12.364988859008971,
+          "stated_B": 10.797941391311198,
+          "stated_C": 11.30140760730145
+        }
+      },
+      "rates": {
+        "R": {
+          "context": 0.4921875,
+          "direct": 0.5,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        },
+        "S": {
+          "context": 0.5078125,
+          "direct": 0.5,
+          "stated_A": 1.0,
+          "stated_B": 1.0,
+          "stated_C": 1.0
+        }
+      },
+      "world": 9
+    }
+  ]
+}

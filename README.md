@@ -18,6 +18,10 @@ The [complete nine-run E1a-long record](E1a_long/) includes the original 60,000-
 
 The [complete, audited pilot record](E23_pilot/) contains all 32 original runs, 16 paired worlds, frozen inputs, calibration smoke output, and the [final report](E23_pilot/report.md). Stated facts were recovered, but **direct recovery of derivable Neptune marks was not established** (50.635% consistent versus 50.439% scrambled). External stepwise scaffolding recovered the marks; it does not demonstrate unprompted rule induction. This pilot is not a substitute for the unavailable full E2/E3 charters.
 
+## E19 — Body-dependent rule extraction (completed)
+
+The [complete E19 record](E19/) contains 48 original R/S/U runs across 16 matched triplets, frozen inputs, reference checks, the [final report](E19/report.md), and world-level analysis. The audit passed, as did all four fixed tests and all stated capability gates. Context-assisted recovery was **89.844% for R**, **87.256% for the opposing S rule**, and approximately **50% for unstructured U**. This supports body-dependent extraction **within the declared four-input finite family**, not a general theory of meaning. The owner authorized an early correctness preview at 5/48 runs; [the exception is documented](E19/EARLY_UNBLINDING_EXCEPTION.md), and E19 was not fully blinded through completion.
+
 ## Block 01 — The Availability Surface
 
 This repository contains a preregistered experiment for measuring where predictive information becomes available in a symbol sequence as two reader budgets increase:
