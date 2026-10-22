@@ -1,0 +1,14 @@
+{
+  "experiment": "E19b", "revision": 1, "base_seed": 20261007,
+  "encodings": ["prose", "emoji"],
+  "runtime": {"host": "Adaluuu", "gpu_name": "NVIDIA GeForce RTX 4060 Ti", "training_precision": "cuda_bf16_autocast", "weights": "float32", "optimizer": "float32", "scoring": "float32", "tf32": false, "threads": 4},
+  "operational_gates": {"smoke_steps": 300, "smoke_every": 100, "min_loss_drop": 0.30, "max_main_hours": 120, "no_competing_compute": true, "resource_check_every": 100},
+  "worlds": 16, "conditions": ["R", "S", "U"], "worked": 128, "withheld": 128,
+  "alpha": 0.01, "capability_gate": 0.9,
+  "transformer": {
+    "d_model": 384, "n_layer": 6, "n_head": 6, "ctx": 64,
+    "dropout": 0.1, "batch": 64, "lr": 0.0003, "weight_decay": 0.1,
+    "warmup_steps": 200, "steps": 60000, "eval_every": 2000,
+    "grad_clip": 1.0
+  }
+}

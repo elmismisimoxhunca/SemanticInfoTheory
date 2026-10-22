@@ -1,0 +1,674 @@
+[
+  {
+    "condition": "R",
+    "encoding": "prose",
+    "id": "w0_prose_R",
+    "seed": 3593004903,
+    "world": 0
+  },
+  {
+    "condition": "R",
+    "encoding": "emoji",
+    "id": "w0_emoji_R",
+    "seed": 3593004903,
+    "world": 0
+  },
+  {
+    "condition": "S",
+    "encoding": "prose",
+    "id": "w0_prose_S",
+    "seed": 3593004903,
+    "world": 0
+  },
+  {
+    "condition": "S",
+    "encoding": "emoji",
+    "id": "w0_emoji_S",
+    "seed": 3593004903,
+    "world": 0
+  },
+  {
+    "condition": "U",
+    "encoding": "prose",
+    "id": "w0_prose_U",
+    "seed": 3593004903,
+    "world": 0
+  },
+  {
+    "condition": "U",
+    "encoding": "emoji",
+    "id": "w0_emoji_U",
+    "seed": 3593004903,
+    "world": 0
+  },
+  {
+    "condition": "R",
+    "encoding": "emoji",
+    "id": "w1_emoji_R",
+    "seed": 2847286353,
+    "world": 1
+  },
+  {
+    "condition": "R",
+    "encoding": "prose",
+    "id": "w1_prose_R",
+    "seed": 2847286353,
+    "world": 1
+  },
+  {
+    "condition": "U",
+    "encoding": "emoji",
+    "id": "w1_emoji_U",
+    "seed": 2847286353,
+    "world": 1
+  },
+  {
+    "condition": "U",
+    "encoding": "prose",
+    "id": "w1_prose_U",
+    "seed": 2847286353,
+    "world": 1
+  },
+  {
+    "condition": "S",
+    "encoding": "emoji",
+    "id": "w1_emoji_S",
+    "seed": 2847286353,
+    "world": 1
+  },
+  {
+    "condition": "S",
+    "encoding": "prose",
+    "id": "w1_prose_S",
+    "seed": 2847286353,
+    "world": 1
+  },
+  {
+    "condition": "S",
+    "encoding": "prose",
+    "id": "w2_prose_S",
+    "seed": 2591371844,
+    "world": 2
+  },
+  {
+    "condition": "S",
+    "encoding": "emoji",
+    "id": "w2_emoji_S",
+    "seed": 2591371844,
+    "world": 2
+  },
+  {
+    "condition": "R",
+    "encoding": "prose",
+    "id": "w2_prose_R",
+    "seed": 2591371844,
+    "world": 2
+  },
+  {
+    "condition": "R",
+    "encoding": "emoji",
+    "id": "w2_emoji_R",
+    "seed": 2591371844,
+    "world": 2
+  },
+  {
+    "condition": "U",
+    "encoding": "prose",
+    "id": "w2_prose_U",
+    "seed": 2591371844,
+    "world": 2
+  },
+  {
+    "condition": "U",
+    "encoding": "emoji",
+    "id": "w2_emoji_U",
+    "seed": 2591371844,
+    "world": 2
+  },
+  {
+    "condition": "S",
+    "encoding": "emoji",
+    "id": "w3_emoji_S",
+    "seed": 3159294490,
+    "world": 3
+  },
+  {
+    "condition": "S",
+    "encoding": "prose",
+    "id": "w3_prose_S",
+    "seed": 3159294490,
+    "world": 3
+  },
+  {
+    "condition": "U",
+    "encoding": "emoji",
+    "id": "w3_emoji_U",
+    "seed": 3159294490,
+    "world": 3
+  },
+  {
+    "condition": "U",
+    "encoding": "prose",
+    "id": "w3_prose_U",
+    "seed": 3159294490,
+    "world": 3
+  },
+  {
+    "condition": "R",
+    "encoding": "emoji",
+    "id": "w3_emoji_R",
+    "seed": 3159294490,
+    "world": 3
+  },
+  {
+    "condition": "R",
+    "encoding": "prose",
+    "id": "w3_prose_R",
+    "seed": 3159294490,
+    "world": 3
+  },
+  {
+    "condition": "U",
+    "encoding": "prose",
+    "id": "w4_prose_U",
+    "seed": 2607885890,
+    "world": 4
+  },
+  {
+    "condition": "U",
+    "encoding": "emoji",
+    "id": "w4_emoji_U",
+    "seed": 2607885890,
+    "world": 4
+  },
+  {
+    "condition": "R",
+    "encoding": "prose",
+    "id": "w4_prose_R",
+    "seed": 2607885890,
+    "world": 4
+  },
+  {
+    "condition": "R",
+    "encoding": "emoji",
+    "id": "w4_emoji_R",
+    "seed": 2607885890,
+    "world": 4
+  },
+  {
+    "condition": "S",
+    "encoding": "prose",
+    "id": "w4_prose_S",
+    "seed": 2607885890,
+    "world": 4
+  },
+  {
+    "condition": "S",
+    "encoding": "emoji",
+    "id": "w4_emoji_S",
+    "seed": 2607885890,
+    "world": 4
+  },
+  {
+    "condition": "U",
+    "encoding": "emoji",
+    "id": "w5_emoji_U",
+    "seed": 3272579949,
+    "world": 5
+  },
+  {
+    "condition": "U",
+    "encoding": "prose",
+    "id": "w5_prose_U",
+    "seed": 3272579949,
+    "world": 5
+  },
+  {
+    "condition": "S",
+    "encoding": "emoji",
+    "id": "w5_emoji_S",
+    "seed": 3272579949,
+    "world": 5
+  },
+  {
+    "condition": "S",
+    "encoding": "prose",
+    "id": "w5_prose_S",
+    "seed": 3272579949,
+    "world": 5
+  },
+  {
+    "condition": "R",
+    "encoding": "emoji",
+    "id": "w5_emoji_R",
+    "seed": 3272579949,
+    "world": 5
+  },
+  {
+    "condition": "R",
+    "encoding": "prose",
+    "id": "w5_prose_R",
+    "seed": 3272579949,
+    "world": 5
+  },
+  {
+    "condition": "R",
+    "encoding": "prose",
+    "id": "w6_prose_R",
+    "seed": 4030010525,
+    "world": 6
+  },
+  {
+    "condition": "R",
+    "encoding": "emoji",
+    "id": "w6_emoji_R",
+    "seed": 4030010525,
+    "world": 6
+  },
+  {
+    "condition": "S",
+    "encoding": "prose",
+    "id": "w6_prose_S",
+    "seed": 4030010525,
+    "world": 6
+  },
+  {
+    "condition": "S",
+    "encoding": "emoji",
+    "id": "w6_emoji_S",
+    "seed": 4030010525,
+    "world": 6
+  },
+  {
+    "condition": "U",
+    "encoding": "prose",
+    "id": "w6_prose_U",
+    "seed": 4030010525,
+    "world": 6
+  },
+  {
+    "condition": "U",
+    "encoding": "emoji",
+    "id": "w6_emoji_U",
+    "seed": 4030010525,
+    "world": 6
+  },
+  {
+    "condition": "R",
+    "encoding": "emoji",
+    "id": "w7_emoji_R",
+    "seed": 546675423,
+    "world": 7
+  },
+  {
+    "condition": "R",
+    "encoding": "prose",
+    "id": "w7_prose_R",
+    "seed": 546675423,
+    "world": 7
+  },
+  {
+    "condition": "U",
+    "encoding": "emoji",
+    "id": "w7_emoji_U",
+    "seed": 546675423,
+    "world": 7
+  },
+  {
+    "condition": "U",
+    "encoding": "prose",
+    "id": "w7_prose_U",
+    "seed": 546675423,
+    "world": 7
+  },
+  {
+    "condition": "S",
+    "encoding": "emoji",
+    "id": "w7_emoji_S",
+    "seed": 546675423,
+    "world": 7
+  },
+  {
+    "condition": "S",
+    "encoding": "prose",
+    "id": "w7_prose_S",
+    "seed": 546675423,
+    "world": 7
+  },
+  {
+    "condition": "S",
+    "encoding": "prose",
+    "id": "w8_prose_S",
+    "seed": 2876007160,
+    "world": 8
+  },
+  {
+    "condition": "S",
+    "encoding": "emoji",
+    "id": "w8_emoji_S",
+    "seed": 2876007160,
+    "world": 8
+  },
+  {
+    "condition": "R",
+    "encoding": "prose",
+    "id": "w8_prose_R",
+    "seed": 2876007160,
+    "world": 8
+  },
+  {
+    "condition": "R",
+    "encoding": "emoji",
+    "id": "w8_emoji_R",
+    "seed": 2876007160,
+    "world": 8
+  },
+  {
+    "condition": "U",
+    "encoding": "prose",
+    "id": "w8_prose_U",
+    "seed": 2876007160,
+    "world": 8
+  },
+  {
+    "condition": "U",
+    "encoding": "emoji",
+    "id": "w8_emoji_U",
+    "seed": 2876007160,
+    "world": 8
+  },
+  {
+    "condition": "S",
+    "encoding": "emoji",
+    "id": "w9_emoji_S",
+    "seed": 1127719695,
+    "world": 9
+  },
+  {
+    "condition": "S",
+    "encoding": "prose",
+    "id": "w9_prose_S",
+    "seed": 1127719695,
+    "world": 9
+  },
+  {
+    "condition": "U",
+    "encoding": "emoji",
+    "id": "w9_emoji_U",
+    "seed": 1127719695,
+    "world": 9
+  },
+  {
+    "condition": "U",
+    "encoding": "prose",
+    "id": "w9_prose_U",
+    "seed": 1127719695,
+    "world": 9
+  },
+  {
+    "condition": "R",
+    "encoding": "emoji",
+    "id": "w9_emoji_R",
+    "seed": 1127719695,
+    "world": 9
+  },
+  {
+    "condition": "R",
+    "encoding": "prose",
+    "id": "w9_prose_R",
+    "seed": 1127719695,
+    "world": 9
+  },
+  {
+    "condition": "U",
+    "encoding": "prose",
+    "id": "w10_prose_U",
+    "seed": 950645228,
+    "world": 10
+  },
+  {
+    "condition": "U",
+    "encoding": "emoji",
+    "id": "w10_emoji_U",
+    "seed": 950645228,
+    "world": 10
+  },
+  {
+    "condition": "R",
+    "encoding": "prose",
+    "id": "w10_prose_R",
+    "seed": 950645228,
+    "world": 10
+  },
+  {
+    "condition": "R",
+    "encoding": "emoji",
+    "id": "w10_emoji_R",
+    "seed": 950645228,
+    "world": 10
+  },
+  {
+    "condition": "S",
+    "encoding": "prose",
+    "id": "w10_prose_S",
+    "seed": 950645228,
+    "world": 10
+  },
+  {
+    "condition": "S",
+    "encoding": "emoji",
+    "id": "w10_emoji_S",
+    "seed": 950645228,
+    "world": 10
+  },
+  {
+    "condition": "U",
+    "encoding": "emoji",
+    "id": "w11_emoji_U",
+    "seed": 578197982,
+    "world": 11
+  },
+  {
+    "condition": "U",
+    "encoding": "prose",
+    "id": "w11_prose_U",
+    "seed": 578197982,
+    "world": 11
+  },
+  {
+    "condition": "S",
+    "encoding": "emoji",
+    "id": "w11_emoji_S",
+    "seed": 578197982,
+    "world": 11
+  },
+  {
+    "condition": "S",
+    "encoding": "prose",
+    "id": "w11_prose_S",
+    "seed": 578197982,
+    "world": 11
+  },
+  {
+    "condition": "R",
+    "encoding": "emoji",
+    "id": "w11_emoji_R",
+    "seed": 578197982,
+    "world": 11
+  },
+  {
+    "condition": "R",
+    "encoding": "prose",
+    "id": "w11_prose_R",
+    "seed": 578197982,
+    "world": 11
+  },
+  {
+    "condition": "R",
+    "encoding": "prose",
+    "id": "w12_prose_R",
+    "seed": 1759886789,
+    "world": 12
+  },
+  {
+    "condition": "R",
+    "encoding": "emoji",
+    "id": "w12_emoji_R",
+    "seed": 1759886789,
+    "world": 12
+  },
+  {
+    "condition": "S",
+    "encoding": "prose",
+    "id": "w12_prose_S",
+    "seed": 1759886789,
+    "world": 12
+  },
+  {
+    "condition": "S",
+    "encoding": "emoji",
+    "id": "w12_emoji_S",
+    "seed": 1759886789,
+    "world": 12
+  },
+  {
+    "condition": "U",
+    "encoding": "prose",
+    "id": "w12_prose_U",
+    "seed": 1759886789,
+    "world": 12
+  },
+  {
+    "condition": "U",
+    "encoding": "emoji",
+    "id": "w12_emoji_U",
+    "seed": 1759886789,
+    "world": 12
+  },
+  {
+    "condition": "R",
+    "encoding": "emoji",
+    "id": "w13_emoji_R",
+    "seed": 4031679452,
+    "world": 13
+  },
+  {
+    "condition": "R",
+    "encoding": "prose",
+    "id": "w13_prose_R",
+    "seed": 4031679452,
+    "world": 13
+  },
+  {
+    "condition": "U",
+    "encoding": "emoji",
+    "id": "w13_emoji_U",
+    "seed": 4031679452,
+    "world": 13
+  },
+  {
+    "condition": "U",
+    "encoding": "prose",
+    "id": "w13_prose_U",
+    "seed": 4031679452,
+    "world": 13
+  },
+  {
+    "condition": "S",
+    "encoding": "emoji",
+    "id": "w13_emoji_S",
+    "seed": 4031679452,
+    "world": 13
+  },
+  {
+    "condition": "S",
+    "encoding": "prose",
+    "id": "w13_prose_S",
+    "seed": 4031679452,
+    "world": 13
+  },
+  {
+    "condition": "S",
+    "encoding": "prose",
+    "id": "w14_prose_S",
+    "seed": 621120282,
+    "world": 14
+  },
+  {
+    "condition": "S",
+    "encoding": "emoji",
+    "id": "w14_emoji_S",
+    "seed": 621120282,
+    "world": 14
+  },
+  {
+    "condition": "R",
+    "encoding": "prose",
+    "id": "w14_prose_R",
+    "seed": 621120282,
+    "world": 14
+  },
+  {
+    "condition": "R",
+    "encoding": "emoji",
+    "id": "w14_emoji_R",
+    "seed": 621120282,
+    "world": 14
+  },
+  {
+    "condition": "U",
+    "encoding": "prose",
+    "id": "w14_prose_U",
+    "seed": 621120282,
+    "world": 14
+  },
+  {
+    "condition": "U",
+    "encoding": "emoji",
+    "id": "w14_emoji_U",
+    "seed": 621120282,
+    "world": 14
+  },
+  {
+    "condition": "S",
+    "encoding": "emoji",
+    "id": "w15_emoji_S",
+    "seed": 1101262240,
+    "world": 15
+  },
+  {
+    "condition": "S",
+    "encoding": "prose",
+    "id": "w15_prose_S",
+    "seed": 1101262240,
+    "world": 15
+  },
+  {
+    "condition": "U",
+    "encoding": "emoji",
+    "id": "w15_emoji_U",
+    "seed": 1101262240,
+    "world": 15
+  },
+  {
+    "condition": "U",
+    "encoding": "prose",
+    "id": "w15_prose_U",
+    "seed": 1101262240,
+    "world": 15
+  },
+  {
+    "condition": "R",
+    "encoding": "emoji",
+    "id": "w15_emoji_R",
+    "seed": 1101262240,
+    "world": 15
+  },
+  {
+    "condition": "R",
+    "encoding": "prose",
+    "id": "w15_prose_R",
+    "seed": 1101262240,
+    "world": 15
+  }
+]

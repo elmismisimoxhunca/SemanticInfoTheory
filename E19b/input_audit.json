@@ -1,0 +1,703 @@
+{
+  "books": {
+    "w-1_emoji_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w-1_emoji_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w-1_emoji_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w-1_prose_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w-1_prose_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w-1_prose_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w0_emoji_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w0_emoji_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w0_emoji_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w0_prose_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w0_prose_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w0_prose_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w10_emoji_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w10_emoji_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w10_emoji_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w10_prose_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w10_prose_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w10_prose_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w11_emoji_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w11_emoji_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w11_emoji_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w11_prose_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w11_prose_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w11_prose_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w12_emoji_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w12_emoji_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w12_emoji_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w12_prose_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w12_prose_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w12_prose_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w13_emoji_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w13_emoji_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w13_emoji_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w13_prose_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w13_prose_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w13_prose_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w14_emoji_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w14_emoji_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w14_emoji_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w14_prose_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w14_prose_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w14_prose_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w15_emoji_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w15_emoji_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w15_emoji_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w15_prose_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w15_prose_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w15_prose_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w1_emoji_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w1_emoji_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w1_emoji_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w1_prose_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w1_prose_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w1_prose_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w2_emoji_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w2_emoji_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w2_emoji_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w2_prose_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w2_prose_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w2_prose_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w3_emoji_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w3_emoji_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w3_emoji_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w3_prose_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w3_prose_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w3_prose_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w4_emoji_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w4_emoji_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w4_emoji_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w4_prose_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w4_prose_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w4_prose_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w5_emoji_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w5_emoji_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w5_emoji_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w5_prose_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w5_prose_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w5_prose_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w6_emoji_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w6_emoji_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w6_emoji_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w6_prose_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w6_prose_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w6_prose_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w7_emoji_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w7_emoji_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w7_emoji_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w7_prose_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w7_prose_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w7_prose_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w8_emoji_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w8_emoji_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w8_emoji_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w8_prose_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w8_prose_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w8_prose_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w9_emoji_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w9_emoji_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w9_emoji_U": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w9_prose_R": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w9_prose_S": {
+      "queries": 896,
+      "tokens": 4480
+    },
+    "w9_prose_U": {
+      "queries": 896,
+      "tokens": 4480
+    }
+  },
+  "checks": {
+    "-1": {
+      "balanced_single_input_output_marginals": true,
+      "compatible_functions": {
+        "R": 1,
+        "S": 1,
+        "U": 0
+      },
+      "counterfactual_input_flips": true,
+      "five_token_records": true,
+      "identical_decoded_encodings": true,
+      "learner_trained": false,
+      "matched_token_histograms": true,
+      "number": -1,
+      "query_tokens": 18,
+      "withheld": 128,
+      "worked": 128
+    },
+    "0": {
+      "balanced_single_input_output_marginals": true,
+      "compatible_functions": {
+        "R": 1,
+        "S": 1,
+        "U": 0
+      },
+      "counterfactual_input_flips": true,
+      "five_token_records": true,
+      "identical_decoded_encodings": true,
+      "learner_trained": false,
+      "matched_token_histograms": true,
+      "number": 0,
+      "query_tokens": 18,
+      "withheld": 128,
+      "worked": 128
+    },
+    "1": {
+      "balanced_single_input_output_marginals": true,
+      "compatible_functions": {
+        "R": 1,
+        "S": 1,
+        "U": 0
+      },
+      "counterfactual_input_flips": true,
+      "five_token_records": true,
+      "identical_decoded_encodings": true,
+      "learner_trained": false,
+      "matched_token_histograms": true,
+      "number": 1,
+      "query_tokens": 18,
+      "withheld": 128,
+      "worked": 128
+    },
+    "10": {
+      "balanced_single_input_output_marginals": true,
+      "compatible_functions": {
+        "R": 1,
+        "S": 1,
+        "U": 0
+      },
+      "counterfactual_input_flips": true,
+      "five_token_records": true,
+      "identical_decoded_encodings": true,
+      "learner_trained": false,
+      "matched_token_histograms": true,
+      "number": 10,
+      "query_tokens": 18,
+      "withheld": 128,
+      "worked": 128
+    },
+    "11": {
+      "balanced_single_input_output_marginals": true,
+      "compatible_functions": {
+        "R": 1,
+        "S": 1,
+        "U": 0
+      },
+      "counterfactual_input_flips": true,
+      "five_token_records": true,
+      "identical_decoded_encodings": true,
+      "learner_trained": false,
+      "matched_token_histograms": true,
+      "number": 11,
+      "query_tokens": 18,
+      "withheld": 128,
+      "worked": 128
+    },
+    "12": {
+      "balanced_single_input_output_marginals": true,
+      "compatible_functions": {
+        "R": 1,
+        "S": 1,
+        "U": 0
+      },
+      "counterfactual_input_flips": true,
+      "five_token_records": true,
+      "identical_decoded_encodings": true,
+      "learner_trained": false,
+      "matched_token_histograms": true,
+      "number": 12,
+      "query_tokens": 18,
+      "withheld": 128,
+      "worked": 128
+    },
+    "13": {
+      "balanced_single_input_output_marginals": true,
+      "compatible_functions": {
+        "R": 1,
+        "S": 1,
+        "U": 0
+      },
+      "counterfactual_input_flips": true,
+      "five_token_records": true,
+      "identical_decoded_encodings": true,
+      "learner_trained": false,
+      "matched_token_histograms": true,
+      "number": 13,
+      "query_tokens": 18,
+      "withheld": 128,
+      "worked": 128
+    },
+    "14": {
+      "balanced_single_input_output_marginals": true,
+      "compatible_functions": {
+        "R": 1,
+        "S": 1,
+        "U": 0
+      },
+      "counterfactual_input_flips": true,
+      "five_token_records": true,
+      "identical_decoded_encodings": true,
+      "learner_trained": false,
+      "matched_token_histograms": true,
+      "number": 14,
+      "query_tokens": 18,
+      "withheld": 128,
+      "worked": 128
+    },
+    "15": {
+      "balanced_single_input_output_marginals": true,
+      "compatible_functions": {
+        "R": 1,
+        "S": 1,
+        "U": 0
+      },
+      "counterfactual_input_flips": true,
+      "five_token_records": true,
+      "identical_decoded_encodings": true,
+      "learner_trained": false,
+      "matched_token_histograms": true,
+      "number": 15,
+      "query_tokens": 18,
+      "withheld": 128,
+      "worked": 128
+    },
+    "2": {
+      "balanced_single_input_output_marginals": true,
+      "compatible_functions": {
+        "R": 1,
+        "S": 1,
+        "U": 0
+      },
+      "counterfactual_input_flips": true,
+      "five_token_records": true,
+      "identical_decoded_encodings": true,
+      "learner_trained": false,
+      "matched_token_histograms": true,
+      "number": 2,
+      "query_tokens": 18,
+      "withheld": 128,
+      "worked": 128
+    },
+    "3": {
+      "balanced_single_input_output_marginals": true,
+      "compatible_functions": {
+        "R": 1,
+        "S": 1,
+        "U": 0
+      },
+      "counterfactual_input_flips": true,
+      "five_token_records": true,
+      "identical_decoded_encodings": true,
+      "learner_trained": false,
+      "matched_token_histograms": true,
+      "number": 3,
+      "query_tokens": 18,
+      "withheld": 128,
+      "worked": 128
+    },
+    "4": {
+      "balanced_single_input_output_marginals": true,
+      "compatible_functions": {
+        "R": 1,
+        "S": 1,
+        "U": 0
+      },
+      "counterfactual_input_flips": true,
+      "five_token_records": true,
+      "identical_decoded_encodings": true,
+      "learner_trained": false,
+      "matched_token_histograms": true,
+      "number": 4,
+      "query_tokens": 18,
+      "withheld": 128,
+      "worked": 128
+    },
+    "5": {
+      "balanced_single_input_output_marginals": true,
+      "compatible_functions": {
+        "R": 1,
+        "S": 1,
+        "U": 0
+      },
+      "counterfactual_input_flips": true,
+      "five_token_records": true,
+      "identical_decoded_encodings": true,
+      "learner_trained": false,
+      "matched_token_histograms": true,
+      "number": 5,
+      "query_tokens": 18,
+      "withheld": 128,
+      "worked": 128
+    },
+    "6": {
+      "balanced_single_input_output_marginals": true,
+      "compatible_functions": {
+        "R": 1,
+        "S": 1,
+        "U": 0
+      },
+      "counterfactual_input_flips": true,
+      "five_token_records": true,
+      "identical_decoded_encodings": true,
+      "learner_trained": false,
+      "matched_token_histograms": true,
+      "number": 6,
+      "query_tokens": 18,
+      "withheld": 128,
+      "worked": 128
+    },
+    "7": {
+      "balanced_single_input_output_marginals": true,
+      "compatible_functions": {
+        "R": 1,
+        "S": 1,
+        "U": 0
+      },
+      "counterfactual_input_flips": true,
+      "five_token_records": true,
+      "identical_decoded_encodings": true,
+      "learner_trained": false,
+      "matched_token_histograms": true,
+      "number": 7,
+      "query_tokens": 18,
+      "withheld": 128,
+      "worked": 128
+    },
+    "8": {
+      "balanced_single_input_output_marginals": true,
+      "compatible_functions": {
+        "R": 1,
+        "S": 1,
+        "U": 0
+      },
+      "counterfactual_input_flips": true,
+      "five_token_records": true,
+      "identical_decoded_encodings": true,
+      "learner_trained": false,
+      "matched_token_histograms": true,
+      "number": 8,
+      "query_tokens": 18,
+      "withheld": 128,
+      "worked": 128
+    },
+    "9": {
+      "balanced_single_input_output_marginals": true,
+      "compatible_functions": {
+        "R": 1,
+        "S": 1,
+        "U": 0
+      },
+      "counterfactual_input_flips": true,
+      "five_token_records": true,
+      "identical_decoded_encodings": true,
+      "learner_trained": false,
+      "matched_token_histograms": true,
+      "number": 9,
+      "query_tokens": 18,
+      "withheld": 128,
+      "worked": 128
+    }
+  }
+}

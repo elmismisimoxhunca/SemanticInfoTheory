@@ -1,0 +1,56 @@
+{
+  "utc": "2026-10-12T00:46:26.633670+00:00",
+  "purpose": "Cheap post-experiment matched-renaming symmetry / encoding integrity diagnostic",
+  "device": "CPU FP32",
+  "architecture": {
+    "d_model": 384,
+    "n_layer": 6,
+    "n_head": 6,
+    "ctx": 64,
+    "dropout": 0.1,
+    "batch": 64,
+    "lr": 0.0003,
+    "weight_decay": 0.1,
+    "warmup_steps": 200,
+    "steps": 60000,
+    "eval_every": 2000,
+    "grad_clip": 1.0
+  },
+  "vocabulary_size": 17787,
+  "batch": 2,
+  "optimizer_steps": 3,
+  "paired_dropout": true,
+  "ordering": "Identical prose ordering for renaming diagnostic; not the role-first experimental emoji input",
+  "decoded_book_query_target_pairs_checked": 48,
+  "initial": {
+    "hidden_max_abs": 0.0,
+    "mapped_logits_max_abs": 0.0
+  },
+  "training_steps": [
+    {
+      "step": 1,
+      "hidden_max_abs": 0.0,
+      "mapped_logits_max_abs": 0.0,
+      "loss_abs_difference": 0.0,
+      "mapped_parameter_max_abs_after_update": 3.335161125050945e-08
+    },
+    {
+      "step": 2,
+      "hidden_max_abs": 1.5497207641601562e-06,
+      "mapped_logits_max_abs": 1.6689300537109375e-06,
+      "loss_abs_difference": 0.0,
+      "mapped_parameter_max_abs_after_update": 3.336685949761886e-08
+    },
+    {
+      "step": 3,
+      "hidden_max_abs": 1.430511474609375e-06,
+      "mapped_logits_max_abs": 1.9073486328125e-06,
+      "loss_abs_difference": 0.0,
+      "mapped_parameter_max_abs_after_update": 3.337163434480317e-08
+    }
+  ],
+  "all_preexisting_E19b_files_hash_unchanged": true,
+  "protected_file_count": 472,
+  "limitations": "Short CPU diagnostic, not CUDA BF16 replication, long-run stability test, or ordering-effect attribution. Training tolerances fixed in script before execution.",
+  "status": "passed"
+}

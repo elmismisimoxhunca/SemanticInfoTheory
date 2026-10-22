@@ -1,0 +1,194 @@
+{
+  "worlds": 16,
+  "simulations_per_scenario": 20000,
+  "seed": 2026101902,
+  "alpha": 0.01,
+  "assumptions": "Hypothetical bounded Gaussian world propensities; R/S share correlation .5 before clipping. Emoji propensity adds stated bias and independent encoding SD. Conditional paired Bernoulli correctness has joint probability pq+overlap*(min(p,q)-pq); independent items within world only for simulation. U R/S scores exactly complementary; U world SD .05, encoding SD .04. Gates use shared world SD .015 and independent cell SD .01, clipped probabilities, binomial A/B 256 and C 128. Gate difficulty independent of context difficulty. These assumptions are not outcomes or fitted estimates.",
+  "limitations": "Conditional scenario power, not guarantees or evidence. Clipping alters nominal means/SDs. Error-overlap and between-world heterogeneity matter. No world-count or main-outcome adaptation.",
+  "scenarios": [
+    {
+      "assumptions": {
+        "name": "modest_shared",
+        "accuracy": 0.65,
+        "world_sd": 0.1,
+        "encoding_sd": 0.04,
+        "bias": 0.0,
+        "overlap": 0.8,
+        "gate": 0.98
+      },
+      "full_conjunction_power": 0.8693,
+      "monte_carlo_ci95": [
+        0.8645574980532794,
+        0.8739006641156816
+      ],
+      "monte_carlo_se": 0.002383458726305115,
+      "component_probabilities": {
+        "eight_superiority": 0.8693,
+        "both_equivalence": 1.0,
+        "both_agreement": 1.0,
+        "all_18_gates": 1.0
+      }
+    },
+    {
+      "assumptions": {
+        "name": "moderate_shared",
+        "accuracy": 0.8,
+        "world_sd": 0.1,
+        "encoding_sd": 0.04,
+        "bias": 0.0,
+        "overlap": 0.8,
+        "gate": 0.98
+      },
+      "full_conjunction_power": 1.0,
+      "monte_carlo_ci95": [
+        0.9998079639438954,
+        0.9999999999999999
+      ],
+      "monte_carlo_se": 0.0,
+      "component_probabilities": {
+        "eight_superiority": 1.0,
+        "both_equivalence": 1.0,
+        "both_agreement": 1.0,
+        "all_18_gates": 1.0
+      }
+    },
+    {
+      "assumptions": {
+        "name": "strong_shared",
+        "accuracy": 0.9,
+        "world_sd": 0.07,
+        "encoding_sd": 0.03,
+        "bias": 0.0,
+        "overlap": 0.8,
+        "gate": 0.98
+      },
+      "full_conjunction_power": 1.0,
+      "monte_carlo_ci95": [
+        0.9998079639438954,
+        0.9999999999999999
+      ],
+      "monte_carlo_se": 0.0,
+      "component_probabilities": {
+        "eight_superiority": 1.0,
+        "both_equivalence": 1.0,
+        "both_agreement": 1.0,
+        "all_18_gates": 1.0
+      }
+    },
+    {
+      "assumptions": {
+        "name": "moderate_independent_errors",
+        "accuracy": 0.8,
+        "world_sd": 0.1,
+        "encoding_sd": 0.04,
+        "bias": 0.0,
+        "overlap": 0.0,
+        "gate": 0.98
+      },
+      "full_conjunction_power": 0.0,
+      "monte_carlo_ci95": [
+        0.0,
+        0.00019203605610462553
+      ],
+      "monte_carlo_se": 0.0,
+      "component_probabilities": {
+        "eight_superiority": 1.0,
+        "both_equivalence": 0.99885,
+        "both_agreement": 0.0,
+        "all_18_gates": 1.0
+      }
+    },
+    {
+      "assumptions": {
+        "name": "encoding_bias",
+        "accuracy": 0.8,
+        "world_sd": 0.1,
+        "encoding_sd": 0.04,
+        "bias": -0.09,
+        "overlap": 0.8,
+        "gate": 0.98
+      },
+      "full_conjunction_power": 0.00495,
+      "monte_carlo_ci95": [
+        0.004067872006368984,
+        0.006022262892780206
+      ],
+      "monte_carlo_se": 0.0004962608940869712,
+      "component_probabilities": {
+        "eight_superiority": 0.9984,
+        "both_equivalence": 0.00495,
+        "both_agreement": 1.0,
+        "all_18_gates": 1.0
+      }
+    },
+    {
+      "assumptions": {
+        "name": "heterogeneous",
+        "accuracy": 0.8,
+        "world_sd": 0.18,
+        "encoding_sd": 0.1,
+        "bias": 0.0,
+        "overlap": 0.5,
+        "gate": 0.98
+      },
+      "full_conjunction_power": 0.2652,
+      "monte_carlo_ci95": [
+        0.2591275824321686,
+        0.2713625976997781
+      ],
+      "monte_carlo_se": 0.003121449663217397,
+      "component_probabilities": {
+        "eight_superiority": 0.98835,
+        "both_equivalence": 0.62385,
+        "both_agreement": 0.338,
+        "all_18_gates": 1.0
+      }
+    },
+    {
+      "assumptions": {
+        "name": "borderline_capability",
+        "accuracy": 0.85,
+        "world_sd": 0.08,
+        "encoding_sd": 0.03,
+        "bias": 0.0,
+        "overlap": 0.8,
+        "gate": 0.905
+      },
+      "full_conjunction_power": 0.12295,
+      "monte_carlo_ci95": [
+        0.11847123987540446,
+        0.12757357451450402
+      ],
+      "monte_carlo_se": 0.002321995881779294,
+      "component_probabilities": {
+        "eight_superiority": 1.0,
+        "both_equivalence": 1.0,
+        "both_agreement": 1.0,
+        "all_18_gates": 0.12295
+      }
+    },
+    {
+      "assumptions": {
+        "name": "chance_negative_control",
+        "accuracy": 0.5,
+        "world_sd": 0.1,
+        "encoding_sd": 0.04,
+        "bias": 0.0,
+        "overlap": 0.8,
+        "gate": 0.98
+      },
+      "full_conjunction_power": 5e-05,
+      "monte_carlo_ci95": [
+        8.826282272974824e-06,
+        0.0002831905702260402
+      ],
+      "monte_carlo_se": 4.999874998437461e-05,
+      "component_probabilities": {
+        "eight_superiority": 5e-05,
+        "both_equivalence": 1.0,
+        "both_agreement": 1.0,
+        "all_18_gates": 1.0
+      }
+    }
+  ]
+}

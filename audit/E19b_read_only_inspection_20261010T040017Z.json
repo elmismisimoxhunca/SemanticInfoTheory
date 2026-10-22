@@ -1,0 +1,1397 @@
+{
+  "inspection": "owner-authorized read-only partial scientific-result inspection / early unblinding",
+  "authorization": "User: Inspect, log it as a read only inspection",
+  "utc": "2026-10-10T04:00:17.380204+00:00",
+  "scope": "Snapshot of saved final60000 records; descriptive means use only complete six-run worlds. Not full-grid audit or prespecified decision. No significance tests, checkpoint selection, calibration inspection, code/settings/seal changes or process actions. Only this separate audit log is written.",
+  "saved_runs": 49,
+  "planned_runs": 96,
+  "complete_worlds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "descriptive_final60000_means": [
+    {
+      "encoding": "prose",
+      "condition": "R",
+      "worlds": 8,
+      "context_R": 0.9150390625,
+      "context_S": 0.0849609375,
+      "direct_own_or_R": 0.7041015625,
+      "stated": {
+        "stated_A": 1,
+        "stated_B": 1,
+        "stated_C": 0.9990234375
+      }
+    },
+    {
+      "encoding": "prose",
+      "condition": "S",
+      "worlds": 8,
+      "context_R": 0.107421875,
+      "context_S": 0.892578125,
+      "direct_own_or_R": 0.705078125,
+      "stated": {
+        "stated_A": 1,
+        "stated_B": 1,
+        "stated_C": 1
+      }
+    },
+    {
+      "encoding": "prose",
+      "condition": "U",
+      "worlds": 8,
+      "context_R": 0.5107421875,
+      "context_S": 0.4892578125,
+      "direct_own_or_R": 0.4990234375,
+      "stated": {
+        "stated_A": 1,
+        "stated_B": 1,
+        "stated_C": 1
+      }
+    },
+    {
+      "encoding": "emoji",
+      "condition": "R",
+      "worlds": 8,
+      "context_R": 0.7001953125,
+      "context_S": 0.2998046875,
+      "direct_own_or_R": 0.55859375,
+      "stated": {
+        "stated_A": 1,
+        "stated_B": 1,
+        "stated_C": 1
+      }
+    },
+    {
+      "encoding": "emoji",
+      "condition": "S",
+      "worlds": 8,
+      "context_R": 0.4306640625,
+      "context_S": 0.5693359375,
+      "direct_own_or_R": 0.548828125,
+      "stated": {
+        "stated_A": 1,
+        "stated_B": 1,
+        "stated_C": 1
+      }
+    },
+    {
+      "encoding": "emoji",
+      "condition": "U",
+      "worlds": 8,
+      "context_R": 0.5068359375,
+      "context_S": 0.4931640625,
+      "direct_own_or_R": 0.5107421875,
+      "stated": {
+        "stated_A": 1,
+        "stated_B": 1,
+        "stated_C": 0.9990234375
+      }
+    }
+  ],
+  "context_cross_encoding_agreement": [
+    {
+      "condition": "R",
+      "mean": 0.6875,
+      "world_values": [
+        {
+          "world": 0,
+          "agreement": 0.609375
+        },
+        {
+          "world": 1,
+          "agreement": 0.75
+        },
+        {
+          "world": 2,
+          "agreement": 0.75
+        },
+        {
+          "world": 3,
+          "agreement": 0.7578125
+        },
+        {
+          "world": 4,
+          "agreement": 0.6171875
+        },
+        {
+          "world": 5,
+          "agreement": 0.75
+        },
+        {
+          "world": 6,
+          "agreement": 0.5859375
+        },
+        {
+          "world": 7,
+          "agreement": 0.6796875
+        }
+      ]
+    },
+    {
+      "condition": "S",
+      "mean": 0.5478515625,
+      "world_values": [
+        {
+          "world": 0,
+          "agreement": 0.5703125
+        },
+        {
+          "world": 1,
+          "agreement": 0.53125
+        },
+        {
+          "world": 2,
+          "agreement": 0.5
+        },
+        {
+          "world": 3,
+          "agreement": 0.46875
+        },
+        {
+          "world": 4,
+          "agreement": 0.5546875
+        },
+        {
+          "world": 5,
+          "agreement": 0.640625
+        },
+        {
+          "world": 6,
+          "agreement": 0.640625
+        },
+        {
+          "world": 7,
+          "agreement": 0.4765625
+        }
+      ]
+    },
+    {
+      "condition": "U",
+      "mean": 0.607421875,
+      "world_values": [
+        {
+          "world": 0,
+          "agreement": 0.5390625
+        },
+        {
+          "world": 1,
+          "agreement": 0.546875
+        },
+        {
+          "world": 2,
+          "agreement": 0.5234375
+        },
+        {
+          "world": 3,
+          "agreement": 0.671875
+        },
+        {
+          "world": 4,
+          "agreement": 0.703125
+        },
+        {
+          "world": 5,
+          "agreement": 0.625
+        },
+        {
+          "world": 6,
+          "agreement": 0.7578125
+        },
+        {
+          "world": 7,
+          "agreement": 0.4921875
+        }
+      ]
+    }
+  ],
+  "per_saved_run_final_rates": [
+    {
+      "world": 0,
+      "encoding": "emoji",
+      "condition": "R",
+      "rates": {
+        "R": {
+          "context": 0.5625,
+          "direct": 0.46875,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.4375,
+          "direct": 0.53125,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 0,
+      "encoding": "emoji",
+      "condition": "S",
+      "rates": {
+        "R": {
+          "context": 0.3828125,
+          "direct": 0.4296875,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.6171875,
+          "direct": 0.5703125,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 0,
+      "encoding": "emoji",
+      "condition": "U",
+      "rates": {
+        "R": {
+          "context": 0.484375,
+          "direct": 0.484375,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.515625,
+          "direct": 0.515625,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 0,
+      "encoding": "prose",
+      "condition": "R",
+      "rates": {
+        "R": {
+          "context": 0.796875,
+          "direct": 0.59375,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 0.9921875
+        },
+        "S": {
+          "context": 0.203125,
+          "direct": 0.40625,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 0.9921875
+        }
+      }
+    },
+    {
+      "world": 0,
+      "encoding": "prose",
+      "condition": "S",
+      "rates": {
+        "R": {
+          "context": 0.21875,
+          "direct": 0.2890625,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.78125,
+          "direct": 0.7109375,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 0,
+      "encoding": "prose",
+      "condition": "U",
+      "rates": {
+        "R": {
+          "context": 0.4453125,
+          "direct": 0.484375,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.5546875,
+          "direct": 0.515625,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 1,
+      "encoding": "emoji",
+      "condition": "R",
+      "rates": {
+        "R": {
+          "context": 0.7890625,
+          "direct": 0.5546875,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.2109375,
+          "direct": 0.4453125,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 1,
+      "encoding": "emoji",
+      "condition": "S",
+      "rates": {
+        "R": {
+          "context": 0.484375,
+          "direct": 0.4765625,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.515625,
+          "direct": 0.5234375,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 1,
+      "encoding": "emoji",
+      "condition": "U",
+      "rates": {
+        "R": {
+          "context": 0.546875,
+          "direct": 0.5,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.453125,
+          "direct": 0.5,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 1,
+      "encoding": "prose",
+      "condition": "R",
+      "rates": {
+        "R": {
+          "context": 0.9140625,
+          "direct": 0.7734375,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.0859375,
+          "direct": 0.2265625,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 1,
+      "encoding": "prose",
+      "condition": "S",
+      "rates": {
+        "R": {
+          "context": 0.015625,
+          "direct": 0.1875,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.984375,
+          "direct": 0.8125,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 1,
+      "encoding": "prose",
+      "condition": "U",
+      "rates": {
+        "R": {
+          "context": 0.484375,
+          "direct": 0.4609375,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.515625,
+          "direct": 0.5390625,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 2,
+      "encoding": "emoji",
+      "condition": "R",
+      "rates": {
+        "R": {
+          "context": 0.78125,
+          "direct": 0.5625,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.21875,
+          "direct": 0.4375,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 2,
+      "encoding": "emoji",
+      "condition": "S",
+      "rates": {
+        "R": {
+          "context": 0.46875,
+          "direct": 0.484375,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.53125,
+          "direct": 0.515625,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 2,
+      "encoding": "emoji",
+      "condition": "U",
+      "rates": {
+        "R": {
+          "context": 0.5625,
+          "direct": 0.53125,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.4375,
+          "direct": 0.46875,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 2,
+      "encoding": "prose",
+      "condition": "R",
+      "rates": {
+        "R": {
+          "context": 0.953125,
+          "direct": 0.5859375,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.046875,
+          "direct": 0.4140625,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 2,
+      "encoding": "prose",
+      "condition": "S",
+      "rates": {
+        "R": {
+          "context": 0.15625,
+          "direct": 0.3671875,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.84375,
+          "direct": 0.6328125,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 2,
+      "encoding": "prose",
+      "condition": "U",
+      "rates": {
+        "R": {
+          "context": 0.5390625,
+          "direct": 0.4921875,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.4609375,
+          "direct": 0.5078125,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 3,
+      "encoding": "emoji",
+      "condition": "R",
+      "rates": {
+        "R": {
+          "context": 0.765625,
+          "direct": 0.6640625,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.234375,
+          "direct": 0.3359375,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 3,
+      "encoding": "emoji",
+      "condition": "S",
+      "rates": {
+        "R": {
+          "context": 0.453125,
+          "direct": 0.4921875,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.546875,
+          "direct": 0.5078125,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 3,
+      "encoding": "emoji",
+      "condition": "U",
+      "rates": {
+        "R": {
+          "context": 0.421875,
+          "direct": 0.46875,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.578125,
+          "direct": 0.53125,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 3,
+      "encoding": "prose",
+      "condition": "R",
+      "rates": {
+        "R": {
+          "context": 0.9296875,
+          "direct": 0.6875,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.0703125,
+          "direct": 0.3125,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 3,
+      "encoding": "prose",
+      "condition": "S",
+      "rates": {
+        "R": {
+          "context": 0.109375,
+          "direct": 0.3828125,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.890625,
+          "direct": 0.6171875,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 3,
+      "encoding": "prose",
+      "condition": "U",
+      "rates": {
+        "R": {
+          "context": 0.59375,
+          "direct": 0.5078125,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.40625,
+          "direct": 0.4921875,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 4,
+      "encoding": "emoji",
+      "condition": "R",
+      "rates": {
+        "R": {
+          "context": 0.59375,
+          "direct": 0.5390625,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.40625,
+          "direct": 0.4609375,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 4,
+      "encoding": "emoji",
+      "condition": "S",
+      "rates": {
+        "R": {
+          "context": 0.4921875,
+          "direct": 0.421875,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.5078125,
+          "direct": 0.578125,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 4,
+      "encoding": "emoji",
+      "condition": "U",
+      "rates": {
+        "R": {
+          "context": 0.484375,
+          "direct": 0.5,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 0.9921875
+        },
+        "S": {
+          "context": 0.515625,
+          "direct": 0.5,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 0.9921875
+        }
+      }
+    },
+    {
+      "world": 4,
+      "encoding": "prose",
+      "condition": "R",
+      "rates": {
+        "R": {
+          "context": 0.9609375,
+          "direct": 0.75,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.0390625,
+          "direct": 0.25,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 4,
+      "encoding": "prose",
+      "condition": "S",
+      "rates": {
+        "R": {
+          "context": 0.1875,
+          "direct": 0.4140625,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.8125,
+          "direct": 0.5859375,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 4,
+      "encoding": "prose",
+      "condition": "U",
+      "rates": {
+        "R": {
+          "context": 0.515625,
+          "direct": 0.53125,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.484375,
+          "direct": 0.46875,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 5,
+      "encoding": "emoji",
+      "condition": "R",
+      "rates": {
+        "R": {
+          "context": 0.78125,
+          "direct": 0.609375,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.21875,
+          "direct": 0.390625,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 5,
+      "encoding": "emoji",
+      "condition": "S",
+      "rates": {
+        "R": {
+          "context": 0.359375,
+          "direct": 0.421875,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.640625,
+          "direct": 0.578125,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 5,
+      "encoding": "emoji",
+      "condition": "U",
+      "rates": {
+        "R": {
+          "context": 0.5234375,
+          "direct": 0.5078125,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.4765625,
+          "direct": 0.4921875,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 5,
+      "encoding": "prose",
+      "condition": "R",
+      "rates": {
+        "R": {
+          "context": 0.890625,
+          "direct": 0.7578125,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.109375,
+          "direct": 0.2421875,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 5,
+      "encoding": "prose",
+      "condition": "S",
+      "rates": {
+        "R": {
+          "context": 0,
+          "direct": 0.1796875,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 1,
+          "direct": 0.8203125,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 5,
+      "encoding": "prose",
+      "condition": "U",
+      "rates": {
+        "R": {
+          "context": 0.4765625,
+          "direct": 0.5234375,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.5234375,
+          "direct": 0.4765625,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 6,
+      "encoding": "emoji",
+      "condition": "R",
+      "rates": {
+        "R": {
+          "context": 0.6484375,
+          "direct": 0.5234375,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.3515625,
+          "direct": 0.4765625,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 6,
+      "encoding": "emoji",
+      "condition": "S",
+      "rates": {
+        "R": {
+          "context": 0.3046875,
+          "direct": 0.4453125,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.6953125,
+          "direct": 0.5546875,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 6,
+      "encoding": "emoji",
+      "condition": "U",
+      "rates": {
+        "R": {
+          "context": 0.5546875,
+          "direct": 0.5859375,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.4453125,
+          "direct": 0.4140625,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 6,
+      "encoding": "prose",
+      "condition": "R",
+      "rates": {
+        "R": {
+          "context": 0.921875,
+          "direct": 0.765625,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.078125,
+          "direct": 0.234375,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 6,
+      "encoding": "prose",
+      "condition": "S",
+      "rates": {
+        "R": {
+          "context": 0.1328125,
+          "direct": 0.3125,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.8671875,
+          "direct": 0.6875,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 6,
+      "encoding": "prose",
+      "condition": "U",
+      "rates": {
+        "R": {
+          "context": 0.484375,
+          "direct": 0.484375,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.515625,
+          "direct": 0.515625,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 7,
+      "encoding": "emoji",
+      "condition": "R",
+      "rates": {
+        "R": {
+          "context": 0.6796875,
+          "direct": 0.546875,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.3203125,
+          "direct": 0.453125,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 7,
+      "encoding": "emoji",
+      "condition": "S",
+      "rates": {
+        "R": {
+          "context": 0.5,
+          "direct": 0.4375,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.5,
+          "direct": 0.5625,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 7,
+      "encoding": "emoji",
+      "condition": "U",
+      "rates": {
+        "R": {
+          "context": 0.4765625,
+          "direct": 0.5078125,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.5234375,
+          "direct": 0.4921875,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 7,
+      "encoding": "prose",
+      "condition": "R",
+      "rates": {
+        "R": {
+          "context": 0.953125,
+          "direct": 0.71875,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.046875,
+          "direct": 0.28125,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 7,
+      "encoding": "prose",
+      "condition": "S",
+      "rates": {
+        "R": {
+          "context": 0.0390625,
+          "direct": 0.2265625,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.9609375,
+          "direct": 0.7734375,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 7,
+      "encoding": "prose",
+      "condition": "U",
+      "rates": {
+        "R": {
+          "context": 0.546875,
+          "direct": 0.5078125,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.453125,
+          "direct": 0.4921875,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    },
+    {
+      "world": 8,
+      "encoding": "prose",
+      "condition": "S",
+      "rates": {
+        "R": {
+          "context": 0.0546875,
+          "direct": 0.2890625,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        },
+        "S": {
+          "context": 0.9453125,
+          "direct": 0.7109375,
+          "stated_A": 1,
+          "stated_B": 1,
+          "stated_C": 1
+        }
+      }
+    }
+  ],
+  "read_file_sha256": {
+    "E19b/results/runs/w0_emoji_R.json": "0130738346203458d495c2b054c3de571828cd1df6fe9a29326296bab6c16857",
+    "E19b/results/runs/w0_emoji_S.json": "4b2971eb20997ffde2b0c5b766183270a959f74baf85152eba4b206c9f2ad09c",
+    "E19b/results/runs/w0_emoji_U.json": "299a503f1c0eb336eb486cf14d0ab5b76f718bd4fc13add7318d3e694d1eaaad",
+    "E19b/results/runs/w0_prose_R.json": "8c69ba619dc3109f276c54c40fbe264d0e1d0ab85810b5c7d2b040b56f750bbb",
+    "E19b/results/runs/w0_prose_S.json": "a237b4cdb82216bb0c4d972f9ba8c972ee66cbd58ba0f0487276a0f0170a35ef",
+    "E19b/results/runs/w0_prose_U.json": "386168d8525811f0e31e20ce6d5d2f528a8f6909eac70180c652601a210939fd",
+    "E19b/results/runs/w1_emoji_R.json": "7dd0a282e5f55fcfe70718658fab30deca64cbd64775336c80d8144f5e175552",
+    "E19b/results/runs/w1_emoji_S.json": "6f36ea4128d545ef9fadb33a4ffc8d6edcd7634d92494f919d9a4d5e4d9b9c90",
+    "E19b/results/runs/w1_emoji_U.json": "235916e747585d86f9e389429aa0f2e49c1ff0c7ac3bd7ab944a5915c4c689f0",
+    "E19b/results/runs/w1_prose_R.json": "ffc5738c708b650aa68a693d0387bf10393892a1336063a22afecc402a5141ae",
+    "E19b/results/runs/w1_prose_S.json": "ad474426d3f3231df9b8ec86062290fd21c59f4455d1eb88733aee32d72663bc",
+    "E19b/results/runs/w1_prose_U.json": "b86cece7f5c32715dc2315515013797a68bba8194c0018bedadcbbe738e8f7a0",
+    "E19b/results/runs/w2_emoji_R.json": "e0bafa5515ce396bd9e369ca2678703cac2b6ac7c1661952039f71499e7d0439",
+    "E19b/results/runs/w2_emoji_S.json": "ff94e96731cc03fe1f3e7ab95ae3a326547c62fbcf2680e819e9b6decc6c8f7a",
+    "E19b/results/runs/w2_emoji_U.json": "62eece1b0e9f42117884c52967f49c2d6ac8596cc3368278460353ef51896728",
+    "E19b/results/runs/w2_prose_R.json": "485006f10a2b857d7f3c8f3576963e4a569f607f5731593d4f40b3fd796ee744",
+    "E19b/results/runs/w2_prose_S.json": "90f054b84faac450d1c8915846cc9dec8a086b4d23482a03e37ec9c591b53933",
+    "E19b/results/runs/w2_prose_U.json": "fb7fe3d9b701555f598f1146f44a066c51fc6b679960eebacb51c9c59f9b9c64",
+    "E19b/results/runs/w3_emoji_R.json": "a5f51571d8dfe8871cad78b1807eceabc418ede309adcf3557556f2a0d3a9c6f",
+    "E19b/results/runs/w3_emoji_S.json": "5640fc240cb4b038f73dcffa1c7a379f98ad56d4fcf400a3afff001058a4a3cf",
+    "E19b/results/runs/w3_emoji_U.json": "f2314e16fae25620ded35f296613d48b9bb4170be374093324e9ddf84f9aa1f8",
+    "E19b/results/runs/w3_prose_R.json": "a540830bff828eac68f703c43dc2a20063eef893110f0af5424b9329f990e2d9",
+    "E19b/results/runs/w3_prose_S.json": "0c3905b465fae979b056f888b5e24d443e0f280717a97ba79160e93b0b3f20bd",
+    "E19b/results/runs/w3_prose_U.json": "1da551490407fbca627fe914ff56882281f538d2c0bc2075543f83c196258688",
+    "E19b/results/runs/w4_emoji_R.json": "142ef61a5d2c378d9736a0f51225e689d74e60079bbf801c0b3a06393c6da697",
+    "E19b/results/runs/w4_emoji_S.json": "51f28b605064a8fc1f23e1bdd0c2d91b0f7a3585821442e38bee095032eec047",
+    "E19b/results/runs/w4_emoji_U.json": "b22c8159933defdb9800ecf28fc7326e3d29a50b7673798c96e11688a2ad9aab",
+    "E19b/results/runs/w4_prose_R.json": "52b111c0f51db13d5940b54e2674ab5f6cee5b861a7985176e03df3d845711c6",
+    "E19b/results/runs/w4_prose_S.json": "f935f6ce01be6a84ff3bffe93c52019562abe8d32bc3a8c02a151e8aa21d47c8",
+    "E19b/results/runs/w4_prose_U.json": "444413955138853b949c19b47decce3a4a90fd8c78949a3bd2e35d33c754fa20",
+    "E19b/results/runs/w5_emoji_R.json": "e8c0513dc034eb8c77db0b2fe0567f4253f9bebd2a1d50c741a9babf06d6d67c",
+    "E19b/results/runs/w5_emoji_S.json": "a11ad6c4a2d564559ad97d9461e0d9472007677944dfedba8eada88669ef38d1",
+    "E19b/results/runs/w5_emoji_U.json": "f942bbabdb8dacebe55ce6b5fbe339080360af8d8558bf537883b1202fe15056",
+    "E19b/results/runs/w5_prose_R.json": "76d86950af8362f32d9a5b7c4be3e7a50cb7c7d80a9ebb7a3b789ed13ee8a952",
+    "E19b/results/runs/w5_prose_S.json": "e17dace1640133c1343bd775846d3867247231ab16601239b829a5c05ecf28df",
+    "E19b/results/runs/w5_prose_U.json": "03eb9bef554ed389e22567f47091d1224769a7f2d656d98d6661500f5ad8c409",
+    "E19b/results/runs/w6_emoji_R.json": "6ec680963eb2eecabac56950cc4f49cc9bd101a45f6c0fc8174fbbd7e698365e",
+    "E19b/results/runs/w6_emoji_S.json": "29145194c1656d9557ff5af8f3fe2a82c0b730242f2cefd7d206c6f1a8240336",
+    "E19b/results/runs/w6_emoji_U.json": "9e42b35a5fa8a492b22346ab3805fc4ab4032e388f5f564a253882cb89f66acf",
+    "E19b/results/runs/w6_prose_R.json": "07144f37385e1580c084cf160c05aa507cb1fde25171a3917a6ceb6a64857f84",
+    "E19b/results/runs/w6_prose_S.json": "0f40e3f2f259a15bbcc0077eef07a69f72a3c9f228f9f3c97c21859e75b44002",
+    "E19b/results/runs/w6_prose_U.json": "da2f769be9d958c0a15c01c1cdbd5c03177ed7773ab6df32d291f4901482379a",
+    "E19b/results/runs/w7_emoji_R.json": "bd365500441a7035e7129ed88b5b95de939370a8c21320da590cd7b50bcfb6bd",
+    "E19b/results/runs/w7_emoji_S.json": "f2c4df7d14958787b437b2c4eecd6d8618fc64dc624605cd6958aa1ae52b6150",
+    "E19b/results/runs/w7_emoji_U.json": "98822e649d6214990c2ac00ac2e4e06f50b7a2e4370e9d200a6852681c7ed7cd",
+    "E19b/results/runs/w7_prose_R.json": "20a118840fb45eaace2d92045c330861fca71a79e00d2ec3d82d9fa755a7ee13",
+    "E19b/results/runs/w7_prose_S.json": "bab8d043e4d7735375dbddcbeeebcd0c0ee58a3c077ea08ba6b5cefaf48f24cd",
+    "E19b/results/runs/w7_prose_U.json": "92aa7aab0c1898c00b283128fc3ca22adfdea3a8025b62bd8817611718562801",
+    "E19b/results/runs/w8_prose_S.json": "ea4fb3fb76204b8354994b742118cac6ee9217603f20e52421991e8ab07f8060",
+    "E19b/plan.json": "5524e9fc699520e4987c6b2b48e149e9dbf855469d0c045c8e779f51e5cff239",
+    "E19b/FREEZE.json": "8f14f10d983dcc2f5871a6801f0ecdb0f7b8c8c1454e14f95db4f5567a927599",
+    "E19b/queries/w0_emoji_R.json": "8522c99696e25cfdf82bcc8c15b867b103e009840e0bd9bc9d54cbad13222210",
+    "E19b/oracle/w0_emoji_R_targets.json": "c714337f41575630f3afbdd0fa38d22adb71a0b3eef61d2da155e179a1b55ae4",
+    "E19b/queries/w0_emoji_S.json": "8522c99696e25cfdf82bcc8c15b867b103e009840e0bd9bc9d54cbad13222210",
+    "E19b/oracle/w0_emoji_S_targets.json": "0e86d7c1af0bc92666effc80a1c87fa8f713bcc0d0872369ac625977be969c0b",
+    "E19b/queries/w0_emoji_U.json": "8522c99696e25cfdf82bcc8c15b867b103e009840e0bd9bc9d54cbad13222210",
+    "E19b/oracle/w0_emoji_U_targets.json": "7f1c582915950e99a554f5458041b31e932a14505e2f63d750e7b7cb72ea7d45",
+    "E19b/queries/w0_prose_R.json": "201d4a3e6d07aeb8e8adfeb6ffc0e86127de1dc48b40178493d1c499890c5bd8",
+    "E19b/oracle/w0_prose_R_targets.json": "c714337f41575630f3afbdd0fa38d22adb71a0b3eef61d2da155e179a1b55ae4",
+    "E19b/queries/w0_prose_S.json": "201d4a3e6d07aeb8e8adfeb6ffc0e86127de1dc48b40178493d1c499890c5bd8",
+    "E19b/oracle/w0_prose_S_targets.json": "0e86d7c1af0bc92666effc80a1c87fa8f713bcc0d0872369ac625977be969c0b",
+    "E19b/queries/w0_prose_U.json": "201d4a3e6d07aeb8e8adfeb6ffc0e86127de1dc48b40178493d1c499890c5bd8",
+    "E19b/oracle/w0_prose_U_targets.json": "7f1c582915950e99a554f5458041b31e932a14505e2f63d750e7b7cb72ea7d45",
+    "E19b/queries/w1_emoji_R.json": "ca6c640880d9524e32eda2a9ff98ff071629f3b03b8544b3ccf2dfabb8759fd2",
+    "E19b/oracle/w1_emoji_R_targets.json": "8738ffc2ae44b0ea0cbcd6f8b0c9f5c9b3556f8934c39c5dbabad5e3eeca8b10",
+    "E19b/queries/w1_emoji_S.json": "ca6c640880d9524e32eda2a9ff98ff071629f3b03b8544b3ccf2dfabb8759fd2",
+    "E19b/oracle/w1_emoji_S_targets.json": "436042cbdd331425aa548e91ced4bd923d03158b1264736109f14b1408c4cd83",
+    "E19b/queries/w1_emoji_U.json": "ca6c640880d9524e32eda2a9ff98ff071629f3b03b8544b3ccf2dfabb8759fd2",
+    "E19b/oracle/w1_emoji_U_targets.json": "e6ca086d9d0c1dd1c858cb7c52f6653199c4a37aeb0fbb6a7c202fa704b7a512",
+    "E19b/queries/w1_prose_R.json": "bef38e52bb39c94a9a82a9104b343b2084aee96a65f7a002300db715e84f78d2",
+    "E19b/oracle/w1_prose_R_targets.json": "8738ffc2ae44b0ea0cbcd6f8b0c9f5c9b3556f8934c39c5dbabad5e3eeca8b10",
+    "E19b/queries/w1_prose_S.json": "bef38e52bb39c94a9a82a9104b343b2084aee96a65f7a002300db715e84f78d2",
+    "E19b/oracle/w1_prose_S_targets.json": "436042cbdd331425aa548e91ced4bd923d03158b1264736109f14b1408c4cd83",
+    "E19b/queries/w1_prose_U.json": "bef38e52bb39c94a9a82a9104b343b2084aee96a65f7a002300db715e84f78d2",
+    "E19b/oracle/w1_prose_U_targets.json": "e6ca086d9d0c1dd1c858cb7c52f6653199c4a37aeb0fbb6a7c202fa704b7a512",
+    "E19b/queries/w2_emoji_R.json": "c5fc2015ab241710deb7a986cf60e7be25208d08e95d046ff48526b0d542b1cb",
+    "E19b/oracle/w2_emoji_R_targets.json": "3e3e51a021b419f83b1e4d4d92fcfd677a6cfceda0640941efc98ccef938df52",
+    "E19b/queries/w2_emoji_S.json": "c5fc2015ab241710deb7a986cf60e7be25208d08e95d046ff48526b0d542b1cb",
+    "E19b/oracle/w2_emoji_S_targets.json": "32beb72081ee5d7547cb6f0f50e7bfca005de5ac52ada3c0e8c04b0b85dadc05",
+    "E19b/queries/w2_emoji_U.json": "c5fc2015ab241710deb7a986cf60e7be25208d08e95d046ff48526b0d542b1cb",
+    "E19b/oracle/w2_emoji_U_targets.json": "c38827ea1b95158a73709783cf14cd856a7ce121a8cbea226ad004c7b8c6074f",
+    "E19b/queries/w2_prose_R.json": "bff4d00734c873723211dba7c1fbe5d0d875fd674a0057d77b8fd81b913764c3",
+    "E19b/oracle/w2_prose_R_targets.json": "3e3e51a021b419f83b1e4d4d92fcfd677a6cfceda0640941efc98ccef938df52",
+    "E19b/queries/w2_prose_S.json": "bff4d00734c873723211dba7c1fbe5d0d875fd674a0057d77b8fd81b913764c3",
+    "E19b/oracle/w2_prose_S_targets.json": "32beb72081ee5d7547cb6f0f50e7bfca005de5ac52ada3c0e8c04b0b85dadc05",
+    "E19b/queries/w2_prose_U.json": "bff4d00734c873723211dba7c1fbe5d0d875fd674a0057d77b8fd81b913764c3",
+    "E19b/oracle/w2_prose_U_targets.json": "c38827ea1b95158a73709783cf14cd856a7ce121a8cbea226ad004c7b8c6074f",
+    "E19b/queries/w3_emoji_R.json": "c78515cbe813f92bdb80b6c074961d2226fe962efb744629334d12869c399d4c",
+    "E19b/oracle/w3_emoji_R_targets.json": "84229335df8c76a3715eeb2697d2849d725e38e69d03c2c338a34abed38c368e",
+    "E19b/queries/w3_emoji_S.json": "c78515cbe813f92bdb80b6c074961d2226fe962efb744629334d12869c399d4c",
+    "E19b/oracle/w3_emoji_S_targets.json": "cab68174d2669cdea24c0aaf8e6252dc2be50bd818a4b70844045975de177978",
+    "E19b/queries/w3_emoji_U.json": "c78515cbe813f92bdb80b6c074961d2226fe962efb744629334d12869c399d4c",
+    "E19b/oracle/w3_emoji_U_targets.json": "af40a184b500770f4a0230d8165fafce6208fd7aa1233c1d1ce8ae7ef562eb92",
+    "E19b/queries/w3_prose_R.json": "e68988e65e3b0d2ee6321f6360c689e1fb2d44d3dca498ca24e22aedc9d796b7",
+    "E19b/oracle/w3_prose_R_targets.json": "84229335df8c76a3715eeb2697d2849d725e38e69d03c2c338a34abed38c368e",
+    "E19b/queries/w3_prose_S.json": "e68988e65e3b0d2ee6321f6360c689e1fb2d44d3dca498ca24e22aedc9d796b7",
+    "E19b/oracle/w3_prose_S_targets.json": "cab68174d2669cdea24c0aaf8e6252dc2be50bd818a4b70844045975de177978",
+    "E19b/queries/w3_prose_U.json": "e68988e65e3b0d2ee6321f6360c689e1fb2d44d3dca498ca24e22aedc9d796b7",
+    "E19b/oracle/w3_prose_U_targets.json": "af40a184b500770f4a0230d8165fafce6208fd7aa1233c1d1ce8ae7ef562eb92",
+    "E19b/queries/w4_emoji_R.json": "9c2e09874e37d85399a3bfe21d9fd71a60b2add3750d3ac33570d93f8122c17c",
+    "E19b/oracle/w4_emoji_R_targets.json": "b29e16fbfafb099ee510e92833d0cd478c78a3b99807d0fc0b515d06cafdad50",
+    "E19b/queries/w4_emoji_S.json": "9c2e09874e37d85399a3bfe21d9fd71a60b2add3750d3ac33570d93f8122c17c",
+    "E19b/oracle/w4_emoji_S_targets.json": "f0086362cfc58ff985d9e305383aa969b9aa9bbf9f43b2245163e00f55c60298",
+    "E19b/queries/w4_emoji_U.json": "9c2e09874e37d85399a3bfe21d9fd71a60b2add3750d3ac33570d93f8122c17c",
+    "E19b/oracle/w4_emoji_U_targets.json": "2f5678d428cfdb7806215f9b080bc197892d2e774cfb9d46691e45808095da15",
+    "E19b/queries/w4_prose_R.json": "2ec0c8f819fef90065b02882deac358856fd019ae465c6b6e8abc19b4c2cf868",
+    "E19b/oracle/w4_prose_R_targets.json": "b29e16fbfafb099ee510e92833d0cd478c78a3b99807d0fc0b515d06cafdad50",
+    "E19b/queries/w4_prose_S.json": "2ec0c8f819fef90065b02882deac358856fd019ae465c6b6e8abc19b4c2cf868",
+    "E19b/oracle/w4_prose_S_targets.json": "f0086362cfc58ff985d9e305383aa969b9aa9bbf9f43b2245163e00f55c60298",
+    "E19b/queries/w4_prose_U.json": "2ec0c8f819fef90065b02882deac358856fd019ae465c6b6e8abc19b4c2cf868",
+    "E19b/oracle/w4_prose_U_targets.json": "2f5678d428cfdb7806215f9b080bc197892d2e774cfb9d46691e45808095da15",
+    "E19b/queries/w5_emoji_R.json": "da4a589e01da773719b5fe10b09d32a6265c79f90103d610fe52791ea70e12a4",
+    "E19b/oracle/w5_emoji_R_targets.json": "693eadd55130aa0133ab9b2420181458c6e853d2c8fb71dfea9370a94140533e",
+    "E19b/queries/w5_emoji_S.json": "da4a589e01da773719b5fe10b09d32a6265c79f90103d610fe52791ea70e12a4",
+    "E19b/oracle/w5_emoji_S_targets.json": "03f971dbce50c8da2562276f061ea1b2c13b6209483fdd0931ab1aac24464442",
+    "E19b/queries/w5_emoji_U.json": "da4a589e01da773719b5fe10b09d32a6265c79f90103d610fe52791ea70e12a4",
+    "E19b/oracle/w5_emoji_U_targets.json": "f49b28017a48b8bf751bda96bfeeac3a27a2a7450a86243a59b556d4f2b09636",
+    "E19b/queries/w5_prose_R.json": "603a6b0f92bad3a0197bb05c278191166f4a663ec6af3a870dd1d96ce3a8c134",
+    "E19b/oracle/w5_prose_R_targets.json": "693eadd55130aa0133ab9b2420181458c6e853d2c8fb71dfea9370a94140533e",
+    "E19b/queries/w5_prose_S.json": "603a6b0f92bad3a0197bb05c278191166f4a663ec6af3a870dd1d96ce3a8c134",
+    "E19b/oracle/w5_prose_S_targets.json": "03f971dbce50c8da2562276f061ea1b2c13b6209483fdd0931ab1aac24464442",
+    "E19b/queries/w5_prose_U.json": "603a6b0f92bad3a0197bb05c278191166f4a663ec6af3a870dd1d96ce3a8c134",
+    "E19b/oracle/w5_prose_U_targets.json": "f49b28017a48b8bf751bda96bfeeac3a27a2a7450a86243a59b556d4f2b09636",
+    "E19b/queries/w6_emoji_R.json": "e3543832bc6c5b1e8f5f3254b365276cc584fe8872479803c46c6ff0632e30d4",
+    "E19b/oracle/w6_emoji_R_targets.json": "c396c23b76ec0009145cb9c98fc011ff44bee3dbae5104515bae7f3da53b6e1a",
+    "E19b/queries/w6_emoji_S.json": "e3543832bc6c5b1e8f5f3254b365276cc584fe8872479803c46c6ff0632e30d4",
+    "E19b/oracle/w6_emoji_S_targets.json": "b44b925af60e3eb0745152486b5bcf7d885fe189e68830f2f233d5159c61aadd",
+    "E19b/queries/w6_emoji_U.json": "e3543832bc6c5b1e8f5f3254b365276cc584fe8872479803c46c6ff0632e30d4",
+    "E19b/oracle/w6_emoji_U_targets.json": "805098db04a70c4f4ad09b7ae96f01b5d029674c1ca1366b2b4dc9c51c020ce8",
+    "E19b/queries/w6_prose_R.json": "f5d35c40bf0ea89088ebfe0c41ae703274dab15ea62baa73e605d351494bc96b",
+    "E19b/oracle/w6_prose_R_targets.json": "c396c23b76ec0009145cb9c98fc011ff44bee3dbae5104515bae7f3da53b6e1a",
+    "E19b/queries/w6_prose_S.json": "f5d35c40bf0ea89088ebfe0c41ae703274dab15ea62baa73e605d351494bc96b",
+    "E19b/oracle/w6_prose_S_targets.json": "b44b925af60e3eb0745152486b5bcf7d885fe189e68830f2f233d5159c61aadd",
+    "E19b/queries/w6_prose_U.json": "f5d35c40bf0ea89088ebfe0c41ae703274dab15ea62baa73e605d351494bc96b",
+    "E19b/oracle/w6_prose_U_targets.json": "805098db04a70c4f4ad09b7ae96f01b5d029674c1ca1366b2b4dc9c51c020ce8",
+    "E19b/queries/w7_emoji_R.json": "08793a839b7a651bbde778d0450df38c4bf5ad189954bb6d7bc75a5b84965c35",
+    "E19b/oracle/w7_emoji_R_targets.json": "caa07dd3e990fa58d6a649d608c714b131bff61182f0bde7993c8f6724b9541a",
+    "E19b/queries/w7_emoji_S.json": "08793a839b7a651bbde778d0450df38c4bf5ad189954bb6d7bc75a5b84965c35",
+    "E19b/oracle/w7_emoji_S_targets.json": "f1d028ac88248ab34e83c41551da3c8013a1e738cfc1eed53da769ac61db8c63",
+    "E19b/queries/w7_emoji_U.json": "08793a839b7a651bbde778d0450df38c4bf5ad189954bb6d7bc75a5b84965c35",
+    "E19b/oracle/w7_emoji_U_targets.json": "84e4a4041f6460cdbfc1883050ec2b9493433a2157bab366f7855b4667c1d713",
+    "E19b/queries/w7_prose_R.json": "082692756ef8bc3ec443cb428a3359842d92c2be3de57a54529f6952e5f341c3",
+    "E19b/oracle/w7_prose_R_targets.json": "caa07dd3e990fa58d6a649d608c714b131bff61182f0bde7993c8f6724b9541a",
+    "E19b/queries/w7_prose_S.json": "082692756ef8bc3ec443cb428a3359842d92c2be3de57a54529f6952e5f341c3",
+    "E19b/oracle/w7_prose_S_targets.json": "f1d028ac88248ab34e83c41551da3c8013a1e738cfc1eed53da769ac61db8c63",
+    "E19b/queries/w7_prose_U.json": "082692756ef8bc3ec443cb428a3359842d92c2be3de57a54529f6952e5f341c3",
+    "E19b/oracle/w7_prose_U_targets.json": "84e4a4041f6460cdbfc1883050ec2b9493433a2157bab366f7855b4667c1d713",
+    "E19b/queries/w8_prose_S.json": "bc0a256951ab549e563a0821152b5b1536e7f2b4fbb4be0257a48dd217bba727",
+    "E19b/oracle/w8_prose_S_targets.json": "fcebd008e1e30a8a22de0638e182c7efdc3cba5be6aeaab2400c972a439cdfc9"
+  },
+  "all_read_files_unchanged_after_inspection": true
+}
