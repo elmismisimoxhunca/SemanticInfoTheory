@@ -1,0 +1,201 @@
+# SemanticInfoTheory — the theory, as of 28 September 2026
+
+This is the authoritative summary. Its companion is the owner's Claude Doc "SemanticInfoTheory — Working Definitions", with an "Experiment charters" tab. Where the two differ, the more recent dated decision governs.
+
+---
+
+## 1. Origin
+
+The project began as an "availability surface" hypothesis: the shape of learnable symbol-level predictive information might found a theory of semantic information. The preregistered Rev B experiment tested that with a Krichevsky–Trofimov predictor over bytes, at context lengths 0 to 16. Its outcome was **Void**: three correctness checks failed and the usefulness check failed.
+
+Diagnosis: Rev B measured *expectedness* over a 16-byte window, which is the wrong quantity (surprise is not content) on the wrong axis (bytes of context, not depth of derivation). The owner then clarified the real objective: a derivation, ideally unconditional, of where meaning travels in text, independent of script and language, and of how learners, whether infants, castaways or language models, extract it.
+
+## 2. Core postulate
+
+**Glyphs and words have no meaning in themselves. Meaning resides in the structure of relations among them. Every learner, whether infant, castaway or language model, does the same thing: it extracts that structure.**
+
+- The first two sentences are the axiom. The last is where the theory meets evidence, through two invariances: across encodings (scripts, languages, segmentations) and across learners (architectures).
+- Consequence: the rules by which structure is extracted belong to no particular kind of reader. They are either universal or carried by the structure itself (open question 1).
+- Discipline: before pursuing any question, ask whether it concerns the structure, or only the glyphs, or only a particular reader. Only the first belongs to the theory.
+
+## 3. Axioms (not derived; not tested)
+
+1. **Every consistent structure is real.** Fiction is as real as reality; self-consistency is the only criterion. Gondor and our world are the same kind of object. The owner holds this as self-evident. It is Hilbert's principle.
+2. **The world is mathematical structure.** Structures are extant, not constructed. Information is numbers. (Tegmark, strong form.)
+3. **Actuality is indexical.** It is supplied only by pointing from inside the world, as "here" and "now" are (Lewis). Pointing is the one thing that separates physics from mathematics.
+4. **Truth is not a property of text.**
+5. **Records are independent of their medium.** Prose, DNA, hair and smoke signals are records in the same sense.
+6. **Human language has no limit** on what it can express (effability).
+
+Working vocabulary rule, following axiom 4: truth terms and factive verbs are not used anywhere in the theory. The core is described in terms of structure, relations and derivability; the boundary in terms of what coheres for a reader.
+
+## 4. The function: what a span says
+
+- **Inputs:** a span (a stretch of text of any length, with no privileged segmentation) and a body (the whole collection of records in which it sits). **Output:** the relations the span's own elements enter directly in that body.
+- **The body is required.** Glyphs are meaningless without the body that makes them cohere. The body is text, not a reader.
+- **Only direct relations.** Relations reached only through elements the span does not contain are excluded.
+- **Elements are empty.** An element has no content beyond its relations.
+- **The output is modal, not episodic.** An event in the body enters the output as a possibility, not as an occurrence.
+- **Density.** More text means more relations per element.
+- **Frequencies play no part in content.** They only select among readings.
+- **Force and affect belong to the span.** A request or command is part of the span, not of the speaker's intent. Affect is included.
+
+**Worked example.** Body: *Rex is a dog. Rex bit the man. The man is called Bill. Bill lives in Chillán.* Span: "The dog bit the man." Output:
+
+1. Rex belongs to the class dog.
+2. A dog can be the agent of biting.
+3. Biting takes a patient.
+4. A man can bear a proper name.
+
+Chillán is excluded, because the span does not contain Bill.
+
+## 5. Semantic load
+
+- Semantic load is the size of a span's canonical skeleton. The skeleton consists of typed pointers, modifiers, roles, force and affect, and belongs to the span alone.
+- It is distributed across all the span's glyphs, as a heap is in its grains, and counted in skeleton units, never glyphs.
+- Paraphrase preserves it: "there is no largest prime" has the same load as "the primes are infinite."
+- Difference is not quantity. "Rex bit the man" and "the dog bit the man" say different things, not more. "The man bit the dog" says no more than "the dog bit the man"; it only surprises more, and surprise is excluded.
+- Consequence (derived by Claude, not stated by the owner): the equivalence of first-order sentences is undecidable (Church, 1936), so load is well defined but not computable in general, only approximable, like Kolmogorov complexity.
+- Open: the logic in which skeletons are written, and whether "semantic charge" names the same quantity.
+
+## 6. Derivable, independent, and the exact limit
+
+- Records contain the structure they make derivable, whether or not anyone derives it: gold exists below the earth without a miner, and Linear A says something although no one can read it.
+- **Derivable:** obtainable from the records by rules. **Independent:** neither it nor its negation is obtainable. **Neptune:** derivable and stated in no record (Le Verrier, 1846).
+- Consistent structures are all alike: Gondor, Genoveva's New Granada and Herschel's England. Records conflict, and no record carries a mark of its own authority (the Library of Babel).
+- **The exact limit:** (1) nothing independent of the records can be obtained from them, although new records can move a structure from independent to derivable, as the Maiden's hair did; (2) self-location cannot be obtained from any records at all (Lewis's two gods; Perry). Only pointing supplies it.
+
+## 7. Central claim
+
+Text contains the structure it makes derivable, and extracting that structure is the origin of intelligence. Any learner that extracts structure from the same records arrives at the same structure, whatever its architecture or encoding. Language models are load-bearing evidence: they make possible experiments that must never be run on humans.
+
+## 8. The boundary (outside the core)
+
+- **What a span means to a reader:** its content activated by a reader's storage. Text is inert without a reader, yet its content exists without one.
+- **Coherence:** the graded relation between a span and a reader's storage: full, partial, or none (noise).
+- **Pointing:** actuality and self-location.
+- **Understanding as felt:** a qualia, outside the theory. Learning and qualia are byproducts. The theory sits at Marr's first level.
+- **Reader's storage** (accepted definition): the structure a reader already holds, acquired from the records absorbed, against which a span coheres fully, partially, or not at all. It belongs to the reader, is built from records regardless of order, is held rather than merely available, and is neutral about actuality. It holds conflicts as conflicts and relabels without deleting. Two readers hold the same storage if they absorbed the same records and extracted the same structure from them.
+
+## 9. Decisions log (28 September 2026)
+
+1. Load belongs to the span's skeleton, distributed like a heap.
+2. Load is counted in skeleton units, never glyphs.
+3. Frequencies play no part in content.
+4. Content exists in records whether or not anyone reads them. The theory's object is what records say.
+5. The Cicero/Tully distinction is not relevant to the theory.
+6. "Key" is renamed span; "lock" is renamed reader's storage. Both old terms are retired.
+7. Every measurement is mechanical. No human participants: they make results depend on interpretation.
+8. No patents (owner's position; software patents are prohibited in Chile).
+
+## 10. Glossary and retired terms
+
+**In use:** span, body, relational output (what a span says), semantic load, skeleton, record, record content, held and available, extraction (where intelligence belongs), pointing, structure space, label (an attribution drawn from records; carries no verdict), derivable, independent, Neptune, reader's storage, coherence, capacity for understanding (outside the core).
+
+**Retired:** key, lock, receptacle, socket, tomography, "projections of the world", default structure, minimal departure, orders or tower of meaning, fact, grounding, price of qualia (outside the theory).
+
+## 11. Signature examples
+
+- **Gondor:** a body says something with no pointing.
+- **Genoveva** (Espinosa, *La tejedora de coronas*): conflict between records.
+- **The Maiden of Llullaillaco:** independence; the body as a record; new records move structure from independent to derivable.
+- **Clinton:** a boundary case, with thin relations in a reader's storage.
+- **Rex and the dog:** keys that differ without either carrying more load.
+- **"Colorless green ideas":** full load, no coherence in a standard body.
+- **Linear B, Linear A and Voynich:** anchors (proper names survive translation) and whether a body says anything at all.
+- **Le Verrier:** a Neptune; the telescope added only pointing.
+- **Lewis's two gods:** the exact limit.
+
+## 12. Open questions
+
+1. Are the rules of derivation universal or carried by the structure? This is the hinge of the whole theory. E7, E8, E1a and E19 bear on it.
+2. The logic of skeletons, which must cover commands, questions and affect.
+3. Whether record content is always partial with respect to the structure space (Gödel).
+4. The postulate's scope: infants and castaways as illustration only, or the testable claim restated as "every learner whose output can be read mechanically"? The owner decides.
+5. Whether "semantic charge" is the same as "semantic load".
+
+## 13. Experiment programme
+
+Full charters are in the Claude Doc. Status:
+
+| ID | Experiment | Status |
+| --- | --- | --- |
+| E1 | Self-location | **Completed and passed** (see 13.1) |
+| E1a | Where the rule lives: indexical exemplars | Specified (`E1a_IMPLEMENTATION_SPEC.md`); exploratory; next to run |
+| E2 | Independent structure | Proposed; to share trained models with E3 |
+| E3 | Neptune recovery (the central claim) | Proposed; revise before freezing: long training (grokking regime), rule instances rendered per E1a's result, and E4 built in |
+| E4 | Held versus derived (direct against stepwise probes) | Proposed; make it central |
+| E5 | Derivation depth | Exploratory |
+| E6 | Maiden experiment (new channel in any medium) | Proposed |
+| E7 | Convergence across learners | Proposed |
+| E8 | Re-encoding and resegmentation | Proposed |
+| E9 | Distant languages | Revise: generate artificial languages by program (no translators) |
+| E10 | Decipherment curve (cipher of a known language) | Proposed |
+| E11 | Real-language calibration | Revise: enciphered known languages only (no reference dictionaries) |
+| E12 | Linear A threshold | **Accepted by the owner** |
+| E13 | Khipu | Exploratory, or drop: its anchors rest on scholarly interpretation |
+| E14 | Voynich across transcription alphabets | Proposed; can run any time |
+| E15 | Voynich controls | Proposed |
+| E16 | Voynich skeleton extraction | Conditional |
+| E17 | Frequency invariance (decision 3) | Suggested, not chartered |
+| E18 | Paraphrase invariance of load | Suggested, not chartered |
+| E19 | Worlds with unusual rules (settles open question 1) | Suggested, not chartered; the most important addition |
+| A1–A4 | Skeleton deduplication, structural curriculum, abstention by derivability, efficiency benchmark | Suggestions, outside the theory's tests |
+
+A human-learner experiment was proposed and **withdrawn** (decision 7).
+
+### 13.1 E1 result
+
+- Freeze digest `52cfac54c7f010976847e221796c395a02bca034e3df1e77cd24dff7aa0cecf1`. All 300 runs completed; audit passed; no errors. Both shards ran on one RTX 4060 Ti, with the owner's authorization, and nothing else changed.
+- **N-gram:** symmetric condition 15/120 (p = 0.54), C1 15/15, C2 2/15. Prediction holds.
+- **Transformer:** symmetric condition 12/120 (p = 0.83), mutual-information permutation p = 0.19, hidden-state probe 0.175 (p = 0.09; the closest call, to be watched), C1 15/15, C2 3/15. Prediction holds.
+- The n-gram arm validates the pipeline only: its 90% tie rate follows from the design.
+- **C2 was not recovered by either learner.** Two readings: the rule of indexical binding was never carried by the records, or the learner lacks capacity for a three-step derivation. E1a separates them and determines how E3 is rendered.
+- **Scope:** E1 supports its specific prediction and validates the apparatus. It is not evidence for the exact limit in general.
+
+### 13.2 Forks and endings
+
+- **E1:** the apparatus is validated.
+- **E2/E3:** the core dissociation, recovering Neptunes while independent items stay at chance.
+- **E7/E8:** where the rules live.
+- **E9–E11:** whether the results reach languages.
+- **E14/E15:** whether a closed body says anything.
+
+Possible endings:
+1. The theory holds.
+2. The limit holds but the claim fails (closest to Bender and Koller).
+3. Extraction depends on the reader, and the postulate fails.
+4. The limit fails.
+5. The scope narrows to structure shared across languages.
+
+## 14. Position among related work
+
+- **Bender and Koller (2020)** claim that a system trained only on form has a priori no way to learn meaning. Meaning, for them, is M ⊆ E × I, pairing forms with communicative intents. Their claim is non-identifiability by definition. This theory's claim concerns a different object, the relational structure among forms, so the two cannot contradict each other. They differ only over what "meaning" names.
+- **Nearest empirical neighbours:**
+  - latent multi-hop reasoning in models trained from scratch on synthetic facts, which needs a lot of data, sometimes grokking, and does much better with stepwise answers;
+  - Treutlein and colleagues (2024), "inductive out-of-context reasoning", framed as a safety risk;
+  - the platonic representation hypothesis;
+  - Dębowski on power-law information and facts;
+  - Solomonoff induction and Hutter.
+- **Apparently new** (quick search only, not exhaustive): the paired dissociation between derivable and independent structure; the symmetric self-location test; invariance across learners and encodings used to locate the rules of derivation; the whole framed as a theory of what text says.
+- **Lineage:**
+  - Frege, sense and reference;
+  - Carnap and Bar-Hillel, semantic information;
+  - Lewis, modal realism and indexical actuality;
+  - Perry, the essential indexical;
+  - Hilbert, consistency as existence;
+  - Saussure, value as difference;
+  - Harris and Firth, the distributional hypothesis;
+  - Tegmark, the mathematical universe;
+  - Borges, "Tlön" and "The Library of Babel".
+
+## 15. From theory to application
+
+- **Trunk:**
+  - E1 (done);
+  - the core (E2, E3, E7, E8, E17, E19);
+  - Rung 2, the instrument: a mechanical measure of what a text says, defined operationally by convergence across learners and encodings.
+- **Branch 1:** a learner needing far fewer records. Rung 3 is the target and the gap to the theoretical minimum. Rung 4 is the efficient learner (skeleton deduplication, structural curriculum, a search for an algorithm at Marr's second level), tested in toy worlds and then on BabyLM with mechanical BLiMP scoring. Its gate is the same content from about ten times fewer records at equal compute. Rung 5 is scale.
+- **Branch 2:** the instrument as a tool, to value training data and to measure structural fidelity.
+- **Branch 3:** closed corpora: a feasibility calculator, Voynich, Linear A.
+- **The theory's special advantage:** it predicts. Freezing quantitative predictions of the gain at each model size before running, and then confirming them, is the strongest evidence a buyer can receive.
