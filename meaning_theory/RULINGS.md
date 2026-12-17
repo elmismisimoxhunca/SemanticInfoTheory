@@ -1,8 +1,8 @@
 # Rulings sheet for the formal construction
 
-Prepared 17 December 2026. **Status: open, awaiting the owner's rulings.**
+Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026; rulings 2 to 6 open.**
 
-Provenance: the theory and every ruling are the owner's. This sheet was drafted by the assistant at the owner's request. It sets out options and their consequences; the recommendations are the assistant's and are marked as such. Nothing here amends `../THEORY.md` until the owner rules.
+Provenance: the theory and every ruling are the owner's. This sheet was drafted by the assistant at the owner's request. It sets out options and their consequences; the recommendations are the assistant's and are marked as such. Nothing here amends `../THEORY.md`; adopted rulings enter it through a dated addendum that the owner approves.
 
 Not consulted: the owner's "Working Definitions" document and its charters tab, which may already settle some of these.
 
@@ -10,25 +10,60 @@ Each ruling is needed before the simple case (rung one) can be written as a prog
 
 ---
 
-## Ruling 1. What "rules" means in "derivable by rules"
+## Ruling 1. What "derivable" means
 
-**The theory file now.** "Derivable: obtainable from the records by rules. Independent: neither it nor its negation is obtainable." Open question 1 asks whether the rules are universal or carried by the structure, and calls it the hinge.
+**Status: adopted by the owner as it stands, 17 December 2026.** The wording was drafted by the assistant in discussion with the owner; the ruling is the owner's.
 
-**Why a ruling is needed.** Two different things are both called derivation. Neptune followed from laws the records state: that is deduction. In E19 the rule is never stated and is taken from worked instances: that is induction, and induction always chooses among possibilities.
+> **1.1 Structure.** A structure is one complete way things could be: elements and the relations among them, with every question in the vocabulary answered.
+>
+> **1.2 Structure space.** A structure space is a declared set of structures, given by a vocabulary and the laws every structure in it obeys. A structure fits a body of records when everything the body states holds in it.
+>
+> **1.3 Three statuses.** Relative to a body and a structure space, an item is **derivable** if it holds in every structure of the space that fits the body, **excluded** if it fails in every one, and **independent** if it holds in some and fails in others.
+>
+> **1.4 Silence.** What is neither stated nor derivable is undetermined, not false.
+>
+> **1.5 The default space.** By default the structure space admits no law that the records do not state. A narrower space is an assumption and must be named as one. The records can refute it and can never confirm it.
+>
+> **1.6 Possibility.** From an occurrence, a possibility for its kind. From a possibility for a kind, a possibility for each member, unless the records exclude it. A possibility with no witness in the records is not content.
+>
+> **1.7 Scope.** Rules stated outright in the records are the case in which no further assumption is needed. No universal principle of induction is adopted.
+>
+> **1.8 Left open.** The structure space of natural language is not known.
 
-| Option | What "derivable" means | What it commits the theory to |
+**How it decides the cases discussed.** The body for the first four rows is "Rex is a dog. Rex barks. Fido is a dog. Fido barks. Toby is a dog. Toby barks. Luna is a dog."
+
+| Item | Status |
+|---|---|
+| A dog can bark | Derivable |
+| Luna could bark | Derivable, witnessed by Rex |
+| Luna barks | Independent |
+| Luna could fly | Not content: no witness |
+| The fresh entity's property in E19 | Derivable under a named assumption: one of sixteen rules, applied to every entity |
+| Which position is the narrator's in E1 | Independent |
+
+**Consequences that follow from the ruling without being part of it.**
+
+- The first limit reads: nothing independent in the space can be obtained with a guarantee.
+- A threshold is the least text that leaves one structure of the space standing.
+- Open question 1 has a provisional answer: the records carry the instances, the structure space carries what turns instances into a rule, and the reader carries neither.
+
+**Effect on `../THEORY.md`, to be made in the addendum.** The ruling replaces the one-line definitions of "derivable" and "independent" in section 6, marks open question 1 as answered in part, and gives in clause 1.6 the exact rule behind "the output is modal, not episodic" in section 4.
+
+### Record of what was considered
+
+**The theory file before the ruling.** "Derivable: obtainable from the records by rules. Independent: neither it nor its negation is obtainable." Open question 1 asks whether the rules are universal or carried by the structure, and calls it the hinge.
+
+**Why a ruling was needed.** Two different things were both called derivation. Neptune followed from laws the records state: that is deduction. In E19 the rule is never stated and is taken from worked instances: that is induction, and induction always chooses among possibilities.
+
+| Option | What "derivable" means | Outcome |
 |---|---|---|
-| **1a. Stated rules only** | Follows by logic from what the records state, including any rules they state outright | The first limit is a plain theorem. But a rule shown only by instances is not content: the conclusions for fresh entities in E19 count as independent, and the structure of a language, which no corpus states, falls outside the core |
-| **1b. Relative to a declared space** | Holds in every structure, within a declared class of admissible structures, that fits the records | The first limit stays a theorem, relative to the class. Thresholds become calculable. The cost is that every claim names its class; "unconditional" means "given the class" |
-| **1c. A universal principle of induction** | Follows under one fixed rule for all cases, such as the simplest structure fitting the records | No class to declare. But "simplest" depends on a choice of description language, cannot be computed in general, and is itself a prior |
+| **1a. Stated rules only** | Follows by logic from what the records state, including any rules they state outright | Kept as the case described in clause 1.7 |
+| **1b. Relative to a structure space** | Holds in every structure of a declared space that fits the records | **Adopted**, with the default of clause 1.5 and the possibility rule of clause 1.6 added in discussion |
+| **1c. A universal principle of induction** | Follows under one fixed rule for all cases, such as the simplest structure fitting the records | Not adopted |
 
-**Evidence from the repository.** The reference solvers already work as in 1b. E19 counts which of sixteen declared rules fit a body. The E2/E3 pilot states that its classification "is relative to the explicitly specified finite reference rule".
+**Evidence from the repository.** The reference solvers already work relative to a declared space. E19 counts which of sixteen declared rules fit a body. The E2/E3 pilot states that its classification "is relative to the explicitly specified finite reference rule".
 
-**Recommendation (assistant's).** 1b, with 1a as its special case where the class is every structure, and 1c noted as a possible later generalisation. On 1b the answer to open question 1 has three parts: the records carry the instances, the declared class carries what makes instances into a rule, and the reader carries neither.
-
-**Recorded with this ruling.** What the records neither state nor make derivable is undetermined, not false. The definition of "independent" already requires this.
-
-**Owner's ruling:** ______
+**A correction made in discussion.** An early illustration declared the space "all dogs bark or none do" and concluded that one barking dog settles that Luna barks. The owner identified this as mistaken. The fault was the declared space, which the records did not supply. Clause 1.5 was added to prevent it.
 
 ---
 
@@ -46,7 +81,7 @@ Each ruling is needed before the simple case (rung one) can be written as a prog
 
 **Sub-ruling 2.1: does a name merge with its bearer?** The example excludes Chillán because the span does not contain Bill. That holds only if "the man is called Bill" is a relation between two elements and not a declaration that they are one. If they merged, "the man lives in Chillán" would follow and Chillán would enter. Options: (i) naming is a relation and elements stay distinct, as the example requires; (ii) naming merges them.
 
-**Recommendation (assistant's).** 2c, and 2.1(i). A point to settle in rung one, not here: the example keeps Rex in one output and replaces Rex by "a dog" and Bill by "a proper name" in others, so the rule for turning an event into a possibility needs an exact statement.
+**Recommendation (assistant's).** 2c, and 2.1(i). Clause 1.6 of ruling 1 now gives the rule for turning an occurrence into a possibility. One point remains for rung one: how the other participants in an occurrence are generalised, since the example turns "the man is called Bill" into "a man can bear a proper name".
 
 **Owner's ruling:** ______ **Sub-ruling 2.1:** ______
 
@@ -61,10 +96,10 @@ Each ruling is needed before the simple case (rung one) can be written as a prog
 | Option | Load is a property of | What it commits the theory to |
 |---|---|---|
 | **3a. The span alone** | The span, after purely logical tidying | Simple. But the prime example fails, and only plain rewordings keep their load |
-| **3b. The span in its body** | The span, taken modulo whatever the body makes equivalent | The prime example holds in a body that contains arithmetic. "Belongs to the span alone" must become "belongs to the span in its body" |
+| **3b. The span in its body** | The span, taken modulo whatever the body makes equivalent in the sense of ruling 1 | The prime example holds in a body that contains arithmetic. "Belongs to the span alone" must become "belongs to the span in its body" |
 | **3c. Two quantities** | Both, under two names | Nothing is given up, at the price of two terms where the file has one |
 
-**Sub-ruling 3.1: the unit.** The file names the kinds of unit but not how to count. Options: (i) one unit per item of the skeleton; (ii) one unit per independent choice, meaning a place where the span could have been otherwise, as the body shows. Option (ii) needs no knowledge of the language, makes repetition add nothing, and ties load to the decipherment threshold. It is by nature relative to the body, so it goes with 3b.
+**Sub-ruling 3.1: the unit.** The file names the kinds of unit but not how to count. Options: (i) one unit per item of the skeleton; (ii) one unit per independent choice, meaning a place where the span could have been otherwise, as the body shows. Option (ii) needs no knowledge of the language, makes repetition add nothing, and ties load to the decipherment threshold. It is by nature relative to the body, so it goes with 3b. Note (assistant's) following ruling 1: option (ii) can be stated inside the structure space, as the number of independent questions of the space that the span settles. On that statement repetition adds no load, spans that eliminate the same structures have equal load, and a span that eliminates nothing has load zero.
 
 **Recommendation (assistant's).** 3b with 3.1(ii).
 
@@ -94,11 +129,11 @@ Each ruling is needed before the simple case (rung one) can be written as a prog
 
 **The theory file now.** "(1) nothing independent of the records can be obtained from them... (2) self-location cannot be obtained from any records at all... Only pointing supplies it."
 
-**5.1 The first limit.** A reader can always guess. Options: (a) keep "cannot be obtained"; (b) "no reader can be right in every structure that fits the records".
+**5.1 The first limit.** A reader can always guess. Options: (a) keep "cannot be obtained"; (b) in the terms of ruling 1, "nothing independent in the structure space can be obtained with a guarantee". Ruling 1 lists (b) as a consequence; adopting it here would make it the wording of the limit.
 
-**5.2 The second limit.** Options: (a) keep as written; (b) split it in two. Which described position is the narrator's is fixed by the records exactly when no symmetry of the described world moves it. That a described position is the reader's own is fixed by no description, and pointing supplies it.
+**5.2 The second limit.** Options: (a) keep as written; (b) split it in two. Which described position is the narrator's is derivable when every structure left standing agrees on it and independent otherwise; a symmetric world, as in E1, is the case where they cannot agree. That a described position is the reader's own is fixed by no description, and pointing supplies it.
 
-**5.3 One limit or two.** Options: (a) keep two; (b) state one. A term for the reader that the records do not contain is independent of them, so self-location becomes a case of the first limit. Pointing stays special in its source, since it cannot be a record, while the form of the limit is single.
+**5.3 One limit or two.** Options: (a) keep two; (b) state one. Which element a term for the reader names differs among the structures that fit the records, so it is independent in the sense of clause 1.3, and self-location becomes a case of the first limit. Pointing stays special in its source, since it cannot be a record, while the form of the limit is single.
 
 **Bearing on this ruling.** Two unread papers argue about whether self-location is a special kind of knowledge: Magidor (10.1111/phpe.12065) and Chalmers (10.1080/0020174X.2026.2727582). Option 5.3(b) takes a side in that argument.
 
@@ -121,6 +156,8 @@ Each ruling is needed before the simple case (rung one) can be written as a prog
 | **6c. Difference counted as a relation** | As 6a, with "is not the same as" among the relations | The sentence in the file stays literally true. In practice the same as 6b |
 
 **Bearing on this ruling.** One unread paper is the standard statement of the difficulty: Keränen (10.1093/philmat/9.3.308).
+
+**Note (assistant's) following ruling 1.** Ruling 1 speaks of elements, kinds and members, and its verdict on E1 counts eight positions. Both presuppose that elements are distinct, so 6a would conflict with ruling 1 as adopted.
 
 **Recommendation (assistant's).** 6b, expressed as 6c if the owner wishes to keep the sentence as it stands.
 
