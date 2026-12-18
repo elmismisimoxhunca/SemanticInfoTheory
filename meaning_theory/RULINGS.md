@@ -71,10 +71,7 @@ Whatever the conflict does not touch keeps its ordinary status. Records that fit
 
 **Reworded on 18 December 2026.** Clause 1.4 first read "undetermined, not false". The theory uses no truth terms, so it now speaks of exclusion, the vocabulary of clause 1.3. The sense is unchanged.
 
-**Remaining before ruling 1 is finished.**
-
-- Owner's choice of wording, left as adopted unless the owner says otherwise: "refute" and "confirm" in clause 1.5, and "default space" beside the retired "default structure".
-- Assistant's work: state clause 1.6 exactly inside the structure space, say what an item is, and run the decided cases as a program.
+**Ruling 1 is complete as to decisions.** Left as adopted unless the owner says otherwise: "refute" and "confirm" in clause 1.5, and "default space" beside the retired "default structure". Deferred to rung one: the exact statement of clause 1.6 inside the structure space, and of what an item is. No program is written for the decided cases; the owner judged it unnecessary on 18 December 2026, since they are small enough to decide by eye.
 
 **How the ruling was reached.** Two alternatives were set aside: counting only rules the records state outright, which survives as the case in clause 1.7, and a single universal principle of induction, which is not adopted. Clause 1.5 comes from a correction by the owner: an early illustration declared that all dogs bark or none do, and so concluded that one barking dog settles that Luna barks. The fault was a space the records did not supply. Clause 1.9 rests on three statements already in the theory file: a reader relabels without deleting, no record carries a mark of its own authority, and frequencies play no part in content. Together they leave only an even-handed treatment. Clauses 1.10 and 1.11 record the owner's rulings of 18 December 2026, with these reasons in the owner's words: on unmentioned elements, "it says 'all dogs may bark', but the law isn't smuggled"; on kinds, "the text does not contain the knowledge to rule it out". The full options are in this file's history.
 
