@@ -27,6 +27,8 @@ Statuses used:
 | Assumption | A structure space narrower than the default. It must be named as one. The records can refute it and can never confirm it | 1.5 |
 | Possibility | What an occurrence yields for its kind, and through the kind for each member, unless the records exclude it | 1.6 |
 | Witness | The occurrence in the records that supports a possibility. A possibility with no witness is not content | 1.6 |
+| Unmentioned element | An element of a structure that the records never mention. Structures may contain them, and a possibility for a kind holds for them | 1.10 |
+| Kind | What the records state an element to be. A possibility passes through every kind stated for an element | 1.11 |
 | Conflict | Records conflict when no structure of the default space fits them all. No record is discarded and none is preferred; statuses are taken across every largest set of records that agree among themselves | 1.9 |
 
 These definitions were entered in section 6 of the theory file on 18 December 2026, in place of its earlier one-line definitions of derivable and independent. "Structure space" was listed in that file's glossary without a definition; clause 1.2 supplies one.
