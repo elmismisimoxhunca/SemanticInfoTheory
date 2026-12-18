@@ -67,6 +67,7 @@ Chillán is excluded, because the span does not contain Bill.
 - **Silence is not exclusion.** What the records neither state nor make derivable is not thereby excluded.
 - **The default space.** By default the structure space admits no law that the records do not state. A narrower space is an assumption and must be named as one. The records can refute it and can never confirm it.
 - **Possibility.** From an occurrence, a possibility for its kind. From a possibility for a kind, a possibility for each member, unless the records exclude it. A possibility with no witness in the records is not content.
+- **Conflict.** Records conflict when no structure of the default space fits them all. No record is discarded and none is preferred. An item is derivable if it is derivable from every largest set of records that agree among themselves, excluded if it is excluded from every one, and independent otherwise. The conflict itself is content, reported under the records' labels.
 - **Scope.** Rules stated outright in the records are the case in which no further assumption is needed. No universal principle of induction is adopted. The structure space of natural language is not known.
 - **Neptune:** derivable and stated in no record (Le Verrier, 1846).
 - Consistent structures are all alike: Gondor, Genoveva's New Granada and Herschel's England. Records conflict, and no record carries a mark of its own authority (the Library of Babel).
@@ -99,10 +100,11 @@ Text contains the structure it makes derivable, and extracting that structure is
 
 - **17 December 2026. Ruling 1, what "derivable" means, adopted by the owner.** Section 6 now defines structure, structure space, the three statuses, the default space and possibility, in place of the earlier one-line definitions of derivable and independent. Open question 1 is answered in part. The clauses and the cases they decide are in `meaning_theory/RULINGS.md`.
 - **18 December 2026.** The programme table in section 13 was brought up to date with the experiments completed since 28 September.
+- **18 December 2026. Clause 1.9 of ruling 1, on conflicting records, adopted by the owner** and entered in section 6.
 
 ## 10. Glossary and retired terms
 
-**In use:** span, body, relational output (what a span says), semantic load, skeleton, record, record content, held and available, extraction (where intelligence belongs), pointing, structure, structure space, fits, label (an attribution drawn from records; carries no verdict), derivable, excluded, independent, default space, assumption, possibility, witness, Neptune, reader's storage, coherence, capacity for understanding (outside the core).
+**In use:** span, body, relational output (what a span says), semantic load, skeleton, record, record content, held and available, extraction (where intelligence belongs), pointing, structure, structure space, fits, label (an attribution drawn from records; carries no verdict), derivable, excluded, independent, default space, assumption, possibility, witness, conflict, Neptune, reader's storage, coherence, capacity for understanding (outside the core).
 
 **Retired:** key, lock, receptacle, socket, tomography, "projections of the world", default structure, minimal departure, orders or tower of meaning, fact, grounding, price of qualia (outside the theory).
 

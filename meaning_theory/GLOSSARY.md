@@ -12,7 +12,7 @@ Statuses used:
 
 ---
 
-## Adopted by ruling 1 (17 December 2026)
+## Adopted by ruling 1 (17 and 18 December 2026)
 
 | Term | Meaning | Clause |
 |---|---|---|
@@ -27,6 +27,7 @@ Statuses used:
 | Assumption | A structure space narrower than the default. It must be named as one. The records can refute it and can never confirm it | 1.5 |
 | Possibility | What an occurrence yields for its kind, and through the kind for each member, unless the records exclude it | 1.6 |
 | Witness | The occurrence in the records that supports a possibility. A possibility with no witness is not content | 1.6 |
+| Conflict | Records conflict when no structure of the default space fits them all. No record is discarded and none is preferred; statuses are taken across every largest set of records that agree among themselves | 1.9 |
 
 These definitions were entered in section 6 of the theory file on 18 December 2026, in place of its earlier one-line definitions of derivable and independent. "Structure space" was listed in that file's glossary without a definition; clause 1.2 supplies one.
 
@@ -45,7 +46,7 @@ These definitions were entered in section 6 of the theory file on 18 December 20
 | Pointing | What supplies actuality and self-location, "from inside the world" | Ruling 5 |
 | Reader's storage | "the structure a reader already holds, acquired from the records absorbed, against which a span coheres fully, partially, or not at all" | |
 | Coherence | "the graded relation between a span and a reader's storage: full, partial, or none (noise)" | |
-| Label | "an attribution drawn from records; carries no verdict" | |
+| Label | "an attribution drawn from records; carries no verdict". Clause 1.9 reports a conflict under the records' labels | |
 | Extraction | Listed as "where intelligence belongs"; no one-line definition | Ruling 4 |
 | Record content; held and available; capacity for understanding | Listed in the file's glossary without a definition there | |
 

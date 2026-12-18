@@ -1,6 +1,6 @@
 # Rulings sheet for the formal construction
 
-Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026; rulings 2 to 6 open.**
+Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clause 1.9 added on 18 December; rulings 2 to 6 open.**
 
 Provenance: the theory and every ruling are the owner's. This sheet was drafted by the assistant at the owner's request. It sets out options and their consequences; the recommendations are the assistant's and are marked as such. When the owner adopts a ruling it is entered in `../THEORY.md` directly, replacing what it supersedes, with a dated line in section 9 of that file.
 
@@ -12,7 +12,7 @@ Each ruling is needed before the simple case (rung one) can be written as a prog
 
 ## Ruling 1. What "derivable" means
 
-**Status: adopted by the owner as it stands, 17 December 2026.** The wording was drafted by the assistant in discussion with the owner; the ruling is the owner's.
+**Status: adopted by the owner as it stands, 17 December 2026; clause 1.9 adopted 18 December 2026.** The wording was drafted by the assistant in discussion with the owner; the ruling is the owner's.
 
 > **1.1 Structure.** A structure is one complete way things could be: elements and the relations among them, with every question in the vocabulary answered.
 >
@@ -29,6 +29,8 @@ Each ruling is needed before the simple case (rung one) can be written as a prog
 > **1.7 Scope.** Rules stated outright in the records are the case in which no further assumption is needed. No universal principle of induction is adopted.
 >
 > **1.8 Left open.** The structure space of natural language is not known.
+>
+> **1.9 Conflict.** Records conflict when no structure of the default space fits them all. No record is discarded and none is preferred. An item is derivable if it is derivable from every largest set of records that agree among themselves, excluded if it is excluded from every one, and independent otherwise. The conflict itself is content, reported under the records' labels.
 
 **How it decides the cases discussed.** The body for the first four rows is "Rex is a dog. Rex barks. Fido is a dog. Fido barks. Toby is a dog. Toby barks. Luna is a dog."
 
@@ -41,17 +43,35 @@ Each ruling is needed before the simple case (rung one) can be written as a prog
 | The fresh entity's property in E19 | Derivable under a named assumption: one of sixteen rules, applied to every entity |
 | Which position is the narrator's in E1 | Independent |
 
+**How clause 1.9 decides the case of Genoveva.** Three records: the novel has the planet first seen in 1697; the astronomers have it first seen in 1781; an anchor takes the two planets to be one. No structure fits all three.
+
+| Item | Status | Why |
+|---|---|---|
+| There is such a planet | Derivable | Every largest agreeing set has it |
+| First seen in 1697 | Independent | Some agreeing sets have it, some do not |
+| First seen in 1781 | Independent | The same |
+| The two planets are one | Independent | Setting the anchor aside also restores agreement |
+
+Whatever the conflict does not touch keeps its ordinary status. Records that fit the default space but not a narrower assumed one are a failed assumption under clause 1.5, not a conflict.
+
 **Consequences that follow from the ruling without being part of it.**
 
 - The first limit reads: nothing independent in the space can be obtained with a guarantee.
 - A threshold is the least text that leaves one structure of the space standing.
 - Open question 1 has a provisional answer: the records carry the instances, the structure space carries what turns instances into a rule, and the reader carries neither.
 
-**Entered in `../THEORY.md` on 18 December 2026.** The ruling replaced the one-line definitions of "derivable" and "independent" in section 6, marked open question 1 as answered in part, and gave in clause 1.6 the exact rule behind "the output is modal, not episodic" in section 4.
+**Entered in `../THEORY.md` on 18 December 2026.** The ruling replaced the one-line definitions of "derivable" and "independent" in section 6, marked open question 1 as answered in part, and gave in clause 1.6 the exact rule behind "the output is modal, not episodic" in section 4. Clause 1.9 was entered in section 6 the same day.
 
 **Reworded on 18 December 2026.** Clause 1.4 first read "undetermined, not false". The theory uses no truth terms, so it now speaks of exclusion, the vocabulary of clause 1.3. The sense is unchanged.
 
-**How the ruling was reached.** Two alternatives were set aside: counting only rules the records state outright, which survives as the case in clause 1.7, and a single universal principle of induction, which is not adopted. Clause 1.5 comes from a correction by the owner: an early illustration declared that all dogs bark or none do, and so concluded that one barking dog settles that Luna barks. The fault was a space the records did not supply. The full options are in this file's history.
+**Remaining before ruling 1 is finished.**
+
+- Owner's decision: whether a structure may contain elements the records never mention.
+- Owner's decision: whether a possibility passes through every kind the records state for an element, or only the narrowest.
+- Owner's choice of wording: "refute" and "confirm" in clause 1.5, and "default space" beside the retired "default structure".
+- Assistant's work: state clause 1.6 exactly inside the structure space, say what an item is, and run the decided cases as a program.
+
+**How the ruling was reached.** Two alternatives were set aside: counting only rules the records state outright, which survives as the case in clause 1.7, and a single universal principle of induction, which is not adopted. Clause 1.5 comes from a correction by the owner: an early illustration declared that all dogs bark or none do, and so concluded that one barking dog settles that Luna barks. The fault was a space the records did not supply. Clause 1.9 rests on three statements already in the theory file: a reader relabels without deleting, no record carries a mark of its own authority, and frequencies play no part in content. Together they leave only an even-handed treatment. The full options are in this file's history.
 
 ---
 
