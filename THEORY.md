@@ -1,6 +1,6 @@
-# SemanticInfoTheory — the theory, as of 28 September 2026
+# SemanticInfoTheory — the theory, as of 28 September 2026, revised 18 December 2026
 
-This is the authoritative summary. Its companion is the owner's Claude Doc "SemanticInfoTheory — Working Definitions", with an "Experiment charters" tab. Where the two differ, the more recent dated decision governs.
+This is the authoritative summary. Its companion is the owner's Claude Doc "SemanticInfoTheory — Working Definitions", with an "Experiment charters" tab. Where the two differ, the more recent dated decision governs. Revisions made since 28 September are listed at the end of section 9.
 
 ---
 
@@ -35,7 +35,7 @@ Working vocabulary rule, following axiom 4: truth terms and factive verbs are no
 - **The body is required.** Glyphs are meaningless without the body that makes them cohere. The body is text, not a reader.
 - **Only direct relations.** Relations reached only through elements the span does not contain are excluded.
 - **Elements are empty.** An element has no content beyond its relations.
-- **The output is modal, not episodic.** An event in the body enters the output as a possibility, not as an occurrence.
+- **The output is modal, not episodic.** An event in the body enters the output as a possibility, not as an occurrence. The exact rule is given in section 6, under possibility.
 - **Density.** More text means more relations per element.
 - **Frequencies play no part in content.** They only select among readings.
 - **Force and affect belong to the span.** A request or command is part of the span, not of the speaker's intent. Affect is included.
@@ -61,7 +61,14 @@ Chillán is excluded, because the span does not contain Bill.
 ## 6. Derivable, independent, and the exact limit
 
 - Records contain the structure they make derivable, whether or not anyone derives it: gold exists below the earth without a miner, and Linear A says something although no one can read it.
-- **Derivable:** obtainable from the records by rules. **Independent:** neither it nor its negation is obtainable. **Neptune:** derivable and stated in no record (Le Verrier, 1846).
+- **Structure.** A structure is one complete way things could be: elements and the relations among them, with every question in the vocabulary answered.
+- **Structure space.** A structure space is a declared set of structures, given by a vocabulary and the laws every structure in it obeys. A structure fits a body of records when everything the body states holds in it.
+- **Derivable, excluded, independent.** Relative to a body and a structure space, an item is **derivable** if it holds in every structure of the space that fits the body, **excluded** if it fails in every one, and **independent** if it holds in some and fails in others.
+- **Silence is not exclusion.** What the records neither state nor make derivable is not thereby excluded.
+- **The default space.** By default the structure space admits no law that the records do not state. A narrower space is an assumption and must be named as one. The records can refute it and can never confirm it.
+- **Possibility.** From an occurrence, a possibility for its kind. From a possibility for a kind, a possibility for each member, unless the records exclude it. A possibility with no witness in the records is not content.
+- **Scope.** Rules stated outright in the records are the case in which no further assumption is needed. No universal principle of induction is adopted. The structure space of natural language is not known.
+- **Neptune:** derivable and stated in no record (Le Verrier, 1846).
 - Consistent structures are all alike: Gondor, Genoveva's New Granada and Herschel's England. Records conflict, and no record carries a mark of its own authority (the Library of Babel).
 - **The exact limit:** (1) nothing independent of the records can be obtained from them, although new records can move a structure from independent to derivable, as the Maiden's hair did; (2) self-location cannot be obtained from any records at all (Lewis's two gods; Perry). Only pointing supplies it.
 
@@ -88,9 +95,14 @@ Text contains the structure it makes derivable, and extracting that structure is
 7. Every measurement is mechanical. No human participants: they make results depend on interpretation.
 8. No patents (owner's position; software patents are prohibited in Chile).
 
+### Revisions since 28 September 2026
+
+- **17 December 2026. Ruling 1, what "derivable" means, adopted by the owner.** Section 6 now defines structure, structure space, the three statuses, the default space and possibility, in place of the earlier one-line definitions of derivable and independent. Open question 1 is answered in part. The clauses and the cases they decide are in `meaning_theory/RULINGS.md`.
+- **18 December 2026.** The programme table in section 13 was brought up to date with the experiments completed since 28 September.
+
 ## 10. Glossary and retired terms
 
-**In use:** span, body, relational output (what a span says), semantic load, skeleton, record, record content, held and available, extraction (where intelligence belongs), pointing, structure space, label (an attribution drawn from records; carries no verdict), derivable, independent, Neptune, reader's storage, coherence, capacity for understanding (outside the core).
+**In use:** span, body, relational output (what a span says), semantic load, skeleton, record, record content, held and available, extraction (where intelligence belongs), pointing, structure, structure space, fits, label (an attribution drawn from records; carries no verdict), derivable, excluded, independent, default space, assumption, possibility, witness, Neptune, reader's storage, coherence, capacity for understanding (outside the core).
 
 **Retired:** key, lock, receptacle, socket, tomography, "projections of the world", default structure, minimal departure, orders or tower of meaning, fact, grounding, price of qualia (outside the theory).
 
@@ -108,7 +120,7 @@ Text contains the structure it makes derivable, and extracting that structure is
 
 ## 12. Open questions
 
-1. Are the rules of derivation universal or carried by the structure? This is the hinge of the whole theory. E7, E8, E1a and E19 bear on it.
+1. Are the rules of derivation universal or carried by the structure? This is the hinge of the whole theory. E7, E8, E1a and E19 bear on it. Answered in part by ruling 1: the records carry the instances, the structure space carries what turns instances into a rule, and the reader carries neither. Still open: the structure space of natural language.
 2. The logic of skeletons, which must cover commands, questions and affect.
 3. Whether record content is always partial with respect to the structure space (Gödel).
 4. The postulate's scope: infants and castaways as illustration only, or the testable claim restated as "every learner whose output can be read mechanically"? The owner decides.
@@ -121,10 +133,11 @@ Full charters are in the Claude Doc. Status:
 | ID | Experiment | Status |
 | --- | --- | --- |
 | E1 | Self-location | **Completed and passed** (see 13.1) |
-| E1a | Where the rule lives: indexical exemplars | Specified (`E1a_IMPLEMENTATION_SPEC.md`); exploratory; next to run |
-| E2 | Independent structure | Proposed; to share trained models with E3 |
-| E3 | Neptune recovery (the central claim) | Proposed; revise before freezing: long training (grokking regime), rule instances rendered per E1a's result, and E4 built in |
-| E4 | Held versus derived (direct against stepwise probes) | Proposed; make it central |
+| E1a | Where the rule lives: indexical exemplars | **Completed** (`E1a/`): identity control 15/15; no held-out or narrator recovery at this scale; owner-authorized post-freeze audit exception |
+| E1a-long | E1a with extended training | **Completed** (`E1a_long/`): premises stored but not chained at 60,000 steps; the primary contrast missed α = 0.01 (p = 0.012) |
+| E2 | Independent structure | Full charter not run. Exploratory pilot with E3 **completed** (`E23_pilot/`): independent items at chance, with equivalence established |
+| E3 | Neptune recovery (the central claim) | Full charter not run. Pilot (`E23_pilot/`): direct recovery of derivable items not established (50.6% against 50.4% scrambled) |
+| E4 | Held versus derived (direct against stepwise probes) | Proposed; make it central. Pilot diagnostics: stepwise scaffolding with the rule supplied reached 100% |
 | E5 | Derivation depth | Exploratory |
 | E6 | Maiden experiment (new channel in any medium) | Proposed |
 | E7 | Convergence across learners | Proposed |
@@ -139,7 +152,8 @@ Full charters are in the Claude Doc. Status:
 | E16 | Voynich skeleton extraction | Conditional |
 | E17 | Frequency invariance (decision 3) | Suggested, not chartered |
 | E18 | Paraphrase invariance of load | Suggested, not chartered |
-| E19 | Worlds with unusual rules (settles open question 1) | Suggested, not chartered; the most important addition |
+| E19 | Worlds with unusual rules (settles open question 1) | **Completed** (`E19/`): supports body-dependent extraction within the declared four-input finite family; early unblinding recorded |
+| E19b | E19 across two encodings | **Completed** (`E19b/`): the full conjunction was not established; recovery 91% in prose against 67% and 58% in the second encoding |
 | A1–A4 | Skeleton deduplication, structural curriculum, abstention by derivability, efficiency benchmark | Suggestions, outside the theory's tests |
 
 A human-learner experiment was proposed and **withdrawn** (decision 7).

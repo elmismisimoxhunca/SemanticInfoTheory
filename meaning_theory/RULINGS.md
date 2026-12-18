@@ -2,7 +2,7 @@
 
 Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026; rulings 2 to 6 open.**
 
-Provenance: the theory and every ruling are the owner's. This sheet was drafted by the assistant at the owner's request. It sets out options and their consequences; the recommendations are the assistant's and are marked as such. Nothing here amends `../THEORY.md`; adopted rulings enter it through a dated addendum that the owner approves.
+Provenance: the theory and every ruling are the owner's. This sheet was drafted by the assistant at the owner's request. It sets out options and their consequences; the recommendations are the assistant's and are marked as such. When the owner adopts a ruling it is entered in `../THEORY.md` directly, replacing what it supersedes, with a dated line in section 9 of that file.
 
 Not consulted: the owner's "Working Definitions" document and its charters tab, which may already settle some of these.
 
@@ -20,7 +20,7 @@ Each ruling is needed before the simple case (rung one) can be written as a prog
 >
 > **1.3 Three statuses.** Relative to a body and a structure space, an item is **derivable** if it holds in every structure of the space that fits the body, **excluded** if it fails in every one, and **independent** if it holds in some and fails in others.
 >
-> **1.4 Silence.** What is neither stated nor derivable is undetermined, not false.
+> **1.4 Silence is not exclusion.** What the records neither state nor make derivable is not thereby excluded.
 >
 > **1.5 The default space.** By default the structure space admits no law that the records do not state. A narrower space is an assumption and must be named as one. The records can refute it and can never confirm it.
 >
@@ -47,23 +47,11 @@ Each ruling is needed before the simple case (rung one) can be written as a prog
 - A threshold is the least text that leaves one structure of the space standing.
 - Open question 1 has a provisional answer: the records carry the instances, the structure space carries what turns instances into a rule, and the reader carries neither.
 
-**Effect on `../THEORY.md`, to be made in the addendum.** The ruling replaces the one-line definitions of "derivable" and "independent" in section 6, marks open question 1 as answered in part, and gives in clause 1.6 the exact rule behind "the output is modal, not episodic" in section 4.
+**Entered in `../THEORY.md` on 18 December 2026.** The ruling replaced the one-line definitions of "derivable" and "independent" in section 6, marked open question 1 as answered in part, and gave in clause 1.6 the exact rule behind "the output is modal, not episodic" in section 4.
 
-### Record of what was considered
+**Reworded on 18 December 2026.** Clause 1.4 first read "undetermined, not false". The theory uses no truth terms, so it now speaks of exclusion, the vocabulary of clause 1.3. The sense is unchanged.
 
-**The theory file before the ruling.** "Derivable: obtainable from the records by rules. Independent: neither it nor its negation is obtainable." Open question 1 asks whether the rules are universal or carried by the structure, and calls it the hinge.
-
-**Why a ruling was needed.** Two different things were both called derivation. Neptune followed from laws the records state: that is deduction. In E19 the rule is never stated and is taken from worked instances: that is induction, and induction always chooses among possibilities.
-
-| Option | What "derivable" means | Outcome |
-|---|---|---|
-| **1a. Stated rules only** | Follows by logic from what the records state, including any rules they state outright | Kept as the case described in clause 1.7 |
-| **1b. Relative to a structure space** | Holds in every structure of a declared space that fits the records | **Adopted**, with the default of clause 1.5 and the possibility rule of clause 1.6 added in discussion |
-| **1c. A universal principle of induction** | Follows under one fixed rule for all cases, such as the simplest structure fitting the records | Not adopted |
-
-**Evidence from the repository.** The reference solvers already work relative to a declared space. E19 counts which of sixteen declared rules fit a body. The E2/E3 pilot states that its classification "is relative to the explicitly specified finite reference rule".
-
-**A correction made in discussion.** An early illustration declared the space "all dogs bark or none do" and concluded that one barking dog settles that Luna barks. The owner identified this as mistaken. The fault was the declared space, which the records did not supply. Clause 1.5 was added to prevent it.
+**How the ruling was reached.** Two alternatives were set aside: counting only rules the records state outright, which survives as the case in clause 1.7, and a single universal principle of induction, which is not adopted. Clause 1.5 comes from a correction by the owner: an early illustration declared that all dogs bark or none do, and so concluded that one barking dog settles that Luna barks. The fault was a space the records did not supply. The full options are in this file's history.
 
 ---
 
@@ -165,12 +153,12 @@ Each ruling is needed before the simple case (rung one) can be written as a prog
 
 ---
 
-## Smaller points for the addendum, not needing a ruling now
+## Smaller points, not needing a ruling now
 
 - The central claim says "text". The fifth axiom makes records independent of their medium, so "records" may be the word intended.
 - The short name "meaning theory" and the title "A Mathematical Theory of Meaning" have been discussed and are not yet adopted.
 
 ## What follows once the rulings are made
 
-1. A dated addendum to `../THEORY.md` recording the rulings and the scope.
+1. Each ruling is entered in `../THEORY.md` as it is adopted.
 2. Rung one: the definitions written as a program, built on the existing reference solvers, and run on the Rex example and the current synthetic worlds.

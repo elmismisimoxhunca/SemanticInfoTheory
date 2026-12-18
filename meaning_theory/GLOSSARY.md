@@ -7,7 +7,7 @@ Provenance: the terms and the theory are the owner's. This glossary was compiled
 Statuses used:
 
 - **Adopted**: fixed by a ruling the owner has made.
-- **Theory file**: as it stands in `../THEORY.md` of 28 September 2026.
+- **Theory file**: as it stands in `../THEORY.md`, in wording that no ruling has yet touched.
 - **Proposed**: used in discussion and not adopted.
 
 ---
@@ -22,12 +22,13 @@ Statuses used:
 | Derivable | Holds in every structure of the space that fits the body | 1.3 |
 | Excluded | Fails in every structure of the space that fits the body | 1.3 |
 | Independent | Holds in some structures of the space that fit the body and fails in others | 1.3 |
+| Silence is not exclusion | What the records neither state nor make derivable is not thereby excluded | 1.4 |
 | Default space | The structure space that admits no law the records do not state | 1.5 |
 | Assumption | A structure space narrower than the default. It must be named as one. The records can refute it and can never confirm it | 1.5 |
 | Possibility | What an occurrence yields for its kind, and through the kind for each member, unless the records exclude it | 1.6 |
 | Witness | The occurrence in the records that supports a possibility. A possibility with no witness is not content | 1.6 |
 
-"Derivable" and "independent" replace the one-line definitions in section 6 of the theory file once the addendum is approved. "Structure space" appears in the theory file's glossary without a definition; clause 1.2 supplies one.
+These definitions were entered in section 6 of the theory file on 18 December 2026, in place of its earlier one-line definitions of derivable and independent. "Structure space" was listed in that file's glossary without a definition; clause 1.2 supplies one.
 
 ## From the theory file, unchanged
 
@@ -68,8 +69,6 @@ Key, lock, receptacle, socket, tomography, "projections of the world", default s
 
 ---
 
-## Open points for the owner
+## Open point for the owner
 
-**The vocabulary rule and clause 1.4.** The theory file rules that truth terms are not used anywhere in the theory. Clause 1.4 as adopted reads "undetermined, not false", and "false" is a truth term. A wording that keeps the rule and uses the vocabulary of clause 1.3: "Silence is not exclusion: what the records neither state nor make derivable is not thereby excluded." The clause stands as adopted until the owner amends it.
-
-**Clause 1.5.** "Refute" and "confirm" are close to the same rule. If the owner wishes, "rule out" and "establish" would serve.
+**Clause 1.5.** "Refute" and "confirm" sit close to the theory's rule against truth terms. If the owner wishes, "rule out" and "establish" would serve.
