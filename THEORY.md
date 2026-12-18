@@ -29,6 +29,8 @@ Diagnosis: Rev B measured *expectedness* over a 16-byte window, which is the wro
 
 Working vocabulary rule, following axiom 4: truth terms and factive verbs are not used anywhere in the theory. The core is described in terms of structure, relations and derivability; the boundary in terms of what coheres for a reader.
 
+**What stands in place of truth.** A span belongs to a body, and has a status in it: derivable, excluded or independent (section 6). When the body is the one a speaker points at as their own, those three statuses are what is ordinarily called "true", "false" and "not settled". Real life is such a body: enormous, and pointed at by everyone. Nothing lies beyond what the body settles. What no record holds is independent, and the theory says nothing further of it.
+
 ## 4. The function: what a span says
 
 - **Inputs:** a span (a stretch of text of any length, with no privileged segmentation) and a body (the whole collection of records in which it sits). **Output:** everything derivable in the sense of section 6, possibilities included, that is a single relation one of the span's own elements takes part in. Any amount of reasoning may lead to it.
@@ -104,6 +106,7 @@ Text contains the structure it makes derivable, and extracting that structure is
 - **17 December 2026. Ruling 1, what "derivable" means, adopted by the owner.** Section 6 now defines structure, structure space, the three statuses, the default space and possibility, in place of the earlier one-line definitions of derivable and independent. Open question 1 is answered in part. The clauses and the cases they decide are in `meaning_theory/RULINGS.md`.
 - **18 December 2026.** The programme table in section 13 was brought up to date with the experiments completed since 28 September.
 - **18 December 2026. Clause 1.9 of ruling 1, on conflicting records, adopted by the owner** and entered in section 6.
+- **18 December 2026. Decision on truth by the owner**, entered in section 3: what is ordinarily called truth is a span's status in a body one points at; real life is the enormous such body; nothing lies beyond what the body settles.
 - **18 December 2026. Ruling 2, what a span says, adopted by the owner** and entered in section 4: what follows from the body counts, a chain through an element outside the span is not a relation of the span, and naming does not make two elements one.
 - **18 December 2026. Clauses 1.10 and 1.11 of ruling 1 adopted by the owner** and entered in section 6: a structure may contain elements the records never mention, and a possibility passes through every kind the records state.
 

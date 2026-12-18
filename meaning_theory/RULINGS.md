@@ -188,6 +188,24 @@ Chillán remains in the body. It is absent only from what this span says.
 
 ---
 
+## Decision on what stands in place of truth
+
+**Status: decided by the owner, 18 December 2026.** Not one of the six rulings; it arose while ruling 3 was under discussion.
+
+The owner's words: "a span belongs to a body, what we would call 'truth' is what happens when you point towards a body that is enormous, real life".
+
+| Status in the body one points at | What is ordinarily said |
+|---|---|
+| Derivable | "True" |
+| Excluded | "False" |
+| Independent | "Not settled" |
+
+Two readings were put for something no record holds, such as whether Caesar sneezed on a given morning. On reading A it is independent in the real-life body and the theory says nothing more. On reading B there is a way things are behind the records, and the records merely fail to give it. **The owner chose reading A.** Truth therefore stays wholly outside the theory, and no structure is privileged beyond what a body settles, which agrees with the first and third axioms.
+
+**Entered in `../THEORY.md` on 18 December 2026**, in section 3 after the vocabulary rule.
+
+---
+
 ## Smaller points, not needing a ruling now
 
 - The central claim says "text". The fifth axiom makes records independent of their medium, so "records" may be the word intended.
