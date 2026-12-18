@@ -1,6 +1,6 @@
 # Rulings sheet for the formal construction
 
-Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; ruling 2 adopted on 18 December 2026; rulings 3 to 6 open.**
+Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; rulings 2 and 3 adopted on 18 December 2026; rulings 4 to 6 open.**
 
 Provenance: the theory and every ruling are the owner's. This sheet was drafted by the assistant at the owner's request. It sets out options and their consequences; the recommendations are the assistant's and are marked as such. When the owner adopts a ruling it is entered in `../THEORY.md` directly, replacing what it supersedes, with a dated line in section 9 of that file.
 
@@ -110,23 +110,41 @@ Chillán remains in the body. It is absent only from what this span says.
 
 ---
 
-## Ruling 3. What load is relative to, and its unit
+## Ruling 3. Load
 
-**The theory file now.** "Semantic load is the size of a span's canonical skeleton... and belongs to the span alone." And: "'there is no largest prime' has the same load as 'the primes are infinite.'"
+**Status: adopted by the owner, 18 December 2026.** The wording was drafted by the assistant in discussion with the owner; the ruling is the owner's.
 
-**Why a ruling is needed.** The two sentences about primes are equal only given arithmetic. So the canonical form depends on something beyond the span, which the first sentence denies.
+> **3.1** Load belongs to a span in its world, not to the span alone.
+>
+> **3.2** The unit is the independent choice: a part of the span that moves as one piece, that the body shows could have been otherwise, and whose change forces no other part to change.
+>
+> **3.3** The load of a span as written is the number of its independent choices.
+>
+> **3.4** Two spans say the same when the rules the body states make them hold together, whatever the events. The body's particular events play no part in this.
+>
+> **3.5** The load of a span in its world is the smallest load as written among the spans that say the same.
+>
+> **3.6** Unless an assumption is named, only rules the records state can make two spans say the same.
 
-| Option | Load is a property of | What it commits the theory to |
+**How it decides the cases discussed.**
+
+| Pair | Same load? | Why |
 |---|---|---|
-| **3a. The span alone** | The span, after purely logical tidying | Simple. But the prime example fails, and only plain rewordings keep their load |
-| **3b. The span in its body** | The span, taken modulo whatever the body makes equivalent in the sense of ruling 1 | The prime example holds in a body that contains arithmetic. "Belongs to the span alone" must become "belongs to the span in its body" |
-| **3c. Two quantities** | Both, under two names | Nothing is given up, at the price of two terms where the file has one |
+| "There is no largest prime" and "the primes are infinite", in a body that states arithmetic | Yes | The rules make them hold together |
+| "Rex bit the man" and "the dog bit the man" | Yes | Different sayings, the same number of choices |
+| "Rex is a dog" and "Bill lives in Chillán" | Not by clause 3.4 | Both are events; no rule joins them |
+| "Adaly Arcia is my wife" and "I am Adaly Arcia's husband" | Only under a named assumption linking "wife" and "husband" | No record states that rule |
+| A sentence said twice | The same as said once | It says the same as itself |
 
-**Sub-ruling 3.1: the unit.** The file names the kinds of unit but not how to count. Options: (i) one unit per item of the skeleton; (ii) one unit per independent choice, meaning a place where the span could have been otherwise, as the body shows. Option (ii) needs no knowledge of the language, makes repetition add nothing, and ties load to the decipherment threshold. It is by nature relative to the body, so it goes with 3b. Note (assistant's) following ruling 1: option (ii) can be stated inside the structure space, as the number of independent questions of the space that the span settles. On that statement repetition adds no load, spans that eliminate the same structures have equal load, and a span that eliminates nothing has load zero.
+The sentence "Adaly Arcia is my wife and I love her very much" has six independent choices as written: the name, the speaker ("my" and "I" move together), wife, love, very much, and that it is asserted. "Her" is not a choice of its own, because changing the name forces it to change.
 
-**Recommendation (assistant's).** 3b with 3.1(ii).
+**Consequences.** A span has two numbers: its load as written, which can be counted from the body, and its load in its world, which is never larger. Affect and force count where a separate choice carries them. Repetition adds no load.
 
-**Owner's ruling:** ______ **Sub-ruling 3.1:** ______
+**Entered in `../THEORY.md` on 18 December 2026.** In section 5, "belongs to the span alone" became "belongs to a span in its world"; the unit and the two loads were added; and the sentence on paraphrase was qualified.
+
+**How the ruling was reached.** The owner ruled: "One unit per independent choice" and "Load of the phrase in its world, that is what i rule". The theory file had said both that load belongs to the span alone and that two differently built sentences about primes have the same load; the second holds only given arithmetic, so the first was given up. One qualification came out of defining the unit: "the body makes them say the same" cannot mean given everything the body states, since every sentence in the body follows from the body and all loads would collapse. It means given the rules the body states, as distinguished in clause 1.7.
+
+**Deferred to the formal work.** Choices with no glyph of their own, such as present against past.
 
 ---
 

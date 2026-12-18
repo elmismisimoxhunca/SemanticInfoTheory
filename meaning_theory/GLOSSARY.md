@@ -42,6 +42,16 @@ These definitions were entered in section 6 of the theory file on 18 December 20
 | Chain | Relations linked through an element the span does not contain. A chain is not a relation of the span | 2.3 |
 | Naming | A relation between two elements. It does not make them one | 2.4 |
 
+## Adopted by ruling 3 (18 December 2026)
+
+| Term | Meaning | Clause |
+|---|---|---|
+| Semantic load | The size of a span's canonical skeleton. It belongs to a span in its world, not to the span alone | 3.1 |
+| Independent choice | The unit of load: a part of the span that moves as one piece, that the body shows could have been otherwise, and whose change forces no other part to change | 3.2 |
+| Load as written | The number of a span's independent choices | 3.3 |
+| Saying the same | Two spans say the same when the rules the body states make them hold together, whatever the events | 3.4 |
+| Load in its world | The smallest load as written among the spans that say the same | 3.5 |
+
 ## From the theory file, unchanged
 
 | Term | Meaning in the file | Pending |
@@ -50,8 +60,7 @@ These definitions were entered in section 6 of the theory file on 18 December 20
 | Body | "the whole collection of records in which it sits". The body is text, not a reader | |
 | Record | No one-line definition. Axiom 5: "Records are independent of their medium. Prose, DNA, hair and smoke signals are records in the same sense." | |
 | Element | "An element has no content beyond its relations." | Ruling 6 |
-| Semantic load | "the size of a span's canonical skeleton", "counted in skeleton units, never glyphs" | Ruling 3 |
-| Skeleton | "typed pointers, modifiers, roles, force and affect" | Ruling 3 |
+| Skeleton | "typed pointers, modifiers, roles, force and affect". Counted in skeleton units, never glyphs | |
 | Neptune | "derivable and stated in no record" | |
 | Pointing | What supplies actuality and self-location, "from inside the world" | Ruling 5 |
 | Reader's storage | "the structure a reader already holds, acquired from the records absorbed, against which a span coheres fully, partially, or not at all" | |
@@ -67,7 +76,6 @@ These definitions were entered in section 6 of the theory file on 18 December 20
 | Threshold | The least text that leaves one structure of the space standing | Listed as a consequence of ruling 1; not adopted as a term |
 | Floor | The threshold taken as a bound: below it no reader can settle the matter | Assistant |
 | Depth | The number of steps of derivation an item needs; depth zero is what the records state | Assistant; not taken into ruling 2 |
-| Independent choice | A place where a span could have been otherwise, as the body shows. Proposed as the unit of load | Assistant; ruling 3 pending |
 | Anchor | A correspondence joining an element of one body to an element of another | The term is the owner's, from the signature examples; this meaning is proposed |
 | Determinate | Of a part of a language: its edges and its class are settled by the text | Assistant |
 | Meaning theory | The owner's name for the theory | Owner; not yet entered in the theory file |

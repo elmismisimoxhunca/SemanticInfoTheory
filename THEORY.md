@@ -54,12 +54,18 @@ Chillán is excluded, because the span does not contain Bill. The man reaches Ch
 
 ## 5. Semantic load
 
-- Semantic load is the size of a span's canonical skeleton. The skeleton consists of typed pointers, modifiers, roles, force and affect, and belongs to the span alone.
+- Semantic load is the size of a span's canonical skeleton. The skeleton consists of typed pointers, modifiers, roles, force and affect. Load belongs to a span in its world, not to the span alone.
 - It is distributed across all the span's glyphs, as a heap is in its grains, and counted in skeleton units, never glyphs.
-- Paraphrase preserves it: "there is no largest prime" has the same load as "the primes are infinite."
+- **The unit.** The unit is the independent choice: a part of the span that moves as one piece, that the body shows could have been otherwise, and whose change forces no other part to change.
+- **Load as written.** The load of a span as written is the number of its independent choices.
+- **Saying the same.** Two spans say the same when the rules the body states make them hold together, whatever the events. The body's particular events play no part in this.
+- **Load in its world.** The load of a span in its world is the smallest load as written among the spans that say the same.
+- **Assumptions.** Unless an assumption is named, only rules the records state can make two spans say the same.
+- Paraphrase preserves load in its world: in a body that states arithmetic, "there is no largest prime" has the same load as "the primes are infinite." Everyday rewordings that rest on rules no record states are equated only under a named assumption.
+- Consequences: a span said twice has the load of the span said once; affect and force count where a separate choice carries them.
 - Difference is not quantity. "Rex bit the man" and "the dog bit the man" say different things, not more. "The man bit the dog" says no more than "the dog bit the man"; it only surprises more, and surprise is excluded.
-- Consequence (derived by Claude, not stated by the owner): the equivalence of first-order sentences is undecidable (Church, 1936), so load is well defined but not computable in general, only approximable, like Kolmogorov complexity.
-- Open: the logic in which skeletons are written, and whether "semantic charge" names the same quantity.
+- Consequence (derived by Claude, not stated by the owner): the equivalence of first-order sentences is undecidable (Church, 1936), so load in its world is well defined but not computable in general, only approximable, like Kolmogorov complexity. Load as written can be counted from the body.
+- Open: the logic in which skeletons are written; whether "semantic charge" names the same quantity; and how to count choices that have no glyph of their own, such as present against past.
 
 ## 6. Derivable, independent, and the exact limit
 
@@ -106,13 +112,14 @@ Text contains the structure it makes derivable, and extracting that structure is
 - **17 December 2026. Ruling 1, what "derivable" means, adopted by the owner.** Section 6 now defines structure, structure space, the three statuses, the default space and possibility, in place of the earlier one-line definitions of derivable and independent. Open question 1 is answered in part. The clauses and the cases they decide are in `meaning_theory/RULINGS.md`.
 - **18 December 2026.** The programme table in section 13 was brought up to date with the experiments completed since 28 September.
 - **18 December 2026. Clause 1.9 of ruling 1, on conflicting records, adopted by the owner** and entered in section 6.
+- **18 December 2026. Ruling 3, on load, adopted by the owner** and entered in section 5: load belongs to a span in its world; its unit is the independent choice; two spans say the same when the rules the body states make them hold together.
 - **18 December 2026. Decision on truth by the owner**, entered in section 3: what is ordinarily called truth is a span's status in a body one points at; real life is the enormous such body; nothing lies beyond what the body settles.
 - **18 December 2026. Ruling 2, what a span says, adopted by the owner** and entered in section 4: what follows from the body counts, a chain through an element outside the span is not a relation of the span, and naming does not make two elements one.
 - **18 December 2026. Clauses 1.10 and 1.11 of ruling 1 adopted by the owner** and entered in section 6: a structure may contain elements the records never mention, and a possibility passes through every kind the records state.
 
 ## 10. Glossary and retired terms
 
-**In use:** span, body, relational output (what a span says), semantic load, skeleton, record, record content, held and available, extraction (where intelligence belongs), pointing, structure, structure space, fits, label (an attribution drawn from records; carries no verdict), derivable, excluded, independent, default space, assumption, possibility, witness, conflict, Neptune, reader's storage, coherence, capacity for understanding (outside the core).
+**In use:** span, body, relational output (what a span says), semantic load, skeleton, record, record content, held and available, extraction (where intelligence belongs), pointing, structure, structure space, fits, label (an attribution drawn from records; carries no verdict), derivable, excluded, independent, default space, assumption, possibility, witness, conflict, independent choice, Neptune, reader's storage, coherence, capacity for understanding (outside the core).
 
 **Retired:** key, lock, receptacle, socket, tomography, "projections of the world", default structure, minimal departure, orders or tower of meaning, fact, grounding, price of qualia (outside the theory).
 
