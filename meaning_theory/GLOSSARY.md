@@ -33,6 +33,15 @@ Statuses used:
 
 These definitions were entered in section 6 of the theory file on 18 December 2026, in place of its earlier one-line definitions of derivable and independent. "Structure space" was listed in that file's glossary without a definition; clause 1.2 supplies one.
 
+## Adopted by ruling 2 (18 December 2026)
+
+| Term | Meaning | Clause |
+|---|---|---|
+| What a span says (relational output) | Everything derivable in the sense of ruling 1, possibilities included, that is a single relation one of the span's own elements takes part in | 2.2 |
+| The body as world | The body is the world in which the reader lives; a span says a part of what that world contains | 2.1 |
+| Chain | Relations linked through an element the span does not contain. A chain is not a relation of the span | 2.3 |
+| Naming | A relation between two elements. It does not make them one | 2.4 |
+
 ## From the theory file, unchanged
 
 | Term | Meaning in the file | Pending |
@@ -41,7 +50,6 @@ These definitions were entered in section 6 of the theory file on 18 December 20
 | Body | "the whole collection of records in which it sits". The body is text, not a reader | |
 | Record | No one-line definition. Axiom 5: "Records are independent of their medium. Prose, DNA, hair and smoke signals are records in the same sense." | |
 | Element | "An element has no content beyond its relations." | Ruling 6 |
-| Relational output (what a span says) | "the relations the span's own elements enter directly in that body" | Ruling 2 |
 | Semantic load | "the size of a span's canonical skeleton", "counted in skeleton units, never glyphs" | Ruling 3 |
 | Skeleton | "typed pointers, modifiers, roles, force and affect" | Ruling 3 |
 | Neptune | "derivable and stated in no record" | |
@@ -58,7 +66,7 @@ These definitions were entered in section 6 of the theory file on 18 December 20
 |---|---|---|
 | Threshold | The least text that leaves one structure of the space standing | Listed as a consequence of ruling 1; not adopted as a term |
 | Floor | The threshold taken as a bound: below it no reader can settle the matter | Assistant |
-| Depth | The number of steps of derivation an item needs; depth zero is what the records state | Assistant; ruling 2 pending |
+| Depth | The number of steps of derivation an item needs; depth zero is what the records state | Assistant; not taken into ruling 2 |
 | Independent choice | A place where a span could have been otherwise, as the body shows. Proposed as the unit of load | Assistant; ruling 3 pending |
 | Anchor | A correspondence joining an element of one body to an element of another | The term is the owner's, from the signature examples; this meaning is proposed |
 | Determinate | Of a part of a language: its edges and its class are settled by the text | Assistant |

@@ -1,6 +1,6 @@
 # Rulings sheet for the formal construction
 
-Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; rulings 2 to 6 open.**
+Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; ruling 2 adopted on 18 December 2026; rulings 3 to 6 open.**
 
 Provenance: the theory and every ruling are the owner's. This sheet was drafted by the assistant at the owner's request. It sets out options and their consequences; the recommendations are the assistant's and are marked as such. When the owner adopts a ruling it is entered in `../THEORY.md` directly, replacing what it supersedes, with a dated line in section 9 of that file.
 
@@ -77,23 +77,36 @@ Whatever the conflict does not touch keeps its ordinary status. Records that fit
 
 ---
 
-## Ruling 2. Stated or derivable relations in what a span says
+## Ruling 2. What a span says
 
-**The theory file now.** Output: "the relations the span's own elements enter directly in that body." And: "Relations reached only through elements the span does not contain are excluded."
+**Status: adopted by the owner, 18 December 2026.** The wording was drafted by the assistant in discussion with the owner; the ruling is the owner's.
 
-**Why a ruling is needed.** It is not said whether "relations in that body" means those the body states or also those it makes derivable. The worked example points both ways. "Rex belongs to the class dog" is stated. "A dog can be the agent of biting" is not stated: it is reached from two records through Rex, who is not in the span.
+> **2.1** The body is the world in which the reader lives. A span says a part of what that world contains.
+>
+> **2.2** What a span says is everything derivable in the sense of ruling 1, possibilities included, that is a single relation one of the span's own elements takes part in. Any amount of reasoning may lead to it.
+>
+> **2.3** A chain of relations passing through an element the span does not contain is not a relation of the span.
+>
+> **2.4** Naming is a relation between two elements. It does not make them one.
 
-| Option | What the output is | What it commits the theory to |
+**How it decides the worked example.** The body is "Rex is a dog. Rex bit the man. The man is called Bill. Bill lives in Chillán." The span is "The dog bit the man."
+
+| Statement | In what the span says? | Clause |
 |---|---|---|
-| **2a. Stated only** | Records that literally mention an element of the span | Computable by lookup. But two bodies with the same consequences, worded differently, give different outputs |
-| **2b. Derivable** | Everything derivable under ruling 1 that directly involves an element of the span | Unchanged when the body is reworded. Agrees with "records contain the structure they make derivable". Inherits the cost of ruling 1 |
-| **2c. By depth** | The output at depth *k*: depth 0 is 2a, unlimited depth is 2b | One definition serves both tiers: unlimited depth is the content, and a reader reaches some finite depth |
+| Rex belongs to the class dog | Yes: stated, and "dog" is in the span | 2.2 |
+| A dog can be the agent of biting | Yes: it follows, and it joins two of the span's elements | 2.2 |
+| A man can bear a proper name | Yes | 2.2 |
+| Anything about Chillán | No: the man reaches Chillán only through Bill | 2.3, 2.4 |
 
-**Sub-ruling 2.1: does a name merge with its bearer?** The example excludes Chillán because the span does not contain Bill. That holds only if "the man is called Bill" is a relation between two elements and not a declaration that they are one. If they merged, "the man lives in Chillán" would follow and Chillán would enter. Options: (i) naming is a relation and elements stay distinct, as the example requires; (ii) naming merges them.
+Chillán remains in the body. It is absent only from what this span says.
 
-**Recommendation (assistant's).** 2c, and 2.1(i). Clause 1.6 of ruling 1 now gives the rule for turning an occurrence into a possibility. One point remains for rung one: how the other participants in an occurrence are generalised, since the example turns "the man is called Bill" into "a man can bear a proper name".
+**Entered in `../THEORY.md` on 18 December 2026.** The ruling replaced the definition of the output and the sentence on direct relations in section 4, added the point on naming, and extended the closing line of the worked example.
 
-**Owner's ruling:** ______ **Sub-ruling 2.1:** ______
+**How the ruling was reached.** The owner ruled that "what follows count too", confirmed that Chillán "is excluded from the content on the span", and gave clause 2.1 in these words: "the body is the 'world' in which the reader lives". Reasoning and result were separated in discussion: any amount of reasoning may lead to a statement, but the statement must be a single relation of the span's own elements, and a chain is not a relation. An earlier proposal to measure what a span says by depth of derivation was not taken into the ruling, since it concerns how far a reader gets.
+
+**Deferred to rung one.** How the other participants in an occurrence are generalised, as when "the man is called Bill" becomes "a man can bear a proper name".
+
+**A consequence to keep in view.** With clause 1.11, weak possibilities enter what a span says through wide kinds: in a body where some animal flies, "a dog could fly" is among what the span "the dog" says.
 
 ---
 

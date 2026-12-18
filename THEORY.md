@@ -31,9 +31,10 @@ Working vocabulary rule, following axiom 4: truth terms and factive verbs are no
 
 ## 4. The function: what a span says
 
-- **Inputs:** a span (a stretch of text of any length, with no privileged segmentation) and a body (the whole collection of records in which it sits). **Output:** the relations the span's own elements enter directly in that body.
-- **The body is required.** Glyphs are meaningless without the body that makes them cohere. The body is text, not a reader.
-- **Only direct relations.** Relations reached only through elements the span does not contain are excluded.
+- **Inputs:** a span (a stretch of text of any length, with no privileged segmentation) and a body (the whole collection of records in which it sits). **Output:** everything derivable in the sense of section 6, possibilities included, that is a single relation one of the span's own elements takes part in. Any amount of reasoning may lead to it.
+- **The body is required.** Glyphs are meaningless without the body that makes them cohere. The body is text, not a reader. It is the world in which the reader lives, and a span says a part of what that world contains.
+- **Only direct relations.** A chain of relations passing through an element the span does not contain is not a relation of the span.
+- **Naming.** Naming is a relation between two elements. It does not make them one.
 - **Elements are empty.** An element has no content beyond its relations.
 - **The output is modal, not episodic.** An event in the body enters the output as a possibility, not as an occurrence. The exact rule is given in section 6, under possibility.
 - **Density.** More text means more relations per element.
@@ -47,7 +48,7 @@ Working vocabulary rule, following axiom 4: truth terms and factive verbs are no
 3. Biting takes a patient.
 4. A man can bear a proper name.
 
-Chillán is excluded, because the span does not contain Bill.
+Chillán is excluded, because the span does not contain Bill. The man reaches Chillán only through Bill, and naming does not make the man and Bill one. Chillán remains in the body.
 
 ## 5. Semantic load
 
@@ -103,6 +104,7 @@ Text contains the structure it makes derivable, and extracting that structure is
 - **17 December 2026. Ruling 1, what "derivable" means, adopted by the owner.** Section 6 now defines structure, structure space, the three statuses, the default space and possibility, in place of the earlier one-line definitions of derivable and independent. Open question 1 is answered in part. The clauses and the cases they decide are in `meaning_theory/RULINGS.md`.
 - **18 December 2026.** The programme table in section 13 was brought up to date with the experiments completed since 28 September.
 - **18 December 2026. Clause 1.9 of ruling 1, on conflicting records, adopted by the owner** and entered in section 6.
+- **18 December 2026. Ruling 2, what a span says, adopted by the owner** and entered in section 4: what follows from the body counts, a chain through an element outside the span is not a relation of the span, and naming does not make two elements one.
 - **18 December 2026. Clauses 1.10 and 1.11 of ruling 1 adopted by the owner** and entered in section 6: a structure may contain elements the records never mention, and a possibility passes through every kind the records state.
 
 ## 10. Glossary and retired terms
