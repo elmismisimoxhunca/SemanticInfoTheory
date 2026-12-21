@@ -57,7 +57,8 @@ class Threshold:
 class _Settling:
     """Asks whether given + a subset of the pool settles every item of a class."""
 
-    def __init__(self, relations, given, pool, items, space_, conventions):
+    def __init__(self, relations, given, pool, items, space_, conventions, engine="S"):
+        self.engine = engine
         self.relations = dict(relations)
         self.given, self.pool, self.items = tuple(given), tuple(pool), list(items)
         self.space, self.conventions = space_, conventions
@@ -71,7 +72,7 @@ class _Settling:
         fits any smaller subset, so no smaller subset settles the class."""
         self.checks += 1
         records = self.given + tuple(self.pool[i] for i in sorted(indices))
-        analysis = Analysis(make_body("threshold", self.relations, records), self.space, "S",
+        analysis = Analysis(make_body("threshold", self.relations, records), self.space, self.engine,
                             self.conventions)
         fit = analysis.fits_space()
         if fit.value != "fits":
@@ -88,7 +89,8 @@ class _Settling:
 
 
 def threshold(pool, items, space_: Space = DEFAULT, given=(), relations=(),
-              conventions: Conventions = CONVENTIONS, most_checks: int = 5000) -> Threshold:
+              conventions: Conventions = CONVENTIONS, most_checks: int = 5000,
+              engine: str = "S") -> Threshold:
     """`threshold(pool, class, space, given)` of section 7.6.
 
     Returns the least load as written of a subset of the pool under which,
@@ -103,7 +105,7 @@ def threshold(pool, items, space_: Space = DEFAULT, given=(), relations=(),
     """
     pool, given, items = tuple(pool), tuple(given), list(items)
     whole = make_body("given and pool", dict(relations), given + pool)
-    settles = _Settling(relations, given, pool, items, space_, conventions)
+    settles = _Settling(relations, given, pool, items, space_, conventions, engine)
     given_load = load_as_written(whole, given, conventions) if given else None
     base = dict(given_load=given_load, given_records=len(given))
     n = len(pool)

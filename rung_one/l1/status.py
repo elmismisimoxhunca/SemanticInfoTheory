@@ -235,6 +235,14 @@ class World:
         return self._s
 
     @property
+    def shown(self):
+        """Engine S with a structure shown where one is needed (closure.py)."""
+        if "_shown" not in self.__dict__:
+            from .closure import ExhibitThenSolve
+            self._shown = ExhibitThenSolve(self._all)
+        return self._shown
+
+    @property
     def e(self) -> ExhaustiveSession:
         if self._e is None:
             self._e = ExhaustiveSession(self._all)
@@ -262,6 +270,8 @@ class World:
             return self._values[statement]
         if self.engine == "E":
             answer = self._one_engine(self.e, statement)
+        elif self.engine == "shown":
+            answer = self._one_engine(self.shown, statement)
         else:
             answer = self._one_engine(self.s, statement)
             if self.engine == "both" and not check:
@@ -288,7 +298,7 @@ class World:
             return []
         out = []
         for c in candidates:
-            if self.engine != "E" and self.s.holds_in_a_found_structure(c) is False:
+            if self.engine in ("S", "both") and self.s.holds_in_a_found_structure(c) is False:
                 continue
             if self.value(c, check(c)) == DERIVABLE:
                 out.append(c)
@@ -312,8 +322,8 @@ class Analysis:
 
     def __init__(self, body: Body, space_: Space = DEFAULT, engine: str = "both",
                  conventions: Conventions = CONVENTIONS):
-        if engine not in ("S", "E", "both"):
-            raise ValueError("engine is 'S', 'E' or 'both'")
+        if engine not in ("S", "E", "both", "shown"):
+            raise ValueError("engine is 'S', 'E', 'both' or 'shown'")
         self.body = body
         self.space = space_
         self.engine = engine
@@ -329,13 +339,22 @@ class Analysis:
         """The Conflict of the body in the default space, or None."""
         if self._conflict == "not yet":
             try:
-                self._conflict = find_conflict(self.body.records)
+                if self.engine == "shown" and self._a_structure_is_shown():
+                    self._conflict = None
+                else:
+                    self._conflict = find_conflict(self.body.records)
             except Undecided as why:
                 self._conflict = None
                 self._undecided = str(why)
             if self._conflict is not None and self.engine == "both":
                 self._check_conflict_with_engine_e(self._conflict)
         return self._conflict
+
+    def _a_structure_is_shown(self) -> bool:
+        """For large bodies: whether the least structure of the body's
+        records fits them.  If so, the body is not in conflict."""
+        from .closure import LeastStructure
+        return LeastStructure(self.body.records).fits()
 
     def _check_conflict_with_engine_e(self, conflict: Conflict) -> None:
         """Engine E, where it applies, must agree on each agreeing set."""
@@ -382,7 +401,8 @@ class Analysis:
         return self._result(lambda world: world.value(statement))
 
     def _result(self, in_world, fit_only: bool = False) -> Result:
-        base = dict(space=self.space.label(), engine="E" if self.engine == "E" else "S")
+        base = dict(space=self.space.label(),
+                    engine={"E": "E", "shown": "S, with a structure shown where one is needed"}.get(self.engine, "S"))
         if self._conflict == "not yet":
             self.conflict
         if self._undecided:

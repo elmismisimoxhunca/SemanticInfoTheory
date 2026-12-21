@@ -71,8 +71,10 @@ class Load:
         return str(self.value) if not self.undecided else f"undecided ({self.undecided})"
 
     def as_json(self) -> dict:
+        # A long list of elements is given by its length only.
+        elements = list(self.elements) if len(self.elements) <= 40 else len(self.elements)
         return {"load_as_written": self.value if not self.undecided else self.text(),
-                "elements_counted": list(self.elements),
+                "elements_counted": elements,
                 "relations_counted": [f"{w}/{n}" for w, n in self.relations],
                 "marks_counted": list(self.marks),
                 "parts_not_counted": list(self.not_counted),

@@ -201,33 +201,22 @@ class SolverSession:
 
     name = "S"
 
-    def __init__(self, records, reuse_structures: bool = True):
+    def __init__(self, records, reuse_structures: bool = True, one_solver: bool = True):
+        """`one_solver`: keep one z3 solver and add each question to it for
+        the length of the question.  With False a new solver is made for
+        every question; z3 then finds a fitting structure for large bodies
+        with rules much more readily, at the price of starting over."""
         self.records = tuple(records)
         self.translator = Translator()
+        self.formulas = [self.translator.formula(r) for r in self.records]
+        self.one_solver = one_solver
         self.solver = _new_solver(self.translator.ctx)
-        for r in self.records:
-            self.solver.add(self.translator.formula(r))
+        self.solver.add(*self.formulas)
         self.calls = 0
         self._fit = None
         self._structures = []           # structures z3 has shown to fit the records
         self._reuse = reuse_structures
         self._answers = {}
-
-    def quick(self, statement, wanted: bool, milliseconds: int) -> str:
-        """As `can_hold` (wanted) or `can_fail`, with a shorter time limit for
-        a first try.  An answer other than yes or no is not kept."""
-        key = (statement, wanted)
-        if key in self._answers:
-            return self._answers[key]
-        formula = self.translator.formula(statement) if wanted else self.translator.denial(statement)
-        self.solver.set("timeout", milliseconds)
-        try:
-            answer = self._check(formula)
-        finally:
-            self.solver.set("timeout", TIME_LIMIT_MS)
-        if answer in (YES, NO):
-            self._answers[key] = answer
-        return answer
 
     def _check(self, extra=None) -> str:
         self.calls += 1
@@ -237,6 +226,14 @@ class SolverSession:
             if result == z3.sat:
                 self._remember(self.solver.model())
             return answer
+        if not self.one_solver:
+            solver = _new_solver(self.translator.ctx)
+            solver.add(*self.formulas)
+            solver.add(extra)
+            result = solver.check()
+            if result == z3.sat:
+                self._remember(solver.model())
+            return _answer(solver, result)
         self.solver.push()
         try:
             self.solver.add(extra)

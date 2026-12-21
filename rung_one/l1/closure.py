@@ -30,7 +30,6 @@ from .language import (AllDifferent, Atom, Number, Rule, SomeStand, STAR, Univer
 
 UNKNOWN = "undecided (the least structure does not show it)"
 MOST_BINDINGS_TRIED = 2_000_000
-QUICK_TRY_MS = 2_000        # first, short try of engine S on a question
 
 
 def in_the_class_of_the_faster_path(records) -> bool:
@@ -71,18 +70,71 @@ class LeastStructure:
         for t in further_tokens:        # tokens of an item that the records do not use
             self.parent.setdefault(t, t)
         self.facts = set()
-        self.rules = []
+        self.rules = []                 # applied until nothing new follows
+        self.differences = []           # records that can fail only when tokens become the same
+        self.to_recheck = []            # records that a new fact can make fail
         for r in self.records:
             if isinstance(r, Atom) and r.positive:
                 if r.kind == "same":
                     self._union(r.args[0], r.args[1])
                 else:
                     self.facts.add((_relation(r), r.args))
+            elif isinstance(r, Atom) and r.kind == "same":
+                self.differences.append(r)
+            elif isinstance(r, AllDifferent):
+                self.differences.append(r)
             elif isinstance(r, Rule) and _single_conclusion(r):
                 self.rules.append(r)
+            elif isinstance(r, Universal) and r.quantifier == "every":
+                # "every K ..." is the rule "if ?m belongs to K then ?m ...".
+                head = (Atom("occurs", r.relation, ("?m",) + r.others) if r.relation
+                        else Atom("belongs", "", ("?m", r.others[0])))
+                self.rules.append(Rule((Atom("belongs", "", ("?m", r.kind)),), (head,)))
+            elif isinstance(r, Number) and r.bound == "least":
+                pass                    # more facts never make it fail
+            else:
+                self.to_recheck.append(r)
         self._renew()
-        self._close()
         self._fits = None
+        self._close()
+
+    def extended(self, atom: Atom) -> "LeastStructure":
+        """The least structure of these records with one positive closed
+        pattern added, built from this one without starting again."""
+        other = LeastStructure.__new__(LeastStructure)
+        other.records = self.records + (atom,)
+        other.parent = dict(self.parent)
+        for a in atom.args:
+            other.parent.setdefault(a, a)
+        other.facts = set(self.facts)
+        other.rules, other.differences, other.to_recheck = self.rules, self.differences, self.to_recheck
+        other._index = {k: list(v) for k, v in self._index.items()}
+        other._by_relation = {k: list(v) for k, v in self._by_relation.items()}
+        other._fits = None
+        base_fits = self.fits() and set(other.parent) == set(self.parent)
+        merged = False
+        if atom.kind == "same":
+            merged = other._union(atom.args[0], atom.args[1])
+            if merged:
+                other._renew()
+            new = []
+        else:
+            fact = (_relation(atom), tuple(other.find(a) for a in atom.args))
+            new = [fact] if fact not in other.facts else []
+            for f in new:
+                other.facts.add(f)
+                other._add_to_index(f)
+        if merged and not all(other.holds(d) for d in other.differences):
+            other._fits = False         # two tokens stated to be different became one
+            return other
+        merged |= other._close(None if merged else new)
+        if other._fits is None and base_fits and not merged:
+            # Only a record that a new fact can make fail needs another look.
+            try:
+                other._fits = all(other.holds(r) for r in other.to_recheck)
+            except TooMany:
+                other._fits = False
+        return other
 
     # -- members: one for each group of tokens that are the same -------------
 
@@ -196,15 +248,31 @@ class LeastStructure:
             else:
                 yield from self._matches(rest, new, budget)
 
-    def _close(self):
-        """Apply the single-conclusion rules until nothing new follows."""
-        changed = True
-        while changed:
-            changed = False
-            new_facts, merges = [], []
+    def _unify(self, condition: Atom, args):
+        """The binding under which a positive condition is the given fact, or None."""
+        binding = {}
+        for term, a in zip(condition.args, args):
+            if is_variable(term):
+                if binding.setdefault(term, a) != a:
+                    return None
+            elif self.find(term) != a:
+                return None
+        return binding
+
+    def _close(self, new=None) -> bool:
+        """Apply the rules until nothing new follows.  With `new` given, only
+        what follows from those new facts is sought.  Returns whether any
+        tokens became the same on the way."""
+        ever_merged = False
+        while True:
+            found, merges = [], []
             for rule in self.rules:
                 head = rule.conclusions[0]
-                for binding in self._matches(rule.conditions):
+                if new is None:
+                    bindings = self._matches(rule.conditions)
+                else:
+                    bindings = self._matches_using(rule.conditions, new)
+                for binding in bindings:
                     values = tuple(binding[a] if is_variable(a) else self.find(a) for a in head.args)
                     if head.kind == "same":
                         if values[0] != values[1]:
@@ -212,18 +280,44 @@ class LeastStructure:
                     else:
                         fact = (_relation(head), values)
                         if fact not in self.facts:
-                            new_facts.append(fact)
-            for fact in new_facts:
-                if fact not in self.facts:
-                    self.facts.add(fact)
-                    self._add_to_index(fact)
-                    changed = True
+                            self.facts.add(fact)
+                            self._add_to_index(fact)
+                            found.append(fact)
             merged = False
             for a, b in merges:
                 merged |= self._union(a, b)
             if merged:
+                ever_merged = True
                 self._renew()
-                changed = True
+                if not all(self.holds(d) for d in self.differences):
+                    # Two tokens stated to be different have become one.
+                    # Nothing further can mend that: the structure does not fit.
+                    self._fits = False
+                    return True
+                new = None              # members changed: look at everything again
+                continue
+            if not found:
+                return ever_merged
+            new = found
+
+    def _matches_using(self, conditions, new):
+        """As `_matches`, but only the ways that use at least one new fact."""
+        seen = set()
+        for i, c in enumerate(conditions):
+            if c.kind == "same" or not c.positive:
+                continue
+            rest = conditions[:i] + conditions[i + 1:]
+            for rel, args in new:
+                if rel != _relation(c) or len(args) != len(c.args):
+                    continue
+                binding = self._unify(c, args)
+                if binding is None:
+                    continue
+                for full in self._matches(rest, binding):
+                    key = tuple(sorted(full.items()))
+                    if key not in seen:
+                        seen.add(key)
+                        yield full
 
     # -- what holds in the least structure (the reading of section 6.1) -------
 
@@ -336,26 +430,22 @@ class ExhibitThenSolve:
         return self._answers["fit"]
 
     def _ask(self, statement, wanted: bool) -> str:
-        """In turn: the least structure of the records; engine S for a short
-        while (it is quick when the answer is "cannot"); the least structure
-        with the statement added; engine S with its full time limit."""
+        """In turn: the least structure of the records; for a closed pattern,
+        the least structure with the pattern added; then engine S."""
         key = (statement, wanted)
         if key in self._answers:
             return self._answers[key]
         new = tuple(sorted(t for t in member_tokens(statement) if t not in self.least.parent))
         least = self.least if not new else LeastStructure(self.records, new)
+        answer = None
         if least.fits() and least.holds(statement) == wanted:
             answer = YES
-        else:
-            answer = self.solver.quick(statement, wanted, QUICK_TRY_MS)
-            if answer not in (YES, NO):
-                target = statement if wanted else (statement.denial() if isinstance(statement, Atom) else None)
-                if isinstance(target, Atom) and target.positive and \
-                        LeastStructure(self.records + (target,)).fits():
-                    answer = YES
-                else:
-                    answer = (self.solver.can_hold(statement) if wanted
-                              else self.solver.can_fail(statement))
+        elif isinstance(statement, Atom):
+            target = statement if wanted else statement.denial()
+            if target.positive and least.extended(target).fits():
+                answer = YES
+        if answer is None:
+            answer = self.solver.can_hold(statement) if wanted else self.solver.can_fail(statement)
         self._answers[key] = answer
         return answer
 
