@@ -130,6 +130,15 @@ theorem B3_new_record_settles_open_item_of_agrees (hst : F.States r i)
   exact ⟨hd, fun he => hag.not_derivable_and_excluded i ⟨hd, he⟩,
     fun hi => hi.not_derivable hd⟩
 
+/-- A companion to B3 for the other half of clause 5.1 ("derivable or
+excluded"). If a record is added under which the item fails, in every
+structure in which the record holds, then the item is excluded from the
+enlarged body. -/
+theorem excluded_insert_of_item_fails_under_record
+    (hfails : ∀ M, F.recHolds r M → ¬ F.itemHolds i M) :
+    F.Excluded S (insert r B) i :=
+  fun M _ hfit => hfails M (hfit r (Set.mem_insert r B))
+
 /-! ### B4. A status under an assumption lasts only while the records fit it -/
 
 /-- The two structures of the small frame used for B4. -/

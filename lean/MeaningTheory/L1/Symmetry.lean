@@ -42,7 +42,7 @@ themselves maps the space under that assumption onto itself. -/
 theorem recode_image_assumedSpace {π : Equiv.Perm T} {A : Set (Record T)}
     (hA : IsTokenSymmetry π A) :
     (tokenRecoding π).strMap '' assumedSpace A = assumedSpace A := by
-  have key : ∀ M : Structure T,
+  have hfits : ∀ M : Structure T,
       (frame T).Fits (M.recode π) A ↔ (frame T).Fits M A := by
     intro M
     have h := (tokenRecoding π).fits_iff M A
@@ -51,10 +51,10 @@ theorem recode_image_assumedSpace {π : Equiv.Perm T} {A : Set (Record T)}
     exact h
   apply Set.Subset.antisymm
   · rintro _ ⟨M, hM, rfl⟩
-    exact (key M).mpr hM
+    exact (hfits M).mpr hM
   · intro N hN
     refine ⟨N.recode π.symm, ?_, Structure.recode_recode_symm π N⟩
-    have h := key (N.recode π.symm)
+    have h := hfits (N.recode π.symm)
     rw [Structure.recode_recode_symm] at h
     exact h.mp hN
 

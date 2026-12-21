@@ -5,7 +5,9 @@ Sources: `rung_one/SPEC.md`, section 9.1 (the body) and section 9.4 (number);
 the first decided table under ruling 1 in `meaning_theory/RULINGS.md`;
 `lean/SPEC.md`, statement H1.
 -/
-import MeaningTheory.L1.Semantics
+import MeaningTheory.L1.Counting
+import MeaningTheory.Abstract.Change
+import MeaningTheory.Abstract.Limit
 
 namespace MeaningTheory
 
@@ -107,6 +109,47 @@ theorem H1_at_least_two_dogs_independent :
     rintro ⟨s, hcard, -⟩
     have hle : s.card ≤ 1 := Finset.card_le_one.mpr fun a _ b _ => Subsingleton.elim a b
     omega
+
+/-! ### The same body under the other theorems -/
+
+/-- Clause 5.1 on the body of ruling 1: no rule obtains "Luna barks" with a
+guarantee. Whatever answer a rule gives for this body, some structure that
+fits the body makes the answer wrong. This is D1. -/
+theorem no_rule_obtains_luna_barks (rule : Set (Record String) → Answer) :
+    ∃ M ∈ defaultSpace String, (frame String).Fits M luna ∧
+      ((rule luna = Answer.yes ∧ ¬ (occurs "barks" ["Luna"]).HoldsIn M) ∨
+        (rule luna = Answer.no ∧ (occurs "barks" ["Luna"]).HoldsIn M)) :=
+  Frame.D1_nothing_independent_with_a_guarantee H1_luna_barks_independent rule
+
+/-- Clause 5.1 on the body of ruling 1: once the record "Luna barks" is added,
+"Luna barks" is derivable. This is B3. -/
+theorem luna_barks_derivable_once_stated :
+    (frame String).Derivable (defaultSpace String)
+      (insert (occurs "barks" ["Luna"]) luna) (occurs "barks" ["Luna"]) :=
+  Frame.B3_new_record_settles_open_item H1_luna_barks_independent (fun _ h => h)
+
+/-- Every record of the body `luna` is plain. -/
+theorem luna_plain : ∀ r ∈ luna, r.IsPlain := by
+  intro r hr
+  simp only [luna, Set.mem_insert_iff, Set.mem_singleton_iff] at hr
+  rcases hr with rfl | rfl | rfl | rfl | rfl | rfl | rfl <;>
+    simp [Record.IsPlain, belongs, occurs, Literal.IsPlain, Atom.IsPlain]
+
+/-- Clause 6.3 on the body of ruling 1: for no `n` is "at most `n` members
+belong to dog" derivable. This is G3. -/
+theorem luna_does_not_bound_the_dogs (n : ℕ) :
+    ¬ (frame String).Derivable (defaultSpace String) luna (atMost n "dog") :=
+  G3_plain_records_do_not_bound_number_from_above luna_plain
+    ⟨oneMember, oneMember_fits_luna, (), trivial⟩ n
+
+/-- Clause 6.2 on the body of ruling 1: "Rex is not the same as Fido" is not
+derivable. In the structure with one member no relation tells them apart.
+This is G5. -/
+theorem luna_does_not_tell_rex_from_fido :
+    ¬ (frame String).Derivable (defaultSpace String) luna (notSame "Rex" "Fido") := by
+  rw [G5_plain_records_tell_tokens_apart_iff luna_plain]
+  intro h
+  exact h oneMember oneMember_fits_luna (oneMember.notToldApart_self ())
 
 end Examples
 

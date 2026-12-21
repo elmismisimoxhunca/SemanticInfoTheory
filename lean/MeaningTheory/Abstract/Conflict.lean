@@ -345,6 +345,47 @@ theorem reopened_though_every_largest_agreeing_set_settles :
       have h2 : M' = TwoWays.first := hi
       exact hne (h2.symm.trans h1)
 
+/-! ### An infinite body with no largest agreeing set -/
+
+/-- A frame used for the checked example below. Its structures are the natural
+numbers. The record numbered `n`, and the item numbered `n`, hold in the
+structure `M` when `n ≤ M`. -/
+abbrev thresholdFrame : Frame where
+  Structure := ℕ
+  Record := ℕ
+  Item := ℕ
+  recHolds n M := n ≤ M
+  itemHolds n M := n ≤ M
+
+/-- A checked example for the report: C1 needs the body to be finite. In the
+frame above, take as body the set of all records. It does not agree, and it
+has no largest agreeing set: every agreeing set of records can be enlarged and
+still agree. Every item is then both derivable and excluded under conflict, so
+C3 fails for this body as well. -/
+theorem infinite_body_with_no_largest_agreeing_set :
+    ∃ (F : Frame.{0, 0, 0}) (S : F.Space) (B : F.Body),
+      S.Nonempty ∧ ¬ F.Agrees S B ∧ (∀ A, ¬ F.LargestAgreeing S B A) ∧
+        ∀ i, F.DerivableUnderConflict S B i ∧ F.ExcludedUnderConflict S B i := by
+  have hnone : ∀ A : Set ℕ,
+      ¬ thresholdFrame.LargestAgreeing (Set.univ : Set ℕ) (Set.univ : Set ℕ) A := by
+    rintro A ⟨-, ⟨M, -, hM⟩, hmax⟩
+    have hfit : ∀ n ∈ A, n ≤ M := hM
+    have hbig : insert (M + 1) A = A :=
+      hmax (insert (M + 1) A) (Set.subset_insert _ _) (Set.subset_univ _)
+        ⟨M + 1, Set.mem_univ _, by
+          intro n hn
+          show n ≤ M + 1
+          rcases Set.mem_insert_iff.mp hn with rfl | hn
+          · exact Nat.le_refl _
+          · exact Nat.le_succ_of_le (hfit n hn)⟩
+    have hmem : M + 1 ∈ A := hbig ▸ Set.mem_insert _ _
+    exact Nat.not_succ_le_self M (hfit _ hmem)
+  refine ⟨thresholdFrame, (Set.univ : Set ℕ), (Set.univ : Set ℕ), ⟨0, Set.mem_univ _⟩,
+    ?_, hnone, fun i => ⟨fun A hA => absurd hA (hnone A), fun A hA => absurd hA (hnone A)⟩⟩
+  rintro ⟨M, -, hM⟩
+  have hle : (M : ℕ) + 1 ≤ M := hM (M + 1) (Set.mem_univ _)
+  exact Nat.not_succ_le_self M hle
+
 end Frame
 
 end MeaningTheory
