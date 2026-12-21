@@ -1,0 +1,262 @@
+"""Engine S: statuses decided by the solver z3 (section 6.5).
+
+The records and the statement are translated into formulas over one
+unbounded sort of members, with the rules as universally quantified clauses.
+The engine then asks whether the records with the statement denied can be
+fitted, and whether the records with the statement asserted can be fitted.
+
+Every solver call has a time limit of 60 seconds (section 4).  On expiry the
+answer is `undecided (time limit)`.
+"""
+from __future__ import annotations
+
+import z3
+
+from .language import (AllDifferent, Atom, Number, Rule, SomeStand, STAR, Universal,
+                       is_variable)
+
+TIME_LIMIT_MS = 60_000      # section 4
+SEED = 0                    # z3's random seed, fixed (hard rule 6)
+YES, NO = "yes", "no"
+TIME_LIMIT = "undecided (time limit)"
+
+
+class Translator:
+    """Turns records of L1 into z3 formulas over one sort of members."""
+
+    def __init__(self):
+        self.ctx = z3.Context()
+        self.members = z3.DeclareSort("Member", self.ctx)
+        self.bool = z3.BoolSort(self.ctx)
+        self.belongs = z3.Function("belongs", self.members, self.members, self.bool)
+        self._constants = {}
+        self._relations = {}
+        self._fresh = 0
+
+    def constant(self, token: str):
+        """The member an element token stands for (clause 9.3: one per token)."""
+        if token not in self._constants:
+            self._constants[token] = z3.Const("token " + token, self.members)
+        return self._constants[token]
+
+    def relation(self, word: str, participants: int):
+        key = (word, participants)
+        if key not in self._relations:
+            self._relations[key] = z3.Function(
+                f"relation {word}/{participants}", *([self.members] * participants), self.bool)
+        return self._relations[key]
+
+    def _variables(self, count: int):
+        out = []
+        for _ in range(count):
+            self._fresh += 1
+            out.append(z3.Const(f"x{self._fresh}", self.members))
+        return out
+
+    def _atom(self, atom: Atom, binding: dict):
+        args = [binding[a] if is_variable(a) else self.constant(a) for a in atom.args]
+        if atom.kind == "belongs":
+            f = self.belongs(args[0], args[1])
+        elif atom.kind == "same":
+            f = args[0] == args[1]
+        else:
+            f = self.relation(atom.relation, len(args))(*args)
+        return f if atom.positive else z3.Not(f)
+
+    def formula(self, record):
+        """The reading of section 6.1 as a formula."""
+        ctx = self.ctx
+        if isinstance(record, Atom):
+            return self._atom(record, {})
+
+        if isinstance(record, Universal):
+            (x,) = self._variables(1)
+            others = [self.constant(o) for o in record.others]
+            if record.relation == "":
+                inside = self.belongs(x, others[0])
+            else:
+                inside = self.relation(record.relation, 1 + len(others))(x, *others)
+            if record.quantifier == "no":
+                inside = z3.Not(inside)
+            return z3.ForAll([x], z3.Implies(self.belongs(x, self.constant(record.kind)), inside))
+
+        if isinstance(record, Number):
+            kind = self.constant(record.kind)
+            if record.bound == "least":
+                if record.n == 0:
+                    return z3.BoolVal(True, ctx)
+                xs = self._variables(record.n)
+                parts = [self.belongs(x, kind) for x in xs]
+                if len(xs) > 1:
+                    parts.append(z3.Distinct(*xs))
+                return z3.Exists(xs, z3.And(*parts) if len(parts) > 1 else parts[0])
+            xs = self._variables(record.n + 1)
+            all_belong = [self.belongs(x, kind) for x in xs]
+            if len(xs) == 1:
+                return z3.ForAll(xs, z3.Not(all_belong[0]))
+            return z3.ForAll(xs, z3.Implies(z3.And(*all_belong), z3.Not(z3.Distinct(*xs))))
+
+        if isinstance(record, Rule):
+            names = record.variables()
+            xs = self._variables(len(names))
+            binding = dict(zip(names, xs))
+            conditions = [self._atom(c, binding) for c in record.conditions]
+            left = z3.And(*conditions) if len(conditions) > 1 else conditions[0]
+            if record.conclusions:
+                conclusions = [self._atom(c, binding) for c in record.conclusions]
+                right = z3.Or(*conclusions) if len(conclusions) > 1 else conclusions[0]
+                body = z3.Implies(left, right)
+            else:
+                body = z3.Not(left)
+            return z3.ForAll(xs, body) if xs else body
+
+        if isinstance(record, AllDifferent):
+            if len(record.tokens) < 2:
+                return z3.BoolVal(True, ctx)
+            return z3.Distinct(*[self.constant(t) for t in record.tokens])
+
+        if isinstance(record, SomeStand):
+            xs = self._variables(len(record.places))
+            parts = []
+            for x, place in zip(xs, record.places):
+                if place != STAR:
+                    p = self.constant(place)
+                    parts.append(z3.Or(x == p, self.belongs(x, p)))
+            parts.append(self.relation(record.relation, len(xs))(*xs))
+            return z3.Exists(xs, z3.And(*parts) if len(parts) > 1 else parts[0])
+
+        raise TypeError(f"engine S has no reading for {record!r}")
+
+
+def _answer(solver, result) -> str:
+    if result == z3.sat:
+        return YES
+    if result == z3.unsat:
+        return NO
+    reason = solver.reason_unknown()
+    if "timeout" in reason or "canceled" in reason:
+        return TIME_LIMIT
+    return f"undecided (solver gave no answer: {reason})"
+
+
+def _new_solver(ctx):
+    solver = z3.Solver(ctx=ctx)
+    solver.set("timeout", TIME_LIMIT_MS)
+    solver.set("random_seed", SEED)
+    return solver
+
+
+class SolverSession:
+    """Engine S for one set of records (a body, with its assumptions if any)."""
+
+    name = "S"
+
+    def __init__(self, records, reuse_structures: bool = True):
+        self.records = tuple(records)
+        self.translator = Translator()
+        self.solver = _new_solver(self.translator.ctx)
+        for r in self.records:
+            self.solver.add(self.translator.formula(r))
+        self.calls = 0
+        self._fit = None
+        self._structures = []           # structures z3 has shown to fit the records
+        self._reuse = reuse_structures
+        self._answers = {}
+
+    def _check(self, extra=None) -> str:
+        self.calls += 1
+        if extra is None:
+            result = self.solver.check()
+            answer = _answer(self.solver, result)
+            if result == z3.sat:
+                self._remember(self.solver.model())
+            return answer
+        self.solver.push()
+        try:
+            self.solver.add(extra)
+            result = self.solver.check()
+            answer = _answer(self.solver, result)
+            if result == z3.sat:
+                self._remember(self.solver.model())
+        finally:
+            self.solver.pop()
+        return answer
+
+    def _remember(self, model):
+        if self._reuse:
+            self._structures.append(model)
+            del self._structures[:-6]
+
+    def _known(self, statement, wanted: bool) -> bool:
+        """Whether a structure already found shows the closed pattern holding
+        (wanted) or failing (not wanted).  Only closed patterns are looked up."""
+        if not self._reuse or not isinstance(statement, Atom):
+            return False
+        f = self.translator.formula(statement)
+        for model in reversed(self._structures):
+            value = model.eval(f, model_completion=True)
+            if z3.is_true(value) and wanted:
+                return True
+            if z3.is_false(value) and not wanted:
+                return True
+        return False
+
+    def can_fit(self) -> str:
+        """Whether some structure fits the records (clause 1.2)."""
+        if self._fit is None:
+            self._fit = self._check()
+        return self._fit
+
+    def can_hold(self, statement) -> str:
+        """Whether the records with the statement asserted can be fitted."""
+        key = (statement, True)
+        if key not in self._answers:
+            if self._known(statement, True):
+                self._answers[key] = YES
+            else:
+                self._answers[key] = self._check(self.translator.formula(statement))
+        return self._answers[key]
+
+    def can_fail(self, statement) -> str:
+        """Whether the records with the statement denied can be fitted."""
+        key = (statement, False)
+        if key not in self._answers:
+            if self._known(statement, False):
+                self._answers[key] = YES
+            else:
+                self._answers[key] = self._check(z3.Not(self.translator.formula(statement)))
+        return self._answers[key]
+
+    def holds_in_a_found_structure(self, statement):
+        """True or False if the last structure found settles a closed pattern
+        one way; None if there is none or it does not say.  Used only to
+        discard candidates before asking the solver."""
+        if not self._structures or not isinstance(statement, Atom):
+            return None
+        value = self._structures[-1].eval(self.translator.formula(statement), model_completion=True)
+        if z3.is_true(value):
+            return True
+        if z3.is_false(value):
+            return False
+        return None
+
+
+class SubsetFitter:
+    """Answers, for any subset of a list of records, whether some structure
+    fits the subset.  Used to find largest agreeing sets (clause 1.9)."""
+
+    def __init__(self, records):
+        self.records = tuple(records)
+        self.translator = Translator()
+        self.solver = _new_solver(self.translator.ctx)
+        self.switches = []
+        for i, r in enumerate(self.records):
+            switch = z3.Bool(f"record {i}", self.translator.ctx)
+            self.switches.append(switch)
+            self.solver.add(z3.Implies(switch, self.translator.formula(r)))
+        self.calls = 0
+
+    def fits(self, indices) -> str:
+        self.calls += 1
+        result = self.solver.check(*[self.switches[i] for i in sorted(indices)])
+        return _answer(self.solver, result)

@@ -1,0 +1,6 @@
+#name rule_family
+#statement One rule from the marks of roles ra and rb to the mark of role rc holds for every entity, an entity has one rc mark only, and c0 and c1 are two marks.
+#relations has/3
+if ?x belongs to ?k and ?k has ra ?a and ?k has rb ?b and ?x has rc ?c and ?y belongs to ?j and ?j has ra ?a and ?j has rb ?b then ?y has rc ?c .
+if ?x has rc ?c and ?x has rc ?d then ?c is the same as ?d .
+c0 is not the same as c1 .

@@ -1,0 +1,4 @@
+#name i_lives_in_one_house
+#statement Nothing lives in two houses.
+#relations livesin/2
+if ?x livesin ?h and ?x livesin ?g then ?h is the same as ?g .

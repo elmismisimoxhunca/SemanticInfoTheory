@@ -1,0 +1,4 @@
+#name one_colour_each
+#statement Nothing has two colours.
+#relations colour/2
+if ?x colour ?c and ?x colour ?d then ?c is the same as ?d .
