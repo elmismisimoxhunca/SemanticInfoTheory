@@ -141,6 +141,7 @@ Text contains the structure it makes derivable.
 - **21 December 2026. Ruling 7, on items, adopted by the owner** and entered in section 6: an item is one relation among elements, and kinds, names and kinds of occurrence are elements; an occurrence with several participants yields a possibility for their kinds together.
 - **21 December 2026. Ruling 8, on the threshold, adopted by the owner** and entered in section 6: the threshold of a class of items in a structure space is the least load of text that settles every item of the class.
 - **21 December 2026. Ruling 9, on bodies, adopted by the owner** and entered in sections 4 and 6: a body is continuous and has no inner boundaries; which records make it up is given with the span; within a body the same glyphs are the same element; elements of two bodies are distinct until a record joins them; inside a body, worlds are its largest agreeing sets of records. A hypothesis of the programme was recorded with it (E20 in section 13).
+- **21 December 2026.** E21, on the least number of worked examples, was added to the programme table in section 13 at the owner's instruction. The complete instructions for rung one were written to `rung_one/SPEC.md`.
 
 ## 10. Glossary and retired terms
 
@@ -197,6 +198,7 @@ Full charters are in the Claude Doc. Status:
 | E19 | Worlds with unusual rules (settles open question 1) | **Completed** (`E19/`): supports body-dependent extraction within the declared four-input finite family; early unblinding recorded |
 | E19b | E19 across two encodings | **Completed** (`E19b/`): the full conjunction was not established; recovery 91% in prose against 67% and 58% in the second encoding |
 | E20 | Merged elements: two worlds identical except for one record stating that two elements written alike are two | **Proposed 21 December 2026**, to be chartered after rung one. Tests the owner's hypothesis that part of what is called hallucination is a faithful reading of a continuous body (see `meaning_theory/RULINGS.md`) |
+| E21 | Least worked examples: the smallest number of worked examples at which a learner recovers the rule of an E19 world, with and without one added record stating the rule outright, for an ordinary learner and for a looped one | **Proposed 21 December 2026**, to be chartered after rung one. E19's threshold under its named assumption is four worked examples; the learner was given 128. Tests whether the theory's levers move a real learner, and how near a looped learner comes to the threshold |
 | A1–A4 | Skeleton deduplication, structural curriculum, abstention by derivability, efficiency benchmark | Suggestions, outside the theory's tests |
 
 A human-learner experiment was proposed and **withdrawn** (decision 7).

@@ -457,7 +457,7 @@ Two readings were put for something no record holds, such as whether Caesar snee
 ## What follows now that the rulings are made
 
 1. All six rulings were entered in `../THEORY.md` by 21 December 2026.
-2. Rung one: the definitions written as a program, built on the existing reference solvers, and run on the Rex example and the current synthetic worlds. It has to settle the points the rulings deferred to it:
+2. Rung one: the definitions written as a program, built on the existing reference solvers, and run on the Rex example and the current synthetic worlds. **The complete instructions are in `../rung_one/SPEC.md`**, written on 21 December 2026 for an agent working unattended; they include working conventions for the points below, which are the assistant's and provisional. It has to settle the points the rulings deferred to it:
    - the rules of the relations named in clause 7.2, how one kind being a kind of another is written, and how an occurrence with a place and a time is written (ruling 7);
    - choices with no glyph of their own, such as present against past (ruling 3);
    - the exact statement of "symmetry of the body" and of "recoding" (ruling 4);
@@ -467,4 +467,5 @@ Two readings were put for something no record holds, such as whether Caesar snee
    - proofs of the four statements on how statuses change as records are added.
 3. Awaiting the owner's word: the definition of rung 2 in section 15 of the theory file (see ruling 4).
 4. After rung one: the charter of E20, on merged elements (see the hypothesis of the programme above).
+   Also after rung one: the charter of E21, on the least number of worked examples. It measures the smallest number of worked examples at which a learner recovers the rule of an E19 world, with and without one added record stating the rule outright, for an ordinary learner and for a looped one. E19's threshold under its named assumption is four; the learner was given 128. Added at the owner's instruction on 21 December 2026.
 5. After rung one and the proofs: segmentation, as a rung of its own (see the notes under ruling 9).
