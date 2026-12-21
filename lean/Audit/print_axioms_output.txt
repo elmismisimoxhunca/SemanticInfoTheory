@@ -129,4 +129,10 @@
 'MeaningTheory.L1.Examples.a_rule_with_sameness_bounds_number' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-declarations checked: 796; resting on anything else: 0 []
+'MeaningTheory.Frame.independent_of_untouched_records_yet_derivable_under_conflict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MeaningTheory.L1.Examples.same_relation_words_need_not_share_occurrences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+declarations checked: 809; resting on anything else: 0 []

@@ -124,6 +124,8 @@ open MeaningTheory.L1.Examples
 #print axioms genovevaFull_commonRecords
 #print axioms oneDogOnly_not_plain
 #print axioms a_rule_with_sameness_bounds_number
+#print axioms independent_of_untouched_records_yet_derivable_under_conflict
+#print axioms same_relation_words_need_not_share_occurrences
 
 /-!
 The same check for every declaration of the project at once, the helper lemmas

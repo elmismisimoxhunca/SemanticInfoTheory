@@ -347,6 +347,63 @@ theorem reopened_though_every_largest_agreeing_set_settles :
 
 /-! ### An infinite body with no largest agreeing set -/
 
+/-- A frame used for the checked example below. It has three structures.
+Record `k`, for `k` equal to 0 or 1, holds in structure `k` only. The one item
+holds in structures 0 and 1 and fails in structure 2. -/
+abbrev threeWaysFrame : Frame where
+  Structure := Fin 3
+  Record := Fin 2
+  Item := Unit
+  recHolds r M := M.val = r.val
+  itemHolds _ M := M ≠ 2
+
+/-- A checked example for the report: C5 has no companion for independent
+items. In the frame above the two records conflict, so the conflict touches
+both and leaves no record untouched. The item is independent of the untouched
+records, of which there are none. Yet each record alone makes it derivable, so
+it is derivable under conflict. -/
+theorem independent_of_untouched_records_yet_derivable_under_conflict :
+    ∃ (F : Frame.{0, 0, 0}) (S : F.Space) (B : F.Body) (i : F.Item),
+      B.Finite ∧ S.Nonempty ∧ F.Independent S (F.commonRecords S B) i ∧
+        F.DerivableUnderConflict S B i := by
+  have hlarge : ∀ k : Fin 2,
+      threeWaysFrame.LargestAgreeing Set.univ Set.univ ({k} : Set (Fin 2)) := by
+    intro k
+    rw [largestAgreeing_iff_no_record_can_be_added]
+    refine ⟨Set.subset_univ _, ⟨⟨k.val, by omega⟩, trivial, ?_⟩, ?_⟩
+    · intro r hr
+      rw [Set.mem_singleton_iff] at hr
+      subst hr
+      rfl
+    · rintro r - hr ⟨M, -, hM⟩
+      have h1 : M.val = r.val := hM r (Set.mem_insert _ _)
+      have h2 : M.val = k.val := hM k (Set.mem_insert_of_mem _ rfl)
+      exact hr (Set.mem_singleton_iff.mpr (Fin.ext (h1.symm.trans h2)))
+  have hcommon : ∀ r : Fin 2, r ∉ threeWaysFrame.commonRecords Set.univ Set.univ := by
+    rintro r ⟨-, hr⟩
+    have h := hr {⟨1 - r.val, by omega⟩} (hlarge _)
+    have h' := congrArg Fin.val (Set.mem_singleton_iff.mp h)
+    simp only at h'
+    omega
+  refine ⟨threeWaysFrame, Set.univ, Set.univ, (), Set.finite_univ, ⟨0, trivial⟩, ⟨?_, ?_⟩, ?_⟩
+  · exact ⟨0, trivial, fun r hr => absurd hr (hcommon r), by decide⟩
+  · exact ⟨2, trivial, fun r hr => absurd hr (hcommon r), fun h => h rfl⟩
+  · intro A hA M _ hfit
+    have hne : A.Nonempty := by
+      by_contra hempty
+      rw [Set.not_nonempty_iff_eq_empty] at hempty
+      have h0 := hA.2.2 {0} (hempty ▸ Set.empty_subset _) (Set.subset_univ _)
+        (hlarge 0).agrees
+      rw [hempty] at h0
+      exact (Set.singleton_nonempty (0 : Fin 2)).ne_empty h0
+    obtain ⟨r, hr⟩ := hne
+    have h1 : M.val = r.val := hfit r hr
+    intro h2
+    rw [h2] at h1
+    have := r.isLt
+    simp only [Fin.val_two] at h1
+    omega
+
 /-- A checked remark for the report: C3 needs a space that has a structure. In
 the space with no structure no set of records agrees, so a body has no largest
 agreeing set, and every item is both derivable and excluded under conflict. -/

@@ -20,3 +20,4 @@ import MeaningTheory.Examples.AnaBen
 import MeaningTheory.Examples.Genoveva
 import MeaningTheory.Examples.Assumption
 import MeaningTheory.Examples.Number
+import MeaningTheory.Examples.RelationWords

@@ -8,7 +8,7 @@ Everything here is checked by Lean 4 with Mathlib. No statement is left unproved
 
 - `elan`, the installer for Lean. See <https://lean-lang.org/install/>.
 - `git`.
-- About 4 GB of free disk for Lean itself, and between 4 GB and 8 GB for Mathlib, depending on which of the two commands of step 2 you use.
+- Free disk: about 3.5 GB for Lean itself. For Mathlib, about 1.5 GB with the second command of step 2, and several GB more with the first.
 
 The versions are pinned by three files in this folder. Do not edit them.
 
@@ -36,7 +36,7 @@ Run these from this folder, `lean/`.
    lake exe cache get
    ```
 
-   or only the part this project uses, which is about half the size:
+   or only the part this project uses, which is far smaller:
 
    ```
    lake exe cache get Mathlib.Data.Finset.Card Mathlib.Data.Finset.Image Mathlib.Data.List.Basic Mathlib.Data.List.Forall2 Mathlib.Data.Quot Mathlib.Data.Set.Finite.Powerset Mathlib.Data.Set.Insert Mathlib.Data.Sum.Basic Mathlib.Logic.Equiv.Defs Mathlib.Logic.Equiv.Set Mathlib.Logic.Function.Basic Mathlib.Order.Preorder.Finite Mathlib.Tactic.Push Mathlib.Tactic.Tauto
@@ -86,11 +86,13 @@ MeaningTheory/
   Examples/AnaBen.lean        decided case H3
   Examples/Genoveva.lean      decided case H4
   Examples/Assumption.lean    B4 once more, in L1
-  Open/                       statements not proved; empty at the end of this stage
+  Examples/Number.lean        a rule with sameness that bounds a number
+  Examples/RelationWords.lean two relation words that stand for one member
+  Open/                       statements not proved; none at the end of this stage
 Audit/PrintAxioms.lean        prints what each theorem rests on
 Audit/print_axioms_output.txt its output
 ```
 
 ## A note on the project file
 
-Mathlib is written for Lean's module system. This project uses plain files. `lakefile.toml` sets `allowNonModules = true`, which is the option Lake provides for that case. Without it the build still succeeds but prints a notice for each file.
+Mathlib is written for Lean's module system. This project uses plain files. `lakefile.toml` turns on the option `allowNonModules`, which Lake provides for that case. Without it the build still succeeds but prints a notice for each file.

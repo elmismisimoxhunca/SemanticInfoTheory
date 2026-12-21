@@ -20,11 +20,14 @@ word, which lists of members stand in it.
 Two tokens may stand for the same member (clause 6.2), and there may be
 members no token stands for (clause 1.10).
 
-Two choices are made here that neither the clauses nor the briefs make. Both
-are listed in `REPORT.md`, section 6.
-* Choice 1: the members form a type of the lowest universe, `Type`.
-* Choice 2: no number of participants is declared for a relation word. A
-  relation word is given a set of lists of members of any length. -/
+Three points of this definition are choices. They are listed in `REPORT.md`,
+section 6.8, and everything in `L1/` and `Examples/` depends on them.
+* Choice L1-a: the members form a type of the lowest universe, `Type`.
+* Choice L1-b: no number of participants is declared for a relation word. A
+  relation word is given a set of lists of members of any length.
+* Choice L1-c: the lists go with the relation word, that is with the token,
+  and not with the member the token stands for. Both briefs say so. It is put
+  to the owner in `QUESTIONS_FOR_OWNER.md`. -/
 structure Structure (T : Type) where
   /-- The members. -/
   Member : Type
@@ -81,7 +84,15 @@ def Literal.HoldsIn (M : Structure T) (v : ℕ → M.Member) : Literal T → Pro
 A clause holds when, for every choice of members for its variables, at least
 one of its literals holds. "At least `n` `K`" holds when some `n` distinct
 members belong to the member `K` stands for. "At most `n` `K`" holds when no
-finite set of members that belong to it has more than `n` members. -/
+finite set of members that belong to it has more than `n` members.
+
+Two points of this definition are choices. They are listed in `REPORT.md`,
+section 6.8.
+* Choice L1-d: variables are numbered, and a clause is read over every choice
+  of a member for every number. Since there is at least one member, this says
+  the same as choosing members for the variables that occur.
+* Choice L1-e: "`n` distinct members" is written with a finite set of `n`
+  members. -/
 def Record.HoldsIn (M : Structure T) : Record T → Prop
   | .clause c => ∀ v : ℕ → M.Member, ∃ l ∈ c, l.HoldsIn M v
   | .atLeast n K => ∃ s : Finset M.Member, s.card = n ∧ ∀ m ∈ s, M.belongs m (M.standsFor K)
