@@ -1,6 +1,6 @@
 # Rulings sheet for the formal construction
 
-Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; rulings 2 and 3 adopted on 18 December 2026; rulings 4 and 5 adopted on 21 December 2026; ruling 6 open.**
+Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; rulings 2 and 3 adopted on 18 December 2026; rulings 4, 5 and 6 adopted on 21 December 2026. All six rulings are made.**
 
 Provenance: the theory and every ruling are the owner's. This sheet was drafted by the assistant at the owner's request. It sets out options and their consequences; the recommendations are the assistant's and are marked as such. When the owner adopts a ruling it is entered in `../THEORY.md` directly, replacing what it supersedes, with a dated line in section 9 of that file.
 
@@ -226,25 +226,51 @@ The owner's words on adopting: "Be clear in your wording. But adopted." The full
 
 ## Ruling 6. Empty elements
 
-**The theory file now.** "An element has no content beyond its relations."
+**Status: adopted by the owner, 21 December 2026.** The wording was drafted by the assistant in discussion with the owner; the ruling is the owner's.
 
-**Why a ruling is needed.** In the symmetric world of E1 the eight positions have identical relations. If an element is nothing but its relations, they are one position, and there is nothing to locate.
+> **6.1** An element has no content beyond its relations. It is still one thing and not another: two elements may have all the same relations and be two.
+>
+> **6.2** Whether two elements are the same is an item like any other. The records may state it, make it derivable, or leave it open.
+>
+> **6.3** How many elements there are is an item like any other. Where the records do not tell elements apart, they do not settle their number unless they state it.
 
-| Option | An element is | What it commits the theory to |
+**How it decides the cases discussed.**
+
+| Case | Verdict | Clause |
 |---|---|---|
-| **6a. Its relations and nothing else** | Two elements with the same relations are one | Symmetric positions collapse. E1's design and any count of what pointing must supply are lost |
-| **6b. Empty but distinct** | Without content beyond its relations, yet one thing and not another | The ordinary mathematical object: a set of elements with relations, content defined up to relabelling. Symmetric positions are several |
-| **6c. Difference counted as a relation** | As 6a, with "is not the same as" among the relations | The sentence in the file stays literally true. In practice the same as 6b |
+| The eight positions of the symmetric world in E1 | Eight, though their relations are the same | 6.1 |
+| 1 and −1 among the integers under addition | Two | 6.1 |
+| The two planets in the case of Genoveva | Whether they are one is independent, as decided under clause 1.9 | 6.2 |
+| Two gods, each on a mountain the other is not on | The records settle that they are two. They do not settle which of them "I" names (clause 5.2) | 6.2 |
+| "Two dogs came in." | Two: the record states it | 6.3 |
+| "Rex is a dog. Rex barks." How many dogs there are that the records never mention | Independent | 6.3 |
 
-**Bearing on this ruling.** One unread paper is the standard statement of the difficulty: Keränen (10.1093/philmat/9.3.308).
+**Consequences that follow from the ruling without being part of it.**
 
-**Note (assistant's) following ruling 1.** Ruling 1 speaks of elements, kinds and members, and its verdict on E1 counts eight positions. Both presuppose that elements are distinct, so 6a would conflict with ruling 1 as adopted.
+Pairs of elements fall into three grades. The plain names are the assistant's; the grades and the results are from the third paper listed below.
 
-**Note (assistant's) following ruling 4.** Clause 4.2 speaks of elements that a symmetry of the body moves. Elements exchanged by a symmetry have the same relations, so the clause also presupposes that they are several.
+| Grade | What it is | What the records can do |
+|---|---|---|
+| Singled out | Some description fits one element and not the other | Say which is which |
+| Told apart only as a pair | No description fits one alone, but some relation holds between the two that neither bears to itself | Settle that there are two, without saying which is which |
+| Not told apart at all | Nothing in the records differs between them | Not even settle that there are two, unless a record states it |
 
-**Recommendation (assistant's).** 6b, expressed as 6c if the owner wishes to keep the sentence as it stands.
+- Elements that a symmetry of the body exchanges cannot be singled out by any description. In a finite body the converse holds as well. The second sentences of clauses 4.2 and 5.2 are therefore theorems.
+- Records can count what they cannot name: for a pair told apart only as a pair, they settle that there are two.
+- An element can be replaced by any number of elements not told apart from it without changing any sentence that does not speak of sameness. Read the other way, elements not told apart can be merged into one without changing any such sentence. For rung one this means that one anonymous element per kind is enough to stand for the elements the records never mention.
+- These results are proved for structures with relations only, described without a sign for sameness. Whether the language of a body at rung one meets those conditions is to be checked there.
 
-**Owner's ruling:** ______
+**The price.** The theory does not say what makes two elements two. It takes that as given, as mathematics does when it speaks of a set. The objection in the first paper below, that an account built on relations alone owes an answer, is declined and not answered.
+
+**Entered in `../THEORY.md` on 21 December 2026.** In section 4 the sentence on empty elements was completed with the rest of clause 6.1. Clauses 6.2 and 6.3 were entered in section 6 under the headings of sameness and number.
+
+**How the ruling was reached.** Three options were put: an element is its relations and nothing else, so that two elements with the same relations are one; an element is empty but distinct; or difference is counted among the relations. The first was already closed, since ruling 1 counts eight positions in E1 and clauses 4.2 and 5.2 speak of several elements with the same relations. A weaker form of the third, on which two elements are two only if some relation tells them apart, was set aside by clause 1.5: such a requirement removes structures from the space, which makes it a law, and no record states it. Clause 1.10 also needs elements that nothing tells apart, since it speaks of dogs the records never mention. That leaves the second option, in wording that keeps the file's sentence. Three papers supplied by the owner were read in full that day.
+
+- Keränen, "The Identity Problem for Realist Structuralism", *Philosophia Mathematica* 9(3) (2001), DOI 10.1093/philmat/9.3.308. If places in a structure are individuated by their relations alone, places exchanged by a symmetry come out identical, so that 1 = −1 among the integers under addition. This is the cost of the first option.
+- Ladyman, "Mathematical structuralism and the Identity of Indiscernibles", *Analysis* 65(3) (2005), DOI 10.1093/analys/65.3.218. Such places are still told apart as a pair by a relation neither bears to itself, as i and −i are each the negative of the other. This rescues the second grade above and not the third.
+- Ladyman, Linnebo and Pettigrew, "Identity and discernibility in philosophy and logic", *Review of Symbolic Logic* (2012), read in the authors' version dated 5 October 2011. It defines the grades, proves how they are ordered, and proves the results on symmetry, on counting and on merging that are listed above.
+
+The owner's words on adopting: "Yes. Add." The full options are in this file's history.
 
 ---
 
@@ -271,7 +297,14 @@ Two readings were put for something no record holds, such as whether Caesar snee
 - The central claim says "text". The fifth axiom makes records independent of their medium, so "records" may be the word intended.
 - The short name "meaning theory" and the title "A Mathematical Theory of Meaning" have been discussed and are not yet adopted.
 
-## What follows once the rulings are made
+## What follows now that the rulings are made
 
-1. Each ruling is entered in `../THEORY.md` as it is adopted.
-2. Rung one: the definitions written as a program, built on the existing reference solvers, and run on the Rex example and the current synthetic worlds.
+1. All six rulings were entered in `../THEORY.md` by 21 December 2026.
+2. Rung one: the definitions written as a program, built on the existing reference solvers, and run on the Rex example and the current synthetic worlds. It has to settle the points the rulings deferred to it:
+   - what an item is, and the exact statement of clause 1.6 inside the structure space (ruling 1);
+   - how the other participants in an occurrence are generalised (ruling 2);
+   - choices with no glyph of their own, such as present against past (ruling 3);
+   - the exact statement of "symmetry of the body" and of "recoding" (ruling 4);
+   - whether the red-house control of E1 is derivable in the default space or only under a named assumption (ruling 5);
+   - whether the language of a body meets the conditions of the results on counting and merging (ruling 6).
+3. Awaiting the owner's word: the definition of rung 2 in section 15 of the theory file (see ruling 4).

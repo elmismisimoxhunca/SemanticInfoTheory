@@ -72,6 +72,14 @@ Clause 4.2 uses "recoding" and "symmetry of the body" without defining them; the
 | Self-location | Whom "I" names. A case of the limit: always left open among elements that a symmetry of the body exchanges | 5.2, 5.3 |
 | Pointing | What supplies actuality, as the third axiom says. A record that states whom "I" names is a record like any other | 5.4 |
 
+## Adopted by ruling 6 (21 December 2026)
+
+| Term | Meaning | Clause |
+|---|---|---|
+| Element | Has no content beyond its relations. It is still one thing and not another: two elements may have all the same relations and be two | 6.1 |
+| Sameness | Whether two elements are the same is an item like any other. The records may state it, make it derivable, or leave it open | 6.2 |
+| Number | How many elements there are is an item like any other. Where the records do not tell elements apart, they do not settle their number unless they state it | 6.3 |
+
 ## From the theory file, unchanged
 
 | Term | Meaning in the file | Pending |
@@ -79,7 +87,6 @@ Clause 4.2 uses "recoding" and "symmetry of the body" without defining them; the
 | Span | "a stretch of text of any length, with no privileged segmentation" | |
 | Body | "the whole collection of records in which it sits". The body is text, not a reader | |
 | Record | No one-line definition. Axiom 5: "Records are independent of their medium. Prose, DNA, hair and smoke signals are records in the same sense." | |
-| Element | "An element has no content beyond its relations." | Ruling 6 |
 | Skeleton | "typed pointers, modifiers, roles, force and affect". Counted in skeleton units, never glyphs | |
 | Neptune | "derivable and stated in no record" | |
 | Reader's storage | "the structure a reader already holds, acquired from the records absorbed, against which a span coheres fully, partially, or not at all" | |
@@ -97,6 +104,9 @@ Clause 4.2 uses "recoding" and "symmetry of the body" without defining them; the
 | Depth | The number of steps of derivation an item needs; depth zero is what the records state | Assistant; not taken into ruling 2 |
 | Anchor | A correspondence joining an element of one body to an element of another | The term is the owner's, from the signature examples; this meaning is proposed. Also proposed on 21 December 2026: a record that removes a symmetry |
 | Symmetry (of a body) | A relabelling of the elements that leaves every relation the body fixes intact | Assistant; the term is used in clause 4.2, this meaning is proposed |
+| Singled out | Of two elements: some description fits one and not the other | Assistant's plain name for a grade listed under ruling 6 as a consequence; not adopted as a term |
+| Told apart only as a pair | Of two elements: no description fits one alone, but some relation holds between the two that neither bears to itself | The same |
+| Not told apart at all | Of two elements: nothing in the records differs between them | The same |
 | Determinate | Of a part of a language: its edges and its class are settled by the text | Assistant |
 | Meaning theory | The owner's name for the theory | Owner; not yet entered in the theory file |
 

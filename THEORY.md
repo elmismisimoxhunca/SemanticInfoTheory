@@ -37,7 +37,7 @@ Working vocabulary rule, following axiom 4: truth terms and factive verbs are no
 - **The body is required.** Glyphs are meaningless without the body that makes them cohere. The body is text, not a reader. It is the world in which the reader lives, and a span says a part of what that world contains.
 - **Only direct relations.** A chain of relations passing through an element the span does not contain is not a relation of the span.
 - **Naming.** Naming is a relation between two elements. It does not make them one.
-- **Elements are empty.** An element has no content beyond its relations.
+- **Elements are empty.** An element has no content beyond its relations. It is still one thing and not another: two elements may have all the same relations and be two.
 - **The output is modal, not episodic.** An event in the body enters the output as a possibility, not as an occurrence. The exact rule is given in section 6, under possibility.
 - **Density.** More text means more relations per element.
 - **Frequencies play no part in content.** They only select among readings.
@@ -78,6 +78,8 @@ Chillán is excluded, because the span does not contain Bill. The man reaches Ch
 - **Possibility.** From an occurrence, a possibility for its kind. From a possibility for a kind, a possibility for each member, unless the records exclude it. A possibility with no witness in the records is not content.
 - **Elements the records do not mention.** A structure may contain elements the records never mention. A possibility for a kind holds for them as for any member: from a dog that barks, every dog may bark. That is not the law that every dog barks, which the records do not state.
 - **Kinds.** A possibility passes through every kind the records state for an element. If Rex is a dog and an animal and Rex barks, and Tom is a cat and an animal, then Tom may bark: the records contain nothing that excludes it.
+- **Sameness.** Whether two elements are the same is an item like any other. The records may state it, make it derivable, or leave it open.
+- **Number.** How many elements there are is an item like any other. Where the records do not tell elements apart, they do not settle their number unless they state it.
 - **Conflict.** Records conflict when no structure of the default space fits them all. No record is discarded and none is preferred. An item is derivable if it is derivable from every largest set of records that agree among themselves, excluded if it is excluded from every one, and independent otherwise. The conflict itself is content, reported under the records' labels.
 - **Scope.** Rules stated outright in the records are the case in which no further assumption is needed. No universal principle of induction is adopted. The structure space of natural language is not known.
 - **Neptune:** derivable and stated in no record (Le Verrier, 1846).
@@ -127,6 +129,7 @@ Text contains the structure it makes derivable.
 - **18 December 2026. Clauses 1.10 and 1.11 of ruling 1 adopted by the owner** and entered in section 6: a structure may contain elements the records never mention, and a possibility passes through every kind the records state.
 - **21 December 2026. Ruling 4, on the claim about readers, adopted by the owner** and entered in sections 2 and 7: the theory states what records fix and what no reader can obtain from them; recoding changes nothing the records fix, and which element answers to which across two encodings is fixed only where no symmetry of the body moves it; that readers extract what the records fix belongs to the experimental programme. Open question 4 is answered.
 - **21 December 2026. Ruling 5, on the wording of the limit, adopted by the owner** and entered in section 6: nothing independent can be obtained from the records with a guarantee; "I" is a name like any other, and the records settle whom it names or leave it open by the same rule as for any item; there is one limit, and self-location is a case of it. The sentence that self-location cannot be obtained from any records at all is withdrawn. Pointing supplies actuality, as axiom 3 says.
+- **21 December 2026. Ruling 6, on empty elements, adopted by the owner** and entered in sections 4 and 6: an element has no content beyond its relations and is still one thing and not another; whether two elements are the same, and how many elements there are, are items like any other. With this the six rulings of the formal construction are made.
 
 ## 10. Glossary and retired terms
 
