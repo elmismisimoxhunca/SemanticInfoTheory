@@ -310,3 +310,117 @@ status_case("9.7", 9, "rex_merged", "Rex diedin Lima", "derivable")
 status_case("9.7", 9, "rex_apart", "d1 diedin Lima", "independent",
             table_row=f"{T9}: Two dogs both written \"Rex\" (unless a record states that they are two)")
 status_case("9.7", 9, "rex_apart", "d1 is the same as d2", "excluded")
+
+
+# ----------------------------------------------------------------------------
+# 9.1 Ruling 1: may-items
+# ----------------------------------------------------------------------------
+
+status_case("9.1", 1, "luna", "may dog barks", "derivable", table_row=f"{T1}: A dog can bark")
+status_case("9.1", 1, "luna", "may Luna barks", "derivable",
+            table_row=f"{T1}: Luna could bark (witnessed by Rex)")
+status_case("9.1", 1, "luna", "may Luna flies", "not_content",
+            table_row=f"{T1}: Luna could fly (no witness)")
+status_case("9.1", 1, "luna", "may Zed barks", "derivable", add_lines=["Zed belongs to dog ."],
+            table_row=f"{T1}: Every dog may bark, a dog the records never mention included")
+status_case("9.1", 1, "luna", "may Tom barks", "derivable",
+            add_lines=["Rex belongs to animal .", "Tom belongs to cat .", "Tom belongs to animal ."],
+            table_row=f"{T1}: Tom, a cat and an animal, could bark")
+
+
+# ----------------------------------------------------------------------------
+# 9.5 Ruling 7
+# ----------------------------------------------------------------------------
+
+T7 = "ruling 7, table for clause 7.3"
+status_case("9.5", 7, "bite", "may dog bit man", "derivable", table_row=f"{T7}: A dog can bite a man")
+status_case("9.5", 7, "bite", "may dog bit *", "derivable", table_row=f"{T7}: A dog can bite")
+status_case("9.5", 7, "bite", "may * bit man", "derivable", table_row=f"{T7}: A man can be bitten")
+status_case("9.5", 7, "bite", "may Fido bit Tom", "derivable", table_row=f"{T7}: Fido could bite Tom")
+status_case("9.5", 7, "bite", "may man bit dog", "not_content", table_row=f"{T7}: A man can bite a dog")
+ANIMALS = tuple(f"{x} belongs to animal ." for x in ("Rex", "Fido", "Bill", "Tom"))
+status_case("9.5", 7, "bite", "may Bill bit Rex", "derivable", add_lines=ANIMALS,
+            table_row=f"{T7}: Bill could bite Rex, if the records also call all four animals")
+status_case("9.5", 7, "mother", "may Ana motherof Ana", "derivable",
+            table_row="ruling 7, weak possibilities: Ana could be the mother of Ana")
+
+
+def _kind_pairs(name, conventions):
+    """The derivable may-items of `bit` with a kind in both places."""
+    b = body(name)
+    a = analysis(b, (), conventions)
+    kinds = sorted({r.args[1] for r in b.records if getattr(r, "kind", "") == "belongs"})
+    return sorted(f"may {k} bit {j}" for k in kinds for j in kinds
+                  if a.status(b.item(f"may {k} bit {j}")).value == "derivable")
+
+
+def _pairing(conventions):
+    one, two = _kind_pairs("pairing_1", conventions), _kind_pairs("pairing_2", conventions)
+    return {"answer": "differ" if one != two else "the same", "engine": "S", "cross_checked": False,
+            "space": "default", "pairing_1": one, "pairing_2": two}
+
+
+add(id="9.5 pairing_1 and pairing_2: derivable may-items with kinds in both places",
+    section="9.5", ruling=7, body="pairing_1, pairing_2", space="default",
+    question="do the two sets of derivable may-items with kinds in both places differ?",
+    expected="differ", compute=_pairing,
+    table_row="ruling 7, text under the table for clause 7.3: two bodies that differ only in who does what to whom stay different")
+
+
+def _reader_case(conventions):
+    from l1.language import NotAnItem, Rule, parse_item, parse_record
+    relations = {"livesin": 2}
+    text = "if Rex is the same as Rex then Rex belongs to dog or Bill livesin Chillan ."
+    as_record = isinstance(parse_record(text, relations), Rule)
+    try:
+        parse_item(text, relations)
+        as_item = True
+    except NotAnItem:
+        as_item = False
+    answer = "accepted as a record, refused as an item" if as_record and not as_item else "otherwise"
+    return {"answer": answer, "engine": "reader", "cross_checked": False, "space": "default"}
+
+
+add(id="9.5 reader: a rule of form R7 is a record and not an item", section="9.5", ruling=7,
+    body="(none)", space="default",
+    question="\"Rex is a dog or Bill lives in Chillan\", written as a rule of form R7",
+    expected="accepted as a record, refused as an item", compute=_reader_case,
+    table_row="ruling 7, table for clause 7.1: \"Rex is a dog or Bill lives in Chillan\" is not an item")
+
+
+def _item_case(text, relations):
+    def compute(conventions):
+        from l1.language import ReadError, parse_item
+        try:
+            parse_item(text, relations)
+            answer = "an item"
+        except ReadError:
+            answer = "not an item"
+        return {"answer": answer, "engine": "reader", "cross_checked": False, "space": "default"}
+    return compute
+
+
+for row, text in [("\"Rex is a dog\"", "Rex belongs to dog"), ("\"Rex bit Bill\"", "Rex bit Bill"),
+                  ("\"A dog can bite a man\"", "may dog bit man"), ("\"Every dog barks\"", "every dog barks"),
+                  ("\"The two planets are one\"", "P1 is the same as P2")]:
+    add(id=f"9.5 reader: {text} is an item", section="9.5", ruling=7, body="(none)", space="default",
+        question=text, expected="an item", compute=_item_case(text, {"bit": 2, "barks": 1}),
+        source="decided table under ruling 7", supplementary=True,
+        table_row=f"ruling 7, table for clause 7.1: {row} is an item")
+
+
+# ----------------------------------------------------------------------------
+# 9.7 Ruling 9: may-items
+# ----------------------------------------------------------------------------
+
+status_case("9.7", 9, "fable", "may dog talks", "independent",
+            table_row=f"{T9}: A fable and a zoology in one body (\"A dog can talk\" is independent)")
+status_case("9.7", 9, "fable", "may dog talks", "derivable", remove_lines=["no dog talks ."],
+            source="decided table under ruling 9", supplementary=True,
+            table_row=f"{T9}: The same fable taken up on its own (in it a dog can talk)")
+status_case("9.7", 9, "bite_not", "may dog bit man", "derivable")
+status_case("9.7", 9, "bite_not", "may Fido bit Tom", "excluded", discrepancy="D1", fails=True)
+status_case("9.7", 9, "bite_not", "may Fido bit Tom", "excluded",
+            space=["fido_and_tom_have_no_members"],
+            source="the expected answer of SPEC section 9.7, under an assumption that makes the program agree (see D1)",
+            supplementary=True)

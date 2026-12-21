@@ -1,0 +1,4 @@
+#name fido_and_tom_have_no_members
+#statement Nothing belongs to Fido and nothing belongs to Tom.
+if ?x belongs to Fido then never .
+if ?x belongs to Tom then never .
