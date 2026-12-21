@@ -141,7 +141,7 @@ Text contains the structure it makes derivable.
 - **21 December 2026. Ruling 7, on items, adopted by the owner** and entered in section 6: an item is one relation among elements, and kinds, names and kinds of occurrence are elements; an occurrence with several participants yields a possibility for their kinds together.
 - **21 December 2026. Ruling 8, on the threshold, adopted by the owner** and entered in section 6: the threshold of a class of items in a structure space is the least load of text that settles every item of the class.
 - **21 December 2026. Ruling 9, on bodies, adopted by the owner** and entered in sections 4 and 6: a body is continuous and has no inner boundaries; which records make it up is given with the span; within a body the same glyphs are the same element; elements of two bodies are distinct until a record joins them; inside a body, worlds are its largest agreeing sets of records. A hypothesis of the programme was recorded with it (E20 in section 13).
-- **21 December 2026.** E21, on the least number of worked examples, was added to the programme table in section 13 at the owner's instruction. The complete instructions for rung one were written to `rung_one/SPEC.md`.
+- **21 December 2026.** E21, on the least number of worked examples, was added to the programme table in section 13 at the owner's instruction. The complete instructions for rung one were written to `rung_one/SPEC.md`, and those for the first stage of the proofs to `lean/SPEC.md`.
 
 ## 10. Glossary and retired terms
 

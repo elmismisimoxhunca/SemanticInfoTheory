@@ -465,6 +465,7 @@ Two readings were put for something no record holds, such as whether Caesar snee
    - whether the language of a body meets the conditions of the results on counting and merging (ruling 6);
    - whether a text's load is counted in its own world or as written when thresholds are compared, and the load of the four worked examples of E19 (ruling 8);
    - proofs of the four statements on how statuses change as records are added.
+   The proofs, first stage: **the complete instructions are in `../lean/SPEC.md`**, written on 21 December 2026 for an agent working unattended. This stage covers what rests on ordinary structures (rulings 1, 4, 5 and 6: the statuses, how they change, conflict, the limit, recoding, symmetry and counting). It does not depend on rung one and can run at the same time. The second stage (possibility, what a span says, load, the threshold) waits for rung one's report and for the owner's word on what it finds.
 3. Awaiting the owner's word: the definition of rung 2 in section 15 of the theory file (see ruling 4).
 4. After rung one: the charter of E20, on merged elements (see the hypothesis of the programme above).
    Also after rung one: the charter of E21, on the least number of worked examples. It measures the smallest number of worked examples at which a learner recovers the rule of an E19 world, with and without one added record stating the rule outright, for an ordinary learner and for a looped one. E19's threshold under its named assumption is four; the learner was given 128. Added at the owner's instruction on 21 December 2026.
