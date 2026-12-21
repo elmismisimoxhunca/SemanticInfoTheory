@@ -35,6 +35,8 @@ Working vocabulary rule, following axiom 4: truth terms and factive verbs are no
 
 - **Inputs:** a span (a stretch of text of any length, with no privileged segmentation) and a body (the whole collection of records in which it sits). **Output:** everything derivable in the sense of section 6, possibilities included, that is a single relation one of the span's own elements takes part in. Any amount of reasoning may lead to it.
 - **The body is required.** Glyphs are meaningless without the body that makes them cohere. The body is text, not a reader. It is the world in which the reader lives, and a span says a part of what that world contains.
+- **The body is continuous.** It has no inner boundaries. Titles, spaces and letters are glyphs like the rest, and conventions for human readers. Which records make up the body is not read off the records: it is given with the span, as the world in which the reader lives.
+- **Same glyphs, same element.** Within a body, the same glyphs are the same element wherever they occur. Elements of two bodies are distinct until a record joins them. Taking two bodies as one joins what they write alike; what they write differently still needs a record stating that it is the same.
 - **Only direct relations.** A chain of relations passing through an element the span does not contain is not a relation of the span.
 - **Naming.** Naming is a relation between two elements. It does not make them one.
 - **Elements are empty.** An element has no content beyond its relations. It is still one thing and not another: two elements may have all the same relations and be two.
@@ -86,6 +88,7 @@ Chillán is excluded, because the span does not contain Bill. The man reaches Ch
 - **Number.** How many elements there are is an item like any other. Where the records do not tell elements apart, they do not settle their number unless they state it.
 - **Threshold.** The threshold of a class of items, in a structure space, is the least load of text that settles every item of the class, making each derivable or excluded. It is relative to the class and to the space.
 - **Conflict.** Records conflict when no structure of the default space fits them all. No record is discarded and none is preferred. An item is derivable if it is derivable from every largest set of records that agree among themselves, excluded if it is excluded from every one, and independent otherwise. The conflict itself is content, reported under the records' labels.
+- **Worlds within a body.** Inside a body, worlds are set apart by disagreement alone: they are its largest agreeing sets of records. A title or an attribution is a record like any other.
 - **Scope.** Rules stated outright in the records are the case in which no further assumption is needed. No universal principle of induction is adopted. The structure space of natural language is not known.
 - **Neptune:** derivable and stated in no record (Le Verrier, 1846).
 - Consistent structures are all alike: Gondor, Genoveva's New Granada and Herschel's England. Records conflict, and no record carries a mark of its own authority (the Library of Babel).
@@ -137,6 +140,7 @@ Text contains the structure it makes derivable.
 - **21 December 2026. Ruling 6, on empty elements, adopted by the owner** and entered in sections 4 and 6: an element has no content beyond its relations and is still one thing and not another; whether two elements are the same, and how many elements there are, are items like any other. With this the six rulings of the formal construction are made.
 - **21 December 2026. Ruling 7, on items, adopted by the owner** and entered in section 6: an item is one relation among elements, and kinds, names and kinds of occurrence are elements; an occurrence with several participants yields a possibility for their kinds together.
 - **21 December 2026. Ruling 8, on the threshold, adopted by the owner** and entered in section 6: the threshold of a class of items in a structure space is the least load of text that settles every item of the class.
+- **21 December 2026. Ruling 9, on bodies, adopted by the owner** and entered in sections 4 and 6: a body is continuous and has no inner boundaries; which records make it up is given with the span; within a body the same glyphs are the same element; elements of two bodies are distinct until a record joins them; inside a body, worlds are its largest agreeing sets of records. A hypothesis of the programme was recorded with it (E20 in section 13).
 
 ## 10. Glossary and retired terms
 
@@ -192,6 +196,7 @@ Full charters are in the Claude Doc. Status:
 | E18 | Paraphrase invariance of load | Suggested, not chartered |
 | E19 | Worlds with unusual rules (settles open question 1) | **Completed** (`E19/`): supports body-dependent extraction within the declared four-input finite family; early unblinding recorded |
 | E19b | E19 across two encodings | **Completed** (`E19b/`): the full conjunction was not established; recovery 91% in prose against 67% and 58% in the second encoding |
+| E20 | Merged elements: two worlds identical except for one record stating that two elements written alike are two | **Proposed 21 December 2026**, to be chartered after rung one. Tests the owner's hypothesis that part of what is called hallucination is a faithful reading of a continuous body (see `meaning_theory/RULINGS.md`) |
 | A1–A4 | Skeleton deduplication, structural curriculum, abstention by derivability, efficiency benchmark | Suggestions, outside the theory's tests |
 
 A human-learner experiment was proposed and **withdrawn** (decision 7).

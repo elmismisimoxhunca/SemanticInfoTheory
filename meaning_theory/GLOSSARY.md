@@ -96,6 +96,16 @@ Clause 4.2 uses "recoding" and "symmetry of the body" without defining them; the
 | Threshold | Of a class of items, in a structure space: the least load of text that settles every item of the class, making each derivable or excluded. It is relative to the class and to the space | 8.1 |
 | Settled | Of an item: derivable or excluded | 8.1 |
 
+## Adopted by ruling 9 (21 December 2026)
+
+| Term | Meaning | Clause |
+|---|---|---|
+| Body | Continuous, with no inner boundaries. Which records make it up is not read off the records; it is given with the span, as the world in which the reader lives | 9.1, 9.2 |
+| Same glyphs, same element | Within a body, the same glyphs are the same element wherever they occur | 9.3 |
+| Joining two bodies | Elements of two bodies are distinct until a record joins them. Taking two bodies as one joins what they write alike; what they write differently needs a record stating that it is the same | 9.4 |
+| World (within a body) | A largest agreeing set of the body's records. Worlds are set apart by disagreement alone | 9.5 |
+| Title, attribution | A record like any other | 9.5 |
+
 ## From the theory file, unchanged
 
 | Term | Meaning in the file | Pending |
@@ -117,7 +127,7 @@ Clause 4.2 uses "recoding" and "symmetry of the body" without defining them; the
 |---|---|---|
 | Floor | The threshold of ruling 8 taken as a bound: below it no reader can settle the class | Assistant |
 | Depth | The number of steps of derivation an item needs; depth zero is what the records state | Assistant; not taken into ruling 2 |
-| Anchor | A correspondence joining an element of one body to an element of another | The term is the owner's, from the signature examples; this meaning is proposed. Also proposed on 21 December 2026: a record that removes a symmetry |
+| Anchor | A correspondence joining an element of one body to an element of another | The term is the owner's, from the signature examples; this meaning is proposed. Also proposed on 21 December 2026: a record that removes a symmetry. Clause 9.4 speaks of "a record that joins" elements of two bodies, which is the first meaning |
 | Symmetry (of a body) | A relabelling of the elements that leaves every relation the body fixes intact | Assistant; the term is used in clause 4.2, this meaning is proposed |
 | Singled out | Of two elements: some description fits one and not the other | Assistant's plain name for a grade listed under ruling 6 as a consequence; not adopted as a term |
 | Told apart only as a pair | Of two elements: no description fits one alone, but some relation holds between the two that neither bears to itself | The same |

@@ -1,6 +1,6 @@
 # Rulings sheet for the formal construction
 
-Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; rulings 2 and 3 adopted on 18 December 2026; rulings 4, 5 and 6 adopted on 21 December 2026. All six rulings are made. Ruling 7, on items, was added and adopted the same day; it settles two points that rulings 1 and 2 had deferred. Ruling 8, on the threshold, was adopted the same day.**
+Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; rulings 2 and 3 adopted on 18 December 2026; rulings 4, 5 and 6 adopted on 21 December 2026. All six rulings are made. Ruling 7, on items, was added and adopted the same day; it settles two points that rulings 1 and 2 had deferred. Rulings 8, on the threshold, and 9, on bodies, were adopted the same day.**
 
 Provenance: the theory and every ruling are the owner's. This sheet was drafted by the assistant at the owner's request. It sets out options and their consequences; the recommendations are the assistant's and are marked as such. When the owner adopts a ruling it is entered in `../THEORY.md` directly, replacing what it supersedes, with a dated line in section 9 of that file.
 
@@ -349,6 +349,66 @@ The difference between the two measures what the assumption contributes. The fig
 
 ---
 
+## Ruling 9. Bodies
+
+**Status: adopted by the owner, 21 December 2026.** The wording was drafted by the assistant in discussion with the owner; the ruling is the owner's.
+
+> **9.1** A body is continuous and has no inner boundaries. Titles, spaces and letters are glyphs like the rest, and conventions for human readers.
+>
+> **9.2** Which records make up the body is not read off the records. It is given with the span, as the world in which the reader lives.
+>
+> **9.3** Within a body, the same glyphs are the same element wherever they occur.
+>
+> **9.4** Elements of two bodies are distinct until a record joins them. Taking two bodies as one joins what they write alike. What they write differently still needs a record stating that it is the same.
+>
+> **9.5** Inside a body, worlds are set apart by disagreement alone: they are its largest agreeing sets of records. A title or an attribution is a record like any other.
+
+**How it decides the cases discussed.**
+
+| Case | Verdict | Clause |
+|---|---|---|
+| A fable inside a larger corpus | Not a separate body. Its title is a record like any other | 9.1, 9.5 |
+| The same fable taken up on its own | A body. In it a dog can talk | 9.2 |
+| A fable in which a dog talks and a zoology that states that no dog talks, in one body | Two worlds, set apart by that disagreement and by nothing else. "A dog can talk" is independent, and the conflict is reported as clause 1.9 says | 9.5 |
+| Dogs that bite and dogs that do not, in one body | No conflict. A structure in which some dogs bite and others do not fits every record, and "every dog bites" was never derivable (clause 1.7) | — |
+| The novel, the astronomers and the anchor, taken as one body | The years, Cartagena and "planet" are shared, being written alike. The two planets, written differently, are one only by the anchor. Three records and one anchor, as decided under clause 1.9 | 9.3, 9.4 |
+| The planet called Genoveva in the novel, after the woman | Two elements. The planet is called Genoveva, and naming does not make two elements one (clause 2.4). This detail of the novel is given as the assistant recalls it and is for the owner to check | 9.3 |
+| Two dogs both written "Rex", in texts a human would keep apart, in one body | One element with both histories, unless a record states that they are two | 9.3 |
+
+**Consequences.** There are no sources in the theory. What sets things apart inside a body is disagreement, or what records state about other records. In a mixed corpus taken as one body, fiction supplies a witness for almost anything, so possibility says little there, and whatever one text asserts and another excludes is independent. Which of a body's worlds is the one a reader points at is not in the records: no record carries a mark of its own authority, and frequency plays no part in content.
+
+**The price.** Clause 9.3 holds for unwelcome cases as well. Elements a human keeps apart by convention, such as the two dogs called Rex, are one element unless a record says otherwise.
+
+**Entered in `../THEORY.md` on 21 December 2026.** Clauses 9.1 to 9.4 were entered in section 4, after the statement that the body is required; clause 9.5 in section 6, after the rule of conflict.
+
+**How the ruling was reached.** The owner asked how the theory handles a large corpus with contradicting parts: dogs that bite or do not, dogs that talk. The assistant answered from the clauses then adopted and named two things as not ruled: where a body ends, and whether a shared word joins two bodies. On the second, the assistant proposed that elements of different sources are distinct until an anchor joins them. The owner replied "yes, I think", and asked that the case of Genoveva be used for and against. Three examples told for the proposal: one thing under two words, which only an anchor can join; one word for two things; and the novel staying whole, with the conflict living only in the joined body. Three told against: the novel leans on Cartagena, the siege and Voltaire without ever stating that they are the historical ones; the conflict over the years needs the two calendars to be one, which the decided table had assumed in silence; and nothing said what a source is. The assistant then proposed treating a shared word as a named assumption. The owner's reply settled the first open point and made that proposal unnecessary: "A corpus is continous. Titles are part of it. Letters. spaces and titles are conventions for humans." With no boundaries inside a body there are no sources, and recurrence of glyphs is the only thing a continuous body gives, so it is what makes an element one. The proposal about a named assumption was withdrawn.
+
+**Left open on purpose.** Since spaces are conventions too, "the same glyphs" does not say which stretches of glyphs are elements. That is the question of segmentation. It belongs with the structure space of natural language (clause 1.8) and with E8.
+
+---
+
+## Hypothesis of the programme: merged elements and hallucination
+
+Recorded 21 December 2026. By clause 4.3 this is a hypothesis of the experimental programme and not a claim of the theory.
+
+**The hypothesis is the owner's.** On the case of the two dogs called Rex, the owner said: "That can be theorized as the source of AI hallucinations".
+
+**In the theory's terms.** In a body where two dogs are both written "Rex" and no record states that they are two, both histories are derivable of one element (clause 9.3). A reader that gives Rex both histories has extracted what the body fixes. The fault lies in the difference between the body the reader was given and the world a person points at, where a convention, the source, kept the two apart and no record did. On this account part of what is called hallucination is a faithful reading of a continuous body, and it is a property of bodies before it is a property of readers. Rung one can therefore list in advance which elements of a body are merged.
+
+**An extension proposed by the assistant.** The same reasoning reaches a second kind through clause 7.3. A body yields "an author of this kind can write a paper of this kind in a journal of this kind", which is derivable. That one particular such paper exists is independent. A reader that states it has turned a possibility into an occurrence; invented references have that shape. A reader that states what the body excludes, or what has no witness, is a different matter and a failure of the reader.
+
+**Predictions that could fail.**
+
+1. Merging follows shared glyphs: common for common names, rare for rare ones.
+2. More text of the same kind does not cure it. Adding to each dog's history separates nothing.
+3. A single record stating that the two are two does cure it. So does writing them differently.
+
+**Test.** Two worlds identical except for one record stating that the two are two. The prediction is merged answers in the first world and separate answers in the second. Here the theory predicts the "error" as correct extraction, so finding it would count for the claim about readers.
+
+**Status.** Entered in the programme table of the theory file as E20, proposed. It is to be chartered after rung one, with its margins and what would count against it fixed before any run, as clause 4.3 requires.
+
+---
+
 ## Consequences awaiting proof: how statuses change as records are added
 
 Set down on 21 December 2026. These four statements follow from the clauses and need no ruling. They are the assistant's, checked by hand and not yet by machine; they are to be proved in Lean.
@@ -399,3 +459,4 @@ Two readings were put for something no record holds, such as whether Caesar snee
    - whether a text's load is counted in its own world or as written when thresholds are compared, and the load of the four worked examples of E19 (ruling 8);
    - proofs of the four statements on how statuses change as records are added.
 3. Awaiting the owner's word: the definition of rung 2 in section 15 of the theory file (see ruling 4).
+4. After rung one: the charter of E20, on merged elements (see the hypothesis of the programme above).
