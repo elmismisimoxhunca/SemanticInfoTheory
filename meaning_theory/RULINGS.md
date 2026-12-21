@@ -353,6 +353,6 @@ Two readings were put for something no record holds, such as whether Caesar snee
    - choices with no glyph of their own, such as present against past (ruling 3);
    - the exact statement of "symmetry of the body" and of "recoding" (ruling 4);
    - whether the red-house control of E1 is derivable in the default space or only under a named assumption (ruling 5);
-   - whether the language of a body meets the conditions of the results on counting and merging (ruling 6;
+   - whether the language of a body meets the conditions of the results on counting and merging (ruling 6);
    - two points raised by the assistant on 21 December 2026 and not ruled: the threshold, proposed as "the least text that leaves one structure standing", has to be restated, since by clauses 1.10 and 6.3 unmentioned elements can always be added and one structure never stands alone; and the conditions under which new records can unsettle an item have to be stated, since under clause 1.9 a conflicting record can move a derivable item back to independent.
 3. Awaiting the owner's word: the definition of rung 2 in section 15 of the theory file (see ruling 4).
