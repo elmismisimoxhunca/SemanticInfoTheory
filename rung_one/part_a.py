@@ -482,3 +482,79 @@ add(id="9.2 rex_chillan, span \"dog bit man\": items in which Chillan takes part
     table_row=f"{T2}: Anything about Chillan")
 says_case("9.2", 2, "flying", "dog", "may dog flies", "said",
           table_row="ruling 2, a consequence to keep in view: \"a dog could fly\" is among what the span \"the dog\" says")
+
+
+# ----------------------------------------------------------------------------
+# 9.3 Ruling 3: load and saying the same
+# ----------------------------------------------------------------------------
+
+T3 = "ruling 3 table"
+
+
+def _loads_case(name, first, second):
+    def compute(conventions):
+        from l1.load import load_as_written
+        b = body(name)
+        one, two = load_as_written(b, first, conventions), load_as_written(b, second, conventions)
+        if one.undecided or two.undecided:
+            answer = "undecided"
+        else:
+            answer = "equal" if one.value == two.value else "not equal"
+        return {"answer": answer, "engine": "count (W5)", "cross_checked": False, "space": "default",
+                "first": one.as_json(), "second": two.as_json()}
+    return compute
+
+
+add(id="9.3 rex_chillan: load as written of \"Rex bit m1\" and of \"dog bit man\"", section="9.3",
+    ruling=3, body="rex_chillan", space="default",
+    question="load as written of the span \"Rex bit m1\" and of the span \"dog bit man\"",
+    expected="equal", compute=_loads_case("rex_chillan", "Rex bit m1", "dog bit man"),
+    table_row=f"{T3}: \"Rex bit the man\" and \"the dog bit the man\" (same load)")
+add(id="9.3 rex_chillan: load as written of a span and of the same span written twice", section="9.3",
+    ruling=3, body="rex_chillan", space="default",
+    question="load as written of \"Rex bit m1 .\" and of \"Rex bit m1 . Rex bit m1 .\"",
+    expected="equal", compute=_loads_case("rex_chillan", "Rex bit m1 .", "Rex bit m1 . Rex bit m1 ."),
+    table_row=f"{T3}: A sentence said twice (the same as said once)")
+
+
+def same_case(name, first, second, expected, *, add_lines=(), space=(), **more):
+    add_lines, space = tuple(add_lines), tuple(space)
+
+    def compute(conventions):
+        from l1.load import say_the_same
+        b = body(name, add_lines)
+        space_ = Space(tuple(assumption_for(b, n) for n in space))
+        return {"answer": say_the_same(b, first, second, space_, conventions), "engine": "S",
+                "cross_checked": False, "space": space_label(space)}
+
+    label = describe(name, add_lines)
+    suffix = "" if not space else " under " + "+".join(space)
+    return add(id=f"9.3 {label}: \"{first}\" and \"{second}\"{suffix}", section="9.3", ruling=3,
+               body=label, space=space_label(space),
+               question=f"do the spans \"{first}\" and \"{second}\" say the same?",
+               expected=expected, compute=compute, **more)
+
+
+WIFE_RULES = ("if ?x wifeof ?y then ?y husbandof ?x .", "if ?y husbandof ?x then ?x wifeof ?y .")
+same_case("rex_chillan", "Rex belongs to dog .", "Bill livesin Chillan .", "do not say the same",
+          table_row=f"{T3}: \"Rex is a dog\" and \"Bill lives in Chillan\" (not by clause 3.4)")
+same_case("wife", "Adaly wifeof I .", "I husbandof Adaly .", "do not say the same",
+          table_row=f"{T3}: \"Adaly Arcia is my wife\" and \"I am Adaly Arcia's husband\" (default space)")
+same_case("wife", "Adaly wifeof I .", "I husbandof Adaly .", "say the same", space=["wife_husband"],
+          table_row=f"{T3}: \"Adaly Arcia is my wife\" and \"I am Adaly Arcia's husband\" (under a named assumption)")
+same_case("wife", "Adaly wifeof I .", "I husbandof Adaly .", "say the same", add_lines=WIFE_RULES)
+
+# Rows of the decided tables that L1 cannot express.  They are listed in the
+# report as out of scope, as section 9 of SPEC.md asks.
+OUT_OF_SCOPE = [
+    (f"{T3}: \"There is no largest prime\" and \"the primes are infinite\", in a body that states arithmetic",
+     "needs arithmetic, which L1 does not have"),
+    ("ruling 3, text under the table: the six independent choices of \"Adaly Arcia is my wife and I love her very much\"",
+     "needs English; L1 has no force, affect or modifiers"),
+    ("ruling 6 table: 1 and -1 among the integers under addition",
+     "a statement about a structure, not about a body"),
+    ("ruling 4 table: \"Any learner that extracts structure from the same records arrives at the same structure\"",
+     "a claim of the experimental programme (clause 4.3); nothing to compute from a body"),
+    ("ruling 9 table: A fable inside a larger corpus (not a separate body; its title is a record like any other)",
+     "about which records are given as the body (clause 9.2); nothing to compute once the body is given"),
+]

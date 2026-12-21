@@ -260,6 +260,21 @@ class SolverSession:
                 self._answers[key] = self._check(self.translator.denial(statement))
         return self._answers[key]
 
+    def can_differ(self, first, second) -> str:
+        """Whether some structure that fits the records makes all of `first`
+        hold and not all of `second`, or the other way round (used for
+        "saying the same", clause 3.4)."""
+        tr = self.translator
+
+        def all_hold(records):
+            return z3.And(*[tr.formula(r) for r in records])
+
+        def one_fails(records):
+            return z3.Or(*[tr.denial(r) for r in records])
+
+        return self._check(z3.Or(z3.And(all_hold(first), one_fails(second)),
+                                 z3.And(all_hold(second), one_fails(first))))
+
     def holds_in_a_found_structure(self, statement):
         """True or False if the last structure found settles a closed pattern
         one way; None if there is none or it does not say.  Used only to
