@@ -250,18 +250,23 @@ class World:
             return YES
         return status_among(session, statement)
 
-    def value(self, statement=None) -> str:
+    def value(self, statement=None, check: bool = True) -> str:
         """The status of a statement in this world: derivable, excluded or
         independent; REFUTED if no structure of the space fits the records;
         or `undecided (reason)`.  With statement None: YES if some structure
-        of the space fits, else REFUTED."""
+        of the space fits, else REFUTED.
+
+        With `check=False` engine E is not asked, and the answer counts as
+        one it could not check."""
         if statement in self._values:
             return self._values[statement]
         if self.engine == "E":
             answer = self._one_engine(self.e, statement)
         else:
             answer = self._one_engine(self.s, statement)
-            if self.engine == "both":
+            if self.engine == "both" and not check:
+                self.unchecked += 1
+            elif self.engine == "both":
                 other = self._one_engine(self.e, statement)
                 if other in (E_TOO_LARGE, TOO_FEW_MEMBERS):
                     self.unchecked += 1
@@ -274,7 +279,7 @@ class World:
         self._values[statement] = answer
         return answer
 
-    def derivable_among(self, candidates) -> list:
+    def derivable_among(self, candidates, check=lambda statement: True) -> list:
         """Those of the closed patterns that are derivable in this world.
 
         A candidate that fails in a structure already found to fit cannot be
@@ -285,9 +290,17 @@ class World:
         for c in candidates:
             if self.engine != "E" and self.s.holds_in_a_found_structure(c) is False:
                 continue
-            if self.value(c) == DERIVABLE:
+            if self.value(c, check(c)) == DERIVABLE:
                 out.append(c)
         return out
+
+    def uses_only_known_tokens(self, statement) -> bool:
+        """Whether every token of the statement that must stand for a member
+        already does so in the world's records."""
+        from .language import all_member_tokens, member_tokens
+        if "_known_tokens" not in self.__dict__:
+            self._known_tokens = frozenset(all_member_tokens(self._all))
+        return member_tokens(statement) <= self._known_tokens
 
 
 class Analysis:

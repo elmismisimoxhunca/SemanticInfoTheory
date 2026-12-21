@@ -424,3 +424,61 @@ status_case("9.7", 9, "bite_not", "may Fido bit Tom", "excluded",
             space=["fido_and_tom_have_no_members"],
             source="the expected answer of SPEC section 9.7, under an assumption that makes the program agree (see D1)",
             supplementary=True)
+
+
+# ----------------------------------------------------------------------------
+# 9.2 Ruling 2: what a span says
+# ----------------------------------------------------------------------------
+
+@lru_cache(maxsize=None)
+def says(name: str, span_text: str, names: tuple = (), conventions: Conventions = CONVENTIONS):
+    from l1.span import what_span_says
+    b = body(name)
+    a = analysis(b, names, conventions)
+    return what_span_says(b, span_text, a.space, "both", conventions, analysis=a)
+
+
+def says_case(section, ruling, name, span_text, item, expected, **more):
+    """Whether one item is among what a span says."""
+    def compute(conventions):
+        result = says(name, span_text, (), conventions)
+        out = result.as_json()
+        del out["says"]
+        out["answer"] = ("undecided" if result.undecided
+                         else "said" if result.contains(item) else "not said")
+        return out
+
+    return add(id=f"{section} {name}, span \"{span_text}\": {item}", section=section, ruling=ruling,
+               body=name, space="default", question=f"is \"{item}\" among what the span \"{span_text}\" says?",
+               expected=expected, compute=compute, **more)
+
+
+T2 = "ruling 2 table"
+says_case("9.2", 2, "rex_chillan", "dog bit man", "Rex belongs to dog", "said",
+          table_row=f"{T2}: Rex belongs to the class dog")
+says_case("9.2", 2, "rex_chillan", "dog bit man", "m1 belongs to man", "said")
+says_case("9.2", 2, "rex_chillan", "dog bit man", "may dog bit *", "said",
+          table_row=f"{T2}: A dog can be the agent of biting")
+says_case("9.2", 2, "rex_chillan", "dog bit man", "may * bit *", "said",
+          table_row="THEORY.md section 4, worked example: Biting takes a patient")
+says_case("9.2", 2, "rex_chillan", "dog bit man", "may dog bit man", "said",
+          table_row="THEORY.md section 4, worked example: a dog can bite a man (since ruling 7)")
+says_case("9.2", 2, "rex_chillan", "dog bit man", "may man called propername", "said",
+          table_row=f"{T2}: A man can bear a proper name")
+
+
+def _nothing_about_chillan(conventions):
+    result = says("rex_chillan", "dog bit man", (), conventions)
+    out = result.as_json()
+    with_chillan = [t for t in result.texts if "Chillan" in t.split()]
+    out["answer"] = "undecided" if result.undecided else ("none" if not with_chillan else with_chillan)
+    return out
+
+
+add(id="9.2 rex_chillan, span \"dog bit man\": items in which Chillan takes part", section="9.2",
+    ruling=2, body="rex_chillan", space="default",
+    question="which items among what the span \"dog bit man\" says have Chillan taking part?",
+    expected="none", compute=_nothing_about_chillan,
+    table_row=f"{T2}: Anything about Chillan")
+says_case("9.2", 2, "flying", "dog", "may dog flies", "said",
+          table_row="ruling 2, a consequence to keep in view: \"a dog could fly\" is among what the span \"the dog\" says")
