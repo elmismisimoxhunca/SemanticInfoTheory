@@ -68,6 +68,7 @@ README.md                     this file
 REPORT.md                     what was done, statement by statement
 CORRESPONDENCE.md             each definition and theorem beside its clause
 QUESTIONS_FOR_OWNER.md        what the owner is asked to decide
+ANALYSIS.md                   what the proofs mean for the theory, as the assistant reads them
 lean-toolchain, lakefile.toml, lake-manifest.json
 MeaningTheory.lean            root; imports everything except Open/
 MeaningTheory/
