@@ -300,6 +300,12 @@ abbrev frame (T : Type) : Frame.{1, 0, 0} where
   recHolds r M := r.HoldsIn M
   itemHolds i M := i.HoldsIn M
 
+@[simp] theorem frame_recHolds (r : Record T) (M : Structure T) :
+    (frame T).recHolds r M ↔ r.HoldsIn M := Iff.rfl
+
+@[simp] theorem frame_itemHolds (i : Record T) (M : Structure T) :
+    (frame T).itemHolds i M ↔ i.HoldsIn M := Iff.rfl
+
 /-- The **default space** (clause 1.5): the set of all L1 structures. It admits
 no law that the records do not state. -/
 def defaultSpace (T : Type) : (frame T).Space := Set.univ

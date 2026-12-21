@@ -10,3 +10,6 @@ import MeaningTheory.L1.Syntax
 import MeaningTheory.L1.Semantics
 import MeaningTheory.L1.Recoding
 import MeaningTheory.L1.Symmetry
+import MeaningTheory.Examples.Luna
+import MeaningTheory.Examples.TwoGods
+import MeaningTheory.Examples.AnaBen
