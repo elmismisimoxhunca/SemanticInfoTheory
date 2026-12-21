@@ -1,0 +1,9 @@
+# Rulings 5 and 6: two gods, each on a mountain the other is not on.
+#relations on/2
+g1 belongs to god .
+g2 belongs to god .
+I belongs to god .
+g1 on m1 .
+not g1 on m2 .
+g2 on m2 .
+not g2 on m1 .

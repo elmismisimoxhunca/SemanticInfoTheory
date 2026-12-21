@@ -1,0 +1,4 @@
+# Ruling 9: first of two bodies that share the token Rex (for join and apart).
+#relations bornin/2 diedin/2
+Rex belongs to dog .
+Rex bornin Chillan .

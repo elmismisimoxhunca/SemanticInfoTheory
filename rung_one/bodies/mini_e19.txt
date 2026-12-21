@@ -1,0 +1,32 @@
+# Ruling 8: a small world on the pattern of E19.
+# Roles ra, rb, rc.  Marks a0 a1 for ra, b0 b1 for rb, c0 c1 for rc.
+# Entities e1..e4 are worked (their rc mark is stated); e5..e8 are withheld.
+#relations has/3
+e1 belongs to k1 .
+k1 has ra a0 .
+k1 has rb b0 .
+e1 has rc c0 .
+e2 belongs to k2 .
+k2 has ra a0 .
+k2 has rb b1 .
+e2 has rc c1 .
+e3 belongs to k3 .
+k3 has ra a1 .
+k3 has rb b0 .
+e3 has rc c1 .
+e4 belongs to k4 .
+k4 has ra a1 .
+k4 has rb b1 .
+e4 has rc c0 .
+e5 belongs to k5 .
+k5 has ra a0 .
+k5 has rb b0 .
+e6 belongs to k6 .
+k6 has ra a0 .
+k6 has rb b1 .
+e7 belongs to k7 .
+k7 has ra a1 .
+k7 has rb b0 .
+e8 belongs to k8 .
+k8 has ra a1 .
+k8 has rb b1 .

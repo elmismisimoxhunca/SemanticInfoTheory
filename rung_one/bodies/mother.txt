@@ -1,0 +1,5 @@
+# Ruling 7: the same element may fill both places.
+#relations motherof/2
+Ana belongs to person .
+Ben belongs to person .
+Ana motherof Ben .

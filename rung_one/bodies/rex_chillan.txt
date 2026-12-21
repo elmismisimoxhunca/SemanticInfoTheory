@@ -1,0 +1,10 @@
+# Ruling 2: the worked example of section 4 of THEORY.md.
+# The theory file writes this body in English and does not state that the
+# man is a man or that Bill is a proper name.  This body states both.
+#relations bit/2 called/2 livesin/2
+Rex belongs to dog .
+m1 belongs to man .
+Bill belongs to propername .
+Rex bit m1 .
+m1 called Bill .
+Bill livesin Chillan .

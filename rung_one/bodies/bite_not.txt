@@ -1,0 +1,8 @@
+# Ruling 9: dogs that bite and dogs that do not, in one body.
+#relations bit/2
+Rex belongs to dog .
+Fido belongs to dog .
+Bill belongs to man .
+Tom belongs to man .
+Rex bit Bill .
+not Fido bit Tom .
