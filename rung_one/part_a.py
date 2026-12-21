@@ -667,3 +667,217 @@ add(id="9.6 mini_e19 with a fifth worked entity: rule_family", section="9.6", ru
     body=describe("mini_e19", FIFTH), space=["rule_family"],
     question="does some structure of the space under rule_family fit the body?",
     expected="assumption refuted", compute=_refuted)
+
+
+# ----------------------------------------------------------------------------
+# 9.4 Rulings 4, 5 and 6: symmetries, counterparts, anchors, grades
+# ----------------------------------------------------------------------------
+
+T4 = "ruling 4 table"
+I_RECORDS = ("I livesin myhouse .", "myhouse haswell .", "myhouse colour white .")
+RECODING_SEED = 20261221
+
+
+@lru_cache(maxsize=None)
+def symmetries(name: str, remove_lines: tuple = (), conventions: Conventions = CONVENTIONS):
+    from l1.symmetry import Symmetries
+    return Symmetries(body(name, (), remove_lines), DEFAULT, conventions)
+
+
+def _ring_pairs(conventions):
+    s = symmetries("ring", (), conventions)
+    others = [t for t in s.tokens]
+    missing = []
+    for i in range(1, 9):
+        for j in range(i + 1, 9):
+            send = {f"n{i}": f"n{j}", f"n{j}": f"n{i}", f"h{i}": f"h{j}", f"h{j}": f"h{i}"}
+            if s.find(send, [t for t in others if t not in send]) is None:
+                missing.append((i, j))
+    group = next((g for g in s.exchanged_groups() if "n1" in g), ())
+    ok = not missing and set(RESIDENTS) <= set(group)
+    return {"answer": "every exchange of two whole pairs is a symmetry, and n1..n8 are exchanged with one another"
+            if ok else {"pairs_not_exchanged": missing, "group_of_n1": list(group)},
+            "engine": "graph search (W7)", "cross_checked": False, "space": "default",
+            "groups_exchanged": [list(g) for g in s.exchanged_groups()]}
+
+
+add(id="9.4 ring: symmetries exchange whole pairs (nk, hk)", section="9.4", ruling=4, body="ring",
+    space="default", question="which exchanges of tokens are symmetries of the body?",
+    expected="every exchange of two whole pairs is a symmetry, and n1..n8 are exchanged with one another",
+    compute=_ring_pairs)
+
+
+def _ring_narrator_pair(conventions):
+    s = symmetries("ring", (), conventions)
+    with_i = all(s.exchanges("I", n) for n in RESIDENTS) and all(s.exchanges("myhouse", h) for h in HOUSES)
+    return {"answer": "exchanged" if with_i else "not exchanged", "engine": "graph search (W7)",
+            "cross_checked": False, "space": "default",
+            "groups_exchanged": [list(g) for g in s.exchanged_groups()]}
+
+
+add(id="9.4 ring: the pair (I, myhouse) is exchanged with the other pairs", section="9.4", ruling=5,
+    body="ring", space="default", question="do symmetries exchange (I, myhouse) with each pair (nk, hk)?",
+    expected="exchanged", compute=_ring_narrator_pair, source="SPEC section 9.4, prediction",
+    predicted="in ring, the pair (I, myhouse) is exchanged with the pairs (nk, hk), since the body says "
+              "of it exactly what it says of each other pair")
+
+
+def _counterparts_case(name, tokens, expected_fixed):
+    def compute(conventions):
+        from l1.symmetry import counterparts, recode, recoding
+        b = body(name)
+        mapping = recoding(b, RECODING_SEED)
+        images = counterparts(b, recode(b, mapping), conventions)
+        chosen = tokens or sorted(images)
+        fixed = [t for t in chosen if len(images[t]) == 1]
+        if expected_fixed:
+            answer = "fixed for every token" if len(fixed) == len(chosen) else {"not_fixed": sorted(set(chosen) - set(fixed))}
+        else:
+            answer = "not fixed for any of them" if not fixed else {"fixed": fixed}
+        unmoved = set(symmetries(name, (), conventions).tokens) - set(symmetries(name, (), conventions).moved())
+        return {"answer": answer, "engine": "graph search (W7)", "cross_checked": False,
+                "space": "default", "seed": RECODING_SEED,
+                "possible_counterparts": {t: len(images[t]) for t in sorted(images)},
+                "fixed_exactly_for_tokens_no_symmetry_moves":
+                    {t for t in images if len(images[t]) == 1} == unmoved}
+    return compute
+
+
+add(id="9.4 ring: counterparts under a random recoding", section="9.4", ruling=4, body="ring",
+    space="default", question="is the counterpart of each nk and hk fixed across the two encodings?",
+    expected="not fixed for any of them",
+    compute=_counterparts_case("ring", RESIDENTS + HOUSES, False),
+    table_row=f"{T4}: The eight positions of the symmetric world in E1, across two encodings")
+add(id="9.4 ana_ben_uneven: counterparts under a random recoding", section="9.4", ruling=4,
+    body="ana_ben_uneven", space="default",
+    question="is the counterpart of every token fixed across the two encodings?",
+    expected="fixed for every token", compute=_counterparts_case("ana_ben_uneven", (), True),
+    source="decided table under ruling 4", supplementary=True,
+    table_row=f"{T4}: An element its relations single out, across two encodings")
+
+
+def _anchors_case(name, remove_lines=()):
+    def compute(conventions):
+        result = symmetries(name, tuple(remove_lines), conventions).anchors()
+        out = result.as_json()
+        out.update(answer=result.value, engine="graph search (W7)", cross_checked=False, space="default")
+        return out
+    return compute
+
+
+add(id="9.4 ring without its three records about I and myhouse: anchors", section="9.4", ruling=4,
+    body=describe("ring", (), I_RECORDS), space="default",
+    question="the least number of tokens whose counterparts, once given, fix every other counterpart",
+    expected=7, compute=_anchors_case("ring", I_RECORDS))
+add(id="9.4 ring: anchors", section="9.4", ruling=4, body="ring", space="default",
+    question="the least number of tokens whose counterparts, once given, fix every other counterpart",
+    expected=8, compute=_anchors_case("ring"), source="SPEC section 9.4, prediction",
+    predicted="anchors for the whole body ring: 8")
+
+
+def _exchange_case(name, a, b):
+    def compute(conventions):
+        s = symmetries(name, (), conventions)
+        found = s.exchanges(a, b)
+        return {"answer": f"a symmetry exchanges {a} and {b}" if found else f"no symmetry exchanges {a} and {b}",
+                "engine": "graph search (W7)", "cross_checked": False, "space": "default",
+                "groups_exchanged": [list(g) for g in s.exchanged_groups()],
+                "one_such_symmetry": {t: u for t, u in sorted((s.find({a: b}) or {}).items()) if t != u}}
+    return compute
+
+
+add(id="9.4 ana_ben_tea: the note \"no symmetry is involved\"", section="9.4", ruling=5,
+    body="ana_ben_tea", space="default", question="does a symmetry of the body exchange Ana and Ben?",
+    expected="no symmetry exchanges Ana and Ben", compute=_exchange_case("ana_ben_tea", "Ana", "Ben"),
+    source="decided table under ruling 5 (\"No symmetry is involved\")",
+    table_row=f"{T5}: \"Ana lives in house 1, which is red. Ben lives in house 2, which is white. I like tea.\" (the note that no symmetry is involved)",
+    discrepancy="D5", fails=True)
+add(id="9.4 ana_ben_tea: a symmetry exchanges Ana and Ben under W7", section="9.4", ruling=5,
+    body="ana_ben_tea", space="default", question="does a symmetry of the body exchange Ana and Ben?",
+    expected="a symmetry exchanges Ana and Ben", compute=_exchange_case("ana_ben_tea", "Ana", "Ben"),
+    source="SPEC section 9.4, prediction",
+    predicted="in ana_ben_tea the note \"no symmetry is involved\" does not hold under W7: exchanging "
+              "Ana with Ben, h1 with h2 and red with white maps the records onto themselves")
+add(id="9.4 ana_ben_uneven: no symmetry exchanges Ana and Ben", section="9.4", ruling=5,
+    body="ana_ben_uneven", space="default", question="does a symmetry of the body exchange Ana and Ben?",
+    expected="no symmetry exchanges Ana and Ben", compute=_exchange_case("ana_ben_uneven", "Ana", "Ben"))
+
+
+def _grade_case(conventions):
+    from l1.symmetry import grade
+    b = body("two_gods")
+    out = grade(b, "g1", "g2", DEFAULT, "both", conventions, analysis(b, (), conventions))
+    out.update(answer=out["grade"], space="default")
+    return out
+
+
+add(id="9.4 two_gods: grade of the pair g1, g2", section="9.4", ruling=6, body="two_gods",
+    space="default", question="the grade of the pair g1, g2",
+    expected="told apart only as a pair", compute=_grade_case,
+    table_row=f"{T6}: Two gods, each on a mountain the other is not on (grade of the pair)")
+
+
+# ----------------------------------------------------------------------------
+# 9.7 Ruling 9: join and apart
+# ----------------------------------------------------------------------------
+
+def _join_case(conventions):
+    from l1.bodies import join
+    b = join(body("rex_life_a"), body("rex_life_b"))
+    a = Analysis(b, DEFAULT, "both", conventions)
+    values = [a.status(b.item(i)).text() for i in ("Rex bornin Chillan", "Rex diedin Lima", "Rex belongs to dog")]
+    return {"answer": "the shared token's records combine" if values == ["derivable"] * 3 else values,
+            "engine": "S", "cross_checked": True, "space": "default", "records": len(b.records)}
+
+
+def _apart_case(joined):
+    def compute(conventions):
+        from l1.bodies import apart, marked
+        rex_a, rex_b = marked("Rex", "rex_life_a"), marked("Rex", "rex_life_b")
+        joining = [f"{rex_a} is the same as {rex_b} ."] if joined else []
+        b = apart(body("rex_life_a"), body("rex_life_b"), joining)
+        item = f"{rex_a} {marked('diedin', 'rex_life_b')} {marked('Lima', 'rex_life_b')}"
+        result = Analysis(b, DEFAULT, "both", conventions).status(b.item(item))
+        out = result.as_json()
+        out.update(answer=result.text(), item=item)
+        return out
+    return compute
+
+
+add(id="9.7 join(rex_life_a, rex_life_b)", section="9.7", ruling=9, body="join(rex_life_a, rex_life_b)",
+    space="default", question="are both of Rex's records derivable of the one element Rex?",
+    expected="the shared token's records combine", compute=_join_case,
+    table_row=f"{T9}: The novel, the astronomers and the anchor, taken as one body (what is written alike is shared)")
+add(id="9.7 apart(rex_life_a, rex_life_b)", section="9.7", ruling=9,
+    body="apart(rex_life_a, rex_life_b)", space="default",
+    question="is the second body's record about Rex derivable of the first body's Rex?",
+    expected="independent", compute=_apart_case(False))
+add(id="9.7 apart(rex_life_a, rex_life_b) with a joining record", section="9.7", ruling=9,
+    body="apart(rex_life_a, rex_life_b) with [Rex@rex_life_a is the same as Rex@rex_life_b .]",
+    space="default", question="is the second body's record about Rex derivable of the first body's Rex?",
+    expected="derivable", compute=_apart_case(True),
+    table_row=f"{T9}: The novel, the astronomers and the anchor (what is written differently is one only by a record)")
+
+# The planet called Genoveva after the woman (table under ruling 9).
+NAMED = ("P1 belongs to planet .", "W1 belongs to woman .", "P1 called Genoveva .", "W1 called Genoveva .")
+
+
+def _named_case(conventions):
+    from l1.language import read_body_text
+    b = read_body_text("#relations called/2\n" + "\n".join(NAMED) + "\n", "planet_and_woman")
+    a = Analysis(b, DEFAULT, "both", conventions)
+    same = a.status(b.item("P1 is the same as W1"))
+    apart_ = Analysis(b, Space((distinct_names(b),)), "both", conventions).status(b.item("P1 is the same as W1"))
+    answer = ("naming does not make them one" if same.value != "derivable" else "made one")
+    return {"answer": answer, "engine": "S", "cross_checked": same.cross_checked, "space": "default",
+            "P1 is the same as W1": same.text(),
+            "P1 is the same as W1, under distinct_names": apart_.text()}
+
+
+add(id="9.7 planet_and_woman: two elements called Genoveva", section="9.7", ruling=9,
+    body="[" + " ".join(NAMED) + "]", space="default",
+    question="does naming make the planet and the woman one?",
+    expected="naming does not make them one", compute=_named_case,
+    source="decided table under ruling 9 (clause 2.4)", supplementary=True,
+    table_row=f"{T9}: The planet called Genoveva in the novel, after the woman (two elements)",
+    discrepancy="D3 (the count \"two\" is settled only under distinct_names)")
