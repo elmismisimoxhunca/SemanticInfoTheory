@@ -8,3 +8,5 @@ import MeaningTheory.Abstract.Limit
 import MeaningTheory.Abstract.Recoding
 import MeaningTheory.L1.Syntax
 import MeaningTheory.L1.Semantics
+import MeaningTheory.L1.Recoding
+import MeaningTheory.L1.Symmetry
