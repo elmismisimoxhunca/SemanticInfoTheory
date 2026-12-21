@@ -385,6 +385,13 @@ The difference between the two measures what the assumption contributes. The fig
 
 **Left open on purpose.** Since spaces are conventions too, "the same glyphs" does not say which stretches of glyphs are elements. That is the question of segmentation. It belongs with the structure space of natural language (clause 1.8) and with E8.
 
+**Segmentation: an assumption named and a direction noted.** Added 21 December 2026 at the owner's instruction. The owner asked whether segmentation should be solved now; the assistant advised that it should be named now and solved later, and the owner agreed to both notes below.
+
+- *The assumption rung one makes.* At rung one the units of a body are given by the construction of its language: the books are written as records of five tokens. That is an assumption in the sense of clause 1.5. Every result of rung one holds under a given segmentation and is to be marked so.
+- *The likely shape of the answer (a direction, not a clause).* Whom "I" names, whether two elements are the same, and how many elements there are each became "an item like any other" (clauses 5.2, 6.2 and 6.3). Segmentation probably goes the same way: which stretches of glyphs are elements is settled where every admissible cutting of the body agrees, and open where they differ. What makes a cutting admissible is not defined, and that is the hard part.
+
+Why it is not solved now: nothing in the next steps needs it, since rung one, the proofs, the re-reading of the archived runs and E20 all work on bodies whose units are given; it cannot be settled by a ruling, since any rule for cutting a text would be a convention and a law the records do not state; and working upward from glyphs is what the first experiment of the project did, with a void result. It becomes a rung of its own after rung one and the proofs, with E8 as its experiment and the ciphers of known languages as calibration, since there the true cutting is known and can be hidden.
+
 ---
 
 ## Hypothesis of the programme: merged elements and hallucination
@@ -460,3 +467,4 @@ Two readings were put for something no record holds, such as whether Caesar snee
    - proofs of the four statements on how statuses change as records are added.
 3. Awaiting the owner's word: the definition of rung 2 in section 15 of the theory file (see ruling 4).
 4. After rung one: the charter of E20, on merged elements (see the hypothesis of the programme above).
+5. After rung one and the proofs: segmentation, as a rung of its own (see the notes under ruling 9).
