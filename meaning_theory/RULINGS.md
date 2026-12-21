@@ -1,6 +1,6 @@
 # Rulings sheet for the formal construction
 
-Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; rulings 2 and 3 adopted on 18 December 2026; rulings 4, 5 and 6 adopted on 21 December 2026. All six rulings are made. Ruling 7, on items, was added and adopted the same day; it settles two points that rulings 1 and 2 had deferred.**
+Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; rulings 2 and 3 adopted on 18 December 2026; rulings 4, 5 and 6 adopted on 21 December 2026. All six rulings are made. Ruling 7, on items, was added and adopted the same day; it settles two points that rulings 1 and 2 had deferred. Ruling 8, on the threshold, was adopted the same day.**
 
 Provenance: the theory and every ruling are the owner's. This sheet was drafted by the assistant at the owner's request. It sets out options and their consequences; the recommendations are the assistant's and are marked as such. When the owner adopts a ruling it is entered in `../THEORY.md` directly, replacing what it supersedes, with a dated line in section 9 of that file.
 
@@ -64,7 +64,7 @@ Whatever the conflict does not touch keeps its ordinary status. Records that fit
 **Consequences that follow from the ruling without being part of it.**
 
 - The first limit reads: nothing independent in the space can be obtained with a guarantee.
-- A threshold is the least text that leaves one structure of the space standing.
+- A threshold is the least text that leaves one structure of the space standing. (Superseded on 21 December 2026 by ruling 8.)
 - Open question 1 has a provisional answer: the records carry the instances, the structure space carries what turns instances into a rule, and the reader carries neither.
 
 **Entered in `../THEORY.md` on 18 December 2026.** The ruling replaced the one-line definitions of "derivable" and "independent" in section 6, marked open question 1 as answered in part, and gave in clause 1.6 the exact rule behind "the output is modal, not episodic" in section 4. Clauses 1.9, 1.10 and 1.11 were entered in section 6 the same day.
@@ -322,6 +322,48 @@ Two bodies that differ only in who does what to whom stay different. "A dog bit 
 
 ---
 
+## Ruling 8. The threshold
+
+**Status: adopted by the owner, 21 December 2026.** The wording was drafted by the assistant; the ruling is the owner's.
+
+> **8.1** The threshold of a class of items, in a structure space, is the least load of text that settles every item of the class, making each derivable or excluded. It is relative to the class and to the space.
+
+**What it replaces.** The threshold had been proposed as "the least text that leaves one structure of the space standing", listed as a consequence of ruling 1 and never adopted. That can never happen: by clauses 1.10 and 6.3 a structure may contain elements the records never mention, in any number, so more than one structure always stands. The new wording asks for a class of items to be settled. It also measures "least text" in load. The theory gives no privileged segmentation and never counts glyphs, so a count of records or of characters would not be a unit of its own.
+
+**How it decides the case discussed.** In E19, take the class to be the withheld property of the fresh entities.
+
+| Space | Threshold | Why |
+|---|---|---|
+| The named assumption of E19: one of sixteen rules, applied to every entity | Four worked examples, one for each combination of the two marks | Each worked example fixes the rule for one combination. Fewer leave more than one rule standing |
+| The default space | Every such item stated outright | No law joins one entity's property to another's |
+
+The difference between the two measures what the assumption contributes. The figures are given here in worked examples; their load is to be counted at rung one.
+
+**Consequences.** A threshold belongs to a class of items in a space, never to a body alone. Where a symmetry of the body exchanges the candidates for an item, as with whom "I" names in the symmetric world of E1, only a record that states the item settles it, and the threshold includes that record.
+
+**Entered in `../THEORY.md` on 21 December 2026**, in section 6.
+
+**How the ruling was reached.** The assistant pointed out that the earlier wording could not be met and proposed this one. The owner's words on adopting: "Yes, it is a clever definition and fits with the theory."
+
+**Still open.** Whether a text's load is counted in its own world or as written (clauses 3.3 and 3.5) when thresholds are compared. The link between the theory's two quantities, that the least load that settles a body may be a property of the body worth naming, is a conjecture of the assistant's and no part of the ruling.
+
+---
+
+## Consequences awaiting proof: how statuses change as records are added
+
+Set down on 21 December 2026. These four statements follow from the clauses and need no ruling. They are the assistant's, checked by hand and not yet by machine; they are to be proved in Lean.
+
+1. While the records agree, what is settled stays settled, and open items can only close.
+2. A possibility is different: a new record can exclude it, and a new witness can add one.
+3. When a new record conflicts with the others, a settled item can be reopened but never reversed. What was derivable can become independent, never excluded, and what was excluded can become independent, never derivable. It is reopened exactly when some largest agreeing set of the records no longer settles it.
+4. A status held under a named assumption lasts only while the records fit the assumption.
+
+The argument for the third: the earlier records still agree among themselves, so they lie inside some largest agreeing set of the enlarged body. By the first statement that set still settles the item as before. The item therefore cannot have the opposite status in every largest agreeing set.
+
+The case of Genoveva shows a reopening: once the anchor that takes the two planets to be one is added, the year of first sighting, which each record had settled on its own, becomes independent.
+
+---
+
 ## Decision on what stands in place of truth
 
 **Status: decided by the owner, 18 December 2026.** Not one of the six rulings; it arose while ruling 3 was under discussion.
@@ -354,5 +396,6 @@ Two readings were put for something no record holds, such as whether Caesar snee
    - the exact statement of "symmetry of the body" and of "recoding" (ruling 4);
    - whether the red-house control of E1 is derivable in the default space or only under a named assumption (ruling 5);
    - whether the language of a body meets the conditions of the results on counting and merging (ruling 6);
-   - two points raised by the assistant on 21 December 2026 and not ruled: the threshold, proposed as "the least text that leaves one structure standing", has to be restated, since by clauses 1.10 and 6.3 unmentioned elements can always be added and one structure never stands alone; and the conditions under which new records can unsettle an item have to be stated, since under clause 1.9 a conflicting record can move a derivable item back to independent.
+   - whether a text's load is counted in its own world or as written when thresholds are compared, and the load of the four worked examples of E19 (ruling 8);
+   - proofs of the four statements on how statuses change as records are added.
 3. Awaiting the owner's word: the definition of rung 2 in section 15 of the theory file (see ruling 4).
