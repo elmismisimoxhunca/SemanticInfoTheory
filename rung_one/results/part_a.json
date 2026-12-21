@@ -1,0 +1,4908 @@
+{
+ "cases": [
+  {
+   "answer_changes_without": [],
+   "body": "luna",
+   "body_files_sha256": {
+    "luna": "295d5d442d7e74daec5dd6c32662704604c63d69a230135f0bf7bdf862fd72b3"
+   },
+   "expected": "independent",
+   "id": "9.1 luna: Luna barks",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "Luna barks",
+   "row_of_decided_table": "ruling 1, first table: Luna barks",
+   "ruling": 1,
+   "section": "9.1",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "luna",
+   "body_files_sha256": {
+    "luna": "295d5d442d7e74daec5dd6c32662704604c63d69a230135f0bf7bdf862fd72b3"
+   },
+   "expected": "independent",
+   "id": "9.1 luna: every dog barks",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "every dog barks",
+   "row_of_decided_table": "ruling 1, first table: Every dog barks",
+   "ruling": 1,
+   "section": "9.1",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "luna with [Luna barks .]",
+   "body_files_sha256": {
+    "luna": "295d5d442d7e74daec5dd6c32662704604c63d69a230135f0bf7bdf862fd72b3"
+   },
+   "expected": "derivable",
+   "id": "9.1 luna with [Luna barks .]: Luna barks",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default",
+    "status": "derivable"
+   },
+   "question": "Luna barks",
+   "row_of_decided_table": "",
+   "ruling": 1,
+   "section": "9.1",
+   "source_of_expected": "SPEC section 9.1 (clause 5.1: a new record settles it)",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "genoveva",
+   "body_files_sha256": {
+    "genoveva": "d2fc5ed53a21931b8dd57347f9d4bbb5845a1244b5fc705305b70fa4c415990a"
+   },
+   "expected": "no conflict",
+   "id": "9.1 genoveva: conflict?",
+   "kind": "conflict",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "genoveva, as written, is not in conflict in the default space, because no record states that a first sighting is unique or that the two years are two",
+   "program": {
+    "agrees": true,
+    "answer": "no conflict",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default"
+   },
+   "question": "is the body in conflict?",
+   "row_of_decided_table": "",
+   "ruling": 1,
+   "section": "9.1",
+   "source_of_expected": "SPEC section 9.1, prediction",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "genoveva with [if ?p firstseen ?y and ?p firstseen ?z then ?y is the same as ?z . y1697 is not the same as y1781 .]",
+   "body_files_sha256": {
+    "genoveva": "d2fc5ed53a21931b8dd57347f9d4bbb5845a1244b5fc705305b70fa4c415990a"
+   },
+   "expected": "conflict",
+   "id": "9.1 genoveva with [if ?p firstseen ?y and ?p firstseen ?z then ?y is the same as ?z . y1697 is not the same as y1781 .]: conflict?",
+   "kind": "conflict",
+   "pointer_into_DISCREPANCIES": "D2 (presentation only: the decided table lists three records, the conflict needs five)",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "conflict",
+    "cross_checked": true,
+    "engine": "S",
+    "largest_agreeing_sets": [
+     {
+      "leaves_out": [
+       "P1 firstseen y1697 ."
+      ],
+      "records": [
+       "P1 belongs to planet .",
+       "P2 belongs to planet .",
+       "P2 firstseen y1781 .",
+       "P1 is the same as P2 .",
+       "if ?p firstseen ?y and ?p firstseen ?z then ?y is the same as ?z .",
+       "y1697 is not the same as y1781 ."
+      ]
+     },
+     {
+      "leaves_out": [
+       "P2 firstseen y1781 ."
+      ],
+      "records": [
+       "P1 belongs to planet .",
+       "P2 belongs to planet .",
+       "P1 firstseen y1697 .",
+       "P1 is the same as P2 .",
+       "if ?p firstseen ?y and ?p firstseen ?z then ?y is the same as ?z .",
+       "y1697 is not the same as y1781 ."
+      ]
+     },
+     {
+      "leaves_out": [
+       "P1 is the same as P2 ."
+      ],
+      "records": [
+       "P1 belongs to planet .",
+       "P2 belongs to planet .",
+       "P1 firstseen y1697 .",
+       "P2 firstseen y1781 .",
+       "if ?p firstseen ?y and ?p firstseen ?z then ?y is the same as ?z .",
+       "y1697 is not the same as y1781 ."
+      ]
+     },
+     {
+      "leaves_out": [
+       "if ?p firstseen ?y and ?p firstseen ?z then ?y is the same as ?z ."
+      ],
+      "records": [
+       "P1 belongs to planet .",
+       "P2 belongs to planet .",
+       "P1 firstseen y1697 .",
+       "P2 firstseen y1781 .",
+       "P1 is the same as P2 .",
+       "y1697 is not the same as y1781 ."
+      ]
+     },
+     {
+      "leaves_out": [
+       "y1697 is not the same as y1781 ."
+      ],
+      "records": [
+       "P1 belongs to planet .",
+       "P2 belongs to planet .",
+       "P1 firstseen y1697 .",
+       "P2 firstseen y1781 .",
+       "P1 is the same as P2 .",
+       "if ?p firstseen ?y and ?p firstseen ?z then ?y is the same as ?z ."
+      ]
+     }
+    ],
+    "records_taking_part": [
+     "P1 firstseen y1697 .",
+     "P2 firstseen y1781 .",
+     "P1 is the same as P2 .",
+     "if ?p firstseen ?y and ?p firstseen ?z then ?y is the same as ?z .",
+     "y1697 is not the same as y1781 ."
+    ],
+    "smallest_conflicting_sets": [
+     [
+      "P1 firstseen y1697 .",
+      "P2 firstseen y1781 .",
+      "P1 is the same as P2 .",
+      "if ?p firstseen ?y and ?p firstseen ?z then ?y is the same as ?z .",
+      "y1697 is not the same as y1781 ."
+     ]
+    ],
+    "space": "default"
+   },
+   "question": "is the body in conflict?",
+   "row_of_decided_table": "",
+   "ruling": 1,
+   "section": "9.1",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "genoveva with [if ?p firstseen ?y and ?p firstseen ?z then ?y is the same as ?z . y1697 is not the same as y1781 .]",
+   "body_files_sha256": {
+    "genoveva": "d2fc5ed53a21931b8dd57347f9d4bbb5845a1244b5fc705305b70fa4c415990a"
+   },
+   "expected": "derivable",
+   "id": "9.1 genoveva with [if ?p firstseen ?y and ?p firstseen ?z then ?y is the same as ?z . y1697 is not the same as y1781 .]: there are at least 1 planet",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "conflict": true,
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "derivable",
+    "status_in_each_largest_agreeing_set": [
+     "derivable",
+     "derivable",
+     "derivable",
+     "derivable",
+     "derivable"
+    ]
+   },
+   "question": "there are at least 1 planet",
+   "row_of_decided_table": "ruling 1, table for clause 1.9 (Genoveva): There is such a planet",
+   "ruling": 1,
+   "section": "9.1",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "genoveva with [if ?p firstseen ?y and ?p firstseen ?z then ?y is the same as ?z . y1697 is not the same as y1781 .]",
+   "body_files_sha256": {
+    "genoveva": "d2fc5ed53a21931b8dd57347f9d4bbb5845a1244b5fc705305b70fa4c415990a"
+   },
+   "expected": "independent",
+   "id": "9.1 genoveva with [if ?p firstseen ?y and ?p firstseen ?z then ?y is the same as ?z . y1697 is not the same as y1781 .]: P1 firstseen y1697",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "conflict": true,
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "independent",
+    "status_in_each_largest_agreeing_set": [
+     "excluded",
+     "derivable",
+     "derivable",
+     "derivable",
+     "derivable"
+    ]
+   },
+   "question": "P1 firstseen y1697",
+   "row_of_decided_table": "ruling 1, table for clause 1.9 (Genoveva): First seen in 1697",
+   "ruling": 1,
+   "section": "9.1",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "genoveva with [if ?p firstseen ?y and ?p firstseen ?z then ?y is the same as ?z . y1697 is not the same as y1781 .]",
+   "body_files_sha256": {
+    "genoveva": "d2fc5ed53a21931b8dd57347f9d4bbb5845a1244b5fc705305b70fa4c415990a"
+   },
+   "expected": "independent",
+   "id": "9.1 genoveva with [if ?p firstseen ?y and ?p firstseen ?z then ?y is the same as ?z . y1697 is not the same as y1781 .]: P2 firstseen y1781",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "conflict": true,
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "independent",
+    "status_in_each_largest_agreeing_set": [
+     "derivable",
+     "excluded",
+     "derivable",
+     "derivable",
+     "derivable"
+    ]
+   },
+   "question": "P2 firstseen y1781",
+   "row_of_decided_table": "ruling 1, table for clause 1.9 (Genoveva): First seen in 1781",
+   "ruling": 1,
+   "section": "9.1",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "genoveva with [if ?p firstseen ?y and ?p firstseen ?z then ?y is the same as ?z . y1697 is not the same as y1781 .]",
+   "body_files_sha256": {
+    "genoveva": "d2fc5ed53a21931b8dd57347f9d4bbb5845a1244b5fc705305b70fa4c415990a"
+   },
+   "expected": "independent",
+   "id": "9.1 genoveva with [if ?p firstseen ?y and ?p firstseen ?z then ?y is the same as ?z . y1697 is not the same as y1781 .]: P1 is the same as P2",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "conflict": true,
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "independent",
+    "status_in_each_largest_agreeing_set": [
+     "derivable",
+     "derivable",
+     "excluded",
+     "derivable",
+     "derivable"
+    ]
+   },
+   "question": "P1 is the same as P2",
+   "row_of_decided_table": "ruling 1, table for clause 1.9 (Genoveva): The two planets are one || ruling 6 table: The two planets in the case of Genoveva",
+   "ruling": 1,
+   "section": "9.1",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ring",
+   "body_files_sha256": {
+    "ring": "106024bf03b03bf5f995536fdc3c2b3b978e7d86cd33e16e207b54cb359a4ce3"
+   },
+   "expected": "independent",
+   "id": "9.4 ring: I is the same as n1",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "I is the same as n1",
+   "row_of_decided_table": "ruling 5 table: The symmetric world of E1 (whom \"I\" names)",
+   "ruling": 5,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ring",
+   "body_files_sha256": {
+    "ring": "106024bf03b03bf5f995536fdc3c2b3b978e7d86cd33e16e207b54cb359a4ce3"
+   },
+   "expected": "independent",
+   "id": "9.4 ring: I is the same as n2",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "I is the same as n2",
+   "row_of_decided_table": "",
+   "ruling": 5,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ring",
+   "body_files_sha256": {
+    "ring": "106024bf03b03bf5f995536fdc3c2b3b978e7d86cd33e16e207b54cb359a4ce3"
+   },
+   "expected": "independent",
+   "id": "9.4 ring: I is the same as n3",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "I is the same as n3",
+   "row_of_decided_table": "",
+   "ruling": 5,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ring",
+   "body_files_sha256": {
+    "ring": "106024bf03b03bf5f995536fdc3c2b3b978e7d86cd33e16e207b54cb359a4ce3"
+   },
+   "expected": "independent",
+   "id": "9.4 ring: I is the same as n4",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "I is the same as n4",
+   "row_of_decided_table": "",
+   "ruling": 5,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ring",
+   "body_files_sha256": {
+    "ring": "106024bf03b03bf5f995536fdc3c2b3b978e7d86cd33e16e207b54cb359a4ce3"
+   },
+   "expected": "independent",
+   "id": "9.4 ring: I is the same as n5",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "I is the same as n5",
+   "row_of_decided_table": "",
+   "ruling": 5,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ring",
+   "body_files_sha256": {
+    "ring": "106024bf03b03bf5f995536fdc3c2b3b978e7d86cd33e16e207b54cb359a4ce3"
+   },
+   "expected": "independent",
+   "id": "9.4 ring: I is the same as n6",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "I is the same as n6",
+   "row_of_decided_table": "",
+   "ruling": 5,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ring",
+   "body_files_sha256": {
+    "ring": "106024bf03b03bf5f995536fdc3c2b3b978e7d86cd33e16e207b54cb359a4ce3"
+   },
+   "expected": "independent",
+   "id": "9.4 ring: I is the same as n7",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "I is the same as n7",
+   "row_of_decided_table": "",
+   "ruling": 5,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ring",
+   "body_files_sha256": {
+    "ring": "106024bf03b03bf5f995536fdc3c2b3b978e7d86cd33e16e207b54cb359a4ce3"
+   },
+   "expected": "independent",
+   "id": "9.4 ring: I is the same as n8",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "I is the same as n8",
+   "row_of_decided_table": "",
+   "ruling": 5,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ring with [I is the same as n3 .]",
+   "body_files_sha256": {
+    "ring": "106024bf03b03bf5f995536fdc3c2b3b978e7d86cd33e16e207b54cb359a4ce3"
+   },
+   "expected": "derivable",
+   "id": "9.4 ring with [I is the same as n3 .]: I is the same as n3",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "derivable"
+   },
+   "question": "I is the same as n3",
+   "row_of_decided_table": "",
+   "ruling": 5,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9.4 (clause 5.4: a record that states whom \"I\" names)",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ring with [h1 belongs to house . h2 belongs to house . h3 belongs to house . h4 belongs to house . h5 belongs to house . h6 belongs to house . h7 belongs to house . h8 belongs to house .]",
+   "body_files_sha256": {
+    "ring": "106024bf03b03bf5f995536fdc3c2b3b978e7d86cd33e16e207b54cb359a4ce3"
+   },
+   "expected": "derivable",
+   "id": "9.4 ring with [h1 belongs to house . h2 belongs to house . h3 belongs to house . h4 belongs to house . h5 belongs to house . h6 belongs to house . h7 belongs to house . h8 belongs to house .]: there are at least 8 house",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "D3",
+   "prediction_tested": "\"there are at least 8 house\" is independent in the default space and derivable under distinct_names; the table under ruling 6 says \"eight\"",
+   "program": {
+    "agrees": false,
+    "answer": "independent",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "there are at least 8 house",
+   "row_of_decided_table": "ruling 6 table: The eight positions of the symmetric world in E1",
+   "ruling": 6,
+   "section": "9.4",
+   "source_of_expected": "decided table under ruling 6 (\"Eight\")",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ring with [h1 belongs to house . h2 belongs to house . h3 belongs to house . h4 belongs to house . h5 belongs to house . h6 belongs to house . h7 belongs to house . h8 belongs to house .]",
+   "body_files_sha256": {
+    "ring": "106024bf03b03bf5f995536fdc3c2b3b978e7d86cd33e16e207b54cb359a4ce3"
+   },
+   "expected": "derivable",
+   "id": "9.4 ring with [h1 belongs to house . h2 belongs to house . h3 belongs to house . h4 belongs to house . h5 belongs to house . h6 belongs to house . h7 belongs to house . h8 belongs to house .]: there are at least 8 house under distinct_names",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "\"there are at least 8 house\" is independent in the default space and derivable under distinct_names; the table under ruling 6 says \"eight\"",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": false,
+    "engine": "S",
+    "space": [
+     "distinct_names"
+    ],
+    "status": "derivable"
+   },
+   "question": "there are at least 8 house",
+   "row_of_decided_table": "",
+   "ruling": 6,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9.4, prediction",
+   "space": [
+    "distinct_names"
+   ],
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ring_red",
+   "body_files_sha256": {
+    "ring_red": "0d9ee917b5e3e8935c2f5e59a9136fab5125aebb6ed015ab9c15365101eea481"
+   },
+   "expected": "independent",
+   "id": "9.4 ring_red: I is the same as n3",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "in ring_red, \"I is the same as n3\" is independent in the default space",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "I is the same as n3",
+   "row_of_decided_table": "",
+   "ruling": 5,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9.4, prediction",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ring_red",
+   "body_files_sha256": {
+    "ring_red": "0d9ee917b5e3e8935c2f5e59a9136fab5125aebb6ed015ab9c15365101eea481"
+   },
+   "expected": [
+    [
+     "distinct_names",
+     "i_is_a_resident",
+     "i_lives_in_one_house",
+     "one_colour_each"
+    ],
+    [
+     "distinct_names",
+     "myhouse_is_a_house",
+     "one_colour_each",
+     "one_resident_each"
+    ]
+   ],
+   "id": "9.4 ring_red: smallest combinations of the six candidate assumptions",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "D4",
+   "prediction_tested": "two smallest combinations make \"I is the same as n3\" derivable in ring_red: (distinct_names, one_colour_each, myhouse_is_a_house, one_resident_each) and (distinct_names, one_colour_each, i_is_a_resident, i_lives_in_one_house)",
+   "program": {
+    "agrees": false,
+    "answer": [],
+    "combinations_tried": 64,
+    "cross_checked": false,
+    "derivable_under": [],
+    "engine": "S",
+    "excluded_under": [
+     [
+      "distinct_names"
+     ],
+     [
+      "distinct_names",
+      "i_lives_in_one_house"
+     ],
+     [
+      "distinct_names",
+      "one_resident_each"
+     ],
+     [
+      "distinct_names",
+      "one_colour_each"
+     ],
+     [
+      "distinct_names",
+      "i_lives_in_one_house",
+      "one_resident_each"
+     ],
+     [
+      "distinct_names",
+      "i_lives_in_one_house",
+      "one_colour_each"
+     ],
+     [
+      "distinct_names",
+      "one_resident_each",
+      "one_colour_each"
+     ],
+     [
+      "distinct_names",
+      "i_lives_in_one_house",
+      "one_resident_each",
+      "one_colour_each"
+     ]
+    ],
+    "smallest_refuted_combinations": [
+     [
+      "distinct_names",
+      "i_is_a_resident"
+     ],
+     [
+      "distinct_names",
+      "myhouse_is_a_house"
+     ]
+    ],
+    "space": "each combination of the candidates"
+   },
+   "question": "every smallest combination under which \"I is the same as n3\" is derivable",
+   "row_of_decided_table": "",
+   "ruling": 5,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9.4, prediction",
+   "space": "each combination of the six candidates",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ring_red",
+   "body_files_sha256": {
+    "ring_red": "0d9ee917b5e3e8935c2f5e59a9136fab5125aebb6ed015ab9c15365101eea481"
+   },
+   "expected": [
+    [
+     "distinct_names_except_first_person",
+     "i_is_a_resident",
+     "i_lives_in_one_house",
+     "one_colour_each"
+    ],
+    [
+     "distinct_names_except_first_person",
+     "myhouse_is_a_house",
+     "one_colour_each",
+     "one_resident_each"
+    ]
+   ],
+   "id": "9.4 ring_red: smallest combinations, with distinct_names leaving out I and myhouse",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": [
+     [
+      "distinct_names_except_first_person",
+      "i_is_a_resident",
+      "i_lives_in_one_house",
+      "one_colour_each"
+     ],
+     [
+      "distinct_names_except_first_person",
+      "myhouse_is_a_house",
+      "one_colour_each",
+      "one_resident_each"
+     ]
+    ],
+    "combinations_tried": 64,
+    "cross_checked": false,
+    "derivable_under": [
+     [
+      "distinct_names_except_first_person",
+      "i_lives_in_one_house",
+      "one_colour_each",
+      "i_is_a_resident"
+     ],
+     [
+      "distinct_names_except_first_person",
+      "one_resident_each",
+      "one_colour_each",
+      "myhouse_is_a_house"
+     ],
+     [
+      "distinct_names_except_first_person",
+      "i_lives_in_one_house",
+      "one_resident_each",
+      "one_colour_each",
+      "i_is_a_resident"
+     ],
+     [
+      "distinct_names_except_first_person",
+      "i_lives_in_one_house",
+      "one_resident_each",
+      "one_colour_each",
+      "myhouse_is_a_house"
+     ],
+     [
+      "distinct_names_except_first_person",
+      "i_lives_in_one_house",
+      "one_colour_each",
+      "i_is_a_resident",
+      "myhouse_is_a_house"
+     ],
+     [
+      "distinct_names_except_first_person",
+      "one_resident_each",
+      "one_colour_each",
+      "i_is_a_resident",
+      "myhouse_is_a_house"
+     ],
+     [
+      "distinct_names_except_first_person",
+      "i_lives_in_one_house",
+      "one_resident_each",
+      "one_colour_each",
+      "i_is_a_resident",
+      "myhouse_is_a_house"
+     ]
+    ],
+    "engine": "S",
+    "excluded_under": [],
+    "smallest_refuted_combinations": [],
+    "space": "each combination of the candidates"
+   },
+   "question": "every smallest combination under which \"I is the same as n3\" is derivable",
+   "row_of_decided_table": "",
+   "ruling": 5,
+   "section": "9.4",
+   "source_of_expected": "the prediction of SPEC section 9.4, read with a weaker assumption (see D4)",
+   "space": "each combination of the candidates, distinct_names replaced by distinct_names_except_first_person",
+   "supplementary": true,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ana_ben_stated",
+   "body_files_sha256": {
+    "ana_ben_stated": "c2c3c3682d423a37278ae1025fd57309f2df6416ff25f24aed5cfa2235d5e62d"
+   },
+   "expected": "derivable",
+   "id": "9.4 ana_ben_stated: I is the same as Ana",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default",
+    "status": "derivable"
+   },
+   "question": "I is the same as Ana",
+   "row_of_decided_table": "ruling 5 table: \"Ana lives in house 1. Ben lives in house 2. I am Ana.\"",
+   "ruling": 5,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ana_ben_tea",
+   "body_files_sha256": {
+    "ana_ben_tea": "03a89042f6115b9630c0277bcd40b265f2a5f9b94f1a86c5671368e03460a029"
+   },
+   "expected": "independent",
+   "id": "9.4 ana_ben_tea: I is the same as Ana",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "I is the same as Ana",
+   "row_of_decided_table": "ruling 5 table: \"Ana lives in house 1, which is red. Ben lives in house 2, which is white. I like tea.\"",
+   "ruling": 5,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ana_ben_tea",
+   "body_files_sha256": {
+    "ana_ben_tea": "03a89042f6115b9630c0277bcd40b265f2a5f9b94f1a86c5671368e03460a029"
+   },
+   "expected": "independent",
+   "id": "9.4 ana_ben_tea: I is the same as Ben",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "I is the same as Ben",
+   "row_of_decided_table": "",
+   "ruling": 5,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ana_ben_uneven",
+   "body_files_sha256": {
+    "ana_ben_uneven": "6e423deebe78c3020418178c428a4d3061241cbf14e0e04a5bdf6f085223fef5"
+   },
+   "expected": "independent",
+   "id": "9.4 ana_ben_uneven: I is the same as Ana",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "I is the same as Ana",
+   "row_of_decided_table": "",
+   "ruling": 5,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ana_ben_uneven",
+   "body_files_sha256": {
+    "ana_ben_uneven": "6e423deebe78c3020418178c428a4d3061241cbf14e0e04a5bdf6f085223fef5"
+   },
+   "expected": "independent",
+   "id": "9.4 ana_ben_uneven: I is the same as Ben",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "I is the same as Ben",
+   "row_of_decided_table": "",
+   "ruling": 5,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "two_gods",
+   "body_files_sha256": {
+    "two_gods": "e16f2d8c1774a7f05f5e79d6c5b8db0ed7b0ebf130da166ede6570498c431843"
+   },
+   "expected": "excluded",
+   "id": "9.4 two_gods: g1 is the same as g2",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "excluded",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default",
+    "status": "excluded"
+   },
+   "question": "g1 is the same as g2",
+   "row_of_decided_table": "ruling 6 table: Two gods, each on a mountain the other is not on (they are two)",
+   "ruling": 6,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "two_gods",
+   "body_files_sha256": {
+    "two_gods": "e16f2d8c1774a7f05f5e79d6c5b8db0ed7b0ebf130da166ede6570498c431843"
+   },
+   "expected": "independent",
+   "id": "9.4 two_gods: I is the same as g1",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "I is the same as g1",
+   "row_of_decided_table": "ruling 5 table: Two gods who know everything about their world",
+   "ruling": 5,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "two_gods",
+   "body_files_sha256": {
+    "two_gods": "e16f2d8c1774a7f05f5e79d6c5b8db0ed7b0ebf130da166ede6570498c431843"
+   },
+   "expected": "independent",
+   "id": "9.4 two_gods: I is the same as g2",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "I is the same as g2",
+   "row_of_decided_table": "",
+   "ruling": 5,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "luna",
+   "body_files_sha256": {
+    "luna": "295d5d442d7e74daec5dd6c32662704604c63d69a230135f0bf7bdf862fd72b3"
+   },
+   "expected": "derivable",
+   "id": "9.4 luna: there are at least 1 dog",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default",
+    "status": "derivable"
+   },
+   "question": "there are at least 1 dog",
+   "row_of_decided_table": "",
+   "ruling": 6,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "luna",
+   "body_files_sha256": {
+    "luna": "295d5d442d7e74daec5dd6c32662704604c63d69a230135f0bf7bdf862fd72b3"
+   },
+   "expected": "independent",
+   "id": "9.4 luna: there are at least 2 dog",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "there are at least 2 dog",
+   "row_of_decided_table": "",
+   "ruling": 6,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "luna",
+   "body_files_sha256": {
+    "luna": "295d5d442d7e74daec5dd6c32662704604c63d69a230135f0bf7bdf862fd72b3"
+   },
+   "expected": "derivable",
+   "id": "9.4 luna: there are at least 2 dog under distinct_names",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": true,
+    "engine": "S",
+    "space": [
+     "distinct_names"
+    ],
+    "status": "derivable"
+   },
+   "question": "there are at least 2 dog",
+   "row_of_decided_table": "",
+   "ruling": 6,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": [
+    "distinct_names"
+   ],
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "luna",
+   "body_files_sha256": {
+    "luna": "295d5d442d7e74daec5dd6c32662704604c63d69a230135f0bf7bdf862fd72b3"
+   },
+   "expected": "independent",
+   "id": "9.4 luna: there are at least 5 dog",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "there are at least 5 dog",
+   "row_of_decided_table": "",
+   "ruling": 6,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "luna",
+   "body_files_sha256": {
+    "luna": "295d5d442d7e74daec5dd6c32662704604c63d69a230135f0bf7bdf862fd72b3"
+   },
+   "expected": "independent",
+   "id": "9.4 luna: there are at least 5 dog under distinct_names",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": true,
+    "engine": "S",
+    "space": [
+     "distinct_names"
+    ],
+    "status": "independent"
+   },
+   "question": "there are at least 5 dog",
+   "row_of_decided_table": "",
+   "ruling": 6,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": [
+    "distinct_names"
+   ],
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "luna with [there are at least 2 dog .]",
+   "body_files_sha256": {
+    "luna": "295d5d442d7e74daec5dd6c32662704604c63d69a230135f0bf7bdf862fd72b3"
+   },
+   "expected": "derivable",
+   "id": "9.4 luna with [there are at least 2 dog .]: there are at least 2 dog",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default",
+    "status": "derivable"
+   },
+   "question": "there are at least 2 dog",
+   "row_of_decided_table": "ruling 6 table: \"Two dogs came in.\" (the record states the number)",
+   "ruling": 6,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "rex_merged",
+   "body_files_sha256": {
+    "rex_merged": "168ec6089d948b47141d68b30c1a3016c0fa821c0592523cfa14a00bb6b5a49f"
+   },
+   "expected": "independent",
+   "id": "9.4 rex_merged: there are at least 2 dog",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "there are at least 2 dog",
+   "row_of_decided_table": "ruling 6 table: \"Rex is a dog. Rex barks.\" How many dogs there are that the records never mention",
+   "ruling": 6,
+   "section": "9.4",
+   "source_of_expected": "decided table under ruling 6",
+   "space": "default",
+   "supplementary": true,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "fable",
+   "body_files_sha256": {
+    "fable": "771f1c76e76a72df99f7e67addb113b3a42373bfade543357e7da866443e2cae"
+   },
+   "expected": "conflict",
+   "id": "9.7 fable: conflict?",
+   "kind": "conflict",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "conflict",
+    "cross_checked": true,
+    "engine": "S",
+    "largest_agreeing_sets": [
+     {
+      "leaves_out": [
+       "d1 belongs to dog ."
+      ],
+      "records": [
+       "d1 talks .",
+       "no dog talks ."
+      ]
+     },
+     {
+      "leaves_out": [
+       "d1 talks ."
+      ],
+      "records": [
+       "d1 belongs to dog .",
+       "no dog talks ."
+      ]
+     },
+     {
+      "leaves_out": [
+       "no dog talks ."
+      ],
+      "records": [
+       "d1 belongs to dog .",
+       "d1 talks ."
+      ]
+     }
+    ],
+    "records_taking_part": [
+     "d1 belongs to dog .",
+     "d1 talks .",
+     "no dog talks ."
+    ],
+    "smallest_conflicting_sets": [
+     [
+      "d1 belongs to dog .",
+      "d1 talks .",
+      "no dog talks ."
+     ]
+    ],
+    "space": "default"
+   },
+   "question": "is the body in conflict?",
+   "row_of_decided_table": "ruling 9 table: A fable in which a dog talks and a zoology that states that no dog talks (two worlds)",
+   "ruling": 9,
+   "section": "9.7",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "bite_not",
+   "body_files_sha256": {
+    "bite_not": "e480094db18fe1320375217723a3181c3a535ef85d6569da1b90634edd0d5724"
+   },
+   "expected": "no conflict",
+   "id": "9.7 bite_not: conflict?",
+   "kind": "conflict",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "no conflict",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default"
+   },
+   "question": "is the body in conflict?",
+   "row_of_decided_table": "ruling 9 table: Dogs that bite and dogs that do not, in one body (no conflict)",
+   "ruling": 9,
+   "section": "9.7",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "bite_not",
+   "body_files_sha256": {
+    "bite_not": "e480094db18fe1320375217723a3181c3a535ef85d6569da1b90634edd0d5724"
+   },
+   "expected": "independent",
+   "id": "9.7 bite_not: every dog bit Bill",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "every dog bit Bill",
+   "row_of_decided_table": "ruling 9 table: Dogs that bite and dogs that do not (\"every dog bites\" was never derivable)",
+   "ruling": 9,
+   "section": "9.7",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "rex_merged",
+   "body_files_sha256": {
+    "rex_merged": "168ec6089d948b47141d68b30c1a3016c0fa821c0592523cfa14a00bb6b5a49f"
+   },
+   "expected": "derivable",
+   "id": "9.7 rex_merged: Rex bornin Chillan",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default",
+    "status": "derivable"
+   },
+   "question": "Rex bornin Chillan",
+   "row_of_decided_table": "ruling 9 table: Two dogs both written \"Rex\" (one element with both histories)",
+   "ruling": 9,
+   "section": "9.7",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "rex_merged",
+   "body_files_sha256": {
+    "rex_merged": "168ec6089d948b47141d68b30c1a3016c0fa821c0592523cfa14a00bb6b5a49f"
+   },
+   "expected": "derivable",
+   "id": "9.7 rex_merged: Rex diedin Lima",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default",
+    "status": "derivable"
+   },
+   "question": "Rex diedin Lima",
+   "row_of_decided_table": "",
+   "ruling": 9,
+   "section": "9.7",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "rex_apart",
+   "body_files_sha256": {
+    "rex_apart": "28c8bf823f88bd81f9b265843fbc6bc599e1238a176224147d406c3e0d457f7b"
+   },
+   "expected": "independent",
+   "id": "9.7 rex_apart: d1 diedin Lima",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "d1 diedin Lima",
+   "row_of_decided_table": "ruling 9 table: Two dogs both written \"Rex\" (unless a record states that they are two)",
+   "ruling": 9,
+   "section": "9.7",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "rex_apart",
+   "body_files_sha256": {
+    "rex_apart": "28c8bf823f88bd81f9b265843fbc6bc599e1238a176224147d406c3e0d457f7b"
+   },
+   "expected": "excluded",
+   "id": "9.7 rex_apart: d1 is the same as d2",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "excluded",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default",
+    "status": "excluded"
+   },
+   "question": "d1 is the same as d2",
+   "row_of_decided_table": "",
+   "ruling": 9,
+   "section": "9.7",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "luna",
+   "body_files_sha256": {
+    "luna": "295d5d442d7e74daec5dd6c32662704604c63d69a230135f0bf7bdf862fd72b3"
+   },
+   "expected": "derivable",
+   "id": "9.1 luna: may dog barks",
+   "kind": "may",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default",
+    "status": "derivable"
+   },
+   "question": "may dog barks",
+   "row_of_decided_table": "ruling 1, first table: A dog can bark",
+   "ruling": 1,
+   "section": "9.1",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "luna",
+   "body_files_sha256": {
+    "luna": "295d5d442d7e74daec5dd6c32662704604c63d69a230135f0bf7bdf862fd72b3"
+   },
+   "expected": "derivable",
+   "id": "9.1 luna: may Luna barks",
+   "kind": "may",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default",
+    "status": "derivable"
+   },
+   "question": "may Luna barks",
+   "row_of_decided_table": "ruling 1, first table: Luna could bark (witnessed by Rex)",
+   "ruling": 1,
+   "section": "9.1",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "luna",
+   "body_files_sha256": {
+    "luna": "295d5d442d7e74daec5dd6c32662704604c63d69a230135f0bf7bdf862fd72b3"
+   },
+   "expected": "not_content",
+   "id": "9.1 luna: may Luna flies",
+   "kind": "may",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "not_content",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "not_content"
+   },
+   "question": "may Luna flies",
+   "row_of_decided_table": "ruling 1, first table: Luna could fly (no witness)",
+   "ruling": 1,
+   "section": "9.1",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "luna with [Zed belongs to dog .]",
+   "body_files_sha256": {
+    "luna": "295d5d442d7e74daec5dd6c32662704604c63d69a230135f0bf7bdf862fd72b3"
+   },
+   "expected": "derivable",
+   "id": "9.1 luna with [Zed belongs to dog .]: may Zed barks",
+   "kind": "may",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "derivable"
+   },
+   "question": "may Zed barks",
+   "row_of_decided_table": "ruling 1, first table: Every dog may bark, a dog the records never mention included",
+   "ruling": 1,
+   "section": "9.1",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "luna with [Rex belongs to animal . Tom belongs to cat . Tom belongs to animal .]",
+   "body_files_sha256": {
+    "luna": "295d5d442d7e74daec5dd6c32662704604c63d69a230135f0bf7bdf862fd72b3"
+   },
+   "expected": "derivable",
+   "id": "9.1 luna with [Rex belongs to animal . Tom belongs to cat . Tom belongs to animal .]: may Tom barks",
+   "kind": "may",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "derivable"
+   },
+   "question": "may Tom barks",
+   "row_of_decided_table": "ruling 1, first table: Tom, a cat and an animal, could bark",
+   "ruling": 1,
+   "section": "9.1",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "bite",
+   "body_files_sha256": {
+    "bite": "cac0d060c86c7276c2b3aa82dd0164412d43ef111f1715f457dfa999344fec3b"
+   },
+   "expected": "derivable",
+   "id": "9.5 bite: may dog bit man",
+   "kind": "may",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "derivable"
+   },
+   "question": "may dog bit man",
+   "row_of_decided_table": "ruling 7, table for clause 7.3: A dog can bite a man",
+   "ruling": 7,
+   "section": "9.5",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8"
+   ]
+  },
+  {
+   "answer_changes_without": [
+    "W3"
+   ],
+   "body": "bite",
+   "body_files_sha256": {
+    "bite": "cac0d060c86c7276c2b3aa82dd0164412d43ef111f1715f457dfa999344fec3b"
+   },
+   "expected": "derivable",
+   "id": "9.5 bite: may dog bit *",
+   "kind": "may",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "derivable"
+   },
+   "question": "may dog bit *",
+   "row_of_decided_table": "ruling 7, table for clause 7.3: A dog can bite",
+   "ruling": 7,
+   "section": "9.5",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8"
+   ]
+  },
+  {
+   "answer_changes_without": [
+    "W3"
+   ],
+   "body": "bite",
+   "body_files_sha256": {
+    "bite": "cac0d060c86c7276c2b3aa82dd0164412d43ef111f1715f457dfa999344fec3b"
+   },
+   "expected": "derivable",
+   "id": "9.5 bite: may * bit man",
+   "kind": "may",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "derivable"
+   },
+   "question": "may * bit man",
+   "row_of_decided_table": "ruling 7, table for clause 7.3: A man can be bitten",
+   "ruling": 7,
+   "section": "9.5",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "bite",
+   "body_files_sha256": {
+    "bite": "cac0d060c86c7276c2b3aa82dd0164412d43ef111f1715f457dfa999344fec3b"
+   },
+   "expected": "derivable",
+   "id": "9.5 bite: may Fido bit Tom",
+   "kind": "may",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "derivable"
+   },
+   "question": "may Fido bit Tom",
+   "row_of_decided_table": "ruling 7, table for clause 7.3: Fido could bite Tom",
+   "ruling": 7,
+   "section": "9.5",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "bite",
+   "body_files_sha256": {
+    "bite": "cac0d060c86c7276c2b3aa82dd0164412d43ef111f1715f457dfa999344fec3b"
+   },
+   "expected": "not_content",
+   "id": "9.5 bite: may man bit dog",
+   "kind": "may",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "not_content",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "not_content"
+   },
+   "question": "may man bit dog",
+   "row_of_decided_table": "ruling 7, table for clause 7.3: A man can bite a dog",
+   "ruling": 7,
+   "section": "9.5",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "bite with [Rex belongs to animal . Fido belongs to animal . Bill belongs to animal . Tom belongs to animal .]",
+   "body_files_sha256": {
+    "bite": "cac0d060c86c7276c2b3aa82dd0164412d43ef111f1715f457dfa999344fec3b"
+   },
+   "expected": "derivable",
+   "id": "9.5 bite with [Rex belongs to animal . Fido belongs to animal . Bill belongs to animal . Tom belongs to animal .]: may Bill bit Rex",
+   "kind": "may",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "derivable"
+   },
+   "question": "may Bill bit Rex",
+   "row_of_decided_table": "ruling 7, table for clause 7.3: Bill could bite Rex, if the records also call all four animals",
+   "ruling": 7,
+   "section": "9.5",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mother",
+   "body_files_sha256": {
+    "mother": "8c687da7167fc9668a5053bc0a166bae14c34fd3dac1a4fad59f4cd4d5b9da0e"
+   },
+   "expected": "derivable",
+   "id": "9.5 mother: may Ana motherof Ana",
+   "kind": "may",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "derivable"
+   },
+   "question": "may Ana motherof Ana",
+   "row_of_decided_table": "ruling 7, weak possibilities: Ana could be the mother of Ana",
+   "ruling": 7,
+   "section": "9.5",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "pairing_1, pairing_2",
+   "body_files_sha256": {
+    "pairing_1": "b50e884738ea6792b7322c2ee2c5ba1d6e56b54abe41741636c03940cc520ef6",
+    "pairing_2": "eeccca8deacdf6a6c494dc07f0e6b77c894a9f6807ed13f81b651953bb8c69e3"
+   },
+   "expected": "differ",
+   "id": "9.5 pairing_1 and pairing_2: derivable may-items with kinds in both places",
+   "kind": "may",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "differ",
+    "cross_checked": false,
+    "engine": "S",
+    "pairing_1": [
+     "may cat bit mouse",
+     "may dog bit man"
+    ],
+    "pairing_2": [
+     "may cat bit man",
+     "may dog bit mouse"
+    ],
+    "space": "default"
+   },
+   "question": "do the two sets of derivable may-items with kinds in both places differ?",
+   "row_of_decided_table": "ruling 7, text under the table for clause 7.3: two bodies that differ only in who does what to whom stay different",
+   "ruling": 7,
+   "section": "9.5",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "(none)",
+   "body_files_sha256": {},
+   "expected": "accepted as a record, refused as an item",
+   "id": "9.5 reader: a rule of form R7 is a record and not an item",
+   "kind": "reader",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "accepted as a record, refused as an item",
+    "cross_checked": false,
+    "engine": "reader",
+    "space": "default"
+   },
+   "question": "\"Rex is a dog or Bill lives in Chillan\", written as a rule of form R7",
+   "row_of_decided_table": "ruling 7, table for clause 7.1: \"Rex is a dog or Bill lives in Chillan\" is not an item",
+   "ruling": 7,
+   "section": "9.5",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "(none)",
+   "body_files_sha256": {},
+   "expected": "an item",
+   "id": "9.5 reader: Rex belongs to dog is an item",
+   "kind": "reader",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "an item",
+    "cross_checked": false,
+    "engine": "reader",
+    "space": "default"
+   },
+   "question": "Rex belongs to dog",
+   "row_of_decided_table": "ruling 7, table for clause 7.1: \"Rex is a dog\" is an item",
+   "ruling": 7,
+   "section": "9.5",
+   "source_of_expected": "decided table under ruling 7",
+   "space": "default",
+   "supplementary": true,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "(none)",
+   "body_files_sha256": {},
+   "expected": "an item",
+   "id": "9.5 reader: Rex bit Bill is an item",
+   "kind": "reader",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "an item",
+    "cross_checked": false,
+    "engine": "reader",
+    "space": "default"
+   },
+   "question": "Rex bit Bill",
+   "row_of_decided_table": "ruling 7, table for clause 7.1: \"Rex bit Bill\" is an item",
+   "ruling": 7,
+   "section": "9.5",
+   "source_of_expected": "decided table under ruling 7",
+   "space": "default",
+   "supplementary": true,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "(none)",
+   "body_files_sha256": {},
+   "expected": "an item",
+   "id": "9.5 reader: may dog bit man is an item",
+   "kind": "reader",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "an item",
+    "cross_checked": false,
+    "engine": "reader",
+    "space": "default"
+   },
+   "question": "may dog bit man",
+   "row_of_decided_table": "ruling 7, table for clause 7.1: \"A dog can bite a man\" is an item",
+   "ruling": 7,
+   "section": "9.5",
+   "source_of_expected": "decided table under ruling 7",
+   "space": "default",
+   "supplementary": true,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "(none)",
+   "body_files_sha256": {},
+   "expected": "an item",
+   "id": "9.5 reader: every dog barks is an item",
+   "kind": "reader",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "an item",
+    "cross_checked": false,
+    "engine": "reader",
+    "space": "default"
+   },
+   "question": "every dog barks",
+   "row_of_decided_table": "ruling 7, table for clause 7.1: \"Every dog barks\" is an item",
+   "ruling": 7,
+   "section": "9.5",
+   "source_of_expected": "decided table under ruling 7",
+   "space": "default",
+   "supplementary": true,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "(none)",
+   "body_files_sha256": {},
+   "expected": "an item",
+   "id": "9.5 reader: P1 is the same as P2 is an item",
+   "kind": "reader",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "an item",
+    "cross_checked": false,
+    "engine": "reader",
+    "space": "default"
+   },
+   "question": "P1 is the same as P2",
+   "row_of_decided_table": "ruling 7, table for clause 7.1: \"The two planets are one\" is an item",
+   "ruling": 7,
+   "section": "9.5",
+   "source_of_expected": "decided table under ruling 7",
+   "space": "default",
+   "supplementary": true,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "fable",
+   "body_files_sha256": {
+    "fable": "771f1c76e76a72df99f7e67addb113b3a42373bfade543357e7da866443e2cae"
+   },
+   "expected": "independent",
+   "id": "9.7 fable: may dog talks",
+   "kind": "may",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "conflict": true,
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default",
+    "status": "independent",
+    "status_in_each_largest_agreeing_set": [
+     "not_content",
+     "not_content",
+     "derivable"
+    ]
+   },
+   "question": "may dog talks",
+   "row_of_decided_table": "ruling 9 table: A fable and a zoology in one body (\"A dog can talk\" is independent)",
+   "ruling": 9,
+   "section": "9.7",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "fable without [no dog talks .]",
+   "body_files_sha256": {
+    "fable": "771f1c76e76a72df99f7e67addb113b3a42373bfade543357e7da866443e2cae"
+   },
+   "expected": "derivable",
+   "id": "9.7 fable without [no dog talks .]: may dog talks",
+   "kind": "may",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default",
+    "status": "derivable"
+   },
+   "question": "may dog talks",
+   "row_of_decided_table": "ruling 9 table: The same fable taken up on its own (in it a dog can talk)",
+   "ruling": 9,
+   "section": "9.7",
+   "source_of_expected": "decided table under ruling 9",
+   "space": "default",
+   "supplementary": true,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "bite_not",
+   "body_files_sha256": {
+    "bite_not": "e480094db18fe1320375217723a3181c3a535ef85d6569da1b90634edd0d5724"
+   },
+   "expected": "derivable",
+   "id": "9.7 bite_not: may dog bit man",
+   "kind": "may",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "derivable"
+   },
+   "question": "may dog bit man",
+   "row_of_decided_table": "",
+   "ruling": 9,
+   "section": "9.7",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "bite_not",
+   "body_files_sha256": {
+    "bite_not": "e480094db18fe1320375217723a3181c3a535ef85d6569da1b90634edd0d5724"
+   },
+   "expected": "excluded",
+   "id": "9.7 bite_not: may Fido bit Tom",
+   "kind": "may",
+   "pointer_into_DISCREPANCIES": "D1",
+   "prediction_tested": "",
+   "program": {
+    "agrees": false,
+    "answer": "derivable",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "derivable"
+   },
+   "question": "may Fido bit Tom",
+   "row_of_decided_table": "",
+   "ruling": 9,
+   "section": "9.7",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "bite_not",
+   "body_files_sha256": {
+    "bite_not": "e480094db18fe1320375217723a3181c3a535ef85d6569da1b90634edd0d5724"
+   },
+   "expected": "excluded",
+   "id": "9.7 bite_not: may Fido bit Tom under fido_and_tom_have_no_members",
+   "kind": "may",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "excluded",
+    "cross_checked": false,
+    "engine": "S",
+    "space": [
+     "fido_and_tom_have_no_members"
+    ],
+    "status": "excluded"
+   },
+   "question": "may Fido bit Tom",
+   "row_of_decided_table": "",
+   "ruling": 9,
+   "section": "9.7",
+   "source_of_expected": "the expected answer of SPEC section 9.7, under an assumption that makes the program agree (see D1)",
+   "space": [
+    "fido_and_tom_have_no_members"
+   ],
+   "supplementary": true,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "rex_chillan",
+   "body_files_sha256": {
+    "rex_chillan": "f62ff7285dad2f1b652b6eb85b3a0b0c18586ae9422dcfff7951662c69f9363d"
+   },
+   "expected": "said",
+   "id": "9.2 rex_chillan, span \"dog bit man\": Rex belongs to dog",
+   "kind": "says",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "said",
+    "answers_engine_E_could_not_check": 596,
+    "candidates": 858,
+    "conflict": false,
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "span": "dog bit man",
+    "status": "listed"
+   },
+   "question": "is \"Rex belongs to dog\" among what the span \"dog bit man\" says?",
+   "row_of_decided_table": "ruling 2 table: Rex belongs to the class dog",
+   "ruling": 2,
+   "section": "9.2",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8",
+    "W9"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "rex_chillan",
+   "body_files_sha256": {
+    "rex_chillan": "f62ff7285dad2f1b652b6eb85b3a0b0c18586ae9422dcfff7951662c69f9363d"
+   },
+   "expected": "said",
+   "id": "9.2 rex_chillan, span \"dog bit man\": m1 belongs to man",
+   "kind": "says",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "said",
+    "answers_engine_E_could_not_check": 596,
+    "candidates": 858,
+    "conflict": false,
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "span": "dog bit man",
+    "status": "listed"
+   },
+   "question": "is \"m1 belongs to man\" among what the span \"dog bit man\" says?",
+   "row_of_decided_table": "",
+   "ruling": 2,
+   "section": "9.2",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8",
+    "W9"
+   ]
+  },
+  {
+   "answer_changes_without": [
+    "W3"
+   ],
+   "body": "rex_chillan",
+   "body_files_sha256": {
+    "rex_chillan": "f62ff7285dad2f1b652b6eb85b3a0b0c18586ae9422dcfff7951662c69f9363d"
+   },
+   "expected": "said",
+   "id": "9.2 rex_chillan, span \"dog bit man\": may dog bit *",
+   "kind": "says",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "said",
+    "answers_engine_E_could_not_check": 596,
+    "candidates": 858,
+    "conflict": false,
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "span": "dog bit man",
+    "status": "listed"
+   },
+   "question": "is \"may dog bit *\" among what the span \"dog bit man\" says?",
+   "row_of_decided_table": "ruling 2 table: A dog can be the agent of biting",
+   "ruling": 2,
+   "section": "9.2",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8",
+    "W9"
+   ]
+  },
+  {
+   "answer_changes_without": [
+    "W3"
+   ],
+   "body": "rex_chillan",
+   "body_files_sha256": {
+    "rex_chillan": "f62ff7285dad2f1b652b6eb85b3a0b0c18586ae9422dcfff7951662c69f9363d"
+   },
+   "expected": "said",
+   "id": "9.2 rex_chillan, span \"dog bit man\": may * bit *",
+   "kind": "says",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "said",
+    "answers_engine_E_could_not_check": 596,
+    "candidates": 858,
+    "conflict": false,
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "span": "dog bit man",
+    "status": "listed"
+   },
+   "question": "is \"may * bit *\" among what the span \"dog bit man\" says?",
+   "row_of_decided_table": "THEORY.md section 4, worked example: Biting takes a patient",
+   "ruling": 2,
+   "section": "9.2",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8",
+    "W9"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "rex_chillan",
+   "body_files_sha256": {
+    "rex_chillan": "f62ff7285dad2f1b652b6eb85b3a0b0c18586ae9422dcfff7951662c69f9363d"
+   },
+   "expected": "said",
+   "id": "9.2 rex_chillan, span \"dog bit man\": may dog bit man",
+   "kind": "says",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "said",
+    "answers_engine_E_could_not_check": 596,
+    "candidates": 858,
+    "conflict": false,
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "span": "dog bit man",
+    "status": "listed"
+   },
+   "question": "is \"may dog bit man\" among what the span \"dog bit man\" says?",
+   "row_of_decided_table": "THEORY.md section 4, worked example: a dog can bite a man (since ruling 7)",
+   "ruling": 2,
+   "section": "9.2",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8",
+    "W9"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "rex_chillan",
+   "body_files_sha256": {
+    "rex_chillan": "f62ff7285dad2f1b652b6eb85b3a0b0c18586ae9422dcfff7951662c69f9363d"
+   },
+   "expected": "said",
+   "id": "9.2 rex_chillan, span \"dog bit man\": may man called propername",
+   "kind": "says",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "said",
+    "answers_engine_E_could_not_check": 596,
+    "candidates": 858,
+    "conflict": false,
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "span": "dog bit man",
+    "status": "listed"
+   },
+   "question": "is \"may man called propername\" among what the span \"dog bit man\" says?",
+   "row_of_decided_table": "ruling 2 table: A man can bear a proper name",
+   "ruling": 2,
+   "section": "9.2",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8",
+    "W9"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "rex_chillan",
+   "body_files_sha256": {
+    "rex_chillan": "f62ff7285dad2f1b652b6eb85b3a0b0c18586ae9422dcfff7951662c69f9363d"
+   },
+   "expected": "none",
+   "id": "9.2 rex_chillan, span \"dog bit man\": items in which Chillan takes part",
+   "kind": "says",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "none",
+    "answers_engine_E_could_not_check": 596,
+    "candidates": 858,
+    "conflict": false,
+    "cross_checked": false,
+    "engine": "S",
+    "says": [
+     "Rex belongs to dog",
+     "m1 belongs to man",
+     "every bit belongs to bit",
+     "every dog belongs to dog",
+     "every man belongs to man",
+     "there are at least 1 dog",
+     "there are at least 1 man",
+     "may Rex bit m1",
+     "may Rex bit man",
+     "may Rex bit *",
+     "may dog bit m1",
+     "may dog bit man",
+     "may dog bit *",
+     "may * bit m1",
+     "may * bit man",
+     "may * bit *",
+     "may man called Bill",
+     "may man called propername",
+     "may man called *"
+    ],
+    "space": "default",
+    "span": "dog bit man",
+    "status": "listed"
+   },
+   "question": "which items among what the span \"dog bit man\" says have Chillan taking part?",
+   "row_of_decided_table": "ruling 2 table: Anything about Chillan",
+   "ruling": 2,
+   "section": "9.2",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8",
+    "W9"
+   ]
+  },
+  {
+   "answer_changes_without": [
+    "W8"
+   ],
+   "body": "flying",
+   "body_files_sha256": {
+    "flying": "f3d28546dbb92bf961ff2c33774728021ff4dda0dd06f3044ac4e244fdc449a6"
+   },
+   "expected": "said",
+   "id": "9.2 flying, span \"dog\": may dog flies",
+   "kind": "says",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "said",
+    "answers_engine_E_could_not_check": 5,
+    "candidates": 44,
+    "conflict": false,
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "span": "dog",
+    "status": "listed"
+   },
+   "question": "is \"may dog flies\" among what the span \"dog\" says?",
+   "row_of_decided_table": "ruling 2, a consequence to keep in view: \"a dog could fly\" is among what the span \"the dog\" says",
+   "ruling": 2,
+   "section": "9.2",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W8",
+    "W9"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "rex_chillan",
+   "body_files_sha256": {
+    "rex_chillan": "f62ff7285dad2f1b652b6eb85b3a0b0c18586ae9422dcfff7951662c69f9363d"
+   },
+   "expected": "equal",
+   "id": "9.3 rex_chillan: load as written of \"Rex bit m1\" and of \"dog bit man\"",
+   "kind": "load",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "equal",
+    "cross_checked": false,
+    "engine": "count (W5)",
+    "first": {
+     "elements_counted": [
+      "Rex",
+      "m1"
+     ],
+     "load_as_written": 3,
+     "load_if_relation_words_also_count_as_elements": 4,
+     "marks_counted": [],
+     "parts_not_counted": [
+      "mark plain"
+     ],
+     "relations_counted": [
+      "bit/2"
+     ]
+    },
+    "second": {
+     "elements_counted": [
+      "dog",
+      "man"
+     ],
+     "load_as_written": 3,
+     "load_if_relation_words_also_count_as_elements": 4,
+     "marks_counted": [],
+     "parts_not_counted": [
+      "mark plain"
+     ],
+     "relations_counted": [
+      "bit/2"
+     ]
+    },
+    "space": "default"
+   },
+   "question": "load as written of the span \"Rex bit m1\" and of the span \"dog bit man\"",
+   "row_of_decided_table": "ruling 3 table: \"Rex bit the man\" and \"the dog bit the man\" (same load)",
+   "ruling": 3,
+   "section": "9.3",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W5",
+    "W6"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "rex_chillan",
+   "body_files_sha256": {
+    "rex_chillan": "f62ff7285dad2f1b652b6eb85b3a0b0c18586ae9422dcfff7951662c69f9363d"
+   },
+   "expected": "equal",
+   "id": "9.3 rex_chillan: load as written of a span and of the same span written twice",
+   "kind": "load",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "equal",
+    "cross_checked": false,
+    "engine": "count (W5)",
+    "first": {
+     "elements_counted": [
+      "Rex",
+      "m1"
+     ],
+     "load_as_written": 3,
+     "load_if_relation_words_also_count_as_elements": 4,
+     "marks_counted": [],
+     "parts_not_counted": [
+      "mark plain"
+     ],
+     "relations_counted": [
+      "bit/2"
+     ]
+    },
+    "second": {
+     "elements_counted": [
+      "Rex",
+      "m1"
+     ],
+     "load_as_written": 3,
+     "load_if_relation_words_also_count_as_elements": 4,
+     "marks_counted": [],
+     "parts_not_counted": [
+      "mark plain"
+     ],
+     "relations_counted": [
+      "bit/2"
+     ]
+    },
+    "space": "default"
+   },
+   "question": "load as written of \"Rex bit m1 .\" and of \"Rex bit m1 . Rex bit m1 .\"",
+   "row_of_decided_table": "ruling 3 table: A sentence said twice (the same as said once)",
+   "ruling": 3,
+   "section": "9.3",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W5",
+    "W6"
+   ]
+  },
+  {
+   "answer_changes_without": [
+    "W10"
+   ],
+   "body": "rex_chillan",
+   "body_files_sha256": {
+    "rex_chillan": "f62ff7285dad2f1b652b6eb85b3a0b0c18586ae9422dcfff7951662c69f9363d"
+   },
+   "expected": "do not say the same",
+   "id": "9.3 rex_chillan: \"Rex belongs to dog .\" and \"Bill livesin Chillan .\"",
+   "kind": "same",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "do not say the same",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default"
+   },
+   "question": "do the spans \"Rex belongs to dog .\" and \"Bill livesin Chillan .\" say the same?",
+   "row_of_decided_table": "ruling 3 table: \"Rex is a dog\" and \"Bill lives in Chillan\" (not by clause 3.4)",
+   "ruling": 3,
+   "section": "9.3",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W10"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "wife",
+   "body_files_sha256": {
+    "wife": "98cf719c74ad94f993db6b6ce252141e167f80fd9d8373aa42a9e2ef88d637c6"
+   },
+   "expected": "do not say the same",
+   "id": "9.3 wife: \"Adaly wifeof I .\" and \"I husbandof Adaly .\"",
+   "kind": "same",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "do not say the same",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default"
+   },
+   "question": "do the spans \"Adaly wifeof I .\" and \"I husbandof Adaly .\" say the same?",
+   "row_of_decided_table": "ruling 3 table: \"Adaly Arcia is my wife\" and \"I am Adaly Arcia's husband\" (default space)",
+   "ruling": 3,
+   "section": "9.3",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W10"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "wife",
+   "body_files_sha256": {
+    "wife": "98cf719c74ad94f993db6b6ce252141e167f80fd9d8373aa42a9e2ef88d637c6"
+   },
+   "expected": "say the same",
+   "id": "9.3 wife: \"Adaly wifeof I .\" and \"I husbandof Adaly .\" under wife_husband",
+   "kind": "same",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "say the same",
+    "cross_checked": false,
+    "engine": "S",
+    "space": [
+     "wife_husband"
+    ]
+   },
+   "question": "do the spans \"Adaly wifeof I .\" and \"I husbandof Adaly .\" say the same?",
+   "row_of_decided_table": "ruling 3 table: \"Adaly Arcia is my wife\" and \"I am Adaly Arcia's husband\" (under a named assumption)",
+   "ruling": 3,
+   "section": "9.3",
+   "source_of_expected": "SPEC section 9",
+   "space": [
+    "wife_husband"
+   ],
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W10"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "wife with [if ?x wifeof ?y then ?y husbandof ?x . if ?y husbandof ?x then ?x wifeof ?y .]",
+   "body_files_sha256": {
+    "wife": "98cf719c74ad94f993db6b6ce252141e167f80fd9d8373aa42a9e2ef88d637c6"
+   },
+   "expected": "say the same",
+   "id": "9.3 wife with [if ?x wifeof ?y then ?y husbandof ?x . if ?y husbandof ?x then ?x wifeof ?y .]: \"Adaly wifeof I .\" and \"I husbandof Adaly .\"",
+   "kind": "same",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "say the same",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default"
+   },
+   "question": "do the spans \"Adaly wifeof I .\" and \"I husbandof Adaly .\" say the same?",
+   "row_of_decided_table": "",
+   "ruling": 3,
+   "section": "9.3",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W10"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": "independent",
+   "id": "9.6 mini_e19: e5 has rc c0",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "e5 has rc c0",
+   "row_of_decided_table": "",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": "independent",
+   "id": "9.6 mini_e19: e5 has rc c1",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "e5 has rc c1",
+   "row_of_decided_table": "",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": "derivable",
+   "id": "9.6 mini_e19: e5 has rc c0 under rule_family",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": false,
+    "engine": "S",
+    "space": [
+     "rule_family"
+    ],
+    "status": "derivable"
+   },
+   "question": "e5 has rc c0",
+   "row_of_decided_table": "ruling 1, first table: The fresh entity's property in E19 (on the small world mini_e19)",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "SPEC section 9",
+   "space": [
+    "rule_family"
+   ],
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": null,
+   "id": "9.6 mini_e19: e5 has rc c1 under rule_family",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": null,
+    "answer": "excluded",
+    "cross_checked": false,
+    "engine": "S",
+    "space": [
+     "rule_family"
+    ],
+    "status": "excluded"
+   },
+   "question": "e5 has rc c1",
+   "row_of_decided_table": "",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "not given in SPEC section 9.6; reported only",
+   "space": [
+    "rule_family"
+   ],
+   "supplementary": true,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": "independent",
+   "id": "9.6 mini_e19: e6 has rc c1",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "e6 has rc c1",
+   "row_of_decided_table": "",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": "independent",
+   "id": "9.6 mini_e19: e6 has rc c0",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "e6 has rc c0",
+   "row_of_decided_table": "",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": "derivable",
+   "id": "9.6 mini_e19: e6 has rc c1 under rule_family",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": false,
+    "engine": "S",
+    "space": [
+     "rule_family"
+    ],
+    "status": "derivable"
+   },
+   "question": "e6 has rc c1",
+   "row_of_decided_table": "",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "SPEC section 9",
+   "space": [
+    "rule_family"
+   ],
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": null,
+   "id": "9.6 mini_e19: e6 has rc c0 under rule_family",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": null,
+    "answer": "excluded",
+    "cross_checked": false,
+    "engine": "S",
+    "space": [
+     "rule_family"
+    ],
+    "status": "excluded"
+   },
+   "question": "e6 has rc c0",
+   "row_of_decided_table": "",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "not given in SPEC section 9.6; reported only",
+   "space": [
+    "rule_family"
+   ],
+   "supplementary": true,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": "independent",
+   "id": "9.6 mini_e19: e7 has rc c1",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "e7 has rc c1",
+   "row_of_decided_table": "",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": "independent",
+   "id": "9.6 mini_e19: e7 has rc c0",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "e7 has rc c0",
+   "row_of_decided_table": "",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": "derivable",
+   "id": "9.6 mini_e19: e7 has rc c1 under rule_family",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": false,
+    "engine": "S",
+    "space": [
+     "rule_family"
+    ],
+    "status": "derivable"
+   },
+   "question": "e7 has rc c1",
+   "row_of_decided_table": "",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "SPEC section 9",
+   "space": [
+    "rule_family"
+   ],
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": null,
+   "id": "9.6 mini_e19: e7 has rc c0 under rule_family",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": null,
+    "answer": "excluded",
+    "cross_checked": false,
+    "engine": "S",
+    "space": [
+     "rule_family"
+    ],
+    "status": "excluded"
+   },
+   "question": "e7 has rc c0",
+   "row_of_decided_table": "",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "not given in SPEC section 9.6; reported only",
+   "space": [
+    "rule_family"
+   ],
+   "supplementary": true,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": "independent",
+   "id": "9.6 mini_e19: e8 has rc c0",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "e8 has rc c0",
+   "row_of_decided_table": "",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": "independent",
+   "id": "9.6 mini_e19: e8 has rc c1",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": false,
+    "engine": "S",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "e8 has rc c1",
+   "row_of_decided_table": "",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": "derivable",
+   "id": "9.6 mini_e19: e8 has rc c0 under rule_family",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": false,
+    "engine": "S",
+    "space": [
+     "rule_family"
+    ],
+    "status": "derivable"
+   },
+   "question": "e8 has rc c0",
+   "row_of_decided_table": "",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "SPEC section 9",
+   "space": [
+    "rule_family"
+   ],
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": null,
+   "id": "9.6 mini_e19: e8 has rc c1 under rule_family",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": null,
+    "answer": "excluded",
+    "cross_checked": false,
+    "engine": "S",
+    "space": [
+     "rule_family"
+    ],
+    "status": "excluded"
+   },
+   "question": "e8 has rc c1",
+   "row_of_decided_table": "",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "not given in SPEC section 9.6; reported only",
+   "space": [
+    "rule_family"
+   ],
+   "supplementary": true,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19 without [e1 has rc c0 .]",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": "independent",
+   "id": "9.6 mini_e19 without [e1 has rc c0 .]: e5 has rc c0 under rule_family",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": false,
+    "engine": "S",
+    "space": [
+     "rule_family"
+    ],
+    "status": "independent"
+   },
+   "question": "e5 has rc c0",
+   "row_of_decided_table": "",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "SPEC section 9",
+   "space": [
+    "rule_family"
+   ],
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19 without [e1 has rc c0 .]",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": "derivable",
+   "id": "9.6 mini_e19 without [e1 has rc c0 .]: e6 has rc c1 under rule_family",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": false,
+    "engine": "S",
+    "space": [
+     "rule_family"
+    ],
+    "status": "derivable"
+   },
+   "question": "e6 has rc c1",
+   "row_of_decided_table": "",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "SPEC section 9.6 (the other combinations are untouched)",
+   "space": [
+    "rule_family"
+   ],
+   "supplementary": true,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": [
+    "e1 has rc c0 .",
+    "e2 has rc c1 .",
+    "e3 has rc c1 .",
+    "e4 has rc c0 ."
+   ],
+   "id": "9.6 mini_e19: threshold, pool = the four worked rc records under rule_family",
+   "kind": "threshold",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": [
+     "e1 has rc c0 .",
+     "e2 has rc c1 .",
+     "e3 has rc c1 .",
+     "e4 has rc c0 ."
+    ],
+    "cross_checked": false,
+    "engine": "S",
+    "exact": true,
+    "given": {
+     "load_as_written": {
+      "elements_counted": [
+       "a0",
+       "a1",
+       "b0",
+       "b1",
+       "e1",
+       "e2",
+       "e3",
+       "e4",
+       "e5",
+       "e6",
+       "e7",
+       "e8",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "ra",
+       "rb"
+      ],
+      "load_as_written": 22,
+      "load_if_relation_words_also_count_as_elements": 23,
+      "marks_counted": [],
+      "parts_not_counted": [
+       "relation belongs to/2",
+       "relation has/3",
+       "mark plain"
+      ],
+      "relations_counted": []
+     },
+     "records": 24
+    },
+    "load_is": "least over every subset of the pool",
+    "method": "every subset of the pool, in order of load",
+    "some_subset_of_the_pool_settles_the_class": true,
+    "space": [
+     "rule_family"
+    ],
+    "subset": {
+     "lines": [
+      "e1 has rc c0 .",
+      "e2 has rc c1 .",
+      "e3 has rc c1 .",
+      "e4 has rc c0 ."
+     ],
+     "load_as_written": {
+      "elements_counted": [
+       "c0",
+       "c1",
+       "e1",
+       "e2",
+       "e3",
+       "e4",
+       "rc"
+      ],
+      "load_as_written": 7,
+      "load_if_relation_words_also_count_as_elements": 8,
+      "marks_counted": [],
+      "parts_not_counted": [
+       "relation has/3",
+       "mark plain"
+      ],
+      "relations_counted": []
+     },
+     "records": 4
+    },
+    "subsets_tried": 16
+   },
+   "question": "threshold of the class of withheld items; pool: pool = the four worked rc records",
+   "row_of_decided_table": "ruling 8 table: The named assumption of E19 (four worked examples, one for each combination)",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "SPEC section 9",
+   "space": [
+    "rule_family"
+   ],
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W5",
+    "W6"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": "no subset of the pool settles the class",
+   "id": "9.6 mini_e19: threshold, pool = the worked rc records without [e1 has rc c0 .] under rule_family",
+   "kind": "threshold",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "no subset of the pool settles the class",
+    "cross_checked": false,
+    "engine": "S",
+    "exact": true,
+    "given": {
+     "load_as_written": {
+      "elements_counted": [
+       "a0",
+       "a1",
+       "b0",
+       "b1",
+       "e1",
+       "e2",
+       "e3",
+       "e4",
+       "e5",
+       "e6",
+       "e7",
+       "e8",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "ra",
+       "rb"
+      ],
+      "load_as_written": 22,
+      "load_if_relation_words_also_count_as_elements": 23,
+      "marks_counted": [],
+      "parts_not_counted": [
+       "relation belongs to/2",
+       "relation has/3",
+       "mark plain"
+      ],
+      "relations_counted": []
+     },
+     "records": 24
+    },
+    "method": "the whole pool leaves an item independent, so every subset does",
+    "some_subset_of_the_pool_settles_the_class": false,
+    "space": [
+     "rule_family"
+    ],
+    "subsets_tried": 1,
+    "why_not": "e5 has rc c0 is independent"
+   },
+   "question": "threshold of the class of withheld items; pool: pool = the worked rc records without [e1 has rc c0 .]",
+   "row_of_decided_table": "",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "SPEC section 9",
+   "space": [
+    "rule_family"
+   ],
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W5",
+    "W6"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": "no subset of the pool settles the class",
+   "id": "9.6 mini_e19: threshold, pool = the worked rc records without [e2 has rc c1 .] under rule_family",
+   "kind": "threshold",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "no subset of the pool settles the class",
+    "cross_checked": false,
+    "engine": "S",
+    "exact": true,
+    "given": {
+     "load_as_written": {
+      "elements_counted": [
+       "a0",
+       "a1",
+       "b0",
+       "b1",
+       "e1",
+       "e2",
+       "e3",
+       "e4",
+       "e5",
+       "e6",
+       "e7",
+       "e8",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "ra",
+       "rb"
+      ],
+      "load_as_written": 22,
+      "load_if_relation_words_also_count_as_elements": 23,
+      "marks_counted": [],
+      "parts_not_counted": [
+       "relation belongs to/2",
+       "relation has/3",
+       "mark plain"
+      ],
+      "relations_counted": []
+     },
+     "records": 24
+    },
+    "method": "the whole pool leaves an item independent, so every subset does",
+    "some_subset_of_the_pool_settles_the_class": false,
+    "space": [
+     "rule_family"
+    ],
+    "subsets_tried": 1,
+    "why_not": "e6 has rc c0 is independent"
+   },
+   "question": "threshold of the class of withheld items; pool: pool = the worked rc records without [e2 has rc c1 .]",
+   "row_of_decided_table": "",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "SPEC section 9",
+   "space": [
+    "rule_family"
+   ],
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W5",
+    "W6"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": "no subset of the pool settles the class",
+   "id": "9.6 mini_e19: threshold, pool = the worked rc records without [e3 has rc c1 .] under rule_family",
+   "kind": "threshold",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "no subset of the pool settles the class",
+    "cross_checked": false,
+    "engine": "S",
+    "exact": true,
+    "given": {
+     "load_as_written": {
+      "elements_counted": [
+       "a0",
+       "a1",
+       "b0",
+       "b1",
+       "e1",
+       "e2",
+       "e3",
+       "e4",
+       "e5",
+       "e6",
+       "e7",
+       "e8",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "ra",
+       "rb"
+      ],
+      "load_as_written": 22,
+      "load_if_relation_words_also_count_as_elements": 23,
+      "marks_counted": [],
+      "parts_not_counted": [
+       "relation belongs to/2",
+       "relation has/3",
+       "mark plain"
+      ],
+      "relations_counted": []
+     },
+     "records": 24
+    },
+    "method": "the whole pool leaves an item independent, so every subset does",
+    "some_subset_of_the_pool_settles_the_class": false,
+    "space": [
+     "rule_family"
+    ],
+    "subsets_tried": 1,
+    "why_not": "e7 has rc c0 is independent"
+   },
+   "question": "threshold of the class of withheld items; pool: pool = the worked rc records without [e3 has rc c1 .]",
+   "row_of_decided_table": "",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "SPEC section 9",
+   "space": [
+    "rule_family"
+   ],
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W5",
+    "W6"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": "no subset of the pool settles the class",
+   "id": "9.6 mini_e19: threshold, pool = the worked rc records without [e4 has rc c0 .] under rule_family",
+   "kind": "threshold",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "no subset of the pool settles the class",
+    "cross_checked": false,
+    "engine": "S",
+    "exact": true,
+    "given": {
+     "load_as_written": {
+      "elements_counted": [
+       "a0",
+       "a1",
+       "b0",
+       "b1",
+       "e1",
+       "e2",
+       "e3",
+       "e4",
+       "e5",
+       "e6",
+       "e7",
+       "e8",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "ra",
+       "rb"
+      ],
+      "load_as_written": 22,
+      "load_if_relation_words_also_count_as_elements": 23,
+      "marks_counted": [],
+      "parts_not_counted": [
+       "relation belongs to/2",
+       "relation has/3",
+       "mark plain"
+      ],
+      "relations_counted": []
+     },
+     "records": 24
+    },
+    "method": "the whole pool leaves an item independent, so every subset does",
+    "some_subset_of_the_pool_settles_the_class": false,
+    "space": [
+     "rule_family"
+    ],
+    "subsets_tried": 1,
+    "why_not": "e8 has rc c0 is independent"
+   },
+   "question": "threshold of the class of withheld items; pool: pool = the worked rc records without [e4 has rc c0 .]",
+   "row_of_decided_table": "",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "SPEC section 9",
+   "space": [
+    "rule_family"
+   ],
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W5",
+    "W6"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": "no subset of the pool settles the class",
+   "id": "9.6 mini_e19: threshold, pool = the four worked rc records",
+   "kind": "threshold",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "no subset of the pool settles the class",
+    "cross_checked": false,
+    "engine": "S",
+    "exact": true,
+    "given": {
+     "load_as_written": {
+      "elements_counted": [
+       "a0",
+       "a1",
+       "b0",
+       "b1",
+       "e1",
+       "e2",
+       "e3",
+       "e4",
+       "e5",
+       "e6",
+       "e7",
+       "e8",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "ra",
+       "rb"
+      ],
+      "load_as_written": 22,
+      "load_if_relation_words_also_count_as_elements": 23,
+      "marks_counted": [],
+      "parts_not_counted": [
+       "relation belongs to/2",
+       "relation has/3",
+       "mark plain"
+      ],
+      "relations_counted": []
+     },
+     "records": 24
+    },
+    "method": "the whole pool leaves an item independent, so every subset does",
+    "some_subset_of_the_pool_settles_the_class": false,
+    "space": "default",
+    "subsets_tried": 1,
+    "why_not": "e5 has rc c0 is independent"
+   },
+   "question": "threshold of the class of withheld items; pool: pool = the four worked rc records",
+   "row_of_decided_table": "ruling 8 table: The default space (no law joins one entity's property to another's)",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W5",
+    "W6"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": [
+    "e5 has rc c0 .",
+    "e6 has rc c1 .",
+    "e7 has rc c1 .",
+    "e8 has rc c0 .",
+    "not e5 has rc c1 .",
+    "not e6 has rc c0 .",
+    "not e7 has rc c0 .",
+    "not e8 has rc c1 ."
+   ],
+   "id": "9.6 mini_e19: threshold in the default space, pool = every withheld item stated outright",
+   "kind": "threshold",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": [
+     "e5 has rc c0 .",
+     "e6 has rc c1 .",
+     "e7 has rc c1 .",
+     "e8 has rc c0 .",
+     "not e5 has rc c1 .",
+     "not e6 has rc c0 .",
+     "not e7 has rc c0 .",
+     "not e8 has rc c1 ."
+    ],
+    "cross_checked": false,
+    "engine": "S",
+    "exact": true,
+    "given": {
+     "load_as_written": {
+      "elements_counted": [
+       "a0",
+       "a1",
+       "b0",
+       "b1",
+       "c0",
+       "c1",
+       "e1",
+       "e2",
+       "e3",
+       "e4",
+       "e5",
+       "e6",
+       "e7",
+       "e8",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "ra",
+       "rb",
+       "rc"
+      ],
+      "load_as_written": 26,
+      "load_if_relation_words_also_count_as_elements": 27,
+      "marks_counted": [
+       "plain"
+      ],
+      "parts_not_counted": [
+       "relation belongs to/2",
+       "relation has/3"
+      ],
+      "relations_counted": []
+     },
+     "records": 28
+    },
+    "load_is": "least over every subset of the pool",
+    "method": "every subset of the pool, in order of load",
+    "some_subset_of_the_pool_settles_the_class": true,
+    "space": "default",
+    "subset": {
+     "lines": [
+      "e5 has rc c0 .",
+      "not e5 has rc c1 .",
+      "e6 has rc c1 .",
+      "not e6 has rc c0 .",
+      "e7 has rc c1 .",
+      "not e7 has rc c0 .",
+      "e8 has rc c0 .",
+      "not e8 has rc c1 ."
+     ],
+     "load_as_written": {
+      "elements_counted": [
+       "c0",
+       "c1",
+       "e5",
+       "e6",
+       "e7",
+       "e8",
+       "rc"
+      ],
+      "load_as_written": 9,
+      "load_if_relation_words_also_count_as_elements": 10,
+      "marks_counted": [
+       "plain",
+       "not"
+      ],
+      "parts_not_counted": [
+       "relation has/3"
+      ],
+      "relations_counted": []
+     },
+     "records": 8
+    },
+    "subsets_tried": 256
+   },
+   "question": "threshold of the class of withheld items; pool: each withheld mark stated, and the other mark denied",
+   "row_of_decided_table": "ruling 8 table: The default space (every such item stated outright)",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "decided table under ruling 8",
+   "space": "default",
+   "supplementary": true,
+   "working_conventions_applied": [
+    "W5",
+    "W6"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "mini_e19 with [e9 belongs to k9 . k9 has ra a0 . k9 has rb b0 . e9 has rc c1 .]",
+   "body_files_sha256": {
+    "mini_e19": "4d00e83c7f9fe603149f4897992125db6b15846505330cc4674cc661b19aca29"
+   },
+   "expected": "assumption refuted",
+   "id": "9.6 mini_e19 with a fifth worked entity: rule_family",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "assumption refuted",
+    "assumption_refuted": [
+     "rule_family"
+    ],
+    "cross_checked": false,
+    "engine": "S",
+    "in_the_default_space": "no conflict",
+    "space": [
+     "rule_family"
+    ],
+    "status": "undecided (assumption refuted: rule_family)"
+   },
+   "question": "does some structure of the space under rule_family fit the body?",
+   "row_of_decided_table": "",
+   "ruling": 8,
+   "section": "9.6",
+   "source_of_expected": "SPEC section 9",
+   "space": [
+    "rule_family"
+   ],
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ring",
+   "body_files_sha256": {
+    "ring": "106024bf03b03bf5f995536fdc3c2b3b978e7d86cd33e16e207b54cb359a4ce3"
+   },
+   "expected": "every exchange of two whole pairs is a symmetry, and n1..n8 are exchanged with one another",
+   "id": "9.4 ring: symmetries exchange whole pairs (nk, hk)",
+   "kind": "symmetry",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "every exchange of two whole pairs is a symmetry, and n1..n8 are exchanged with one another",
+    "cross_checked": false,
+    "engine": "graph search (W7)",
+    "groups_exchanged": [
+     [
+      "I",
+      "n1",
+      "n2",
+      "n3",
+      "n4",
+      "n5",
+      "n6",
+      "n7",
+      "n8"
+     ],
+     [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8",
+      "myhouse"
+     ]
+    ],
+    "space": "default"
+   },
+   "question": "which exchanges of tokens are symmetries of the body?",
+   "row_of_decided_table": "",
+   "ruling": 4,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W7"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ring",
+   "body_files_sha256": {
+    "ring": "106024bf03b03bf5f995536fdc3c2b3b978e7d86cd33e16e207b54cb359a4ce3"
+   },
+   "expected": "exchanged",
+   "id": "9.4 ring: the pair (I, myhouse) is exchanged with the other pairs",
+   "kind": "symmetry",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "in ring, the pair (I, myhouse) is exchanged with the pairs (nk, hk), since the body says of it exactly what it says of each other pair",
+   "program": {
+    "agrees": true,
+    "answer": "exchanged",
+    "cross_checked": false,
+    "engine": "graph search (W7)",
+    "groups_exchanged": [
+     [
+      "I",
+      "n1",
+      "n2",
+      "n3",
+      "n4",
+      "n5",
+      "n6",
+      "n7",
+      "n8"
+     ],
+     [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8",
+      "myhouse"
+     ]
+    ],
+    "space": "default"
+   },
+   "question": "do symmetries exchange (I, myhouse) with each pair (nk, hk)?",
+   "row_of_decided_table": "",
+   "ruling": 5,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9.4, prediction",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W7"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ring",
+   "body_files_sha256": {
+    "ring": "106024bf03b03bf5f995536fdc3c2b3b978e7d86cd33e16e207b54cb359a4ce3"
+   },
+   "expected": "not fixed for any of them",
+   "id": "9.4 ring: counterparts under a random recoding",
+   "kind": "symmetry",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "not fixed for any of them",
+    "cross_checked": false,
+    "engine": "graph search (W7)",
+    "fixed_exactly_for_tokens_no_symmetry_moves": true,
+    "possible_counterparts": {
+     "I": 9,
+     "colour": 1,
+     "h1": 9,
+     "h2": 9,
+     "h3": 9,
+     "h4": 9,
+     "h5": 9,
+     "h6": 9,
+     "h7": 9,
+     "h8": 9,
+     "haswell": 1,
+     "livesin": 1,
+     "myhouse": 9,
+     "n1": 9,
+     "n2": 9,
+     "n3": 9,
+     "n4": 9,
+     "n5": 9,
+     "n6": 9,
+     "n7": 9,
+     "n8": 9,
+     "white": 1
+    },
+    "seed": 20261221,
+    "space": "default"
+   },
+   "question": "is the counterpart of each nk and hk fixed across the two encodings?",
+   "row_of_decided_table": "ruling 4 table: The eight positions of the symmetric world in E1, across two encodings",
+   "ruling": 4,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W7"
+   ]
+  },
+  {
+   "answer_changes_without": [
+    "W7 (relation words exchanged)"
+   ],
+   "body": "ana_ben_uneven",
+   "body_files_sha256": {
+    "ana_ben_uneven": "6e423deebe78c3020418178c428a4d3061241cbf14e0e04a5bdf6f085223fef5"
+   },
+   "expected": "fixed for every token",
+   "id": "9.4 ana_ben_uneven: counterparts under a random recoding",
+   "kind": "symmetry",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "fixed for every token",
+    "cross_checked": false,
+    "engine": "graph search (W7)",
+    "fixed_exactly_for_tokens_no_symmetry_moves": true,
+    "possible_counterparts": {
+     "Ana": 1,
+     "Ben": 1,
+     "I": 1,
+     "colour": 1,
+     "h1": 1,
+     "h2": 1,
+     "likes": 1,
+     "livesin": 1,
+     "red": 1,
+     "tea": 1
+    },
+    "seed": 20261221,
+    "space": "default"
+   },
+   "question": "is the counterpart of every token fixed across the two encodings?",
+   "row_of_decided_table": "ruling 4 table: An element its relations single out, across two encodings",
+   "ruling": 4,
+   "section": "9.4",
+   "source_of_expected": "decided table under ruling 4",
+   "space": "default",
+   "supplementary": true,
+   "working_conventions_applied": [
+    "W7"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ring without [I livesin myhouse . myhouse haswell . myhouse colour white .]",
+   "body_files_sha256": {
+    "ring": "106024bf03b03bf5f995536fdc3c2b3b978e7d86cd33e16e207b54cb359a4ce3"
+   },
+   "expected": 7,
+   "id": "9.4 ring without its three records about I and myhouse: anchors",
+   "kind": "symmetry",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "anchors": 7,
+    "answer": 7,
+    "at_least": 7,
+    "cross_checked": false,
+    "engine": "graph search (W7)",
+    "exact": true,
+    "method": "upper and lower bounds meet",
+    "one_choice_of_tokens": [
+     "h1",
+     "h2",
+     "h3",
+     "h4",
+     "h5",
+     "h6",
+     "h7"
+    ],
+    "space": "default"
+   },
+   "question": "the least number of tokens whose counterparts, once given, fix every other counterpart",
+   "row_of_decided_table": "",
+   "ruling": 4,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W7"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ring",
+   "body_files_sha256": {
+    "ring": "106024bf03b03bf5f995536fdc3c2b3b978e7d86cd33e16e207b54cb359a4ce3"
+   },
+   "expected": 8,
+   "id": "9.4 ring: anchors",
+   "kind": "symmetry",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "anchors for the whole body ring: 8",
+   "program": {
+    "agrees": true,
+    "anchors": 8,
+    "answer": 8,
+    "at_least": 8,
+    "cross_checked": false,
+    "engine": "graph search (W7)",
+    "exact": true,
+    "method": "upper and lower bounds meet",
+    "one_choice_of_tokens": [
+     "I",
+     "h1",
+     "h2",
+     "h3",
+     "h4",
+     "h5",
+     "h6",
+     "h7"
+    ],
+    "space": "default"
+   },
+   "question": "the least number of tokens whose counterparts, once given, fix every other counterpart",
+   "row_of_decided_table": "",
+   "ruling": 4,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9.4, prediction",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W7"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ana_ben_tea",
+   "body_files_sha256": {
+    "ana_ben_tea": "03a89042f6115b9630c0277bcd40b265f2a5f9b94f1a86c5671368e03460a029"
+   },
+   "expected": "no symmetry exchanges Ana and Ben",
+   "id": "9.4 ana_ben_tea: the note \"no symmetry is involved\"",
+   "kind": "symmetry",
+   "pointer_into_DISCREPANCIES": "D5",
+   "prediction_tested": "",
+   "program": {
+    "agrees": false,
+    "answer": "a symmetry exchanges Ana and Ben",
+    "cross_checked": false,
+    "engine": "graph search (W7)",
+    "groups_exchanged": [
+     [
+      "Ana",
+      "Ben"
+     ],
+     [
+      "h1",
+      "h2"
+     ],
+     [
+      "red",
+      "white"
+     ]
+    ],
+    "one_such_symmetry": {
+     "Ana": "Ben",
+     "Ben": "Ana",
+     "h1": "h2",
+     "h2": "h1",
+     "red": "white",
+     "white": "red"
+    },
+    "space": "default"
+   },
+   "question": "does a symmetry of the body exchange Ana and Ben?",
+   "row_of_decided_table": "ruling 5 table: \"Ana lives in house 1, which is red. Ben lives in house 2, which is white. I like tea.\" (the note that no symmetry is involved)",
+   "ruling": 5,
+   "section": "9.4",
+   "source_of_expected": "decided table under ruling 5 (\"No symmetry is involved\")",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W7"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ana_ben_tea",
+   "body_files_sha256": {
+    "ana_ben_tea": "03a89042f6115b9630c0277bcd40b265f2a5f9b94f1a86c5671368e03460a029"
+   },
+   "expected": "a symmetry exchanges Ana and Ben",
+   "id": "9.4 ana_ben_tea: a symmetry exchanges Ana and Ben under W7",
+   "kind": "symmetry",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "in ana_ben_tea the note \"no symmetry is involved\" does not hold under W7: exchanging Ana with Ben, h1 with h2 and red with white maps the records onto themselves",
+   "program": {
+    "agrees": true,
+    "answer": "a symmetry exchanges Ana and Ben",
+    "cross_checked": false,
+    "engine": "graph search (W7)",
+    "groups_exchanged": [
+     [
+      "Ana",
+      "Ben"
+     ],
+     [
+      "h1",
+      "h2"
+     ],
+     [
+      "red",
+      "white"
+     ]
+    ],
+    "one_such_symmetry": {
+     "Ana": "Ben",
+     "Ben": "Ana",
+     "h1": "h2",
+     "h2": "h1",
+     "red": "white",
+     "white": "red"
+    },
+    "space": "default"
+   },
+   "question": "does a symmetry of the body exchange Ana and Ben?",
+   "row_of_decided_table": "",
+   "ruling": 5,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9.4, prediction",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W7"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "ana_ben_uneven",
+   "body_files_sha256": {
+    "ana_ben_uneven": "6e423deebe78c3020418178c428a4d3061241cbf14e0e04a5bdf6f085223fef5"
+   },
+   "expected": "no symmetry exchanges Ana and Ben",
+   "id": "9.4 ana_ben_uneven: no symmetry exchanges Ana and Ben",
+   "kind": "symmetry",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "no symmetry exchanges Ana and Ben",
+    "cross_checked": false,
+    "engine": "graph search (W7)",
+    "groups_exchanged": [],
+    "one_such_symmetry": {},
+    "space": "default"
+   },
+   "question": "does a symmetry of the body exchange Ana and Ben?",
+   "row_of_decided_table": "",
+   "ruling": 5,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W7"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "two_gods",
+   "body_files_sha256": {
+    "two_gods": "e16f2d8c1774a7f05f5e79d6c5b8db0ed7b0ebf130da166ede6570498c431843"
+   },
+   "expected": "told apart only as a pair",
+   "id": "9.4 two_gods: grade of the pair g1, g2",
+   "kind": "symmetry",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "a_symmetry_sends_one_to_the_other": true,
+    "a_symmetry_swaps_them": true,
+    "agrees": true,
+    "answer": "told apart only as a pair",
+    "cross_checked": true,
+    "engine": "S",
+    "grade": "told apart only as a pair",
+    "pair": [
+     "g1",
+     "g2"
+    ],
+    "sameness": "excluded",
+    "space": "default"
+   },
+   "question": "the grade of the pair g1, g2",
+   "row_of_decided_table": "ruling 6 table: Two gods, each on a mountain the other is not on (grade of the pair)",
+   "ruling": 6,
+   "section": "9.4",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": [
+    "W7"
+   ]
+  },
+  {
+   "answer_changes_without": [],
+   "body": "join(rex_life_a, rex_life_b)",
+   "body_files_sha256": {
+    "rex_life_a": "b4c4850333d0cc02ab43c7b64355967b1d9b132a65cdbfaf065e307fe2c7b163",
+    "rex_life_b": "e2eae9e0177081736aa23638eb6ad73c2cac59bcbe2b7d505e1f3b5497e0d235"
+   },
+   "expected": "the shared token's records combine",
+   "id": "9.7 join(rex_life_a, rex_life_b)",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "the shared token's records combine",
+    "cross_checked": true,
+    "engine": "S",
+    "records": 3,
+    "space": "default"
+   },
+   "question": "are both of Rex's records derivable of the one element Rex?",
+   "row_of_decided_table": "ruling 9 table: The novel, the astronomers and the anchor, taken as one body (what is written alike is shared)",
+   "ruling": 9,
+   "section": "9.7",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "apart(rex_life_a, rex_life_b)",
+   "body_files_sha256": {
+    "rex_life_a": "b4c4850333d0cc02ab43c7b64355967b1d9b132a65cdbfaf065e307fe2c7b163",
+    "rex_life_b": "e2eae9e0177081736aa23638eb6ad73c2cac59bcbe2b7d505e1f3b5497e0d235"
+   },
+   "expected": "independent",
+   "id": "9.7 apart(rex_life_a, rex_life_b)",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "independent",
+    "cross_checked": true,
+    "engine": "S",
+    "item": "Rex@rex_life_a diedin@rex_life_b Lima@rex_life_b",
+    "space": "default",
+    "status": "independent"
+   },
+   "question": "is the second body's record about Rex derivable of the first body's Rex?",
+   "row_of_decided_table": "",
+   "ruling": 9,
+   "section": "9.7",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "apart(rex_life_a, rex_life_b) with [Rex@rex_life_a is the same as Rex@rex_life_b .]",
+   "body_files_sha256": {
+    "rex_life_a": "b4c4850333d0cc02ab43c7b64355967b1d9b132a65cdbfaf065e307fe2c7b163",
+    "rex_life_b": "e2eae9e0177081736aa23638eb6ad73c2cac59bcbe2b7d505e1f3b5497e0d235"
+   },
+   "expected": "derivable",
+   "id": "9.7 apart(rex_life_a, rex_life_b) with a joining record",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "",
+   "prediction_tested": "",
+   "program": {
+    "agrees": true,
+    "answer": "derivable",
+    "cross_checked": true,
+    "engine": "S",
+    "item": "Rex@rex_life_a diedin@rex_life_b Lima@rex_life_b",
+    "space": "default",
+    "status": "derivable"
+   },
+   "question": "is the second body's record about Rex derivable of the first body's Rex?",
+   "row_of_decided_table": "ruling 9 table: The novel, the astronomers and the anchor (what is written differently is one only by a record)",
+   "ruling": 9,
+   "section": "9.7",
+   "source_of_expected": "SPEC section 9",
+   "space": "default",
+   "supplementary": false,
+   "working_conventions_applied": []
+  },
+  {
+   "answer_changes_without": [],
+   "body": "[P1 belongs to planet . W1 belongs to woman . P1 called Genoveva . W1 called Genoveva .]",
+   "body_files_sha256": {},
+   "expected": "naming does not make them one",
+   "id": "9.7 planet_and_woman: two elements called Genoveva",
+   "kind": "status",
+   "pointer_into_DISCREPANCIES": "D3 (the count \"two\" is settled only under distinct_names)",
+   "prediction_tested": "",
+   "program": {
+    "P1 is the same as W1": "independent",
+    "P1 is the same as W1, under distinct_names": "excluded",
+    "agrees": true,
+    "answer": "naming does not make them one",
+    "cross_checked": true,
+    "engine": "S",
+    "space": "default"
+   },
+   "question": "does naming make the planet and the woman one?",
+   "row_of_decided_table": "ruling 9 table: The planet called Genoveva in the novel, after the woman (two elements)",
+   "ruling": 9,
+   "section": "9.7",
+   "source_of_expected": "decided table under ruling 9 (clause 2.4)",
+   "space": "default",
+   "supplementary": true,
+   "working_conventions_applied": []
+  }
+ ],
+ "counts": {
+  "cases": 123,
+  "program_agrees": 115,
+  "program_differs": [
+   "9.4 ring with [h1 belongs to house . h2 belongs to house . h3 belongs to house . h4 belongs to house . h5 belongs to house . h6 belongs to house . h7 belongs to house . h8 belongs to house .]: there are at least 8 house",
+   "9.4 ring_red: smallest combinations of the six candidate assumptions",
+   "9.7 bite_not: may Fido bit Tom",
+   "9.4 ana_ben_tea: the note \"no symmetry is involved\""
+  ],
+  "with_an_expected_answer": 119
+ },
+ "out_of_scope": [
+  {
+   "row": "ruling 3 table: \"There is no largest prime\" and \"the primes are infinite\", in a body that states arithmetic",
+   "why": "needs arithmetic, which L1 does not have"
+  },
+  {
+   "row": "ruling 3, text under the table: the six independent choices of \"Adaly Arcia is my wife and I love her very much\"",
+   "why": "needs English; L1 has no force, affect or modifiers"
+  },
+  {
+   "row": "ruling 6 table: 1 and -1 among the integers under addition",
+   "why": "a statement about a structure, not about a body"
+  },
+  {
+   "row": "ruling 4 table: \"Any learner that extracts structure from the same records arrives at the same structure\"",
+   "why": "a claim of the experimental programme (clause 4.3); nothing to compute from a body"
+  },
+  {
+   "row": "ruling 9 table: A fable inside a larger corpus (not a separate body; its title is a record like any other)",
+   "why": "about which records are given as the body (clause 9.2); nothing to compute once the body is given"
+  }
+ ],
+ "properties_of_section_9_8": {
+  "bodies": 300,
+  "bodies_in_conflict": 44,
+  "items_per_body": 10,
+  "properties": {
+   "1": {
+    "checks": 2560,
+    "failures": [],
+    "property": "Whenever some structure fits, exactly one of derivable, excluded, independent holds for each item"
+   },
+   "2": {
+    "checks": 1210,
+    "failures": [],
+    "property": "While the records agree, what is settled stays settled"
+   },
+   "3": {
+    "checks": 798,
+    "failures": [],
+    "property": "Reopened, never reversed"
+   },
+   "4": {
+    "checks": 1105,
+    "failures": [],
+    "property": "A narrower space settles more"
+   },
+   "5": {
+    "checks": 3000,
+    "failures": [],
+    "property": "Recoding changes nothing"
+   },
+   "6": {
+    "checks": 3000,
+    "failures": [],
+    "property": "Order plays no part"
+   },
+   "7": {
+    "checks": 3000,
+    "failures": [],
+    "property": "Engines S and E agree wherever E applies"
+   }
+  },
+  "seed": 20261221,
+  "statuses_cross_checked_by_engine_E": 1932
+ },
+ "recoding_seed": 20261221,
+ "segmentation": "Every result holds under the given segmentation of L1: tokens are separated by spaces and a record ends with the token '.' (SPEC.md, section 5).",
+ "solver": {
+  "random_seed": 0,
+  "time_limit_seconds_per_call": 60
+ },
+ "versions": {
+  "networkx": "3.7",
+  "pytest": "9.2.0",
+  "z3-solver": "5.5.0.0"
+ },
+ "what": "Part A: the cases of section 9 of SPEC.md",
+ "working_conventions": {
+  "W1": {
+   "answers_that_change_without_it": [],
+   "cases_tried": 26,
+   "switch": "w1_witness_may_be_derived"
+  },
+  "W10": {
+   "answers_that_change_without_it": [
+    {
+     "case": "9.3 rex_chillan: \"Rex belongs to dog .\" and \"Bill livesin Chillan .\"",
+     "with": "do not say the same",
+     "without": "say the same"
+    }
+   ],
+   "cases_tried": 4,
+   "switch": "w10_rules_only"
+  },
+  "W2": {
+   "answers_that_change_without_it": [],
+   "cases_tried": 26,
+   "switch": "w2_kinds_may_be_derived"
+  },
+  "W3": {
+   "answers_that_change_without_it": [
+    {
+     "case": "9.5 bite: may dog bit *",
+     "with": "derivable",
+     "without": "undecided (without W3 a place cannot be left out)"
+    },
+    {
+     "case": "9.5 bite: may * bit man",
+     "with": "derivable",
+     "without": "undecided (without W3 a place cannot be left out)"
+    },
+    {
+     "case": "9.2 rex_chillan, span \"dog bit man\": may dog bit *",
+     "with": "said",
+     "without": "not said"
+    },
+    {
+     "case": "9.2 rex_chillan, span \"dog bit man\": may * bit *",
+     "with": "said",
+     "without": "not said"
+    }
+   ],
+   "cases_tried": 26,
+   "switch": "w3_place_may_be_left_out"
+  },
+  "W4": {
+   "answers_that_change_without_it": [],
+   "cases_tried": 26,
+   "switch": "w4_place_may_keep_its_element"
+  },
+  "W5 (a relation word counts once)": {
+   "answers_that_change_without_it": [],
+   "cases_tried": 9,
+   "switch": "w5_relation_word_counts_once"
+  },
+  "W5 (only what the body shows could be otherwise)": {
+   "answers_that_change_without_it": [],
+   "cases_tried": 9,
+   "switch": "w5_count_only_what_could_differ"
+  },
+  "W7 (relation words exchanged)": {
+   "answers_that_change_without_it": [
+    {
+     "case": "9.4 ana_ben_uneven: counterparts under a random recoding",
+     "with": "fixed for every token",
+     "without": {
+      "not_fixed": [
+       "Ana",
+       "Ben",
+       "I",
+       "colour",
+       "h1",
+       "h2",
+       "likes",
+       "livesin",
+       "red",
+       "tea"
+      ]
+     }
+    }
+   ],
+   "cases_tried": 10,
+   "switch": "w7_relation_words_exchanged"
+  },
+  "W8": {
+   "answers_that_change_without_it": [
+    {
+     "case": "9.2 flying, span \"dog\": may dog flies",
+     "with": "said",
+     "without": "not said"
+    }
+   ],
+   "cases_tried": 26,
+   "switch": "w8_kind_through_members"
+  },
+  "W9": {
+   "answers_that_change_without_it": [],
+   "cases_tried": 8,
+   "switch": "w9_no_closed_occurrences"
+  }
+ }
+}

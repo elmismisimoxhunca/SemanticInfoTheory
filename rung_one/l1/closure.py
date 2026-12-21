@@ -1,0 +1,366 @@
+"""The faster path of section 6.5: applying the rules until nothing new follows.
+
+For large bodies the solver may not find a fitting structure within its time
+limit, though it shows quickly that none exists when that is so.  This module
+builds one structure directly: the least structure, in which the positive
+closed records hold, the rules with a single conclusion have been applied
+until nothing new follows, tokens stated or derived to be the same are one
+member, and nothing else holds.
+
+Two uses are made of it.
+
+1. As SPEC.md describes the faster path: when the records are only of forms
+   R1, R2, R5 (sameness) and rules with a single conclusion, what is in the
+   least structure is taken as what is derivable.  That this agrees with
+   engine S is a claim relied on without proof (LEAN_NOTES.md), and it is
+   checked against engine S on samples.
+
+2. As a structure that is shown: `fits` checks, record by record and by the
+   reading of section 6.1, that every record holds in the least structure,
+   whatever the forms of the records.  When it does, some structure fits the
+   records, and this rests on no unproven claim.  `ExhibitThenSolve` answers
+   "can be fitted" this way where it can and asks engine S otherwise; every
+   "cannot be fitted" is engine S's.
+"""
+from __future__ import annotations
+
+from .engine_solver import NO, YES, SolverSession
+from .language import (AllDifferent, Atom, Number, Rule, SomeStand, STAR, Universal,
+                       all_member_tokens, is_variable, member_tokens)
+
+UNKNOWN = "undecided (the least structure does not show it)"
+MOST_BINDINGS_TRIED = 2_000_000
+QUICK_TRY_MS = 2_000        # first, short try of engine S on a question
+
+
+def in_the_class_of_the_faster_path(records) -> bool:
+    """Whether the records are only of forms R1, R2, R5 (sameness only) and
+    rules of form R7 with positive conditions and a single positive
+    conclusion: the class section 6.5 allows the faster path for."""
+    for r in records:
+        if isinstance(r, Atom):
+            if not r.positive:
+                return False
+        elif isinstance(r, Rule):
+            if not _single_conclusion(r):
+                return False
+        else:
+            return False
+    return True
+
+
+def _single_conclusion(rule: Rule) -> bool:
+    return (len(rule.conclusions) == 1 and rule.conclusions[0].positive
+            and all(c.positive for c in rule.conditions))
+
+
+def _relation(atom: Atom) -> str:
+    return "" if atom.kind == "belongs" else atom.relation
+
+
+class TooMany(Exception):
+    """A rule could not be checked within the bound on bindings."""
+
+
+class LeastStructure:
+    """The least structure of some records (see the module text)."""
+
+    def __init__(self, records, further_tokens=()):
+        self.records = tuple(records)
+        self.parent = {t: t for t in all_member_tokens(self.records)}
+        for t in further_tokens:        # tokens of an item that the records do not use
+            self.parent.setdefault(t, t)
+        self.facts = set()
+        self.rules = []
+        for r in self.records:
+            if isinstance(r, Atom) and r.positive:
+                if r.kind == "same":
+                    self._union(r.args[0], r.args[1])
+                else:
+                    self.facts.add((_relation(r), r.args))
+            elif isinstance(r, Rule) and _single_conclusion(r):
+                self.rules.append(r)
+        self._renew()
+        self._close()
+        self._fits = None
+
+    # -- members: one for each group of tokens that are the same -------------
+
+    def find(self, token: str) -> str:
+        """The member a token stands for.  The token must be one the
+        structure was built with."""
+        parent = self.parent
+        root = token
+        while parent[root] != root:
+            root = parent[root]
+        while parent[token] != root:
+            parent[token], token = root, parent[token]
+        return root
+
+    def _union(self, a: str, b: str) -> bool:
+        a, b = self.find(a), self.find(b)
+        if a == b:
+            return False
+        if b < a:
+            a, b = b, a
+        self.parent[b] = a
+        return True
+
+    def members(self) -> set:
+        out = {self.find(t) for t in list(self.parent)}
+        return out or {"(a member)"}
+
+    def _renew(self):
+        """Write every fact with the present member of each token, and index them."""
+        self.facts = {(rel, tuple(self.find(a) for a in args)) for rel, args in self.facts}
+        self._index = {}
+        self._by_relation = {}
+        for fact in self.facts:
+            self._add_to_index(fact)
+
+    def _add_to_index(self, fact):
+        rel, args = fact
+        self._by_relation.setdefault((rel, len(args)), []).append(args)
+        for i, a in enumerate(args):
+            self._index.setdefault((rel, len(args), i, a), []).append(args)
+
+    # -- matching the conditions of a rule against what holds ------------------
+
+    def _matches(self, conditions, binding=None, budget=None):
+        """Every way of giving members to the variables so that all the
+        conditions hold.  Yields dictionaries variable -> member."""
+        budget = budget if budget is not None else [MOST_BINDINGS_TRIED]
+        binding = binding or {}
+        if not conditions:
+            yield binding
+            return
+
+        def value(term):
+            return binding.get(term) if is_variable(term) else self.find(term)
+
+        # Choose the condition that leaves least to try: a positive belonging
+        # or occurrence with the most places already settled.
+        best, best_score = None, None
+        for i, c in enumerate(conditions):
+            settled = sum(1 for a in c.args if value(a) is not None)
+            if c.kind == "same" or not c.positive:
+                score = (2, 0) if settled == len(c.args) else (-1, settled)
+            else:
+                score = (1, settled)
+            if best_score is None or score > best_score:
+                best, best_score = i, score
+        c = conditions[best]
+        rest = conditions[:best] + conditions[best + 1:]
+        values = [value(a) for a in c.args]
+
+        if c.kind == "same" or not c.positive:
+            open_variables = [a for a, v in zip(c.args, values) if v is None]
+            if open_variables:
+                # A variable no positive condition settles: try every member.
+                for m in sorted(self.members()):
+                    budget[0] -= 1
+                    if budget[0] < 0:
+                        raise TooMany
+                    yield from self._matches(conditions, {**binding, open_variables[0]: m}, budget)
+                return
+            if c.kind == "same":
+                inside = values[0] == values[1]
+            else:
+                inside = (_relation(c), tuple(values)) in self.facts
+            if inside == c.positive:
+                yield from self._matches(rest, binding, budget)
+            return
+
+        rel, n = _relation(c), len(c.args)
+        candidates = None
+        for i, v in enumerate(values):
+            if v is not None:
+                found = self._index.get((rel, n, i, v), ())
+                if candidates is None or len(found) < len(candidates):
+                    candidates = found
+        if candidates is None:
+            candidates = self._by_relation.get((rel, n), ())
+        for args in list(candidates):
+            budget[0] -= 1
+            if budget[0] < 0:
+                raise TooMany
+            new = dict(binding)
+            for term, v, a in zip(c.args, values, args):
+                if v is None:
+                    if is_variable(term) and new.get(term, a) == a:
+                        new[term] = a
+                    else:
+                        break
+                elif v != a:
+                    break
+            else:
+                yield from self._matches(rest, new, budget)
+
+    def _close(self):
+        """Apply the single-conclusion rules until nothing new follows."""
+        changed = True
+        while changed:
+            changed = False
+            new_facts, merges = [], []
+            for rule in self.rules:
+                head = rule.conclusions[0]
+                for binding in self._matches(rule.conditions):
+                    values = tuple(binding[a] if is_variable(a) else self.find(a) for a in head.args)
+                    if head.kind == "same":
+                        if values[0] != values[1]:
+                            merges.append(values)
+                    else:
+                        fact = (_relation(head), values)
+                        if fact not in self.facts:
+                            new_facts.append(fact)
+            for fact in new_facts:
+                if fact not in self.facts:
+                    self.facts.add(fact)
+                    self._add_to_index(fact)
+                    changed = True
+            merged = False
+            for a, b in merges:
+                merged |= self._union(a, b)
+            if merged:
+                self._renew()
+                changed = True
+
+    # -- what holds in the least structure (the reading of section 6.1) -------
+
+    def atom_holds(self, atom: Atom, binding=None) -> bool:
+        binding = binding or {}
+        values = tuple(binding[a] if is_variable(a) else self.find(a) for a in atom.args)
+        if atom.kind == "same":
+            inside = values[0] == values[1]
+        else:
+            inside = (_relation(atom), values) in self.facts
+        return inside == atom.positive
+
+    def holds(self, record) -> bool:
+        """Whether a record or statement holds in the least structure."""
+        if isinstance(record, Atom):
+            return self.atom_holds(record)
+        if isinstance(record, Universal):
+            kind = self.find(record.kind)
+            others = tuple(self.find(o) for o in record.others)
+            for (m, _) in self._index.get(("", 2, 1, kind), ()):
+                inside = ((record.relation, (m,) + others) in self.facts) if record.relation \
+                    else (("", (m, others[0])) in self.facts)
+                if inside != (record.quantifier == "every"):
+                    return False
+            return True
+        if isinstance(record, Number):
+            count = len(self._index.get(("", 2, 1, self.find(record.kind)), ()))
+            return count >= record.n if record.bound == "least" else count <= record.n
+        if isinstance(record, Rule):
+            for binding in self._matches(record.conditions):
+                if not any(self.atom_holds(c, binding) for c in record.conclusions):
+                    return False
+            return True
+        if isinstance(record, AllDifferent):
+            seen = [self.find(t) for t in record.tokens]
+            return len(set(seen)) == len(seen)
+        if isinstance(record, SomeStand):
+            for args in self._by_relation.get((record.relation, len(record.places)), ()):
+                if all(p == STAR or a == self.find(p) or ("", (a, self.find(p))) in self.facts
+                       for p, a in zip(record.places, args)):
+                    return True
+            return False
+        raise TypeError(record)
+
+    def fits(self) -> bool:
+        """Whether every record holds in the least structure (clause 1.2).
+        False also when a rule could not be checked within the bound."""
+        if self._fits is None:
+            try:
+                self._fits = all(self.holds(r) for r in self.records)
+            except TooMany:
+                self._fits = False
+        return self._fits
+
+
+class FasterPath:
+    """The faster path as section 6.5 describes it, for records in its class:
+    a positive closed pattern is derivable if it is in the least structure
+    and independent otherwise.  (That nothing is excluded, and that this
+    agrees with engine S, are claims listed in LEAN_NOTES.md.)"""
+
+    name = "faster path"
+
+    def __init__(self, records):
+        self.records = tuple(records)
+        self.applies = in_the_class_of_the_faster_path(self.records)
+        self.least = LeastStructure(self.records) if self.applies else None
+        self._with_tokens = {}
+
+    def status(self, item) -> str:
+        if not self.applies or not isinstance(item, Atom) or any(is_variable(a) for a in item.args):
+            return "undecided (outside the class of the faster path)"
+        least = self.least
+        new = tuple(sorted(a for a in item.args if a not in least.parent))
+        if new:
+            if new not in self._with_tokens:
+                self._with_tokens[new] = LeastStructure(self.records, new)
+            least = self._with_tokens[new]
+        inside = least.atom_holds(Atom(item.kind, item.relation, item.args, True))
+        if item.positive:
+            return "derivable" if inside else "independent"
+        return "excluded" if inside else "independent"
+
+
+class ExhibitThenSolve:
+    """Answers the three questions of an engine for large bodies.
+
+    "Can be fitted" is answered by showing the least structure and checking
+    every record against it; where that does not settle the question, engine
+    S is asked.  "Cannot be fitted" is always engine S's answer.
+    """
+
+    name = "S, with a structure shown where one is needed"
+
+    def __init__(self, records):
+        self.records = tuple(records)
+        self.least = LeastStructure(self.records)
+        self._solver = None
+        self._answers = {}
+
+    @property
+    def solver(self) -> SolverSession:
+        if self._solver is None:
+            self._solver = SolverSession(self.records, reuse_structures=False)
+        return self._solver
+
+    def can_fit(self) -> str:
+        if "fit" not in self._answers:
+            self._answers["fit"] = YES if self.least.fits() else self.solver.can_fit()
+        return self._answers["fit"]
+
+    def _ask(self, statement, wanted: bool) -> str:
+        """In turn: the least structure of the records; engine S for a short
+        while (it is quick when the answer is "cannot"); the least structure
+        with the statement added; engine S with its full time limit."""
+        key = (statement, wanted)
+        if key in self._answers:
+            return self._answers[key]
+        new = tuple(sorted(t for t in member_tokens(statement) if t not in self.least.parent))
+        least = self.least if not new else LeastStructure(self.records, new)
+        if least.fits() and least.holds(statement) == wanted:
+            answer = YES
+        else:
+            answer = self.solver.quick(statement, wanted, QUICK_TRY_MS)
+            if answer not in (YES, NO):
+                target = statement if wanted else (statement.denial() if isinstance(statement, Atom) else None)
+                if isinstance(target, Atom) and target.positive and \
+                        LeastStructure(self.records + (target,)).fits():
+                    answer = YES
+                else:
+                    answer = (self.solver.can_hold(statement) if wanted
+                              else self.solver.can_fail(statement))
+        self._answers[key] = answer
+        return answer
+
+    def can_hold(self, statement) -> str:
+        return self._ask(statement, True)
+
+    def can_fail(self, statement) -> str:
+        return self._ask(statement, False)

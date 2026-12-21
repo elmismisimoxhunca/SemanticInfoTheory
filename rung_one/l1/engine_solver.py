@@ -87,7 +87,8 @@ class Translator:
             return z3.ForAll([x], z3.Not(self.belongs(x, kind)))
         cs = self._variables(n)
         one_of_them = z3.Or(*[x == c for c in cs]) if n > 1 else x == cs[0]
-        return z3.Exists(cs, z3.ForAll([x], z3.Implies(self.belongs(x, kind), one_of_them)))
+        belongs = self.belongs(x, kind)
+        return z3.Exists(cs, z3.ForAll([x], z3.Implies(belongs, one_of_them), patterns=[belongs]))
 
     def denial(self, record):
         """The formula that the record fails.
@@ -121,7 +122,8 @@ class Translator:
                 inside = self.relation(record.relation, 1 + len(others))(x, *others)
             if record.quantifier == "no":
                 inside = z3.Not(inside)
-            return z3.ForAll([x], z3.Implies(self.belongs(x, self.constant(record.kind)), inside))
+            belongs = self.belongs(x, self.constant(record.kind))
+            return z3.ForAll([x], z3.Implies(belongs, inside), patterns=[belongs])
 
         if isinstance(record, Number):
             kind = self.constant(record.kind)
@@ -141,7 +143,22 @@ class Translator:
                 body = z3.Implies(left, right)
             else:
                 body = z3.Not(left)
-            return z3.ForAll(xs, body) if xs else body
+            if not xs:
+                return body
+            # Tell the solver to use the rule whenever all its conditions are
+            # met by things it already has ("forward"), as a reader applying
+            # the rule would.  This only guides the search; the solver still
+            # decides the question in full.
+            triggers, covered = [], set()
+            for c in record.conditions:
+                variables = {a for a in c.args if is_variable(a)}
+                if c.kind != "same" and variables:
+                    triggers.append(self._atom(Atom(c.kind, c.relation, c.args, True), binding))
+                    covered |= variables
+            if covered == set(names):
+                pattern = z3.MultiPattern(*triggers) if len(triggers) > 1 else triggers[0]
+                return z3.ForAll(xs, body, patterns=[pattern])
+            return z3.ForAll(xs, body)
 
         if isinstance(record, AllDifferent):
             if len(record.tokens) < 2:
@@ -195,6 +212,22 @@ class SolverSession:
         self._structures = []           # structures z3 has shown to fit the records
         self._reuse = reuse_structures
         self._answers = {}
+
+    def quick(self, statement, wanted: bool, milliseconds: int) -> str:
+        """As `can_hold` (wanted) or `can_fail`, with a shorter time limit for
+        a first try.  An answer other than yes or no is not kept."""
+        key = (statement, wanted)
+        if key in self._answers:
+            return self._answers[key]
+        formula = self.translator.formula(statement) if wanted else self.translator.denial(statement)
+        self.solver.set("timeout", milliseconds)
+        try:
+            answer = self._check(formula)
+        finally:
+            self.solver.set("timeout", TIME_LIMIT_MS)
+        if answer in (YES, NO):
+            self._answers[key] = answer
+        return answer
 
     def _check(self, extra=None) -> str:
         self.calls += 1

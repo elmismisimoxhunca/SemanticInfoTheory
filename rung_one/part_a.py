@@ -37,6 +37,7 @@ class Case:
     fails: bool = False        # the program's answer differs from `expected`; the test is kept
                                # and marked as an expected failure (hard rule 3)
     supplementary: bool = False    # not in section 9; added to answer a row of a decided table
+    kind: str = "status"       # status | may | conflict | says | load | same | threshold | symmetry | reader
 
     def run(self, conventions: Conventions = CONVENTIONS) -> dict:
         out = self.compute(conventions)
@@ -130,6 +131,7 @@ def status_case(section, ruling, name, item, expected, *, add_lines=(), remove_l
 
     label = describe(name, add_lines, remove_lines)
     suffix = "" if not space else " under " + "+".join(space)
+    more.setdefault("kind", "may" if item.startswith("may ") else "status")
     return add(id=f"{section} {label}: {item}{suffix}", section=section, ruling=ruling, body=label,
                space=space_label(space), question=item, expected=expected, compute=compute, **more)
 
@@ -150,7 +152,7 @@ def conflict_case(section, ruling, name, expected, *, add_lines=(), relations=""
     label = describe(name, add_lines)
     return add(id=f"{section} {label}: conflict?", section=section, ruling=ruling, body=label,
                space="default", question="is the body in conflict?", expected=expected,
-               compute=compute, **more)
+               compute=compute, kind="conflict", **more)
 
 
 def smallest_combinations(name, item, candidates, conventions):
@@ -360,7 +362,7 @@ def _pairing(conventions):
             "space": "default", "pairing_1": one, "pairing_2": two}
 
 
-add(id="9.5 pairing_1 and pairing_2: derivable may-items with kinds in both places",
+add(kind="may", id="9.5 pairing_1 and pairing_2: derivable may-items with kinds in both places",
     section="9.5", ruling=7, body="pairing_1, pairing_2", space="default",
     question="do the two sets of derivable may-items with kinds in both places differ?",
     expected="differ", compute=_pairing,
@@ -381,7 +383,7 @@ def _reader_case(conventions):
     return {"answer": answer, "engine": "reader", "cross_checked": False, "space": "default"}
 
 
-add(id="9.5 reader: a rule of form R7 is a record and not an item", section="9.5", ruling=7,
+add(kind="reader", id="9.5 reader: a rule of form R7 is a record and not an item", section="9.5", ruling=7,
     body="(none)", space="default",
     question="\"Rex is a dog or Bill lives in Chillan\", written as a rule of form R7",
     expected="accepted as a record, refused as an item", compute=_reader_case,
@@ -403,7 +405,7 @@ def _item_case(text, relations):
 for row, text in [("\"Rex is a dog\"", "Rex belongs to dog"), ("\"Rex bit Bill\"", "Rex bit Bill"),
                   ("\"A dog can bite a man\"", "may dog bit man"), ("\"Every dog barks\"", "every dog barks"),
                   ("\"The two planets are one\"", "P1 is the same as P2")]:
-    add(id=f"9.5 reader: {text} is an item", section="9.5", ruling=7, body="(none)", space="default",
+    add(kind="reader", id=f"9.5 reader: {text} is an item", section="9.5", ruling=7, body="(none)", space="default",
         question=text, expected="an item", compute=_item_case(text, {"bit": 2, "barks": 1}),
         source="decided table under ruling 7", supplementary=True,
         table_row=f"ruling 7, table for clause 7.1: {row} is an item")
@@ -450,7 +452,7 @@ def says_case(section, ruling, name, span_text, item, expected, **more):
 
     return add(id=f"{section} {name}, span \"{span_text}\": {item}", section=section, ruling=ruling,
                body=name, space="default", question=f"is \"{item}\" among what the span \"{span_text}\" says?",
-               expected=expected, compute=compute, **more)
+               expected=expected, compute=compute, kind="says", **more)
 
 
 T2 = "ruling 2 table"
@@ -475,7 +477,7 @@ def _nothing_about_chillan(conventions):
     return out
 
 
-add(id="9.2 rex_chillan, span \"dog bit man\": items in which Chillan takes part", section="9.2",
+add(kind="says", id="9.2 rex_chillan, span \"dog bit man\": items in which Chillan takes part", section="9.2",
     ruling=2, body="rex_chillan", space="default",
     question="which items among what the span \"dog bit man\" says have Chillan taking part?",
     expected="none", compute=_nothing_about_chillan,
@@ -505,12 +507,12 @@ def _loads_case(name, first, second):
     return compute
 
 
-add(id="9.3 rex_chillan: load as written of \"Rex bit m1\" and of \"dog bit man\"", section="9.3",
+add(kind="load", id="9.3 rex_chillan: load as written of \"Rex bit m1\" and of \"dog bit man\"", section="9.3",
     ruling=3, body="rex_chillan", space="default",
     question="load as written of the span \"Rex bit m1\" and of the span \"dog bit man\"",
     expected="equal", compute=_loads_case("rex_chillan", "Rex bit m1", "dog bit man"),
     table_row=f"{T3}: \"Rex bit the man\" and \"the dog bit the man\" (same load)")
-add(id="9.3 rex_chillan: load as written of a span and of the same span written twice", section="9.3",
+add(kind="load", id="9.3 rex_chillan: load as written of a span and of the same span written twice", section="9.3",
     ruling=3, body="rex_chillan", space="default",
     question="load as written of \"Rex bit m1 .\" and of \"Rex bit m1 . Rex bit m1 .\"",
     expected="equal", compute=_loads_case("rex_chillan", "Rex bit m1 .", "Rex bit m1 . Rex bit m1 ."),
@@ -532,7 +534,7 @@ def same_case(name, first, second, expected, *, add_lines=(), space=(), **more):
     return add(id=f"9.3 {label}: \"{first}\" and \"{second}\"{suffix}", section="9.3", ruling=3,
                body=label, space=space_label(space),
                question=f"do the spans \"{first}\" and \"{second}\" say the same?",
-               expected=expected, compute=compute, **more)
+               expected=expected, compute=compute, kind="same", **more)
 
 
 WIFE_RULES = ("if ?x wifeof ?y then ?y husbandof ?x .", "if ?y husbandof ?x then ?x wifeof ?y .")
@@ -612,7 +614,7 @@ def threshold_case(label, expected, *, pool_lines, space=(), given_without=None,
     return add(id=f"9.6 {name}: threshold, {label}{suffix}", section="9.6", ruling=8, body=name,
                space=space_label(space),
                question=f"threshold of the class of withheld items; pool: {label}",
-               expected=expected, compute=compute, **more)
+               expected=expected, compute=compute, kind="threshold", **more)
 
 
 threshold_case("pool = the four worked rc records", sorted(MINI_WORKED), pool_lines=MINI_WORKED,
@@ -643,7 +645,7 @@ def _stated_outright(conventions):
     return out
 
 
-add(id="9.6 mini_e19: threshold in the default space, pool = every withheld item stated outright",
+add(kind="threshold", id="9.6 mini_e19: threshold in the default space, pool = every withheld item stated outright",
     section="9.6", ruling=8, body="mini_e19", space="default",
     question="threshold of the class of withheld items; pool: each withheld mark stated, and the other mark denied",
     expected=sorted(MINI_OUTRIGHT), compute=_stated_outright,
@@ -701,7 +703,7 @@ def _ring_pairs(conventions):
             "groups_exchanged": [list(g) for g in s.exchanged_groups()]}
 
 
-add(id="9.4 ring: symmetries exchange whole pairs (nk, hk)", section="9.4", ruling=4, body="ring",
+add(kind="symmetry", id="9.4 ring: symmetries exchange whole pairs (nk, hk)", section="9.4", ruling=4, body="ring",
     space="default", question="which exchanges of tokens are symmetries of the body?",
     expected="every exchange of two whole pairs is a symmetry, and n1..n8 are exchanged with one another",
     compute=_ring_pairs)
@@ -715,7 +717,7 @@ def _ring_narrator_pair(conventions):
             "groups_exchanged": [list(g) for g in s.exchanged_groups()]}
 
 
-add(id="9.4 ring: the pair (I, myhouse) is exchanged with the other pairs", section="9.4", ruling=5,
+add(kind="symmetry", id="9.4 ring: the pair (I, myhouse) is exchanged with the other pairs", section="9.4", ruling=5,
     body="ring", space="default", question="do symmetries exchange (I, myhouse) with each pair (nk, hk)?",
     expected="exchanged", compute=_ring_narrator_pair, source="SPEC section 9.4, prediction",
     predicted="in ring, the pair (I, myhouse) is exchanged with the pairs (nk, hk), since the body says "
@@ -743,12 +745,12 @@ def _counterparts_case(name, tokens, expected_fixed):
     return compute
 
 
-add(id="9.4 ring: counterparts under a random recoding", section="9.4", ruling=4, body="ring",
+add(kind="symmetry", id="9.4 ring: counterparts under a random recoding", section="9.4", ruling=4, body="ring",
     space="default", question="is the counterpart of each nk and hk fixed across the two encodings?",
     expected="not fixed for any of them",
     compute=_counterparts_case("ring", RESIDENTS + HOUSES, False),
     table_row=f"{T4}: The eight positions of the symmetric world in E1, across two encodings")
-add(id="9.4 ana_ben_uneven: counterparts under a random recoding", section="9.4", ruling=4,
+add(kind="symmetry", id="9.4 ana_ben_uneven: counterparts under a random recoding", section="9.4", ruling=4,
     body="ana_ben_uneven", space="default",
     question="is the counterpart of every token fixed across the two encodings?",
     expected="fixed for every token", compute=_counterparts_case("ana_ben_uneven", (), True),
@@ -765,11 +767,11 @@ def _anchors_case(name, remove_lines=()):
     return compute
 
 
-add(id="9.4 ring without its three records about I and myhouse: anchors", section="9.4", ruling=4,
+add(kind="symmetry", id="9.4 ring without its three records about I and myhouse: anchors", section="9.4", ruling=4,
     body=describe("ring", (), I_RECORDS), space="default",
     question="the least number of tokens whose counterparts, once given, fix every other counterpart",
     expected=7, compute=_anchors_case("ring", I_RECORDS))
-add(id="9.4 ring: anchors", section="9.4", ruling=4, body="ring", space="default",
+add(kind="symmetry", id="9.4 ring: anchors", section="9.4", ruling=4, body="ring", space="default",
     question="the least number of tokens whose counterparts, once given, fix every other counterpart",
     expected=8, compute=_anchors_case("ring"), source="SPEC section 9.4, prediction",
     predicted="anchors for the whole body ring: 8")
@@ -786,19 +788,19 @@ def _exchange_case(name, a, b):
     return compute
 
 
-add(id="9.4 ana_ben_tea: the note \"no symmetry is involved\"", section="9.4", ruling=5,
+add(kind="symmetry", id="9.4 ana_ben_tea: the note \"no symmetry is involved\"", section="9.4", ruling=5,
     body="ana_ben_tea", space="default", question="does a symmetry of the body exchange Ana and Ben?",
     expected="no symmetry exchanges Ana and Ben", compute=_exchange_case("ana_ben_tea", "Ana", "Ben"),
     source="decided table under ruling 5 (\"No symmetry is involved\")",
     table_row=f"{T5}: \"Ana lives in house 1, which is red. Ben lives in house 2, which is white. I like tea.\" (the note that no symmetry is involved)",
     discrepancy="D5", fails=True)
-add(id="9.4 ana_ben_tea: a symmetry exchanges Ana and Ben under W7", section="9.4", ruling=5,
+add(kind="symmetry", id="9.4 ana_ben_tea: a symmetry exchanges Ana and Ben under W7", section="9.4", ruling=5,
     body="ana_ben_tea", space="default", question="does a symmetry of the body exchange Ana and Ben?",
     expected="a symmetry exchanges Ana and Ben", compute=_exchange_case("ana_ben_tea", "Ana", "Ben"),
     source="SPEC section 9.4, prediction",
     predicted="in ana_ben_tea the note \"no symmetry is involved\" does not hold under W7: exchanging "
               "Ana with Ben, h1 with h2 and red with white maps the records onto themselves")
-add(id="9.4 ana_ben_uneven: no symmetry exchanges Ana and Ben", section="9.4", ruling=5,
+add(kind="symmetry", id="9.4 ana_ben_uneven: no symmetry exchanges Ana and Ben", section="9.4", ruling=5,
     body="ana_ben_uneven", space="default", question="does a symmetry of the body exchange Ana and Ben?",
     expected="no symmetry exchanges Ana and Ben", compute=_exchange_case("ana_ben_uneven", "Ana", "Ben"))
 
@@ -811,7 +813,7 @@ def _grade_case(conventions):
     return out
 
 
-add(id="9.4 two_gods: grade of the pair g1, g2", section="9.4", ruling=6, body="two_gods",
+add(kind="symmetry", id="9.4 two_gods: grade of the pair g1, g2", section="9.4", ruling=6, body="two_gods",
     space="default", question="the grade of the pair g1, g2",
     expected="told apart only as a pair", compute=_grade_case,
     table_row=f"{T6}: Two gods, each on a mountain the other is not on (grade of the pair)")

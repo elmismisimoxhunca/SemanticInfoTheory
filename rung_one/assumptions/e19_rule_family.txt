@@ -1,0 +1,8 @@
+#name e19_rule_family
+#statement One rule from the marks of the first two roles to the mark of the third holds for every entity, an entity has one mark only for the third role, and the two marks of the third role are two.
+# Written for one world of E19 on the pattern of rule_family (SPEC.md, sections 9.6 and 11.1).
+# {ra} {rb} {rc} are the world's three roles and {c0} {c1} the two marks of the third role.
+#relations {has}/3
+if ?x belongs to ?k and ?k {has} {ra} ?a and ?k {has} {rb} ?b and ?x {has} {rc} ?c and ?y belongs to ?j and ?j {has} {ra} ?a and ?j {has} {rb} ?b then ?y {has} {rc} ?c .
+if ?x {has} {rc} ?c and ?x {has} {rc} ?d then ?c is the same as ?d .
+{c0} is not the same as {c1} .
