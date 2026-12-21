@@ -1,1 +1,4 @@
-import Mathlib.Data.Set.Card
+/-
+Root of the project. It imports every file except those in `MeaningTheory/Open/`.
+-/
+import MeaningTheory.Abstract.Status
