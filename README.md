@@ -113,4 +113,4 @@ No cross-track numerical comparison is valid: Track A uses alphabet 32 and Track
 
 ## Licence
 
-Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0). See [`LICENSE`](LICENSE) and [`NOTICE.md`](NOTICE.md). Everything here is open, and what is built from it must be released on the same terms.
+Copyright © 2026 Sebastián Enrique Rodrigo. The software is under the GNU General Public License, version 3. Everything else is under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0). See [`LICENSE`](LICENSE) and [`NOTICE.md`](NOTICE.md). Everything here is open, and what is built from it must be released on the same terms.

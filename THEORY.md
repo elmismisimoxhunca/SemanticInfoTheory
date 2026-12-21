@@ -126,7 +126,7 @@ Text contains the structure it makes derivable.
 7. Every measurement is mechanical. No human participants: they make results depend on interpretation.
 8. No patents (owner's position; software patents are prohibited in Chile).
 9. (21 December 2026.) The theory is to be published as a book. Papers report results and the empirical side. The repository carries the documentation and what is needed to reproduce.
-10. (21 December 2026.) Everything is open, the learner and the recipes for building training text included. The licence is Creative Commons Attribution-ShareAlike 4.0 (`LICENSE`, `NOTICE.md`): anyone may use and adapt the work with credit, and what is built from it is released on the same terms.
+10. (21 December 2026.) Everything is open, the learner and the recipes for building training text included. The software is under the GNU General Public License, version 3, and everything else under Creative Commons Attribution-ShareAlike 4.0 (`LICENSE`, `NOTICE.md`): anyone may use and adapt the work with credit, and what is built from it is released on the same terms. The author is Sebastián Enrique Rodrigo.
 
 ### Revisions since 28 September 2026
 
@@ -144,7 +144,7 @@ Text contains the structure it makes derivable.
 - **21 December 2026. Ruling 8, on the threshold, adopted by the owner** and entered in section 6: the threshold of a class of items in a structure space is the least load of text that settles every item of the class.
 - **21 December 2026. Ruling 9, on bodies, adopted by the owner** and entered in sections 4 and 6: a body is continuous and has no inner boundaries; which records make it up is given with the span; within a body the same glyphs are the same element; elements of two bodies are distinct until a record joins them; inside a body, worlds are its largest agreeing sets of records. A hypothesis of the programme was recorded with it (E20 in section 13).
 - **21 December 2026.** E21, on the least number of worked examples, was added to the programme table in section 13 at the owner's instruction. The complete instructions for rung one were written to `rung_one/SPEC.md`, and those for the first stage of the proofs to `lean/SPEC.md`.
-- **21 December 2026. Decisions 9 and 10 by the owner**, entered in the decisions log above: the theory in a book, results in papers, documentation and reproducibility in the repository; and everything open under a share-alike licence with attribution.
+- **21 December 2026. Decisions 9 and 10 by the owner**, entered in the decisions log above: the theory in a book, results in papers, documentation and reproducibility in the repository; and everything open under share-alike licences with attribution, the General Public License for the software and Creative Commons for the rest.
 
 ## 10. Glossary and retired terms
 
