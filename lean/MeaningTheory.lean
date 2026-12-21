@@ -6,3 +6,5 @@ import MeaningTheory.Abstract.Change
 import MeaningTheory.Abstract.Conflict
 import MeaningTheory.Abstract.Limit
 import MeaningTheory.Abstract.Recoding
+import MeaningTheory.L1.Syntax
+import MeaningTheory.L1.Semantics
