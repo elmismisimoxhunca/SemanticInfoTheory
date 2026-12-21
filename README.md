@@ -20,7 +20,6 @@ The theory states what a body of records fixes: which items are derivable from i
 ## How the work is made public
 
 - **A book** will state the theory.
-- **Papers** bear on individual claims: each reports a prediction, a run and its outcome.
 - **Contests** test the power of the theory, on what each contest scores.
 - **This repository** carries the documentation and what is needed to reproduce. It is also the dated record of what was decided and when.
 
