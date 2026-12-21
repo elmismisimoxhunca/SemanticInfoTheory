@@ -1,49 +1,79 @@
 # SemanticInfoTheory
 
-## E1 — Self-location (completed)
+A theory of what a text says, by Sebastián Enrique Rodrigo, with the experiments that test it and the record of how it was decided.
 
-The complete E1 experiment, **original books and per-run data**, frozen inputs, smoke output, audit, and report are collected in **[`E1/`](E1/)**. All 300 planned runs completed without errors and passed the freeze/audit checks. Both learners met the prespecified E1 verdict, **PREDICTION HOLDS; apparatus validated**; neither recovered the derivable C2 control. See [`E1/report.md`](E1/report.md) for the statistics and limitations.
+Its postulate, in the words of the theory file:
 
-Both shards ran sequentially on one RTX 4060 Ti 8 GB with the owner's authorization, rather than on the two machines in the original spec. The original E1 files also remain at the repository root to preserve verification of the frozen working tree.
+> Glyphs and words have no meaning in themselves. Meaning resides in the structure of relations among them. Every learner, whether infant, castaway or language model, does the same thing: it extracts that structure.
 
-## E1a — Rule-learning follow-up (completed; audit exception)
+The theory states what a body of records fixes: which items are derivable from it, which are excluded and which are independent; what a span says; how much load it carries; and how much text settles a class of items. It also states what no reader can obtain from the records. That readers do extract what the records fix is not a claim of the theory. It is the claim of the experimental programme, and each experiment says in advance what would count against it.
 
-The complete E1a follow-up—original books, all 90 raw runs, smoke output, frozen inputs, and reports—is in **[`E1a/`](E1a/)**. Its direct identity control recovered 15/15, but worked rule examples did not produce held-out or narrator recovery at this scale. The prescribed reading is a capacity limit, **subject to the explicitly documented owner-authorized post-freeze audit-only exception**. Read [`E1a/AUDIT_EXCEPTION.md`](E1a/AUDIT_EXCEPTION.md) alongside [`E1a/report_e1a.md`](E1a/report_e1a.md); the original failed-audit report is retained.
+## Where things stand (21 December 2026)
 
-## E1a-long — Extended-training follow-up (completed)
+- **The theory** is in [`THEORY.md`](THEORY.md). It is the authoritative summary.
+- **Nine rulings** fix its definitions. They were adopted by the author between 17 and 21 December 2026 and are in [`meaning_theory/RULINGS.md`](meaning_theory/RULINGS.md), each with the cases it decides and how it was reached. The terms are in [`meaning_theory/GLOSSARY.md`](meaning_theory/GLOSSARY.md).
+- **No program and no proof stands behind the rulings yet.** The next two pieces of work are written out as complete instructions and have not been run:
+  - *Rung one*, a program that computes what the rulings define for a small controlled language and re-examines the finished experiments: [`rung_one/SPEC.md`](rung_one/SPEC.md).
+  - *The proofs, first stage*, in Lean: [`lean/SPEC.md`](lean/SPEC.md).
+- **Experiments** completed so far are listed below. Two more are proposed and will be chartered after rung one: E20, on merged elements and hallucination, and E21, on the least number of worked examples a learner needs. Both are described in the programme table of the theory file.
 
-The [complete nine-run E1a-long record](E1a_long/) includes the original 60,000-step runs, smoke output, frozen books and probes, audit, and [final report](E1a_long/report.md). The audit passed. Individual facts were recovered, but the prespecified held-out contrast narrowly missed α = 0.01 (p = 0.01206), and narrator recovery was 0/3 in the consistent condition. The prespecified reading is **premises stored but not chained at 60,000 steps**.
+## How the work is made public
 
-## E2/E3 exploratory pilot with E4 diagnostics (completed)
+- **A book** will state the theory.
+- **Papers** bear on individual claims: each reports a prediction, a run and its outcome.
+- **Contests** test the power of the theory, on what each contest scores.
+- **This repository** carries the documentation and what is needed to reproduce. It is also the dated record of what was decided and when.
 
-The [complete, audited pilot record](E23_pilot/) contains all 32 original runs, 16 paired worlds, frozen inputs, calibration smoke output, and the [final report](E23_pilot/report.md). Stated facts were recovered, but **direct recovery of derivable Neptune marks was not established** (50.635% consistent versus 50.439% scrambled). External stepwise scaffolding recovered the marks; it does not demonstrate unprompted rule induction. This pilot is not a substitute for the unavailable full E2/E3 charters.
+Everything is open, including any learner built on the theory and any recipe for building training text. See the licence at the end.
 
-## E19 — Body-dependent rule extraction (completed)
+## Where to look
 
-The [complete E19 record](E19/) contains 48 original R/S/U runs across 16 matched triplets, frozen inputs, reference checks, the [final report](E19/report.md), and world-level analysis. The audit passed, as did all four fixed tests and all stated capability gates. Context-assisted recovery was **89.844% for R**, **87.256% for the opposing S rule**, and approximately **50% for unstructured U**. This supports body-dependent extraction **within the declared four-input finite family**, not a general theory of meaning. The owner authorized an early correctness preview at 5/48 runs; [the exception is documented](E19/EARLY_UNBLINDING_EXCEPTION.md), and E19 was not fully blinded through completion.
+| To find | Read |
+|---|---|
+| The theory | `THEORY.md` |
+| The rulings, the decided cases, the consequences awaiting proof, the hypothesis on hallucination | `meaning_theory/RULINGS.md` |
+| The terms | `meaning_theory/GLOSSARY.md` |
+| The instructions for rung one | `rung_one/SPEC.md` |
+| The instructions for the first stage of the proofs | `lean/SPEC.md` |
+| The notes on the literature | `research_notes/`, `reports/` |
+| Each experiment, with its frozen inputs, runs and report | `E1/`, `E1a/`, `E1a_long/`, `E23_pilot/`, `E19/`, `E19b/` |
+| The first experiment, Block 01 | the `REVB_*` files, `PROTOCOL.md`, `DESIGN.md`, `revb_run/`, and the last section of this file |
 
-## Block 01 — The Availability Surface
+## Experiments so far
 
-This repository contains a preregistered experiment for measuring where predictive information becomes available in a symbol sequence as two reader budgets increase:
+Every measurement is mechanical, and every experiment was frozen before it ran. Exceptions are documented where they occurred.
+
+- **E1, self-location (completed).** The complete record is in [`E1/`](E1/): original books and per-run data, frozen inputs, audit and report. All 300 planned runs completed without errors and passed the freeze and audit checks. Both learners met the prespecified verdict; neither recovered the derivable control. Both shards ran in sequence on one RTX 4060 Ti 8 GB with the author's authorization. The original E1 files also remain at the repository root to preserve verification of the frozen working tree. See [`E1/report.md`](E1/report.md).
+- **E1a, rule-learning follow-up (completed; audit exception).** In [`E1a/`](E1a/). The direct identity control recovered 15 of 15, but worked rule examples did not produce held-out or narrator recovery at this scale. Read [`E1a/AUDIT_EXCEPTION.md`](E1a/AUDIT_EXCEPTION.md) alongside [`E1a/report_e1a.md`](E1a/report_e1a.md); the original failed-audit report is retained.
+- **E1a-long, extended training (completed).** In [`E1a_long/`](E1a_long/). Individual items were recovered, but the prespecified held-out contrast narrowly missed α = 0.01 (p = 0.01206), and narrator recovery was 0 of 3 in the consistent condition. The prespecified reading is premises stored but not chained at 60,000 steps.
+- **E2/E3 exploratory pilot (completed).** In [`E23_pilot/`](E23_pilot/). Stated items were recovered, but direct recovery of derivable items was not established (50.635% consistent against 50.439% scrambled). Stepwise scaffolding with the rule supplied recovered them; that does not show unprompted rule induction. The pilot is not a substitute for the full charters.
+- **E19, body-dependent rule extraction (completed).** In [`E19/`](E19/). Recovery with premises in context was 89.844% under one rule, 87.256% under the opposing rule, and about 50% in the unstructured control. This supports body-dependent extraction within the declared four-input finite family. An early preview at 5 of 48 runs was authorized and is [documented](E19/EARLY_UNBLINDING_EXCEPTION.md).
+- **E19b, E19 across two encodings (completed).** In [`E19b/`](E19b/). The full conjunction was not established: recovery was about 91% in prose against 67% and 58% in the second encoding, with stated items recovered almost perfectly in both. See [`E19b/report.md`](E19b/report.md).
+
+Rung one will re-examine these against what the rulings say the books fix. Some of what the experiments counted as derivable may prove derivable only under an assumption that has to be named.
+
+## Working in this repository
+
+- The experiment folders and the `REVB_*` files are frozen and bound by recorded hashes. Do not change them.
+- The theory and every ruling are the author's. Wording drafted by an assistant is marked as such where it occurs.
+- The theory uses no truth terms. Its documents speak of what is derivable, excluded or independent, and of what holds or fails in a structure.
+- Agents working unattended follow the instructions in `rung_one/SPEC.md` or `lean/SPEC.md`, each in its own folder and on its own branch. `.bb/AGENTS.md` concerns Block 01 only.
+
+## The first experiment: Block 01, the availability surface
+
+The project began from a different hypothesis: that the shape of learnable symbol-level predictive information might found a theory of semantic information. Block 01 was a preregistered experiment measuring where predictive information becomes available in a symbol sequence as two reader budgets increase:
 
 \[
 A(k,n)=\frac{L_0(n)-L_k(n)}{n},
 \]
 
-where `k` is context length, `n` is sample exposure, and each reader is a fixed online Krichevsky–Trofimov predictor. The experiment tests whether the resulting surface is determined by corpus structure or mainly by the reader.
+where `k` is context length, `n` is sample exposure, and each reader is a fixed online Krichevsky–Trofimov predictor.
 
-## Scientific status
+**Status.** The repository holds 90 of 90 Track A surfaces and 18 of 25 Track B surfaces. The theory file records the outcome as void: three correctness checks failed and the usefulness check failed. Its diagnosis is that the experiment measured expectedness over a short window of bytes, which is the wrong quantity on the wrong axis. No analysis report for Block 01 is in this repository. The independent implementation audit passed 219 of 219 checks, with no core-engine defect found.
 
-The experiment is **incomplete**. No Go/No-Go verdict has been reached.
+What follows is kept for reproducibility. See also `MIGRATION.md`, `REVB_PROTOCOL.md`, `REVB_FREEZE.json` and `REVB_AUDIT.md`.
 
-- Track A: **27/90** frozen synthetic surfaces complete.
-- Track B: **0/25** natural-corpus surfaces complete; all 25 input draws are locally preserved and hash-verified.
-- Independent implementation audit: **219/219 checks passed**, with no core-engine bug found.
-- Partial G3 results expose the preregistered phase-confound risk: the largest measured increment occurs at `k=1`, not consistently at the planted distance. This is a frozen experimental result, not permission to redesign the generator mid-run.
-
-See `MIGRATION.md`, `REVB_PROTOCOL.md`, `REVB_FREEZE.json`, and `REVB_AUDIT.md` for the exact state and integrity boundaries.
-
-## Repository layout
+### Layout of the Block 01 files
 
 - `src/`, `include/`, `tests/` — exact C++ KT engine, CLI, generators, and tests.
 - `block01.py` — Python availability entry point.
@@ -54,7 +84,7 @@ See `MIGRATION.md`, `REVB_PROTOCOL.md`, `REVB_FREEZE.json`, and `REVB_AUDIT.md` 
 - `artifacts/` — published audit evidence, status logs, provenance, and handoff material.
 - `data/` — machine-local corpora; intentionally ignored by Git.
 
-## Build and focused verification
+### Build and focused verification
 
 A fresh source build is useful for portability checks, but it is **not** the binary frozen by the V3 execution supplement. Build it outside `build/`:
 
@@ -85,7 +115,7 @@ python3 audit/run_trackb_audit.py
 
 The audit commands expect the local Track B corpus snapshot described in `data/README.md`. Do not substitute a locally rebuilt executable for a V3-bound production run.
 
-## Resume the frozen run
+### Resume the frozen run
 
 Run exactly one scoring pipeline at a time using the verified frozen binaries. The detached launcher places the orchestrator in its own session while the BB terminal tails its file-backed output; this prevents a BB host-daemon/PTY disconnect from killing the active scorer:
 
@@ -105,7 +135,7 @@ tail --pid="$pid" -n 60 -F revb_run/reports/revb-orchestrator-console.log
 
 The launcher refuses to start if this workspace already has a live orchestrator. The orchestrator validates and reuses complete surfaces, requires at least 32 GiB free for Track A and 128 GiB for Track B, validates each newly completed surface before removing any remaining scratch store, and resumes in frozen order. Long execution should run and remain inspectable in a persistent BB terminal.
 
-## Data policy
+### Data policy
 
 Raw/generated corpora and multi-gigabyte exact-count stores are not committed. They are machine-local because they are reproducible or redistribution-sensitive, and because stores are disposable execution state. Hashes, manifests, source provenance, sidecars, completed surfaces, and all analysis code are committed.
 
