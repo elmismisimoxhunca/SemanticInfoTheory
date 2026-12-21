@@ -1,6 +1,6 @@
 # Rulings sheet for the formal construction
 
-Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; rulings 2 and 3 adopted on 18 December 2026; rulings 4, 5 and 6 adopted on 21 December 2026. All six rulings are made.**
+Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; rulings 2 and 3 adopted on 18 December 2026; rulings 4, 5 and 6 adopted on 21 December 2026. All six rulings are made. Ruling 7, on items, was added and adopted the same day; it settles two points that rulings 1 and 2 had deferred.**
 
 Provenance: the theory and every ruling are the owner's. This sheet was drafted by the assistant at the owner's request. It sets out options and their consequences; the recommendations are the assistant's and are marked as such. When the owner adopts a ruling it is entered in `../THEORY.md` directly, replacing what it supersedes, with a dated line in section 9 of that file.
 
@@ -274,6 +274,54 @@ The owner's words on adopting: "Yes. Add." The full options are in this file's h
 
 ---
 
+## Ruling 7. Items
+
+**Status: adopted by the owner, 21 December 2026.** The wording was drafted by the assistant in discussion with the owner. Clause 7.1 is the owner's ruling. Clause 7.3 is a consequence of clauses already adopted, which the owner pointed out. This ruling settles two points deferred to rung one: what an item is (ruling 1) and how the other participants in an occurrence are generalised (ruling 2).
+
+> **7.1** An item is one relation among elements. Kinds, names and kinds of occurrence are elements like any other.
+>
+> **7.2** Belonging to a kind, being the same, "may" and "every" are relations. How many elements there are is also an item, as clause 6.3 says.
+>
+> **7.3** An occurrence with several participants yields a possibility for their kinds together: from "Rex bit Bill", a dog can bite a man. The possibilities for each participant alone follow from it. This is clause 1.6 read with clauses 1.4, 1.5 and 1.11, and it makes no exception that the records do not state.
+
+**How clause 7.1 decides what is an item.**
+
+| Statement | An item? | Why |
+|---|---|---|
+| "Rex is a dog" | Yes | Belonging, between Rex and dog |
+| "Rex bit Bill" | Yes | One relation among Rex, Bill and biting |
+| "A dog can bite a man" | Yes | "May", among dog, man and biting |
+| "Every dog barks" | Yes | "Every", between dog and barking. Its status in the body of ruling 1 is independent, as decided there |
+| "The two planets are one" | Yes | Being the same |
+| "Rex is a dog or Bill lives in Chillán" | No | Two relations joined. A record may state such a thing, and it then bears on which structures fit, but it is not itself given a status |
+
+**How clause 7.3 decides the cases discussed.** The body is "Rex is a dog. Fido is a dog. Bill is a man. Tom is a man. Rex bit Bill."
+
+| Item | Status | Why |
+|---|---|---|
+| A dog can bite a man | Derivable | Witnessed by Rex and Bill |
+| A dog can bite; a man can be bitten | Derivable | They follow from the one above |
+| Fido could bite Tom | Derivable | The same witness, through the kinds dog and man; no record excludes it |
+| A man can bite a dog | Not content | No witness |
+| Bill could bite Rex, if the records also call all four animals | Derivable | Through the kind animal (clause 1.11). A weak possibility |
+
+Two bodies that differ only in who does what to whom stay different. "A dog bit a man and a cat bit a mouse" yields "a dog can bite a man" and "a cat can bite a mouse"; "a dog bit a mouse and a cat bit a man" yields the other pairing.
+
+**Weak possibilities that are accepted.** Four objections were put to generalising the participants together, and the clauses already adopted answer each.
+
+- One witness yields the possibility for every pair of members. Clause 1.10 already accepts this for one participant: from one dog that barks, every dog may bark, and that is not the law that every dog barks.
+- Where the records state a wide kind, the pairing is lost for members: with all four called animals, the mouse could bite the cat. Clause 1.11 already accepts this.
+- The same element can fill both places: from "Ana is the mother of Ben", both persons, it follows that Ana could be the mother of Ana. No record excludes it, so it stays, as a weak possibility. The assistant first proposed a clause to exclude it and withdrew the proposal, because such a clause would be a law the records do not state.
+- What a single span says becomes long. This is a matter of bookkeeping and not of the theory.
+
+**Entered in `../THEORY.md` on 21 December 2026.** Section 6 now says what an item is, before the three statuses, and states the rule for several participants after the rule of possibility. A sentence after the worked example in section 4 adds "a dog can bite a man" to its output.
+
+**How the ruling was reached.** For clause 7.1 two options were put. On the first, kinds are elements, and an item is always one relation among elements. On the second, only individuals are elements, kinds are what is said of them, and an item is any statement built with "every", "some", "and", "or" and "not". The owner ruled for the first: "A is the most normal." It is built on ordinary structures, whose inventory includes kinds and whose relations include belonging, so the theorems cited under rulings 4 to 6 are kept. For clause 7.3 two options were put: generalise each participant separately, or all together. The owner replied: "I think this is already covered by the theory as it stands." It is. The records contain a witness of a dog biting a man and nothing that excludes Fido biting Tom, and to deny that Rex biting Bill witnesses a dog biting a man would be a restriction no record states.
+
+**Deferred to rung one.** The rules of the relations named in clause 7.2, for instance that if every dog barks and Rex belongs to dog then Rex barks; how one kind being a kind of another ("a dog is an animal") is written, as distinct from an element belonging to a kind; and how an occurrence with a place and a time is written.
+
+---
+
 ## Decision on what stands in place of truth
 
 **Status: decided by the owner, 18 December 2026.** Not one of the six rulings; it arose while ruling 3 was under discussion.
@@ -301,10 +349,10 @@ Two readings were put for something no record holds, such as whether Caesar snee
 
 1. All six rulings were entered in `../THEORY.md` by 21 December 2026.
 2. Rung one: the definitions written as a program, built on the existing reference solvers, and run on the Rex example and the current synthetic worlds. It has to settle the points the rulings deferred to it:
-   - what an item is, and the exact statement of clause 1.6 inside the structure space (ruling 1);
-   - how the other participants in an occurrence are generalised (ruling 2);
+   - the rules of the relations named in clause 7.2, how one kind being a kind of another is written, and how an occurrence with a place and a time is written (ruling 7);
    - choices with no glyph of their own, such as present against past (ruling 3);
    - the exact statement of "symmetry of the body" and of "recoding" (ruling 4);
    - whether the red-house control of E1 is derivable in the default space or only under a named assumption (ruling 5);
-   - whether the language of a body meets the conditions of the results on counting and merging (ruling 6).
+   - whether the language of a body meets the conditions of the results on counting and merging (ruling 6;
+   - two points raised by the assistant on 21 December 2026 and not ruled: the threshold, proposed as "the least text that leaves one structure standing", has to be restated, since by clauses 1.10 and 6.3 unmentioned elements can always be added and one structure never stands alone; and the conditions under which new records can unsettle an item have to be stated, since under clause 1.9 a conflicting record can move a derivable item back to independent.
 3. Awaiting the owner's word: the definition of rung 2 in section 15 of the theory file (see ruling 4).

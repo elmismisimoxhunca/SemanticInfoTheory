@@ -80,6 +80,15 @@ Clause 4.2 uses "recoding" and "symmetry of the body" without defining them; the
 | Sameness | Whether two elements are the same is an item like any other. The records may state it, make it derivable, or leave it open | 6.2 |
 | Number | How many elements there are is an item like any other. Where the records do not tell elements apart, they do not settle their number unless they state it | 6.3 |
 
+## Adopted by ruling 7 (21 December 2026)
+
+| Term | Meaning | Clause |
+|---|---|---|
+| Item | One relation among elements. Items are what receive a status. How many elements there are is also an item | 7.1, 7.2 |
+| Element | Kinds, names and kinds of occurrence are elements like any other | 7.1 |
+| Built-in relations | Belonging to a kind, being the same, "may" and "every" | 7.2 |
+| Possibility for several participants | An occurrence with several participants yields a possibility for their kinds together; the possibilities for each participant alone follow from it | 7.3 |
+
 ## From the theory file, unchanged
 
 | Term | Meaning in the file | Pending |

@@ -50,6 +50,8 @@ Working vocabulary rule, following axiom 4: truth terms and factive verbs are no
 3. Biting takes a patient.
 4. A man can bear a proper name.
 
+Since ruling 7 the output also contains "a dog can bite a man", from which the second and third follow.
+
 Chillán is excluded, because the span does not contain Bill. The man reaches Chillán only through Bill, and naming does not make the man and Bill one. Chillán remains in the body.
 
 ## 5. Semantic load
@@ -72,10 +74,12 @@ Chillán is excluded, because the span does not contain Bill. The man reaches Ch
 - Records contain the structure they make derivable, whether or not anyone derives it: gold exists below the earth without a miner, and Linear A says something although no one can read it.
 - **Structure.** A structure is one complete way things could be: elements and the relations among them, with every question in the vocabulary answered.
 - **Structure space.** A structure space is a declared set of structures, given by a vocabulary and the laws every structure in it obeys. A structure fits a body of records when everything the body states holds in it.
+- **Items.** An item is one relation among elements. Kinds, names and kinds of occurrence are elements like any other. Belonging to a kind, being the same, "may" and "every" are relations. How many elements there are is also an item.
 - **Derivable, excluded, independent.** Relative to a body and a structure space, an item is **derivable** if it holds in every structure of the space that fits the body, **excluded** if it fails in every one, and **independent** if it holds in some and fails in others.
 - **Silence is not exclusion.** What the records neither state nor make derivable is not thereby excluded.
 - **The default space.** By default the structure space admits no law that the records do not state. A narrower space is an assumption and must be named as one. The records can refute it and can never confirm it.
 - **Possibility.** From an occurrence, a possibility for its kind. From a possibility for a kind, a possibility for each member, unless the records exclude it. A possibility with no witness in the records is not content.
+- **Several participants.** An occurrence with several participants yields a possibility for their kinds together: from "Rex bit Bill", a dog can bite a man. The possibilities for each participant alone follow from it. No exception is made that the records do not state.
 - **Elements the records do not mention.** A structure may contain elements the records never mention. A possibility for a kind holds for them as for any member: from a dog that barks, every dog may bark. That is not the law that every dog barks, which the records do not state.
 - **Kinds.** A possibility passes through every kind the records state for an element. If Rex is a dog and an animal and Rex barks, and Tom is a cat and an animal, then Tom may bark: the records contain nothing that excludes it.
 - **Sameness.** Whether two elements are the same is an item like any other. The records may state it, make it derivable, or leave it open.
@@ -130,10 +134,11 @@ Text contains the structure it makes derivable.
 - **21 December 2026. Ruling 4, on the claim about readers, adopted by the owner** and entered in sections 2 and 7: the theory states what records fix and what no reader can obtain from them; recoding changes nothing the records fix, and which element answers to which across two encodings is fixed only where no symmetry of the body moves it; that readers extract what the records fix belongs to the experimental programme. Open question 4 is answered.
 - **21 December 2026. Ruling 5, on the wording of the limit, adopted by the owner** and entered in section 6: nothing independent can be obtained from the records with a guarantee; "I" is a name like any other, and the records settle whom it names or leave it open by the same rule as for any item; there is one limit, and self-location is a case of it. The sentence that self-location cannot be obtained from any records at all is withdrawn. Pointing supplies actuality, as axiom 3 says.
 - **21 December 2026. Ruling 6, on empty elements, adopted by the owner** and entered in sections 4 and 6: an element has no content beyond its relations and is still one thing and not another; whether two elements are the same, and how many elements there are, are items like any other. With this the six rulings of the formal construction are made.
+- **21 December 2026. Ruling 7, on items, adopted by the owner** and entered in section 6: an item is one relation among elements, and kinds, names and kinds of occurrence are elements; an occurrence with several participants yields a possibility for their kinds together.
 
 ## 10. Glossary and retired terms
 
-**In use:** span, body, relational output (what a span says), semantic load, skeleton, record, record content, held and available, extraction (where intelligence belongs), pointing, structure, structure space, fits, label (an attribution drawn from records; carries no verdict), derivable, excluded, independent, default space, assumption, possibility, witness, conflict, independent choice, recoding, symmetry (of a body), Neptune, reader's storage, coherence, capacity for understanding (outside the core).
+**In use:** span, body, item, relational output (what a span says), semantic load, skeleton, record, record content, held and available, extraction (where intelligence belongs), pointing, structure, structure space, fits, label (an attribution drawn from records; carries no verdict), derivable, excluded, independent, default space, assumption, possibility, witness, conflict, independent choice, recoding, symmetry (of a body), Neptune, reader's storage, coherence, capacity for understanding (outside the core).
 
 **Retired:** key, lock, receptacle, socket, tomography, "projections of the world", default structure, minimal departure, orders or tower of meaning, fact, grounding, price of qualia (outside the theory).
 
