@@ -1,4 +1,4 @@
-# SemanticInfoTheory — the theory, as of 28 September 2026, revised 18 December 2026
+# SemanticInfoTheory — the theory, as of 28 September 2026, revised 21 December 2026
 
 This is the authoritative summary. Its companion is the owner's Claude Doc "SemanticInfoTheory — Working Definitions", with an "Experiment charters" tab. Where the two differ, the more recent dated decision governs. Revisions made since 28 September are listed at the end of section 9.
 
@@ -14,7 +14,7 @@ Diagnosis: Rev B measured *expectedness* over a 16-byte window, which is the wro
 
 **Glyphs and words have no meaning in themselves. Meaning resides in the structure of relations among them. Every learner, whether infant, castaway or language model, does the same thing: it extracts that structure.**
 
-- The first two sentences are the axiom. The last is where the theory meets evidence, through two invariances: across encodings (scripts, languages, segmentations) and across learners (architectures).
+- The first two sentences are the axiom. The last is motivation and not a claim of the theory (ruling 4, section 7). That readers extract the structure is the claim of the experimental programme, which meets evidence through two invariances: across encodings (scripts, languages, segmentations) and across learners (architectures).
 - Consequence: the rules by which structure is extracted belong to no particular kind of reader. They are either universal or carried by the structure itself (open question 1).
 - Discipline: before pursuing any question, ask whether it concerns the structure, or only the glyphs, or only a particular reader. Only the first belongs to the theory.
 
@@ -86,7 +86,14 @@ Chillán is excluded, because the span does not contain Bill. The man reaches Ch
 
 ## 7. Central claim
 
-Text contains the structure it makes derivable, and extracting that structure is the origin of intelligence. Any learner that extracts structure from the same records arrives at the same structure, whatever its architecture or encoding. Language models are load-bearing evidence: they make possible experiments that must never be run on humans.
+Text contains the structure it makes derivable.
+
+- **Scope.** The theory states what records fix and what no reader can obtain from them.
+- **Recoding.** What records fix is unchanged by recoding. Which element answers to which across two encodings is fixed only for elements that no symmetry of the body moves.
+- **Readers.** That readers extract what the records fix is not a claim of the theory. It belongs to the experimental programme, and each experiment states in advance what would count against it.
+- **Motivation.** The sentence on infants, castaways and language models is motivation.
+
+**The programme's claim, outside the theory.** Any learner that extracts structure from the same records arrives at the same structure, whatever its architecture or encoding, and extracting that structure is the origin of intelligence. Language models are what make the programme possible: they allow experiments that must never be run on humans.
 
 ## 8. The boundary (outside the core)
 
@@ -116,10 +123,11 @@ Text contains the structure it makes derivable, and extracting that structure is
 - **18 December 2026. Decision on truth by the owner**, entered in section 3: what is ordinarily called truth is a span's status in a body one points at; real life is the enormous such body; nothing lies beyond what the body settles.
 - **18 December 2026. Ruling 2, what a span says, adopted by the owner** and entered in section 4: what follows from the body counts, a chain through an element outside the span is not a relation of the span, and naming does not make two elements one.
 - **18 December 2026. Clauses 1.10 and 1.11 of ruling 1 adopted by the owner** and entered in section 6: a structure may contain elements the records never mention, and a possibility passes through every kind the records state.
+- **21 December 2026. Ruling 4, on the claim about readers, adopted by the owner** and entered in sections 2 and 7: the theory states what records fix and what no reader can obtain from them; recoding changes nothing the records fix, and which element answers to which across two encodings is fixed only where no symmetry of the body moves it; that readers extract what the records fix belongs to the experimental programme. Open question 4 is answered.
 
 ## 10. Glossary and retired terms
 
-**In use:** span, body, relational output (what a span says), semantic load, skeleton, record, record content, held and available, extraction (where intelligence belongs), pointing, structure, structure space, fits, label (an attribution drawn from records; carries no verdict), derivable, excluded, independent, default space, assumption, possibility, witness, conflict, independent choice, Neptune, reader's storage, coherence, capacity for understanding (outside the core).
+**In use:** span, body, relational output (what a span says), semantic load, skeleton, record, record content, held and available, extraction (where intelligence belongs), pointing, structure, structure space, fits, label (an attribution drawn from records; carries no verdict), derivable, excluded, independent, default space, assumption, possibility, witness, conflict, independent choice, recoding, symmetry (of a body), Neptune, reader's storage, coherence, capacity for understanding (outside the core).
 
 **Retired:** key, lock, receptacle, socket, tomography, "projections of the world", default structure, minimal departure, orders or tower of meaning, fact, grounding, price of qualia (outside the theory).
 
@@ -140,7 +148,7 @@ Text contains the structure it makes derivable, and extracting that structure is
 1. Are the rules of derivation universal or carried by the structure? This is the hinge of the whole theory. E7, E8, E1a and E19 bear on it. Answered in part by ruling 1: the records carry the instances, the structure space carries what turns instances into a rule, and the reader carries neither. Still open: the structure space of natural language.
 2. The logic of skeletons, which must cover commands, questions and affect.
 3. Whether record content is always partial with respect to the structure space (Gödel).
-4. The postulate's scope: infants and castaways as illustration only, or the testable claim restated as "every learner whose output can be read mechanically"? The owner decides.
+4. The postulate's scope: infants and castaways as illustration only, or the testable claim restated as "every learner whose output can be read mechanically"? Answered by ruling 4: the sentence is motivation, and the claim about learners belongs to the experimental programme.
 5. Whether "semantic charge" is the same as "semantic load".
 
 ## 13. Experiment programme
@@ -198,6 +206,8 @@ Possible endings:
 3. Extraction depends on the reader, and the postulate fails.
 4. The limit fails.
 5. The scope narrows to structure shared across languages.
+
+Since ruling 4, endings 2 and 3 are outcomes of the experimental programme. The theory, which states what records fix, stands under either.
 
 ## 14. Position among related work
 

@@ -52,6 +52,17 @@ These definitions were entered in section 6 of the theory file on 18 December 20
 | Saying the same | Two spans say the same when the rules the body states make them hold together, whatever the events | 3.4 |
 | Load in its world | The smallest load as written among the spans that say the same | 3.5 |
 
+## Adopted by ruling 4 (21 December 2026)
+
+| Term | Meaning | Clause |
+|---|---|---|
+| Scope of the theory | The theory states what records fix and what no reader can obtain from them | 4.1 |
+| Invariance under recoding | What records fix is unchanged by recoding | 4.2 |
+| Counterpart across encodings | Which element answers to which across two encodings. It is fixed only for elements that no symmetry of the body moves | 4.2 |
+| The programme's claim | That readers extract what the records fix. It is not a claim of the theory; each experiment states in advance what would count against it | 4.3 |
+
+Clause 4.2 uses "recoding" and "symmetry of the body" without defining them; their exact statement is deferred to the formal work. A proposed meaning for "symmetry" is listed below.
+
 ## From the theory file, unchanged
 
 | Term | Meaning in the file | Pending |
@@ -66,7 +77,7 @@ These definitions were entered in section 6 of the theory file on 18 December 20
 | Reader's storage | "the structure a reader already holds, acquired from the records absorbed, against which a span coheres fully, partially, or not at all" | |
 | Coherence | "the graded relation between a span and a reader's storage: full, partial, or none (noise)" | |
 | Label | "an attribution drawn from records; carries no verdict". Clause 1.9 reports a conflict under the records' labels | |
-| Extraction | Listed as "where intelligence belongs"; no one-line definition | Ruling 4 |
+| Extraction | Listed as "where intelligence belongs"; no one-line definition. Since ruling 4, that readers extract what the records fix is the programme's claim, not the theory's | |
 | Record content; held and available; capacity for understanding | Listed in the file's glossary without a definition there | |
 
 ## Used in discussion, not adopted
@@ -76,7 +87,8 @@ These definitions were entered in section 6 of the theory file on 18 December 20
 | Threshold | The least text that leaves one structure of the space standing | Listed as a consequence of ruling 1; not adopted as a term |
 | Floor | The threshold taken as a bound: below it no reader can settle the matter | Assistant |
 | Depth | The number of steps of derivation an item needs; depth zero is what the records state | Assistant; not taken into ruling 2 |
-| Anchor | A correspondence joining an element of one body to an element of another | The term is the owner's, from the signature examples; this meaning is proposed |
+| Anchor | A correspondence joining an element of one body to an element of another | The term is the owner's, from the signature examples; this meaning is proposed. Also proposed on 21 December 2026: a record that removes a symmetry |
+| Symmetry (of a body) | A relabelling of the elements that leaves every relation the body fixes intact | Assistant; the term is used in clause 4.2, this meaning is proposed |
 | Determinate | Of a part of a language: its edges and its class are settled by the text | Assistant |
 | Meaning theory | The owner's name for the theory | Owner; not yet entered in the theory file |
 

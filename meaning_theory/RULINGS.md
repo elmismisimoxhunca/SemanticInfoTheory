@@ -1,6 +1,6 @@
 # Rulings sheet for the formal construction
 
-Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; rulings 2 and 3 adopted on 18 December 2026; rulings 4 to 6 open.**
+Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; rulings 2 and 3 adopted on 18 December 2026; ruling 4 adopted on 21 December 2026; rulings 5 and 6 open.**
 
 Provenance: the theory and every ruling are the owner's. This sheet was drafted by the assistant at the owner's request. It sets out options and their consequences; the recommendations are the assistant's and are marked as such. When the owner adopts a ruling it is entered in `../THEORY.md` directly, replacing what it supersedes, with a dated line in section 9 of that file.
 
@@ -150,19 +150,34 @@ The sentence "Adaly Arcia is my wife and I love her very much" has six independe
 
 ## Ruling 4. The claim about readers
 
-**The theory file now.** "Any learner that extracts structure from the same records arrives at the same structure, whatever its architecture or encoding."
+**Status: adopted by the owner, 21 December 2026.** The wording was drafted by the assistant in discussion with the owner; the ruling is the owner's.
 
-**Why a ruling is needed.** E19b and the literature show extraction varying with architecture, training objective, order within a record, and seed.
+> **4.1** The theory states what records fix and what no reader can obtain from them.
+>
+> **4.2** What records fix is unchanged by recoding. Which element answers to which across two encodings is fixed only for elements that no symmetry of the body moves.
+>
+> **4.3** That readers extract what the records fix is not a claim of the theory. It belongs to the experimental programme, and each experiment states in advance what would count against it.
+>
+> **4.4** The sentence on infants, castaways and language models is motivation.
 
-| Option | The theory says | What it commits the theory to |
+**How it decides the cases discussed.**
+
+| Case | Verdict | Clause |
 |---|---|---|
-| **4a. Keep as written** | All learners, any encoding, the same structure | Contradicted by present evidence unless every failure is put down to capacity, which makes the claim untestable |
-| **4b. Two tiers, both in the theory** | Content is fixed by the records and unchanged by recoding; readers extract more or less of it and approach it as resources grow | Testable, but the theory then answers for how learners behave |
-| **4c. Only the first tier in the theory** | The theory states what records fix, and what no reader can do. That readers do extract it is the experimental programme, with its counter-evidence stated in advance | Everything inside the theory can be proved. The sentence about infants, castaways and models becomes motivation, not a claim |
+| "Any learner that extracts structure from the same records arrives at the same structure, whatever its architecture or encoding" | The programme's claim, not the theory's. Each experiment names beforehand what would count against it | 4.3 |
+| E19b: the same decoded records, recovery 91% in prose against 67% and 58% in the second encoding | A finding of the programme about one learner at one budget. What the records fix is the same in both encodings | 4.2, 4.3 |
+| An element its relations single out, across two encodings | Its counterpart is fixed | 4.2 |
+| The eight positions of the symmetric world in E1, across two encodings | Which position answers to which is not fixed: a symmetry of the body moves every one | 4.2 |
 
-**Recommendation (assistant's).** 4c. It matches the scope the owner has set for meaning theory: what a text says, how much, what records fix, and what is invariant, with the rest lying beyond.
+**Consequences.** Everything inside the theory can be proved. Endings 2 and 3 of section 13.2 of the theory file become outcomes of the programme. The correspondence of elements across encodings is itself an item with a status in the sense of clause 1.3: derivable for elements no symmetry moves, independent for the rest.
 
-**Owner's ruling:** ______
+**Entered in `../THEORY.md` on 21 December 2026.** Section 7 now states the scope, recoding and readers in the words of the clauses, and sets the former central claim apart as the programme's claim. The gloss on the postulate in section 2 was revised, open question 4 was marked answered, and a line was added after the endings in section 13.2.
+
+**How the ruling was reached.** Three options were put: keep the sentence as written, which survives the evidence only by attributing every failure to capacity; keep two tiers inside the theory, which makes the theory answer for how learners behave; or keep only the first tier. The owner ruled "4c", adding that another experiment may be designed to settle the claim about readers, which clause 4.3 provides for. The second sentence of clause 4.2 was added the same day after a literature search, and the owner adopted it. Its occasion was a report that two encodings of one body came to share structure while elements exchanged by a symmetry could not be matched across them (Riemenschneider and Frank, arXiv 2610.38509, known here from a summary of the page and not from a full reading). The full options are in this file's history.
+
+**Not entered, awaiting the owner's word.** Section 15 of the theory file still defines rung 2, the instrument, by convergence across learners and encodings. Under this ruling the instrument could instead be defined by computation from the records, with learners measured against it.
+
+**Deferred to the formal work.** The exact statement of "symmetry of the body" and of "recoding" inside the structure space.
 
 ---
 
@@ -177,6 +192,8 @@ The sentence "Adaly Arcia is my wife and I love her very much" has six independe
 **5.3 One limit or two.** Options: (a) keep two; (b) state one. Which element a term for the reader names differs among the structures that fit the records, so it is independent in the sense of clause 1.3, and self-location becomes a case of the first limit. Pointing stays special in its source, since it cannot be a record, while the form of the limit is single.
 
 **Bearing on this ruling.** Two unread papers argue about whether self-location is a special kind of knowledge: Magidor (10.1111/phpe.12065) and Chalmers (10.1080/0020174X.2026.2727582). Option 5.3(b) takes a side in that argument.
+
+**Note (assistant's) following ruling 4.** Clause 4.2 treats the counterpart of an element across two encodings as fixed or not according to the symmetries of the body. That is the form option 5.3(b) gives to self-location.
 
 **Recommendation (assistant's).** 5.1(b), 5.2(b), 5.3(b), with 5.3 open to revision after those papers are read.
 
@@ -199,6 +216,8 @@ The sentence "Adaly Arcia is my wife and I love her very much" has six independe
 **Bearing on this ruling.** One unread paper is the standard statement of the difficulty: Keränen (10.1093/philmat/9.3.308).
 
 **Note (assistant's) following ruling 1.** Ruling 1 speaks of elements, kinds and members, and its verdict on E1 counts eight positions. Both presuppose that elements are distinct, so 6a would conflict with ruling 1 as adopted.
+
+**Note (assistant's) following ruling 4.** Clause 4.2 speaks of elements that a symmetry of the body moves. Elements exchanged by a symmetry have the same relations, so the clause also presupposes that they are several.
 
 **Recommendation (assistant's).** 6b, expressed as 6c if the owner wishes to keep the sentence as it stands.
 
