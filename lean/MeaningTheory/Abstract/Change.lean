@@ -141,7 +141,7 @@ inductive TwoWays : Type
 
 /-- The small frame used for B4. It has two structures. Each record, and each
 item, is named after one of the two structures and holds in that one only. -/
-def smallFrame : Frame where
+abbrev smallFrame : Frame where
   Structure := TwoWays
   Record := TwoWays
   Item := TwoWays
