@@ -63,6 +63,49 @@ class Translator:
             f = self.relation(atom.relation, len(args))(*args)
         return f if atom.positive else z3.Not(f)
 
+    def _at_least(self, n: int, kind):
+        """At least n distinct members belong to the kind."""
+        if n == 0:
+            return z3.BoolVal(True, self.ctx)
+        xs = self._variables(n)
+        parts = [self.belongs(x, kind) for x in xs]
+        if n > 1:
+            parts.append(z3.Distinct(*xs))
+        return z3.Exists(xs, z3.And(*parts) if len(parts) > 1 else parts[0])
+
+    def _at_most(self, n: int, kind):
+        """At most n distinct members belong to the kind.
+
+        Written as: there are n members (not necessarily different) such that
+        every member belonging to the kind is one of them.  This says the
+        same as "no n + 1 different members all belong", and it needs one
+        quantified variable instead of n + 1, which the solver handles far
+        better.
+        """
+        (x,) = self._variables(1)
+        if n == 0:
+            return z3.ForAll([x], z3.Not(self.belongs(x, kind)))
+        cs = self._variables(n)
+        one_of_them = z3.Or(*[x == c for c in cs]) if n > 1 else x == cs[0]
+        return z3.Exists(cs, z3.ForAll([x], z3.Implies(self.belongs(x, kind), one_of_them)))
+
+    def denial(self, record):
+        """The formula that the record fails.
+
+        For a number record the failing is written out as the opposite
+        number record ("not at least n" is "at most n - 1"; "not at most n"
+        is "at least n + 1"), so that no quantifier ends up inside a denial
+        in a shape the solver cannot decide.
+        """
+        if isinstance(record, Number):
+            kind = self.constant(record.kind)
+            if record.bound == "least":
+                if record.n == 0:
+                    return z3.BoolVal(False, self.ctx)
+                return self._at_most(record.n - 1, kind)
+            return self._at_least(record.n + 1, kind)
+        return z3.Not(self.formula(record))
+
     def formula(self, record):
         """The reading of section 6.1 as a formula."""
         ctx = self.ctx
@@ -83,18 +126,8 @@ class Translator:
         if isinstance(record, Number):
             kind = self.constant(record.kind)
             if record.bound == "least":
-                if record.n == 0:
-                    return z3.BoolVal(True, ctx)
-                xs = self._variables(record.n)
-                parts = [self.belongs(x, kind) for x in xs]
-                if len(xs) > 1:
-                    parts.append(z3.Distinct(*xs))
-                return z3.Exists(xs, z3.And(*parts) if len(parts) > 1 else parts[0])
-            xs = self._variables(record.n + 1)
-            all_belong = [self.belongs(x, kind) for x in xs]
-            if len(xs) == 1:
-                return z3.ForAll(xs, z3.Not(all_belong[0]))
-            return z3.ForAll(xs, z3.Implies(z3.And(*all_belong), z3.Not(z3.Distinct(*xs))))
+                return self._at_least(record.n, kind)
+            return self._at_most(record.n, kind)
 
         if isinstance(record, Rule):
             names = record.variables()
@@ -224,7 +257,7 @@ class SolverSession:
             if self._known(statement, False):
                 self._answers[key] = YES
             else:
-                self._answers[key] = self._check(z3.Not(self.translator.formula(statement)))
+                self._answers[key] = self._check(self.translator.denial(statement))
         return self._answers[key]
 
     def holds_in_a_found_structure(self, statement):

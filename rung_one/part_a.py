@@ -1,0 +1,312 @@
+"""Part A: the cases of section 9 of SPEC.md, each with its expected answer.
+
+The tests in `tests/` and the script `run_part_a.py` both read this list, so
+that a case is written down once.  "Expected" is the answer from the decided
+tables of `meaning_theory/RULINGS.md`, as section 9 gives it.  An expected
+answer is never changed to make a test pass (hard rule 3): where the program
+disagrees, the case carries a pointer into DISCREPANCIES.md.
+"""
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+from functools import lru_cache
+from itertools import combinations
+
+from l1 import BODIES
+from l1.language import read_body
+from l1.status import (Analysis, CONVENTIONS, Conventions, DEFAULT, Space, distinct_names,
+                       load_assumption)
+
+CASES = []
+
+
+@dataclass
+class Case:
+    id: str                    # unique, e.g. "9.1 luna: Luna barks"
+    section: str               # section of SPEC.md, e.g. "9.1"
+    ruling: int                # the ruling the case belongs to
+    body: str                  # the body, with any records added or removed
+    space: object              # "default" or a list of named assumptions
+    question: str              # the item, span or other thing asked
+    expected: object           # the expected answer; None when the spec asks only for a report
+    compute: object            # function (conventions) -> dict with key "answer"
+    source: str = "SPEC section 9"     # where the expected answer comes from
+    table_row: str = ""        # the row of a decided table this case answers, if any
+    predicted: str = ""        # the text of a "Predicted" of SPEC.md this case tests, if any
+    discrepancy: str = ""      # pointer into DISCREPANCIES.md, when the case is written up there
+    fails: bool = False        # the program's answer differs from `expected`; the test is kept
+                               # and marked as an expected failure (hard rule 3)
+    supplementary: bool = False    # not in section 9; added to answer a row of a decided table
+
+    def run(self, conventions: Conventions = CONVENTIONS) -> dict:
+        out = self.compute(conventions)
+        out["agrees"] = None if self.expected is None else (out["answer"] == self.expected)
+        return out
+
+
+def add(**fields) -> Case:
+    c = Case(**fields)
+    if any(c.id == other.id for other in CASES):
+        raise ValueError(f"case id used twice: {c.id}")
+    CASES.append(c)
+    return c
+
+
+def cases(ruling=None, section=None) -> list:
+    return [c for c in CASES
+            if (ruling is None or c.ruling == ruling) and (section is None or c.section == section)]
+
+
+# ----------------------------------------------------------------------------
+# Bodies, spaces and analyses, built once
+# ----------------------------------------------------------------------------
+
+@lru_cache(maxsize=None)
+def body(name: str, add_lines: tuple = (), remove_lines: tuple = (), relations: str = ""):
+    """A body of section 9, with records added or taken out in memory."""
+    b = read_body(BODIES / f"{name}.txt")
+    if remove_lines:
+        b = b.without([b.record(l) for l in remove_lines])
+    if add_lines:
+        b = b.with_lines(add_lines, relations)
+    return b
+
+
+def describe(name: str, add_lines=(), remove_lines=()) -> str:
+    text = name
+    if remove_lines:
+        text += " without [" + " ".join(remove_lines) + "]"
+    if add_lines:
+        text += " with [" + " ".join(add_lines) + "]"
+    return text
+
+
+RESIDENTS = tuple(f"n{k}" for k in range(1, 9))
+HOUSES = tuple(f"h{k}" for k in range(1, 9))
+
+
+def assumption_for(b, name: str):
+    """The named assumption `name`, written for the body `b` where it is
+    generated per body (section 6.3)."""
+    if name == "distinct_names":
+        return distinct_names(b)
+    if name == "distinct_names_except_first_person":
+        tokens = tuple(t for t in b.member_tokens() if t not in ("I", "myhouse"))
+        return load_assumption(name, tokens=tokens)
+    if name == "i_is_a_resident":
+        return load_assumption(name, subject="I", candidates=RESIDENTS)
+    if name == "myhouse_is_a_house":
+        return load_assumption(name, subject="myhouse", candidates=HOUSES)
+    if name == "nothing_belongs_to":
+        raise ValueError("use nothing_belongs_to(tokens)")
+    return load_assumption(name)
+
+
+@lru_cache(maxsize=None)
+def analysis(b, names: tuple = (), conventions: Conventions = CONVENTIONS, engine: str = "both"):
+    space_ = Space(tuple(assumption_for(b, n) for n in names))
+    return Analysis(b, space_, engine, conventions)
+
+
+def space_label(names) -> object:
+    return "default" if not names else list(names)
+
+
+# ----------------------------------------------------------------------------
+# Kinds of case
+# ----------------------------------------------------------------------------
+
+def status_case(section, ruling, name, item, expected, *, add_lines=(), remove_lines=(),
+                relations="", space=(), **more):
+    """The status of one item in one body and one space."""
+    add_lines, remove_lines, space = tuple(add_lines), tuple(remove_lines), tuple(space)
+
+    def compute(conventions):
+        b = body(name, add_lines, remove_lines, relations)
+        result = analysis(b, space, conventions).status(b.item(item))
+        out = result.as_json()
+        out["answer"] = result.text()
+        return out
+
+    label = describe(name, add_lines, remove_lines)
+    suffix = "" if not space else " under " + "+".join(space)
+    return add(id=f"{section} {label}: {item}{suffix}", section=section, ruling=ruling, body=label,
+               space=space_label(space), question=item, expected=expected, compute=compute, **more)
+
+
+def conflict_case(section, ruling, name, expected, *, add_lines=(), relations="", **more):
+    """Whether a body is in conflict, with its largest agreeing sets (clause 1.9)."""
+    add_lines = tuple(add_lines)
+
+    def compute(conventions):
+        b = body(name, add_lines, (), relations)
+        conflict = analysis(b, (), conventions).conflict
+        out = {"answer": "conflict" if conflict is not None else "no conflict",
+               "engine": "S", "cross_checked": True, "space": "default"}
+        if conflict is not None:
+            out.update(conflict.as_json())
+        return out
+
+    label = describe(name, add_lines)
+    return add(id=f"{section} {label}: conflict?", section=section, ruling=ruling, body=label,
+               space="default", question="is the body in conflict?", expected=expected,
+               compute=compute, **more)
+
+
+def smallest_combinations(name, item, candidates, conventions):
+    """Every smallest combination of the candidate assumptions under which the
+    item becomes derivable, with what each combination gives."""
+    b = body(name)
+    outcome = {}
+    for size in range(len(candidates) + 1):
+        for combo in combinations(candidates, size):
+            outcome[combo] = analysis(b, combo, conventions, "S").status(b.item(item)).text()
+    derivable = [c for c, v in outcome.items() if v == "derivable"]
+    smallest = [c for c in derivable if not any(set(d) < set(c) for d in derivable)]
+    return outcome, sorted(smallest, key=lambda c: (len(c), c))
+
+
+# ----------------------------------------------------------------------------
+# 9.1 Ruling 1 (statuses and conflict; may-items are added further down)
+# ----------------------------------------------------------------------------
+
+T1 = "ruling 1, first table"
+status_case("9.1", 1, "luna", "Luna barks", "independent", table_row=f"{T1}: Luna barks")
+status_case("9.1", 1, "luna", "every dog barks", "independent", table_row=f"{T1}: Every dog barks")
+status_case("9.1", 1, "luna", "Luna barks", "derivable", add_lines=["Luna barks ."],
+            source="SPEC section 9.1 (clause 5.1: a new record settles it)")
+
+GENOVEVA_RULES = ("if ?p firstseen ?y and ?p firstseen ?z then ?y is the same as ?z .",
+                  "y1697 is not the same as y1781 .")
+TG = "ruling 1, table for clause 1.9 (Genoveva)"
+conflict_case("9.1", 1, "genoveva", "no conflict",
+              source="SPEC section 9.1, prediction",
+              predicted="genoveva, as written, is not in conflict in the default space, because no "
+                        "record states that a first sighting is unique or that the two years are two")
+conflict_case("9.1", 1, "genoveva", "conflict", add_lines=GENOVEVA_RULES,
+              discrepancy="D2 (presentation only: the decided table lists three records, the conflict needs five)")
+status_case("9.1", 1, "genoveva", "there are at least 1 planet", "derivable", add_lines=GENOVEVA_RULES,
+            table_row=f"{TG}: There is such a planet")
+status_case("9.1", 1, "genoveva", "P1 firstseen y1697", "independent", add_lines=GENOVEVA_RULES,
+            table_row=f"{TG}: First seen in 1697")
+status_case("9.1", 1, "genoveva", "P2 firstseen y1781", "independent", add_lines=GENOVEVA_RULES,
+            table_row=f"{TG}: First seen in 1781")
+status_case("9.1", 1, "genoveva", "P1 is the same as P2", "independent", add_lines=GENOVEVA_RULES,
+            table_row=f"{TG}: The two planets are one || ruling 6 table: The two planets in the case of Genoveva")
+
+
+# ----------------------------------------------------------------------------
+# 9.4 Rulings 4, 5 and 6 (statuses; symmetries are added further down)
+# ----------------------------------------------------------------------------
+
+T5 = "ruling 5 table"
+T6 = "ruling 6 table"
+for k in range(1, 9):
+    status_case("9.4", 5, "ring", f"I is the same as n{k}", "independent",
+                table_row=f"{T5}: The symmetric world of E1 (whom \"I\" names)" if k == 1 else "")
+status_case("9.4", 5, "ring", "I is the same as n3", "derivable", add_lines=["I is the same as n3 ."],
+            source="SPEC section 9.4 (clause 5.4: a record that states whom \"I\" names)")
+
+HOUSE_RECORDS = tuple(f"h{k} belongs to house ." for k in range(1, 9))
+EIGHT = ("\"there are at least 8 house\" is independent in the default space and derivable under "
+         "distinct_names; the table under ruling 6 says \"eight\"")
+status_case("9.4", 6, "ring", "there are at least 8 house", "derivable", add_lines=HOUSE_RECORDS,
+            source="decided table under ruling 6 (\"Eight\")",
+            table_row=f"{T6}: The eight positions of the symmetric world in E1",
+            predicted=EIGHT, discrepancy="D3", fails=True)
+status_case("9.4", 6, "ring", "there are at least 8 house", "derivable", add_lines=HOUSE_RECORDS,
+            space=["distinct_names"], source="SPEC section 9.4, prediction", predicted=EIGHT)
+
+status_case("9.4", 5, "ring_red", "I is the same as n3", "independent",
+            source="SPEC section 9.4, prediction",
+            predicted="in ring_red, \"I is the same as n3\" is independent in the default space")
+
+RING_RED_CANDIDATES = ("distinct_names", "i_lives_in_one_house", "one_resident_each",
+                       "one_colour_each", "i_is_a_resident", "myhouse_is_a_house")
+RING_RED_PREDICTED = [
+    ("distinct_names", "i_is_a_resident", "i_lives_in_one_house", "one_colour_each"),
+    ("distinct_names", "myhouse_is_a_house", "one_colour_each", "one_resident_each"),
+]
+
+
+def _ring_red_search(candidates):
+    def compute(conventions):
+        outcome, smallest = smallest_combinations("ring_red", "I is the same as n3", candidates, conventions)
+        refuted = sorted(c for c, v in outcome.items() if "assumption refuted" in v)
+        smallest_refuted = [c for c in refuted if not any(set(d) < set(c) for d in refuted)]
+        return {
+            "answer": sorted(tuple(sorted(c)) for c in smallest),
+            "engine": "S", "cross_checked": False, "space": "each combination of the candidates",
+            "combinations_tried": len(outcome),
+            "derivable_under": [list(c) for c, v in outcome.items() if v == "derivable"],
+            "excluded_under": [list(c) for c, v in outcome.items() if v == "excluded"],
+            "smallest_refuted_combinations": [list(c) for c in smallest_refuted],
+        }
+    return compute
+
+
+add(id="9.4 ring_red: smallest combinations of the six candidate assumptions",
+    section="9.4", ruling=5, body="ring_red", space="each combination of the six candidates",
+    question="every smallest combination under which \"I is the same as n3\" is derivable",
+    expected=sorted(RING_RED_PREDICTED), compute=_ring_red_search(RING_RED_CANDIDATES),
+    source="SPEC section 9.4, prediction",
+    predicted="two smallest combinations make \"I is the same as n3\" derivable in ring_red: "
+              "(distinct_names, one_colour_each, myhouse_is_a_house, one_resident_each) and "
+              "(distinct_names, one_colour_each, i_is_a_resident, i_lives_in_one_house)",
+    discrepancy="D4", fails=True)
+
+RING_RED_VARIANT = ("distinct_names_except_first_person",) + RING_RED_CANDIDATES[1:]
+add(id="9.4 ring_red: smallest combinations, with distinct_names leaving out I and myhouse",
+    section="9.4", ruling=5, body="ring_red",
+    space="each combination of the candidates, distinct_names replaced by distinct_names_except_first_person",
+    question="every smallest combination under which \"I is the same as n3\" is derivable",
+    expected=sorted(tuple(sorted("distinct_names_except_first_person" if n == "distinct_names" else n
+                                 for n in combo)) for combo in RING_RED_PREDICTED),
+    compute=_ring_red_search(RING_RED_VARIANT),
+    source="the prediction of SPEC section 9.4, read with a weaker assumption (see D4)",
+    supplementary=True)
+
+status_case("9.4", 5, "ana_ben_stated", "I is the same as Ana", "derivable",
+            table_row=f"{T5}: \"Ana lives in house 1. Ben lives in house 2. I am Ana.\"")
+status_case("9.4", 5, "ana_ben_tea", "I is the same as Ana", "independent",
+            table_row=f"{T5}: \"Ana lives in house 1, which is red. Ben lives in house 2, which is white. I like tea.\"")
+status_case("9.4", 5, "ana_ben_tea", "I is the same as Ben", "independent")
+status_case("9.4", 5, "ana_ben_uneven", "I is the same as Ana", "independent")
+status_case("9.4", 5, "ana_ben_uneven", "I is the same as Ben", "independent")
+
+status_case("9.4", 6, "two_gods", "g1 is the same as g2", "excluded",
+            table_row=f"{T6}: Two gods, each on a mountain the other is not on (they are two)")
+status_case("9.4", 5, "two_gods", "I is the same as g1", "independent",
+            table_row=f"{T5}: Two gods who know everything about their world")
+status_case("9.4", 5, "two_gods", "I is the same as g2", "independent")
+
+status_case("9.4", 6, "luna", "there are at least 1 dog", "derivable")
+status_case("9.4", 6, "luna", "there are at least 2 dog", "independent")
+status_case("9.4", 6, "luna", "there are at least 2 dog", "derivable", space=["distinct_names"])
+status_case("9.4", 6, "luna", "there are at least 5 dog", "independent")
+status_case("9.4", 6, "luna", "there are at least 5 dog", "independent", space=["distinct_names"])
+status_case("9.4", 6, "luna", "there are at least 2 dog", "derivable",
+            add_lines=["there are at least 2 dog ."],
+            table_row=f"{T6}: \"Two dogs came in.\" (the record states the number)")
+status_case("9.4", 6, "rex_merged", "there are at least 2 dog", "independent",
+            source="decided table under ruling 6", supplementary=True,
+            table_row=f"{T6}: \"Rex is a dog. Rex barks.\" How many dogs there are that the records never mention")
+
+
+# ----------------------------------------------------------------------------
+# 9.7 Ruling 9 (statuses and conflict; may-items, join and apart further down)
+# ----------------------------------------------------------------------------
+
+T9 = "ruling 9 table"
+conflict_case("9.7", 9, "fable", "conflict",
+              table_row=f"{T9}: A fable in which a dog talks and a zoology that states that no dog talks (two worlds)")
+conflict_case("9.7", 9, "bite_not", "no conflict",
+              table_row=f"{T9}: Dogs that bite and dogs that do not, in one body (no conflict)")
+status_case("9.7", 9, "bite_not", "every dog bit Bill", "independent",
+            table_row=f"{T9}: Dogs that bite and dogs that do not (\"every dog bites\" was never derivable)")
+status_case("9.7", 9, "rex_merged", "Rex bornin Chillan", "derivable",
+            table_row=f"{T9}: Two dogs both written \"Rex\" (one element with both histories)")
+status_case("9.7", 9, "rex_merged", "Rex diedin Lima", "derivable")
+status_case("9.7", 9, "rex_apart", "d1 diedin Lima", "independent",
+            table_row=f"{T9}: Two dogs both written \"Rex\" (unless a record states that they are two)")
+status_case("9.7", 9, "rex_apart", "d1 is the same as d2", "excluded")

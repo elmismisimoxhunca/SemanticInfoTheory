@@ -1,0 +1,5 @@
+#name distinct_names_except_first_person
+#statement Different element tokens are different elements, except that `I` and `myhouse` are left open: each may be the same as another element.
+# Generated per body: the tokens listed are the element tokens of the body
+# that stand for a member, without `I` and `myhouse`.
+#all_different {tokens}
