@@ -347,6 +347,14 @@ theorem reopened_though_every_largest_agreeing_set_settles :
 
 /-! ### An infinite body with no largest agreeing set -/
 
+/-- A checked remark for the report: C3 needs a space that has a structure. In
+the space with no structure no set of records agrees, so a body has no largest
+agreeing set, and every item is both derivable and excluded under conflict. -/
+theorem statuses_under_conflict_collapse_in_empty_space (B : F.Body) (i : F.Item) :
+    F.DerivableUnderConflict (∅ : F.Space) B i ∧
+      F.ExcludedUnderConflict (∅ : F.Space) B i := by
+  constructor <;> intro A hA <;> exact absurd hA.agrees.nonempty Set.not_nonempty_empty
+
 /-- A frame used for the checked example below. Its structures are the natural
 numbers. The record numbered `n`, and the item numbered `n`, hold in the
 structure `M` when `n ≤ M`. -/

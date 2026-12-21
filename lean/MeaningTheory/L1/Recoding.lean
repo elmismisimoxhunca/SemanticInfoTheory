@@ -111,6 +111,8 @@ def Structure.recodeEquiv (e : T ≃ T') : Structure T ≃ Structure T' where
   left_inv := Structure.recode_symm_recode e
   right_inv := Structure.recode_recode_symm e
 
+/-- The correspondence of structures sends a structure to the structure read
+through the exchange. -/
 @[simp] theorem Structure.recodeEquiv_apply (e : T ≃ T') (M : Structure T) :
     Structure.recodeEquiv e M = M.recode e := rfl
 
@@ -125,12 +127,15 @@ def tokenRecoding (e : T ≃ T') : Recoding (frame T) (frame T') where
   recHolds_iff r M := Record.holdsIn_map_recode e r M
   itemHolds_iff i M := Record.holdsIn_map_recode e i M
 
+/-- The counterpart of a record is the record with each token replaced. -/
 @[simp] theorem tokenRecoding_recMap (e : T ≃ T') (r : Record T) :
     (tokenRecoding e).recMap r = r.map e := rfl
 
+/-- The counterpart of an item is the item with each token replaced. -/
 @[simp] theorem tokenRecoding_itemMap (e : T ≃ T') (i : Record T) :
     (tokenRecoding e).itemMap i = i.map e := rfl
 
+/-- The counterpart of a structure is the structure read through the exchange. -/
 @[simp] theorem tokenRecoding_strMap (e : T ≃ T') (M : Structure T) :
     (tokenRecoding e).strMap M = M.recode e := rfl
 
@@ -169,6 +174,35 @@ theorem F2_statuses_under_conflict_unchanged_by_recoding (e : T ≃ T')
         (frame T).IndependentUnderConflict (defaultSpace T) B i) :=
   ((tokenRecoding e).E2_recoding_preserves_conflict
     (F2_exchange_of_tokens_maps_default_space e) B).2.2 i
+
+/-- The recoding given by a one-to-one exchange of tokens maps the space under
+a named assumption onto the space under the recoded assumption. -/
+theorem recode_image_assumedSpace_eq (e : T ≃ T') (A : Set (Record T)) :
+    (tokenRecoding e).strMap '' assumedSpace A = assumedSpace (Record.map e '' A) := by
+  apply Set.Subset.antisymm
+  · rintro _ ⟨M, hM, rfl⟩
+    exact ((tokenRecoding e).fits_iff M A).mpr hM
+  · intro N hN
+    refine ⟨N.recode e.symm, ?_, Structure.recode_recode_symm e N⟩
+    have h := (tokenRecoding e).fits_iff (N.recode e.symm) A
+    rw [tokenRecoding_strMap, Structure.recode_recode_symm] at h
+    exact h.mp hN
+
+/-- The companion to F2 for a named assumption: statuses under an assumption
+are unchanged when the body, the item and the assumption are recoded
+together. This is E1 applied to the same recoding. -/
+theorem F2_statuses_under_assumption_unchanged_by_recoding (e : T ≃ T')
+    (A B : Set (Record T)) (i : Record T) :
+    ((frame T').Derivable (assumedSpace (Record.map e '' A)) (Record.map e '' B)
+          (i.map e) ↔
+        (frame T).Derivable (assumedSpace A) B i) ∧
+      ((frame T').Excluded (assumedSpace (Record.map e '' A)) (Record.map e '' B)
+          (i.map e) ↔
+        (frame T).Excluded (assumedSpace A) B i) ∧
+      ((frame T').Independent (assumedSpace (Record.map e '' A)) (Record.map e '' B)
+          (i.map e) ↔
+        (frame T).Independent (assumedSpace A) B i) :=
+  (tokenRecoding e).E1_recoding_preserves_statuses (recode_image_assumedSpace_eq e A) B i
 
 end L1
 

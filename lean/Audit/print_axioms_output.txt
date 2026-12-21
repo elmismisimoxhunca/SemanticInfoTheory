@@ -1,0 +1,132 @@
+'MeaningTheory.Frame.A1_one_status_and_only_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.Frame.A2_without_agreement_statuses_collapse' does not depend on any axioms
+'MeaningTheory.Frame.A3_stated_item_is_derivable' does not depend on any axioms
+'MeaningTheory.Frame.B1_settled_stays_settled' does not depend on any axioms
+'MeaningTheory.Frame.B1_settled_keeps_status' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.Frame.B1_only_independent_can_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.Frame.B2_narrower_space_settles_more' does not depend on any axioms
+'MeaningTheory.Frame.B2_settled_keeps_status' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.Frame.B3_new_record_settles_open_item' does not depend on any axioms
+'MeaningTheory.Frame.B4_status_under_assumption_lasts_only_while_records_fit' does not depend on any axioms
+'MeaningTheory.Frame.C1_agreeing_subset_in_largest_agreeing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.Frame.C1_largest_agreeing_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.Frame.C2_with_agreement_conflict_statuses_are_plain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MeaningTheory.Frame.C3_one_status_and_only_one_under_conflict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MeaningTheory.Frame.C4_reopened_never_reversed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.Frame.C5_untouched_by_conflict_stays_derivable' does not depend on any axioms
+'MeaningTheory.Frame.D1_nothing_independent_with_a_guarantee' does not depend on any axioms
+'MeaningTheory.Recoding.E1_recoding_preserves_statuses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.Recoding.E2_recoding_preserves_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.Recoding.E3_symmetry_preserves_statuses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.F1_R1_belongs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.F1_R2_occurs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.F1_R3_notBelongs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.F1_R3_notOccurs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.F1_R4_everyOccurs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.F1_R4_everyBelongs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.F1_R4_noOccurs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.F1_R4_noBelongs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.F1_R5_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.F1_R5_notSame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.F1_R6_atLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.F1_R6_atMost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.F1_R7_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.F1_R7_never' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.tokenRecoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.F2_exchange_of_tokens_maps_default_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.F2_statuses_unchanged_by_recoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.F3_token_symmetry_is_frame_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.F3_token_symmetry_is_frame_symmetry_under_assumption' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MeaningTheory.L1.F4_whom_I_names_same_status' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.F4_whom_I_names_not_derivable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.F5_counterpart_not_fixed' depends on axioms: [propext, Quot.sound]
+'MeaningTheory.L1.G1_core_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.G2_copies_change_nothing_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.G3_plain_records_do_not_bound_number_from_above' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MeaningTheory.L1.G4_merging' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.G5_plain_records_tell_tokens_apart_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.G5_at_least_derivable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.G5_plain_records_do_not_settle_number_from_below' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MeaningTheory.L1.Examples.H1_luna_barks_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.Examples.H1_every_dog_barks_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.Examples.H1_at_least_one_dog_derivable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.Examples.H1_at_least_two_dogs_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.Examples.H2_gods_are_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.Examples.H2_I_is_g1_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.Examples.H2_I_is_g2_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.Examples.H2_exchange_is_token_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.Examples.H2_exchange_is_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.Examples.H3_I_is_Ana_derivable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.Examples.H3_I_is_Ana_derivable_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.Examples.H4_genoveva_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.Examples.H4_genovevaFull_does_not_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.Examples.H4_largest_agreeing_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.Examples.H4_at_least_one_planet_derivable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.Examples.H4_seen_in_1697_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.Examples.H4_seen_in_1781_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.Examples.H4_planets_are_one_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.Frame.independent_iff_not_settled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.Frame.not_agrees_of_derivable_of_excluded' does not depend on any axioms
+'MeaningTheory.Frame.derivable_insert_of_states' does not depend on any axioms
+'MeaningTheory.Frame.B3_new_record_settles_open_item_of_agrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MeaningTheory.Frame.excluded_insert_of_item_fails_under_record' does not depend on any axioms
+'MeaningTheory.Frame.largestAgreeing_iff_no_record_can_be_added' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MeaningTheory.Frame.reopened_iff_of_derivable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.Frame.reopened_iff_of_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.Frame.C5_untouched_by_conflict_stays_excluded' does not depend on any axioms
+'MeaningTheory.Frame.reopened_though_every_largest_agreeing_set_settles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MeaningTheory.Frame.infinite_body_with_no_largest_agreeing_set' does not depend on any axioms
+'MeaningTheory.Frame.limit_for_rule_placed_in_a_structure' does not depend on any axioms
+'MeaningTheory.Frame.guaranteed_answer_exists_iff_settled' does not depend on any axioms
+'MeaningTheory.Frame.independent_iff_no_guaranteed_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.Recoding.E3_symmetry_preserves_statuses_under_conflict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MeaningTheory.L1.F2_statuses_under_conflict_unchanged_by_recoding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MeaningTheory.L1.F4_whom_I_names_default' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.counterpart_fixed_iff_no_symmetry_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.atMost_iff_not_atLeast_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.agrees_assumedSpace_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.copies_change_nothing_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.Structure.withCopies_notToldApart' does not depend on any axioms
+'MeaningTheory.L1.Examples.no_rule_obtains_luna_barks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.Examples.luna_barks_derivable_once_stated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.Examples.luna_does_not_bound_the_dogs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.Examples.luna_does_not_tell_rex_from_fido' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.Examples.B4_in_L1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.Frame.statuses_under_conflict_collapse_in_empty_space' does not depend on any axioms
+'MeaningTheory.L1.F2_statuses_under_assumption_unchanged_by_recoding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MeaningTheory.L1.Examples.symmetry_with_both_items_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.Examples.seen_in_1697_excluded_where_left_out' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MeaningTheory.L1.Examples.planets_are_two_where_anchor_left_out' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MeaningTheory.L1.Examples.genovevaFull_commonRecords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeaningTheory.L1.Examples.oneDogOnly_not_plain' depends on axioms: [propext, Quot.sound]
+'MeaningTheory.L1.Examples.a_rule_with_sameness_bounds_number' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+declarations checked: 796; resting on anything else: 0 []

@@ -42,21 +42,8 @@ themselves maps the space under that assumption onto itself. -/
 theorem recode_image_assumedSpace {π : Equiv.Perm T} {A : Set (Record T)}
     (hA : IsTokenSymmetry π A) :
     (tokenRecoding π).strMap '' assumedSpace A = assumedSpace A := by
-  have hfits : ∀ M : Structure T,
-      (frame T).Fits (M.recode π) A ↔ (frame T).Fits M A := by
-    intro M
-    have h := (tokenRecoding π).fits_iff M A
-    have hA' : (tokenRecoding π).recMap '' A = A := hA
-    rw [hA'] at h
-    exact h
-  apply Set.Subset.antisymm
-  · rintro _ ⟨M, hM, rfl⟩
-    exact (hfits M).mpr hM
-  · intro N hN
-    refine ⟨N.recode π.symm, ?_, Structure.recode_recode_symm π N⟩
-    have h := hfits (N.recode π.symm)
-    rw [Structure.recode_recode_symm] at h
-    exact h.mp hN
+  have hA' : Record.map π '' A = A := hA
+  rw [recode_image_assumedSpace_eq, hA']
 
 /-- **F3, second part.** If the exchange also maps the records of a named
 assumption onto themselves, it is a symmetry of the body in the assumed space. -/

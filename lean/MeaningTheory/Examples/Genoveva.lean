@@ -58,30 +58,38 @@ def genovevaFull : Set (Record String) :=
 
 /-! ### What each record says of a structure -/
 
+/-- The record "`P1` belongs to planet" read in a structure (form R1). -/
 @[simp] theorem p1IsPlanet_holdsIn (M : Structure String) :
     p1IsPlanet.HoldsIn M ↔ M.belongs (M.standsFor "P1") (M.standsFor "planet") :=
   F1_R1_belongs M _ _
 
+/-- The record "`P2` belongs to planet" read in a structure (form R1). -/
 @[simp] theorem p2IsPlanet_holdsIn (M : Structure String) :
     p2IsPlanet.HoldsIn M ↔ M.belongs (M.standsFor "P2") (M.standsFor "planet") :=
   F1_R1_belongs M _ _
 
+/-- The novel's record read in a structure (form R2). -/
 @[simp] theorem seenIn1697_holdsIn (M : Structure String) :
     seenIn1697.HoldsIn M ↔ M.rel "firstseen" [M.standsFor "P1", M.standsFor "y1697"] :=
   F1_R2_occurs M _ _
 
+/-- The astronomers' record read in a structure (form R2). -/
 @[simp] theorem seenIn1781_holdsIn (M : Structure String) :
     seenIn1781.HoldsIn M ↔ M.rel "firstseen" [M.standsFor "P2", M.standsFor "y1781"] :=
   F1_R2_occurs M _ _
 
+/-- The anchor read in a structure (form R5): the two tokens stand for the same member. -/
 @[simp] theorem anchor_holdsIn (M : Structure String) :
     anchor.HoldsIn M ↔ M.standsFor "P1" = M.standsFor "P2" :=
   F1_R5_same M _ _
 
+/-- The record that the two years are two, read in a structure (form R5). -/
 @[simp] theorem yearsAreTwo_holdsIn (M : Structure String) :
     yearsAreTwo.HoldsIn M ↔ M.standsFor "y1697" ≠ M.standsFor "y1781" :=
   F1_R5_notSame M _ _
 
+/-- The record that a first sighting has one year only, read in a structure
+(form R7): no member is first seen in two different years. -/
 @[simp] theorem oneYearOnly_holdsIn (M : Structure String) :
     oneYearOnly.HoldsIn M ↔
       ∀ p y z : M.Member, M.rel "firstseen" [p, y] → M.rel "firstseen" [p, z] → y = z := by
@@ -197,18 +205,26 @@ abbrev seenInBothYears : Structure String where
   belongs _ _ := True
   rel _ _ := True
 
+/-- The structure `seenOnlyIn1781` fits the full body without the novel's sighting. -/
 theorem seenOnlyIn1781_fits : (frame String).Fits seenOnlyIn1781 withoutSeenIn1697 := by
   simp [Frame.Fits, withoutSeenIn1697]
 
+/-- The structure `seenOnlyIn1697` fits the full body without the astronomers'
+sighting. -/
 theorem seenOnlyIn1697_fits : (frame String).Fits seenOnlyIn1697 withoutSeenIn1781 := by
   simp [Frame.Fits, withoutSeenIn1781]
 
+/-- The structure `twoPlanets` fits the full body without the anchor. -/
 theorem twoPlanets_fits : (frame String).Fits twoPlanets withoutAnchor := by
   simp [Frame.Fits, withoutAnchor]
 
+/-- The structure `seenInBothYears` fits the full body without the record that a
+first sighting has one year only. -/
 theorem seenInBothYears_fits : (frame String).Fits seenInBothYears withoutOneYearOnly := by
   simp [Frame.Fits, withoutOneYearOnly]
 
+/-- The structure with one member fits the full body without the record that the
+two years are two. -/
 theorem oneMember_fits_withoutYearsAreTwo :
     (frame String).Fits oneMember withoutYearsAreTwo := by
   simp [Frame.Fits, withoutYearsAreTwo]
@@ -233,6 +249,8 @@ theorem largestAgreeing_of_leaves_out {A : Set (Record String)} {r : Record Stri
     exact Set.insert_subset hx hAA'
   · exact hxA
 
+/-- The full body without the novel's sighting is a largest agreeing set
+(clause 1.9). -/
 theorem withoutSeenIn1697_largest :
     (frame String).LargestAgreeing (defaultSpace String) genovevaFull withoutSeenIn1697 := by
   refine largestAgreeing_of_leaves_out (r := seenIn1697) ?_
@@ -244,6 +262,8 @@ theorem withoutSeenIn1697_largest :
   · ext x; simp only [withoutSeenIn1697, genovevaFull, Set.mem_insert_iff,
       Set.mem_singleton_iff]; tauto
 
+/-- The full body without the astronomers' sighting is a largest agreeing set
+(clause 1.9). -/
 theorem withoutSeenIn1781_largest :
     (frame String).LargestAgreeing (defaultSpace String) genovevaFull withoutSeenIn1781 := by
   refine largestAgreeing_of_leaves_out (r := seenIn1781) ?_
@@ -255,6 +275,7 @@ theorem withoutSeenIn1781_largest :
   · ext x; simp only [withoutSeenIn1781, genovevaFull, Set.mem_insert_iff,
       Set.mem_singleton_iff]; tauto
 
+/-- The full body without the anchor is a largest agreeing set (clause 1.9). -/
 theorem withoutAnchor_largest :
     (frame String).LargestAgreeing (defaultSpace String) genovevaFull withoutAnchor := by
   refine largestAgreeing_of_leaves_out (r := anchor) ?_
@@ -266,6 +287,8 @@ theorem withoutAnchor_largest :
   · ext x; simp only [withoutAnchor, genovevaFull, Set.mem_insert_iff,
       Set.mem_singleton_iff]; tauto
 
+/-- The full body without the record that a first sighting has one year only is
+a largest agreeing set (clause 1.9). -/
 theorem withoutOneYearOnly_largest :
     (frame String).LargestAgreeing (defaultSpace String) genovevaFull withoutOneYearOnly := by
   refine largestAgreeing_of_leaves_out (r := oneYearOnly) ?_
@@ -277,6 +300,8 @@ theorem withoutOneYearOnly_largest :
   · ext x; simp only [withoutOneYearOnly, genovevaFull, Set.mem_insert_iff,
       Set.mem_singleton_iff]; tauto
 
+/-- The full body without the record that the two years are two is a largest
+agreeing set (clause 1.9). -/
 theorem withoutYearsAreTwo_largest :
     (frame String).LargestAgreeing (defaultSpace String) genovevaFull withoutYearsAreTwo := by
   refine largestAgreeing_of_leaves_out (r := yearsAreTwo) ?_
@@ -422,6 +447,68 @@ theorem H4_planets_are_one_independent :
     have h := he _ withoutSeenIn1697_largest seenOnlyIn1781 (mem_defaultSpace _)
       seenOnlyIn1781_fits
     simp at h
+
+/-! ### What each world settles
+
+Two checked remarks for the report. A largest agreeing set that leaves a record
+out does more than lack it: it excludes it. -/
+
+/-- In the world that leaves out the novel's sighting, "`P1` firstseen
+`y1697`" is excluded. The other four worlds hold it as a record. So every
+largest agreeing set settles this item, and it is independent under conflict
+because they settle it in opposite ways. -/
+theorem seen_in_1697_excluded_where_left_out :
+    (frame String).Excluded (defaultSpace String) withoutSeenIn1697 seenIn1697 := by
+  rw [excluded_default_iff]
+  intro M hM h
+  exact genoveva_conflict M h (hM seenIn1781 (by simp [withoutSeenIn1697]))
+    (hM anchor (by simp [withoutSeenIn1697]))
+    (hM oneYearOnly (by simp [withoutSeenIn1697]))
+    (hM yearsAreTwo (by simp [withoutSeenIn1697]))
+
+/-- In the world that leaves out the anchor, "`P1` is the same as `P2`" is
+excluded: there the two planets are two. -/
+theorem planets_are_two_where_anchor_left_out :
+    (frame String).Excluded (defaultSpace String) withoutAnchor anchor := by
+  rw [excluded_default_iff]
+  intro M hM h
+  exact genoveva_conflict M (hM seenIn1697 (by simp [withoutAnchor]))
+    (hM seenIn1781 (by simp [withoutAnchor])) h
+    (hM oneYearOnly (by simp [withoutAnchor]))
+    (hM yearsAreTwo (by simp [withoutAnchor]))
+
+/-- The records the conflict does not touch are the two that say `P1` and `P2`
+are planets (clause 1.9; C5). -/
+theorem genovevaFull_commonRecords :
+    (frame String).commonRecords (defaultSpace String) genovevaFull =
+      {p1IsPlanet, p2IsPlanet} := by
+  ext r
+  constructor
+  · rintro ⟨-, hr⟩
+    have h1 := hr _ withoutSeenIn1697_largest
+    have h2 := hr _ withoutSeenIn1781_largest
+    have h3 := hr _ withoutAnchor_largest
+    have h4 := hr _ withoutOneYearOnly_largest
+    have h5 := hr _ withoutYearsAreTwo_largest
+    simp only [withoutSeenIn1697, withoutSeenIn1781, withoutAnchor, withoutOneYearOnly,
+      withoutYearsAreTwo, Set.mem_insert_iff, Set.mem_singleton_iff] at h1 h2 h3 h4 h5
+    simp only [Set.mem_insert_iff, Set.mem_singleton_iff]
+    rcases h1 with rfl | rfl | rfl | rfl | rfl | rfl
+    · exact Or.inl rfl
+    · exact Or.inr rfl
+    · rcases h2 with h | h | h | h | h | h <;> exact absurd h (by decide)
+    · rcases h3 with h | h | h | h | h | h <;> exact absurd h (by decide)
+    · rcases h4 with h | h | h | h | h | h <;> exact absurd h (by decide)
+    · rcases h5 with h | h | h | h | h | h <;> exact absurd h (by decide)
+  · intro hr
+    simp only [Set.mem_insert_iff, Set.mem_singleton_iff] at hr
+    refine ⟨?_, ?_⟩
+    · rcases hr with rfl | rfl <;> simp [genovevaFull]
+    · intro A hA
+      rcases (H4_largest_agreeing_sets A).mp hA with rfl | rfl | rfl | rfl | rfl <;>
+        rcases hr with rfl | rfl <;>
+        simp [withoutSeenIn1697, withoutSeenIn1781, withoutAnchor, withoutOneYearOnly,
+          withoutYearsAreTwo]
 
 end Examples
 

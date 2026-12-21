@@ -56,10 +56,12 @@ abbrev lunaSilent : Structure String where
   belongs _ _ := True
   rel _ l := l = [0]
 
+/-- The structure with one member fits the body `luna` (clause 1.2). -/
 theorem oneMember_fits_luna : (frame String).Fits oneMember luna := by
   rw [fits_luna_iff]
   simp
 
+/-- The structure in which Luna does not bark fits the body `luna` (clause 1.2). -/
 theorem lunaSilent_fits_luna : (frame String).Fits lunaSilent luna := by
   rw [fits_luna_iff]
   simp [lunaSilent]

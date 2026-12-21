@@ -19,3 +19,4 @@ import MeaningTheory.Examples.TwoGods
 import MeaningTheory.Examples.AnaBen
 import MeaningTheory.Examples.Genoveva
 import MeaningTheory.Examples.Assumption
+import MeaningTheory.Examples.Number

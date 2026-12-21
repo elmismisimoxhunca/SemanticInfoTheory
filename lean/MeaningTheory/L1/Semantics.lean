@@ -18,7 +18,13 @@ belonging relation between members; and, for each token used as a relation
 word, which lists of members stand in it.
 
 Two tokens may stand for the same member (clause 6.2), and there may be
-members no token stands for (clause 1.10). -/
+members no token stands for (clause 1.10).
+
+Two choices are made here that neither the clauses nor the briefs make. Both
+are listed in `REPORT.md`, section 6.
+* Choice 1: the members form a type of the lowest universe, `Type`.
+* Choice 2: no number of participants is declared for a relation word. A
+  relation word is given a set of lists of members of any length. -/
 structure Structure (T : Type) where
   /-- The members. -/
   Member : Type
@@ -40,15 +46,20 @@ def Structure.value (M : Structure T) (v : ℕ → M.Member) : Term T → M.Memb
   | .tok t => M.standsFor t
   | .var n => v n
 
+/-- A token stands for the member the structure gives it. -/
 @[simp] theorem Structure.value_tok (M : Structure T) (v : ℕ → M.Member) (t : T) :
     M.value v (.tok t) = M.standsFor t := rfl
 
+/-- A variable stands for the member chosen for it. -/
 @[simp] theorem Structure.value_var (M : Structure T) (v : ℕ → M.Member) (n : ℕ) :
     M.value v (.var n) = v n := rfl
 
+/-- On tokens, what a term stands for does not depend on the choice of members
+for the variables. -/
 @[simp] theorem Structure.value_comp_tok (M : Structure T) (v : ℕ → M.Member) :
     M.value v ∘ Term.tok = M.standsFor := rfl
 
+/-- A list of tokens stands for the list of the members they stand for. -/
 @[simp] theorem Structure.map_value_map_tok (M : Structure T) (v : ℕ → M.Member)
     (ps : List T) : (ps.map Term.tok).map (M.value v) = ps.map M.standsFor := by
   rw [List.map_map, Structure.value_comp_tok]
@@ -76,19 +87,26 @@ def Record.HoldsIn (M : Structure T) : Record T → Prop
   | .atLeast n K => ∃ s : Finset M.Member, s.card = n ∧ ∀ m ∈ s, M.belongs m (M.standsFor K)
   | .atMost n K => ∀ s : Finset M.Member, (∀ m ∈ s, M.belongs m (M.standsFor K)) → s.card ≤ n
 
+/-- A belonging atom holds when the member the first term stands for belongs to
+the member the second stands for. -/
 @[simp] theorem Atom.holdsIn_belongs (M : Structure T) (v : ℕ → M.Member) (x k : Term T) :
     (Atom.belongs x k).HoldsIn M v ↔ M.belongs (M.value v x) (M.value v k) := Iff.rfl
 
+/-- A relation atom holds when the list of members its terms stand for is in the
+set for the relation word. -/
 @[simp] theorem Atom.holdsIn_rel (M : Structure T) (v : ℕ → M.Member) (V : T)
     (args : List (Term T)) :
     (Atom.rel V args).HoldsIn M v ↔ M.rel V (args.map (M.value v)) := Iff.rfl
 
+/-- A sameness atom holds when the two terms stand for the same member. -/
 @[simp] theorem Atom.holdsIn_same (M : Structure T) (v : ℕ → M.Member) (x y : Term T) :
     (Atom.same x y).HoldsIn M v ↔ M.value v x = M.value v y := Iff.rfl
 
+/-- A literal that is an atom holds when the atom holds. -/
 @[simp] theorem Literal.holdsIn_atom (M : Structure T) (v : ℕ → M.Member) (a : Atom T) :
     (Literal.atom a).HoldsIn M v ↔ a.HoldsIn M v := Iff.rfl
 
+/-- A denial holds when its atom fails. -/
 @[simp] theorem Literal.holdsIn_denial (M : Structure T) (v : ℕ → M.Member) (a : Atom T) :
     (Literal.denial a).HoldsIn M v ↔ ¬ a.HoldsIn M v := Iff.rfl
 
@@ -300,9 +318,13 @@ abbrev frame (T : Type) : Frame.{1, 0, 0} where
   recHolds r M := r.HoldsIn M
   itemHolds i M := i.HoldsIn M
 
+/-- In the L1 frame, "the record holds in the structure" is the reading of
+`rung_one/SPEC.md`, section 6.1. -/
 @[simp] theorem frame_recHolds (r : Record T) (M : Structure T) :
     (frame T).recHolds r M ↔ r.HoldsIn M := Iff.rfl
 
+/-- In the L1 frame, "the item holds in the structure" is the same reading, since
+items are records. -/
 @[simp] theorem frame_itemHolds (i : Record T) (M : Structure T) :
     (frame T).itemHolds i M ↔ i.HoldsIn M := Iff.rfl
 
@@ -310,6 +332,7 @@ abbrev frame (T : Type) : Frame.{1, 0, 0} where
 no law that the records do not state. -/
 def defaultSpace (T : Type) : (frame T).Space := Set.univ
 
+/-- Every L1 structure is in the default space (clause 1.5). -/
 @[simp] theorem mem_defaultSpace (M : Structure T) : M ∈ defaultSpace T :=
   Set.mem_univ M
 
@@ -319,6 +342,8 @@ which those records hold. -/
 def assumedSpace (A : Set (Record T)) : (frame T).Space :=
   {M | (frame T).Fits M A}
 
+/-- A structure is in the space under an assumption exactly when the
+assumption's records hold in it. -/
 @[simp] theorem mem_assumedSpace (A : Set (Record T)) (M : Structure T) :
     M ∈ assumedSpace A ↔ (frame T).Fits M A := Iff.rfl
 

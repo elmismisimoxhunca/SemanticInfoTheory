@@ -54,10 +54,12 @@ abbrev iAmSecondGod : Structure String where
   belongs _ _ := True
   rel _ l := l = [0, 0] ∨ l = [1, 1]
 
+/-- The structure in which "I" names the first god fits the body `two_gods`. -/
 theorem iAmFirstGod_fits : (frame String).Fits iAmFirstGod twoGods := by
   rw [fits_twoGods_iff]
   simp
 
+/-- The structure in which "I" names the second god fits the body `two_gods`. -/
 theorem iAmSecondGod_fits : (frame String).Fits iAmSecondGod twoGods := by
   rw [fits_twoGods_iff]
   simp
@@ -118,6 +120,72 @@ theorem H2_I_is_g2_independent :
     (frame String).Independent (defaultSpace String) twoGods (same "I" "g2") :=
   (F4_whom_I_names_same_status H2_exchange_is_symmetry (I := "I") (a := "g1") (b := "g2")
     (by decide) (by decide)).2.2.mp H2_I_is_g1_independent
+
+/-! ### A symmetry does not force independence
+
+A checked example for the report. Clause 5.2 says the records leave whom "I"
+names open among elements that a symmetry exchanges. F4 gives that the two
+items have the same status and that neither is derivable. The shared status
+need not be "independent": here it is "excluded". -/
+
+/-- The body `two_gods` with two further records: "`I` is not the same as
+`g1`" and "`I` is not the same as `g2`". -/
+def twoGodsAndAThird : Set (Record String) :=
+  {belongs "g1" "god", belongs "g2" "god", belongs "I" "god",
+   occurs "on" ["g1", "m1"], notOccurs "on" ["g1", "m2"],
+   occurs "on" ["g2", "m2"], notOccurs "on" ["g2", "m1"],
+   notSame "I" "g1", notSame "I" "g2"}
+
+/-- Three members, `0`, `1` and `2`. The tokens `g2` and `m2` stand for `1`,
+the token `I` for `2`, and every other token for `0`. Here "I" names a third
+god. -/
+abbrev iAmAThirdGod : Structure String where
+  Member := Fin 3
+  nonempty := ⟨0⟩
+  standsFor t := if t = "g2" ∨ t = "m2" then 1 else if t = "I" then 2 else 0
+  belongs _ _ := True
+  rel _ l := l = [0, 0] ∨ l = [1, 1]
+
+/-- The exchange of the two gods is still a symmetry of the enlarged body; the
+body agrees; and "`I` is the same as `g1`" and "`I` is the same as `g2`" are
+both excluded. So the status that a symmetry makes two such items share can be
+"excluded". -/
+theorem symmetry_with_both_items_excluded :
+    IsTokenSymmetry exchangeGods twoGodsAndAThird ∧
+      (frame String).Agrees (defaultSpace String) twoGodsAndAThird ∧
+      (frame String).Excluded (defaultSpace String) twoGodsAndAThird (same "I" "g1") ∧
+      (frame String).Excluded (defaultSpace String) twoGodsAndAThird (same "I" "g2") := by
+  refine ⟨?_, ⟨iAmAThirdGod, mem_defaultSpace _, ?_⟩, ?_, ?_⟩
+  · unfold IsTokenSymmetry twoGodsAndAThird
+    simp only [Set.image_insert_eq, Set.image_singleton, map_belongs, map_occurs,
+      map_notOccurs, map_notSame, List.map_cons, List.map_nil]
+    have hg1 : exchangeGods "g1" = "g2" := by decide
+    have hg2 : exchangeGods "g2" = "g1" := by decide
+    have hm1 : exchangeGods "m1" = "m2" := by decide
+    have hm2 : exchangeGods "m2" = "m1" := by decide
+    have hI : exchangeGods "I" = "I" := by decide
+    have hgod : exchangeGods "god" = "god" := by decide
+    have hon : exchangeGods "on" = "on" := by decide
+    rw [hg1, hg2, hm1, hm2, hI, hgod, hon]
+    ext r
+    simp only [Set.mem_insert_iff, Set.mem_singleton_iff]
+    tauto
+  · simp [Frame.Fits, twoGodsAndAThird, F1_R1_belongs, F1_R2_occurs, F1_R3_notOccurs,
+      F1_R5_notSame]
+  · rw [excluded_default_iff]
+    intro M hM hsame
+    have hne : (notSame "I" "g1").HoldsIn M :=
+      hM (notSame "I" "g1") (by simp [twoGodsAndAThird])
+    rw [F1_R5_notSame] at hne
+    rw [F1_R5_same] at hsame
+    exact hne hsame
+  · rw [excluded_default_iff]
+    intro M hM hsame
+    have hne : (notSame "I" "g2").HoldsIn M :=
+      hM (notSame "I" "g2") (by simp [twoGodsAndAThird])
+    rw [F1_R5_notSame] at hne
+    rw [F1_R5_same] at hsame
+    exact hne hsame
 
 end Examples
 
