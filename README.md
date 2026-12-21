@@ -110,3 +110,7 @@ The launcher refuses to start if this workspace already has a live orchestrator.
 Raw/generated corpora and multi-gigabyte exact-count stores are not committed. They are machine-local because they are reproducible or redistribution-sensitive, and because stores are disposable execution state. Hashes, manifests, source provenance, sidecars, completed surfaces, and all analysis code are committed.
 
 No cross-track numerical comparison is valid: Track A uses alphabet 32 and Track B uses byte alphabet 256.
+
+## Licence
+
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0). See [`LICENSE`](LICENSE) and [`NOTICE.md`](NOTICE.md). Everything here is open, and what is built from it must be released on the same terms.
