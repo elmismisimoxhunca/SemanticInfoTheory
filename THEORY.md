@@ -82,7 +82,9 @@ Chillán is excluded, because the span does not contain Bill. The man reaches Ch
 - **Scope.** Rules stated outright in the records are the case in which no further assumption is needed. No universal principle of induction is adopted. The structure space of natural language is not known.
 - **Neptune:** derivable and stated in no record (Le Verrier, 1846).
 - Consistent structures are all alike: Gondor, Genoveva's New Granada and Herschel's England. Records conflict, and no record carries a mark of its own authority (the Library of Babel).
-- **The exact limit:** (1) nothing independent of the records can be obtained from them, although new records can move a structure from independent to derivable, as the Maiden's hair did; (2) self-location cannot be obtained from any records at all (Lewis's two gods; Perry). Only pointing supplies it.
+- **The exact limit.** Nothing independent in the structure space can be obtained from the records with a guarantee. New records can move an item from independent to derivable or excluded, as the Maiden's hair did.
+- **Self-location.** "I" is a name like any other. The records settle whom it names when every structure that fits them agrees, and leave it open otherwise. They always leave it open among elements that a symmetry of the body exchanges. There is one limit, and self-location is a case of it (Lewis's two gods).
+- **Pointing.** A record that states whom "I" names is a record like any other. Pointing remains what axiom 3 says: it supplies actuality.
 
 ## 7. Central claim
 
@@ -99,7 +101,7 @@ Text contains the structure it makes derivable.
 
 - **What a span means to a reader:** its content activated by a reader's storage. Text is inert without a reader, yet its content exists without one.
 - **Coherence:** the graded relation between a span and a reader's storage: full, partial, or none (noise).
-- **Pointing:** actuality and self-location.
+- **Pointing:** actuality (axiom 3). Self-location is treated in section 6, as a case of the limit.
 - **Understanding as felt:** a qualia, outside the theory. Learning and qualia are byproducts. The theory sits at Marr's first level.
 - **Reader's storage** (accepted definition): the structure a reader already holds, acquired from the records absorbed, against which a span coheres fully, partially, or not at all. It belongs to the reader, is built from records regardless of order, is held rather than merely available, and is neutral about actuality. It holds conflicts as conflicts and relabels without deleting. Two readers hold the same storage if they absorbed the same records and extracted the same structure from them.
 
@@ -124,6 +126,7 @@ Text contains the structure it makes derivable.
 - **18 December 2026. Ruling 2, what a span says, adopted by the owner** and entered in section 4: what follows from the body counts, a chain through an element outside the span is not a relation of the span, and naming does not make two elements one.
 - **18 December 2026. Clauses 1.10 and 1.11 of ruling 1 adopted by the owner** and entered in section 6: a structure may contain elements the records never mention, and a possibility passes through every kind the records state.
 - **21 December 2026. Ruling 4, on the claim about readers, adopted by the owner** and entered in sections 2 and 7: the theory states what records fix and what no reader can obtain from them; recoding changes nothing the records fix, and which element answers to which across two encodings is fixed only where no symmetry of the body moves it; that readers extract what the records fix belongs to the experimental programme. Open question 4 is answered.
+- **21 December 2026. Ruling 5, on the wording of the limit, adopted by the owner** and entered in section 6: nothing independent can be obtained from the records with a guarantee; "I" is a name like any other, and the records settle whom it names or leave it open by the same rule as for any item; there is one limit, and self-location is a case of it. The sentence that self-location cannot be obtained from any records at all is withdrawn. Pointing supplies actuality, as axiom 3 says.
 
 ## 10. Glossary and retired terms
 

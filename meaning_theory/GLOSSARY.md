@@ -63,6 +63,15 @@ These definitions were entered in section 6 of the theory file on 18 December 20
 
 Clause 4.2 uses "recoding" and "symmetry of the body" without defining them; their exact statement is deferred to the formal work. A proposed meaning for "symmetry" is listed below.
 
+## Adopted by ruling 5 (21 December 2026)
+
+| Term | Meaning | Clause |
+|---|---|---|
+| The limit | Nothing independent in the structure space can be obtained from the records with a guarantee. There is one limit | 5.1, 5.3 |
+| "I" | A name like any other, standing for every term by which the records speak from inside. The records settle whom it names when every structure that fits them agrees, and leave it open otherwise | 5.2 |
+| Self-location | Whom "I" names. A case of the limit: always left open among elements that a symmetry of the body exchanges | 5.2, 5.3 |
+| Pointing | What supplies actuality, as the third axiom says. A record that states whom "I" names is a record like any other | 5.4 |
+
 ## From the theory file, unchanged
 
 | Term | Meaning in the file | Pending |
@@ -73,7 +82,6 @@ Clause 4.2 uses "recoding" and "symmetry of the body" without defining them; the
 | Element | "An element has no content beyond its relations." | Ruling 6 |
 | Skeleton | "typed pointers, modifiers, roles, force and affect". Counted in skeleton units, never glyphs | |
 | Neptune | "derivable and stated in no record" | |
-| Pointing | What supplies actuality and self-location, "from inside the world" | Ruling 5 |
 | Reader's storage | "the structure a reader already holds, acquired from the records absorbed, against which a span coheres fully, partially, or not at all" | |
 | Coherence | "the graded relation between a span and a reader's storage: full, partial, or none (noise)" | |
 | Label | "an attribution drawn from records; carries no verdict". Clause 1.9 reports a conflict under the records' labels | |

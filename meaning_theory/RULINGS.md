@@ -1,6 +1,6 @@
 # Rulings sheet for the formal construction
 
-Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; rulings 2 and 3 adopted on 18 December 2026; ruling 4 adopted on 21 December 2026; rulings 5 and 6 open.**
+Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; rulings 2 and 3 adopted on 18 December 2026; rulings 4 and 5 adopted on 21 December 2026; ruling 6 open.**
 
 Provenance: the theory and every ruling are the owner's. This sheet was drafted by the assistant at the owner's request. It sets out options and their consequences; the recommendations are the assistant's and are marked as such. When the owner adopts a ruling it is entered in `../THEORY.md` directly, replacing what it supersedes, with a dated line in section 9 of that file.
 
@@ -183,21 +183,44 @@ The sentence "Adaly Arcia is my wife and I love her very much" has six independe
 
 ## Ruling 5. The wording of the limit
 
-**The theory file now.** "(1) nothing independent of the records can be obtained from them... (2) self-location cannot be obtained from any records at all... Only pointing supplies it."
+**Status: adopted by the owner, 21 December 2026.** The wording was drafted by the assistant in discussion with the owner; the ruling is the owner's. The owner asked for clear wording, so clause 5.2 is given in the plainer of the two forms put to the owner, and clause 5.4 was reworded by the assistant to match it: "which element is the reader" became "whom 'I' names".
 
-**5.1 The first limit.** A reader can always guess. Options: (a) keep "cannot be obtained"; (b) in the terms of ruling 1, "nothing independent in the structure space can be obtained with a guarantee". Ruling 1 lists (b) as a consequence; adopting it here would make it the wording of the limit.
+> **5.1** Nothing independent in the structure space can be obtained from the records with a guarantee. New records can move an item from independent to derivable or excluded.
+>
+> **5.2** "I" is a name like any other. The records settle whom it names when every structure that fits them agrees, and leave it open otherwise. They always leave it open among elements that a symmetry of the body exchanges.
+>
+> **5.3** There is one limit, and self-location is a case of it.
+>
+> **5.4** A record that states whom "I" names is a record like any other. Pointing remains what the third axiom says: it supplies actuality.
 
-**5.2 The second limit.** Options: (a) keep as written; (b) split it in two. Which described position is the narrator's is derivable when every structure left standing agrees on it and independent otherwise; a symmetric world, as in E1, is the case where they cannot agree. That a described position is the reader's own is fixed by no description, and pointing supplies it.
+"I" stands here for every term by which the records speak from inside, such as "my", "here" and "now".
 
-**5.3 One limit or two.** Options: (a) keep two; (b) state one. Which element a term for the reader names differs among the structures that fit the records, so it is independent in the sense of clause 1.3, and self-location becomes a case of the first limit. Pointing stays special in its source, since it cannot be a record, while the form of the limit is single.
+**How it decides the cases discussed.**
 
-**Bearing on this ruling.** Two unread papers argue about whether self-location is a special kind of knowledge: Magidor (10.1111/phpe.12065) and Chalmers (10.1080/0020174X.2026.2727582). Option 5.3(b) takes a side in that argument.
+| Body | Whom "I" names | Why |
+|---|---|---|
+| "Ana lives in house 1. Ben lives in house 2. I am Ana." | Derivable: Ana | The records state it, so every structure that fits them agrees |
+| The identity control of E1, where the records state who the narrator is | Derivable | The same. It was recovered 15 times out of 15 |
+| "Ana lives in house 1, which is red. Ben lives in house 2, which is white. I like tea." | Independent | Some structures that fit make "I" Ana and others Ben. No symmetry is involved; the records simply say too little |
+| The symmetric world of E1: eight positions with the same relations, and a narrator who says only what is so at every one | Independent | A symmetry of the body exchanges the positions. If a structure with the narrator at one position fits, the exchanged structure fits too |
+| Two gods who know everything about their world, each not knowing which of the two he is | Independent | Two structures fit and differ on which god "I" names |
 
-**Note (assistant's) following ruling 4.** Clause 4.2 treats the counterpart of an element across two encodings as fixed or not according to the symmetries of the body. That is the form option 5.3(b) gives to self-location.
+For the first limit: "Luna barks" is independent in the body of ruling 1, so no reader can obtain it with a guarantee, though a reader may guess. A new record that states it makes it derivable.
 
-**Recommendation (assistant's).** 5.1(b), 5.2(b), 5.3(b), with 5.3 open to revision after those papers are read.
+**Consequences.** Self-location is no longer a second limit with a rule of its own. The sentence that self-location "cannot be obtained from any records at all" is withdrawn: records that state whom "I" names settle it. E1 bears on whom "I" names inside the records; its narrator is a character in the records and not the learner trained on them.
 
-**Owner's ruling:** 5.1 ______ 5.2 ______ 5.3 ______
+**Entered in `../THEORY.md` on 21 December 2026.** In section 6 the two-part statement of the limit was replaced by the clauses, under the headings of the exact limit, self-location and pointing. In section 8, pointing is now said to supply actuality, with self-location referred to section 6.
+
+**How the ruling was reached.** For each of three points two options were put: for the first limit, "cannot be obtained" or "cannot be obtained with a guarantee"; for the second, to keep it as written or to separate which described position is the narrator's from whether that position is the reader's own; and whether to state two limits or one. The owner adopted the second option in each. Two papers supplied by the owner were read in full that day.
+
+- Magidor, "The Myth of the De Se" (DOI 10.1111/phpe.12065), argues that every puzzle offered for self-locating knowledge has a twin with no first person in it, so that the ignorance is of an identity between two terms, of which "I" happens to be one. That is the form clause 5.2 gives it, and the theory already had the means in clause 2.4, by which naming does not make two elements one. She also observes that a record can supply self-location, which is why the withdrawn sentence could not stand, and why the sheet's earlier suggestion that pointing is special because it cannot be a record was dropped.
+- Chalmers, "What we talk to when we talk to language models" (DOI 10.1080/0020174X.2026.2727582), asks what a term for a language model names: the model, a hardware instance, a virtual instance, a thread of conversation or a persona. It does not argue about whether self-location is a special kind of knowledge, and this sheet's earlier description of it was mistaken. It does not bear on the options.
+
+The owner's words on adopting: "Be clear in your wording. But adopted." The full options are in this file's history.
+
+**Noted for the boundary, not ruled.** The reader's storage in section 8 of the theory file speaks of "two readers". For a language model there are several candidates for what counts as one reader, which is the subject of the second paper above.
+
+**A point for rung one.** Whether the red-house control of E1 is derivable in the default space, or only under a named assumption such as that the narrator is one of the eight residents, is to be checked when the definitions are run on the E1 world.
 
 ---
 

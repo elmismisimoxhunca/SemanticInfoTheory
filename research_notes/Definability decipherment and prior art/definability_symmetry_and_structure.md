@@ -139,7 +139,7 @@ Lewis (1979) argues, without proving a theorem, that some knowledge is not propo
   - "Relatively few have found de se scepticism wholly convincing."
   - Cappelen & Dever (2013: 40) "need only claim the in-principle possibility". García-Carpintero (2017) holds that the need for the de se is "a deep contingent fact about human agency".
   - Note: the survey cites both "Magidor (2015)" and "Magidor (2016: 249)" for what appears to be the same paper. Its bibliography lists 2015.
-- **Magidor, "The Myth of the De Se"**, *Philosophical Perspectives* 29 (2015), pp. 249–283, DOI 10.1111/phpe.12065. [NOT READ; DOI verified via Crossref; no open copy retrieved (PhilArchive refused automated download)]
+- **Magidor, "The Myth of the De Se"**, *Philosophical Perspectives* 29 (2015), pp. 249–283, DOI 10.1111/phpe.12065. [READ in full on 21 December 2026, from a copy supplied by the owner; DOI verified via Crossref. Its bearing is recorded under ruling 5 in `meaning_theory/RULINGS.md`]
 - **Cappelen & Dever, *The Inessential Indexical*** (OUP 2013), landing page https://academic.oup.com/book/5503. [NOT READ; the landing page did not render bibliographic data, and my earlier ISBN was from memory and is withdrawn]
 - **Reduction attempts and updating.**
   - Decentering: Stalnaker 2008 (concedes haecceities are needed); Moss 2012.

@@ -99,7 +99,7 @@ For each paper: (a) indexicals, self-reference or self-location for a text-train
 
 **Kirkpatrick, Radulescu and Sterken: DOI now confirmed.** Crossref returns DOI 10.1080/0020174X.2026.2745114 as "Talking with language models", *Inquiry*, authors Kirkpatrick, Radulescu and Sterken. The tandfonline page itself returned HTTP 403, so I confirmed the DOI through Crossref and not by reading the journal page.
 
-**Chalmers, "What we talk to when we talk to language models".** *Inquiry* (2026), DOI 10.1080/0020174X.2026.2727582 (confirmed via Crossref). NOT READ.
+**Chalmers, "What we talk to when we talk to language models".** *Inquiry* 69(10) (2026), pp. 3535-3564, DOI 10.1080/0020174X.2026.2727582 (confirmed via Crossref). READ in full on 21 December 2026, from a copy supplied by the owner; the lines below record the earlier failed attempts. It favours the virtual instance, or the thread where models change, as the interlocutor. Its bearing is recorded under ruling 5 in `meaning_theory/RULINGS.md`.
 - The PhilArchive record, PDF and tandfonline page all returned 403 or HTML.
 - No copy found on the author's site by web search ("consc.net" query returned none).
 - Only event and press summaries were seen (SNIPPET ONLY): interlocutors are "virtual entities bound to conversation-based memory threads", "quasi-agents".
