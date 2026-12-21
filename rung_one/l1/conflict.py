@@ -29,6 +29,7 @@ class Conflict:
                                       # which can lose a record and stay so
 
     def as_json(self) -> dict:
+        """The conflict as a result file records it (clause 1.9: the conflict itself is content)."""
         return {
             "largest_agreeing_sets": [
                 {"records": [line(r) for r in kept], "leaves_out": [line(r) for r in out]}
@@ -48,9 +49,10 @@ def find_conflict(records):
     Otherwise the Conflict.  Raises Undecided when more than 20 records take
     part, or when the solver gives no answer.
 
-    The search goes over sets of records, keeping what is already known:
-    no set containing a known conflicting set is tried again, and no set
-    inside a known agreeing set is tried again.  Every set is treated alike.
+    The search goes over sets of records, keeping what it has already found:
+    no set containing a conflicting set already found is tried again, and no
+    set inside an agreeing set already found is tried again.  Every set is
+    treated alike.
     """
     records = tuple(records)
     n = len(records)

@@ -68,6 +68,7 @@ class Atom:
     positive: bool = True
 
     def text(self) -> str:
+        """The pattern as it is written in L1, without a final "." (section 5.2)."""
         if self.kind == "belongs":
             core = f"{self.args[0]} belongs to {self.args[1]}"
             return core if self.positive else "not " + core
@@ -78,10 +79,12 @@ class Atom:
         return core if self.positive else "not " + core
 
     def denial(self) -> "Atom":
+        """The same pattern denied, or affirmed if it was denied (form R3)."""
         return Atom(self.kind, self.relation, self.args, not self.positive)
 
     @property
     def mark(self) -> str:
+        """The mark of the record: plain or `not` (W5)."""
         return "plain" if self.positive else "not"
 
 
@@ -98,12 +101,14 @@ class Universal:
     others: tuple
 
     def text(self) -> str:
+        """The record as it is written in L1, without a final "." (form R4)."""
         if self.relation == "":
             return f"{self.quantifier} {self.kind} belongs to {self.others[0]}"
         return " ".join((self.quantifier, self.kind, self.relation) + tuple(self.others))
 
     @property
     def mark(self) -> str:
+        """The mark of the record: `every` or `no` (W5)."""
         return self.quantifier
 
 
@@ -115,6 +120,7 @@ class Number:
     kind: str
 
     def text(self) -> str:
+        """The record as it is written in L1, without a final "." (form R6)."""
         return f"there are at {self.bound} {self.n} {self.kind}"
 
 
@@ -129,11 +135,13 @@ class Rule:
     conclusions: tuple
 
     def text(self) -> str:
+        """The rule as it is written in L1, without a final "." (form R7)."""
         left = " and ".join(a.text() for a in self.conditions)
         right = " or ".join(a.text() for a in self.conclusions) if self.conclusions else "never"
         return f"if {left} then {right}"
 
     def variables(self) -> tuple:
+        """The variables of the rule, in the order they first appear (section 5.1)."""
         seen = []
         for atom in self.conditions + self.conclusions:
             for arg in atom.args:
@@ -149,6 +157,7 @@ class May:
     places: tuple
 
     def text(self) -> str:
+        """The may-item as it is written in L1 (section 5.3)."""
         return " ".join(("may", self.places[0], self.relation) + tuple(self.places[1:]))
 
 
@@ -162,6 +171,7 @@ class SomeStand:
     places: tuple
 
     def text(self) -> str:
+        """The statement in words, for messages.  It is not a form of L1 (section 7.3)."""
         return "[some " + " ".join((self.places[0], self.relation) + tuple(self.places[1:])) + "]"
 
 
@@ -174,9 +184,11 @@ class AllDifferent:
     tokens: tuple
 
     def text(self) -> str:
+        """The shorthand in words, for messages.  It is not a form of L1 (section 6.3)."""
         return "[all different: " + " ".join(self.tokens) + "]"
 
     def expand(self) -> tuple:
+        """The records `X is not the same as Y` this shorthand stands for (form R5)."""
         out = []
         for i, a in enumerate(self.tokens):
             for b in self.tokens[i + 1:]:
@@ -274,6 +286,7 @@ def element_tokens(record) -> frozenset:
 
 
 def all_member_tokens(records: Iterable) -> tuple:
+    """The tokens of some records that must stand for a member, sorted (section 6.5)."""
     out = set()
     for r in records:
         out |= member_tokens(r)
@@ -281,6 +294,7 @@ def all_member_tokens(records: Iterable) -> tuple:
 
 
 def all_element_tokens(records: Iterable) -> tuple:
+    """Every element token of some records, relation words included, sorted (section 5.4)."""
     out = set()
     for r in records:
         out |= element_tokens(r)
@@ -474,12 +488,15 @@ class Body:
 
     @property
     def relation_map(self) -> dict:
+        """The relation words of the body, each with its number of participants (section 5.1)."""
         return dict(self.relations)
 
     def member_tokens(self) -> tuple:
+        """The element tokens of the body that stand for a member (section 6.5)."""
         return all_member_tokens(self.records)
 
     def element_tokens(self) -> tuple:
+        """Every element token of the body, relation words included (section 5.4)."""
         return all_element_tokens(self.records)
 
     def item(self, text: str):
@@ -487,6 +504,7 @@ class Body:
         return parse_item(text, self.relation_map)
 
     def record(self, text: str):
+        """Read a record using this body's relation words (section 5.2)."""
         return parse_record(text, self.relation_map)
 
     def with_lines(self, lines: Iterable, relations: str = "", name: str = "") -> "Body":
@@ -505,6 +523,7 @@ class Body:
         )
 
     def with_records(self, records: Iterable, name: str = "") -> "Body":
+        """The body with further records added (clause 5.1: new records)."""
         records = tuple(records)
         return make_body(name or self.name, dict(self.relations), self.records + records,
                          self.sha256, self.added + tuple(line(r) for r in records))
@@ -520,11 +539,13 @@ class Body:
                          self.added + tuple("removed: " + line(r) for r in records))
 
     def text(self) -> str:
+        """The body as a body file (section 5.1)."""
         head = "#relations " + " ".join(f"{w}/{n}" for w, n in self.relations)
         return "\n".join([head] + [line(r) for r in self.records]) + "\n"
 
 
 def make_body(name: str, relations: dict, records: Iterable, sha256: str = "", added: tuple = ()) -> Body:
+    """A body from its records.  Two records that state the same are one record (clause 9.2)."""
     seen, kept = set(), []
     for r in records:
         r = canonical(r)
@@ -573,6 +594,7 @@ class Span:
 
     @property
     def elements(self) -> tuple:
+        """The elements of the span: its element tokens, each once (section 5.4)."""
         seen = []
         for t in self.tokens:
             if is_element_token(t) and t not in seen:
@@ -580,10 +602,12 @@ class Span:
         return tuple(seen)
 
     def text(self) -> str:
+        """The span as it is written (section 5.4)."""
         return " ".join(self.tokens)
 
 
 def span(text: str) -> Span:
+    """Read a span from text: any sequence of tokens (section 5.4)."""
     return Span(tuple(text.split()))
 
 

@@ -39,12 +39,15 @@ class Says:
 
     @property
     def texts(self) -> tuple:
+        """The items said, as they are written (clause 2.2)."""
         return tuple(i.text() for i in self.items)
 
     def contains(self, item_text: str) -> bool:
+        """Whether an item is among what the span says (clause 2.2)."""
         return " ".join(item_text.split()) in self.texts
 
     def as_json(self) -> dict:
+        """What a result file records of the listing (section 10; clause 2.2)."""
         return {"span": self.span, "says": list(self.texts) if not self.undecided else None,
                 "status": f"undecided ({self.undecided})" if self.undecided else "listed",
                 "space": self.space, "conflict": self.conflict, "candidates": self.candidates,
@@ -135,15 +138,15 @@ def what_span_says(body: Body, sp, space_: Space = DEFAULT, engine: str = "both"
             return Says(undecided="assumption refuted: " + ", ".join(space_.names), **base)
         if fit != YES:
             return Says(undecided=fit, **base)
-        known = world.uses_only_known_tokens
+        at_hand = world.uses_only_tokens_at_hand
         atoms = [c for c in todo if isinstance(c, Atom)]
-        here = set(world.derivable_among(atoms, check=known))
+        here = set(world.derivable_among(atoms, check=at_hand))
         for c in todo:
             if isinstance(c, May):
                 if may_is_derivable(world, c, conventions):
                     here.add(c)
             elif not isinstance(c, Atom):
-                value = world.value(c, known(c))
+                value = world.value(c, at_hand(c))
                 if is_undecided(value):
                     return Says(undecided=value, **base)
                 if value == DERIVABLE:

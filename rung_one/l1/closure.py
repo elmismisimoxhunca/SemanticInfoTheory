@@ -69,16 +69,16 @@ class LeastStructure:
         self.parent = {t: t for t in all_member_tokens(self.records)}
         for t in further_tokens:        # tokens of an item that the records do not use
             self.parent.setdefault(t, t)
-        self.facts = set()
+        self.what_holds = set()
         self.rules = []                 # applied until nothing new follows
         self.differences = []           # records that can fail only when tokens become the same
-        self.to_recheck = []            # records that a new fact can make fail
+        self.to_recheck = []            # records that a new entry can make fail
         for r in self.records:
             if isinstance(r, Atom) and r.positive:
                 if r.kind == "same":
                     self._union(r.args[0], r.args[1])
                 else:
-                    self.facts.add((_relation(r), r.args))
+                    self.what_holds.add((_relation(r), r.args))
             elif isinstance(r, Atom) and r.kind == "same":
                 self.differences.append(r)
             elif isinstance(r, AllDifferent):
@@ -91,7 +91,7 @@ class LeastStructure:
                         else Atom("belongs", "", ("?m", r.others[0])))
                 self.rules.append(Rule((Atom("belongs", "", ("?m", r.kind)),), (head,)))
             elif isinstance(r, Number) and r.bound == "least":
-                pass                    # more facts never make it fail
+                pass                    # more that holds never makes it fail
             else:
                 self.to_recheck.append(r)
         self._renew()
@@ -106,7 +106,7 @@ class LeastStructure:
         other.parent = dict(self.parent)
         for a in atom.args:
             other.parent.setdefault(a, a)
-        other.facts = set(self.facts)
+        other.what_holds = set(self.what_holds)
         other.rules, other.differences, other.to_recheck = self.rules, self.differences, self.to_recheck
         other._index = {k: list(v) for k, v in self._index.items()}
         other._by_relation = {k: list(v) for k, v in self._by_relation.items()}
@@ -119,17 +119,17 @@ class LeastStructure:
                 other._renew()
             new = []
         else:
-            fact = (_relation(atom), tuple(other.find(a) for a in atom.args))
-            new = [fact] if fact not in other.facts else []
+            entry = (_relation(atom), tuple(other.find(a) for a in atom.args))
+            new = [entry] if entry not in other.what_holds else []
             for f in new:
-                other.facts.add(f)
+                other.what_holds.add(f)
                 other._add_to_index(f)
         if merged and not all(other.holds(d) for d in other.differences):
             other._fits = False         # two tokens stated to be different became one
             return other
         merged |= other._close(None if merged else new)
         if other._fits is None and base_fits and not merged:
-            # Only a record that a new fact can make fail needs another look.
+            # Only a record that a new entry can make fail needs another look.
             try:
                 other._fits = all(other.holds(r) for r in other.to_recheck)
             except TooMany:
@@ -159,19 +159,20 @@ class LeastStructure:
         return True
 
     def members(self) -> set:
+        """The members of the structure: one for each group of tokens that are the same (clause 6.2)."""
         out = {self.find(t) for t in list(self.parent)}
         return out or {"(a member)"}
 
     def _renew(self):
-        """Write every fact with the present member of each token, and index them."""
-        self.facts = {(rel, tuple(self.find(a) for a in args)) for rel, args in self.facts}
+        """Write every entry with the present member of each token, and index them."""
+        self.what_holds = {(rel, tuple(self.find(a) for a in args)) for rel, args in self.what_holds}
         self._index = {}
         self._by_relation = {}
-        for fact in self.facts:
-            self._add_to_index(fact)
+        for entry in self.what_holds:
+            self._add_to_index(entry)
 
-    def _add_to_index(self, fact):
-        rel, args = fact
+    def _add_to_index(self, entry):
+        rel, args = entry
         self._by_relation.setdefault((rel, len(args)), []).append(args)
         for i, a in enumerate(args):
             self._index.setdefault((rel, len(args), i, a), []).append(args)
@@ -218,7 +219,7 @@ class LeastStructure:
             if c.kind == "same":
                 inside = values[0] == values[1]
             else:
-                inside = (_relation(c), tuple(values)) in self.facts
+                inside = (_relation(c), tuple(values)) in self.what_holds
             if inside == c.positive:
                 yield from self._matches(rest, binding, budget)
             return
@@ -249,7 +250,7 @@ class LeastStructure:
                 yield from self._matches(rest, new, budget)
 
     def _unify(self, condition: Atom, args):
-        """The binding under which a positive condition is the given fact, or None."""
+        """The binding under which a positive condition is the given entry, or None."""
         binding = {}
         for term, a in zip(condition.args, args):
             if is_variable(term):
@@ -261,7 +262,7 @@ class LeastStructure:
 
     def _close(self, new=None) -> bool:
         """Apply the rules until nothing new follows.  With `new` given, only
-        what follows from those new facts is sought.  Returns whether any
+        what follows from those new entries is sought.  Returns whether any
         tokens became the same on the way."""
         ever_merged = False
         while True:
@@ -278,11 +279,11 @@ class LeastStructure:
                         if values[0] != values[1]:
                             merges.append(values)
                     else:
-                        fact = (_relation(head), values)
-                        if fact not in self.facts:
-                            self.facts.add(fact)
-                            self._add_to_index(fact)
-                            found.append(fact)
+                        entry = (_relation(head), values)
+                        if entry not in self.what_holds:
+                            self.what_holds.add(entry)
+                            self._add_to_index(entry)
+                            found.append(entry)
             merged = False
             for a, b in merges:
                 merged |= self._union(a, b)
@@ -301,7 +302,7 @@ class LeastStructure:
             new = found
 
     def _matches_using(self, conditions, new):
-        """As `_matches`, but only the ways that use at least one new fact."""
+        """As `_matches`, but only the ways that use at least one new entry."""
         seen = set()
         for i, c in enumerate(conditions):
             if c.kind == "same" or not c.positive:
@@ -322,12 +323,13 @@ class LeastStructure:
     # -- what holds in the least structure (the reading of section 6.1) -------
 
     def atom_holds(self, atom: Atom, binding=None) -> bool:
+        """Whether one pattern of form R1, R2, R3 or R5 holds in the least structure (section 6.1)."""
         binding = binding or {}
         values = tuple(binding[a] if is_variable(a) else self.find(a) for a in atom.args)
         if atom.kind == "same":
             inside = values[0] == values[1]
         else:
-            inside = (_relation(atom), values) in self.facts
+            inside = (_relation(atom), values) in self.what_holds
         return inside == atom.positive
 
     def holds(self, record) -> bool:
@@ -338,8 +340,8 @@ class LeastStructure:
             kind = self.find(record.kind)
             others = tuple(self.find(o) for o in record.others)
             for (m, _) in self._index.get(("", 2, 1, kind), ()):
-                inside = ((record.relation, (m,) + others) in self.facts) if record.relation \
-                    else (("", (m, others[0])) in self.facts)
+                inside = ((record.relation, (m,) + others) in self.what_holds) if record.relation \
+                    else (("", (m, others[0])) in self.what_holds)
                 if inside != (record.quantifier == "every"):
                     return False
             return True
@@ -356,7 +358,7 @@ class LeastStructure:
             return len(set(seen)) == len(seen)
         if isinstance(record, SomeStand):
             for args in self._by_relation.get((record.relation, len(record.places)), ()):
-                if all(p == STAR or a == self.find(p) or ("", (a, self.find(p))) in self.facts
+                if all(p == STAR or a == self.find(p) or ("", (a, self.find(p))) in self.what_holds
                        for p, a in zip(record.places, args)):
                     return True
             return False
@@ -388,6 +390,7 @@ class FasterPath:
         self._with_tokens = {}
 
     def status(self, item) -> str:
+        """The status of a closed pattern by the faster path of section 6.5 (clause 1.3)."""
         if not self.applies or not isinstance(item, Atom) or any(is_variable(a) for a in item.args):
             return "undecided (outside the class of the faster path)"
         least = self.least
@@ -420,11 +423,13 @@ class ExhibitThenSolve:
 
     @property
     def solver(self) -> SolverSession:
+        """Engine S for the same records, made when it is first needed (section 6.5)."""
         if self._solver is None:
             self._solver = SolverSession(self.records, reuse_structures=False)
         return self._solver
 
     def can_fit(self) -> str:
+        """Whether some structure fits the records (clause 1.2)."""
         if "fit" not in self._answers:
             self._answers["fit"] = YES if self.least.fits() else self.solver.can_fit()
         return self._answers["fit"]
@@ -450,7 +455,9 @@ class ExhibitThenSolve:
         return answer
 
     def can_hold(self, statement) -> str:
+        """Whether the statement holds in some structure that fits the records (clause 1.3)."""
         return self._ask(statement, True)
 
     def can_fail(self, statement) -> str:
+        """Whether the statement fails in some structure that fits the records (clause 1.3)."""
         return self._ask(statement, False)

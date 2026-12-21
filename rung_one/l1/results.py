@@ -30,6 +30,7 @@ def versions() -> dict:
 
 
 def sha256_of(path) -> str:
+    """The SHA-256 of a file (section 10)."""
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
@@ -45,6 +46,7 @@ def header(what: str) -> dict:
 
 
 def write_json(path, content: dict) -> None:
+    """Write a result file: JSON with its field names sorted and no clock time (section 10)."""
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(content, sort_keys=True, indent=1, ensure_ascii=False) + "\n",

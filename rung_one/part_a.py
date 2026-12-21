@@ -22,6 +22,7 @@ CASES = []
 
 @dataclass
 class Case:
+    """One case of Part A (section 9 of SPEC.md)."""
     id: str                    # unique, e.g. "9.1 luna: Luna barks"
     section: str               # section of SPEC.md, e.g. "9.1"
     ruling: int                # the ruling the case belongs to
@@ -40,12 +41,14 @@ class Case:
     kind: str = "status"       # status | may | conflict | says | load | same | threshold | symmetry | reader
 
     def run(self, conventions: Conventions = CONVENTIONS) -> dict:
+        """Compute the program's answer and compare it with the expected one (hard rule 3)."""
         out = self.compute(conventions)
         out["agrees"] = None if self.expected is None else (out["answer"] == self.expected)
         return out
 
 
 def add(**fields) -> Case:
+    """Add a case to the list of Part A."""
     c = Case(**fields)
     if any(c.id == other.id for other in CASES):
         raise ValueError(f"case id used twice: {c.id}")
@@ -54,6 +57,7 @@ def add(**fields) -> Case:
 
 
 def cases(ruling=None, section=None) -> list:
+    """The cases of one ruling or of one section of SPEC.md."""
     return [c for c in CASES
             if (ruling is None or c.ruling == ruling) and (section is None or c.section == section)]
 
@@ -74,6 +78,7 @@ def body(name: str, add_lines: tuple = (), remove_lines: tuple = (), relations: 
 
 
 def describe(name: str, add_lines=(), remove_lines=()) -> str:
+    """How a body with records added or taken out is named in a result (section 10)."""
     text = name
     if remove_lines:
         text += " without [" + " ".join(remove_lines) + "]"
@@ -105,11 +110,13 @@ def assumption_for(b, name: str):
 
 @lru_cache(maxsize=None)
 def analysis(b, names: tuple = (), conventions: Conventions = CONVENTIONS, engine: str = "both"):
+    """The analysis of a body in a space, made once (sections 6.2 to 6.4)."""
     space_ = Space(tuple(assumption_for(b, n) for n in names))
     return Analysis(b, space_, engine, conventions)
 
 
 def space_label(names) -> object:
+    """How a result names its space (section 6.3)."""
     return "default" if not names else list(names)
 
 
@@ -279,7 +286,7 @@ status_case("9.4", 5, "ana_ben_uneven", "I is the same as Ben", "independent")
 status_case("9.4", 6, "two_gods", "g1 is the same as g2", "excluded",
             table_row=f"{T6}: Two gods, each on a mountain the other is not on (they are two)")
 status_case("9.4", 5, "two_gods", "I is the same as g1", "independent",
-            table_row=f"{T5}: Two gods who know everything about their world")
+            table_row=f"{T5}: Two gods, each unable to tell which of the two he is")
 status_case("9.4", 5, "two_gods", "I is the same as g2", "independent")
 
 status_case("9.4", 6, "luna", "there are at least 1 dog", "derivable")
@@ -290,9 +297,24 @@ status_case("9.4", 6, "luna", "there are at least 5 dog", "independent", space=[
 status_case("9.4", 6, "luna", "there are at least 2 dog", "derivable",
             add_lines=["there are at least 2 dog ."],
             table_row=f"{T6}: \"Two dogs came in.\" (the record states the number)")
-status_case("9.4", 6, "rex_merged", "there are at least 2 dog", "independent",
-            source="decided table under ruling 6", supplementary=True,
-            table_row=f"{T6}: \"Rex is a dog. Rex barks.\" How many dogs there are that the records never mention")
+
+
+def _rex_barks(conventions):
+    from l1.language import read_body_text
+    b = read_body_text("#relations barks/1\nRex belongs to dog .\nRex barks .\n", "rex_barks")
+    a = Analysis(b, DEFAULT, "both", conventions)
+    more = a.status(b.item("there are at least 2 dog"))
+    one = a.status(b.item("there are at most 1 dog"))
+    answer = "independent" if more.value == one.value == "independent" else [more.text(), one.text()]
+    return {"answer": answer, "engine": "S", "cross_checked": more.cross_checked and one.cross_checked,
+            "space": "default", "there are at least 2 dog": more.text(), "there are at most 1 dog": one.text()}
+
+
+add(id="9.4 rex_barks: how many dogs there are that the records never mention", section="9.4", ruling=6,
+    body="[Rex belongs to dog . Rex barks .]", space="default",
+    question="there are at least 2 dog; there are at most 1 dog",
+    expected="independent", compute=_rex_barks, source="decided table under ruling 6", supplementary=True,
+    table_row=f"{T6}: \"Rex is a dog. Rex barks.\" How many dogs there are that the records never mention")
 
 
 # ----------------------------------------------------------------------------
@@ -434,6 +456,7 @@ status_case("9.7", 9, "bite_not", "may Fido bit Tom", "excluded",
 
 @lru_cache(maxsize=None)
 def says(name: str, span_text: str, names: tuple = (), conventions: Conventions = CONVENTIONS):
+    """What a span says in a body, computed once (clause 2.2)."""
     from l1.span import what_span_says
     b = body(name)
     a = analysis(b, names, conventions)
@@ -520,6 +543,7 @@ add(kind="load", id="9.3 rex_chillan: load as written of a span and of the same 
 
 
 def same_case(name, first, second, expected, *, add_lines=(), space=(), **more):
+    """Whether two spans say the same in a body and a space (clause 3.4)."""
     add_lines, space = tuple(add_lines), tuple(space)
 
     def compute(conventions):
@@ -590,6 +614,7 @@ status_case("9.6", 8, "mini_e19", "e6 has rc c1", "derivable", remove_lines=["e1
 
 def threshold_case(label, expected, *, pool_lines, space=(), given_without=None, items=MINI_CLASS,
                    name="mini_e19", **more):
+    """A threshold of the class of withheld items, relative to a pool (clause 8.1)."""
     space = tuple(space)
 
     def compute(conventions):
@@ -682,6 +707,7 @@ RECODING_SEED = 20261221
 
 @lru_cache(maxsize=None)
 def symmetries(name: str, remove_lines: tuple = (), conventions: Conventions = CONVENTIONS):
+    """The symmetries of a body, computed once (W7; clause 4.2)."""
     from l1.symmetry import Symmetries
     return Symmetries(body(name, (), remove_lines), DEFAULT, conventions)
 

@@ -19,7 +19,7 @@ from l1.load import load_as_written
 from l1.status import DEFAULT, Space, load_assumption
 from l1.threshold import threshold
 
-from .common import REPO, SEED, book_facts, faster_path_check, import_readonly, statuses_in, tally
+from .common import REPO, SEED, book_counts, faster_path_check, import_readonly, statuses_in, tally
 
 FOLDER = "E19"
 WORLDS = list(range(16)) + [-1]
@@ -28,11 +28,13 @@ FAMILY = "e19_rule_family"
 
 
 def roles_and_marks(folder: str, n: int):
+    """The world's roles and marks, read from the oracle file only to learn which tokens they are (section 11.1)."""
     world = json.loads((REPO / folder / "oracle" / f"world_{n}.json").read_text())
     return world, world["roles"], world["marks"]
 
 
 def read_book(folder: str, name: str):
+    """A book as an L1 body: its lines are records of L1 as they stand (section 11.1)."""
     path = f"{folder}/books/{name}.txt"
     text = (REPO / path).read_text(encoding="utf-8")
     return read_body_text("#relations has/3\n" + text, name), path, text
@@ -62,11 +64,13 @@ def layout(body, roles, has: str = "has"):
 
 
 def the_derivable_mark(statuses: dict, entity: str, role: str, marks, has: str = "has"):
+    """The one mark of the role that is derivable for an entity, or None (clause 1.3)."""
     found = [m for m in marks if statuses.get(f"{entity} {has} {role} {m}") == "derivable"]
     return found[0] if len(found) == 1 else None
 
 
 def analyse_book(n: int, arm: str) -> dict:
+    """One book of E19: statuses in the default space and under the rule family, with the comparisons (section 11.1)."""
     world, roles, marks = roles_and_marks(FOLDER, n)
     name = f"w{n}_{arm}"
     body, path, text = read_book(FOLDER, name)
@@ -74,7 +78,7 @@ def analyse_book(n: int, arm: str) -> dict:
     items = [body.item(f"{e} has {roles[2]} {m}") for e in withheld for m in marks[2]]
     family = family_for(roles, marks)
 
-    out = book_facts(body, path)
+    out = book_counts(body, path)
     out.update(world=n, arm=arm, withheld_entities=len(withheld), worked_entities=len(worked))
     in_default = statuses_in(body, DEFAULT, items)
     assumed = statuses_in(body, Space((family,)), items)
@@ -130,6 +134,7 @@ def analyse_book(n: int, arm: str) -> dict:
 
 
 def analyse_world(n: int) -> dict:
+    """The three arms of one world (section 11.1)."""
     return {"world": n, "books": {arm: analyse_book(n, arm) for arm in ARMS}}
 
 

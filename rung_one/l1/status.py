@@ -58,6 +58,7 @@ class Conventions:
     w10_rules_only: bool = True                 # off: every record of the body is used, not only its rules
 
     def names_off(self) -> tuple:
+        """The switches that are off (section 7.1)."""
         return tuple(k for k, v in sorted(self.__dict__.items()) if not v)
 
 
@@ -84,10 +85,12 @@ class Space:
 
     @property
     def names(self) -> tuple:
+        """The names of the assumptions of the space (section 6.3)."""
         return tuple(a.name for a in self.assumptions)
 
     @property
     def records(self) -> tuple:
+        """The records of the assumptions of the space (clause 1.5)."""
         out = []
         for a in self.assumptions:
             out.extend(a.records)
@@ -98,6 +101,7 @@ class Space:
         return "default" if not self.assumptions else list(self.names)
 
     def with_(self, *more) -> "Space":
+        """The space narrowed by further assumptions (clause 1.5)."""
         return Space(self.assumptions + tuple(more))
 
 
@@ -105,6 +109,7 @@ DEFAULT = Space()
 
 
 def space(*assumptions) -> Space:
+    """The space under the given named assumptions (clause 1.5)."""
     return Space(tuple(assumptions))
 
 
@@ -178,9 +183,11 @@ class Result:
     in_each_world: tuple = ()        # under conflict: the status in each largest agreeing set
 
     def text(self) -> str:
+        """The status as section 7.2 writes it (clause 1.3)."""
         return self.value if self.value != UNDECIDED else f"undecided ({self.reason})"
 
     def as_json(self) -> dict:
+        """What a result file records of this result (section 10; clause 1.3)."""
         out = {"status": self.text(), "space": self.space, "engine": self.engine,
                "cross_checked": self.cross_checked}
         if self.conflict:
@@ -192,6 +199,7 @@ class Result:
 
 
 def is_undecided(value: str) -> bool:
+    """Whether a value is `undecided (reason)` (section 7.2)."""
     return value.startswith(UNDECIDED)
 
 
@@ -230,6 +238,7 @@ class World:
 
     @property
     def s(self) -> SolverSession:
+        """Engine S for this world's records in its space (section 6.5; clause 1.3)."""
         if self._s is None:
             self._s = SolverSession(self._all)
         return self._s
@@ -244,6 +253,7 @@ class World:
 
     @property
     def e(self) -> ExhaustiveSession:
+        """Engine E for this world's records in its space (section 6.5; clause 1.3)."""
         if self._e is None:
             self._e = ExhaustiveSession(self._all)
         return self._e
@@ -304,13 +314,13 @@ class World:
                 out.append(c)
         return out
 
-    def uses_only_known_tokens(self, statement) -> bool:
+    def uses_only_tokens_at_hand(self, statement) -> bool:
         """Whether every token of the statement that must stand for a member
         already does so in the world's records."""
         from .language import all_member_tokens, member_tokens
-        if "_known_tokens" not in self.__dict__:
-            self._known_tokens = frozenset(all_member_tokens(self._all))
-        return member_tokens(statement) <= self._known_tokens
+        if "_tokens_at_hand" not in self.__dict__:
+            self._tokens_at_hand = frozenset(all_member_tokens(self._all))
+        return member_tokens(statement) <= self._tokens_at_hand
 
 
 class Analysis:

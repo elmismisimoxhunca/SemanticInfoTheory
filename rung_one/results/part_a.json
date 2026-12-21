@@ -1089,7 +1089,7 @@
     "status": "independent"
    },
    "question": "I is the same as g1",
-   "row_of_decided_table": "ruling 5 table: Two gods who know everything about their world",
+   "row_of_decided_table": "ruling 5 table: Two gods, each unable to tell which of the two he is",
    "ruling": 5,
    "section": "9.4",
    "source_of_expected": "SPEC section 9",
@@ -1303,12 +1303,10 @@
   },
   {
    "answer_changes_without": [],
-   "body": "rex_merged",
-   "body_files_sha256": {
-    "rex_merged": "168ec6089d948b47141d68b30c1a3016c0fa821c0592523cfa14a00bb6b5a49f"
-   },
+   "body": "[Rex belongs to dog . Rex barks .]",
+   "body_files_sha256": {},
    "expected": "independent",
-   "id": "9.4 rex_merged: there are at least 2 dog",
+   "id": "9.4 rex_barks: how many dogs there are that the records never mention",
    "kind": "status",
    "pointer_into_DISCREPANCIES": "",
    "prediction_tested": "",
@@ -1318,9 +1316,10 @@
     "cross_checked": true,
     "engine": "S",
     "space": "default",
-    "status": "independent"
+    "there are at least 2 dog": "independent",
+    "there are at most 1 dog": "independent"
    },
-   "question": "there are at least 2 dog",
+   "question": "there are at least 2 dog; there are at most 1 dog",
    "row_of_decided_table": "ruling 6 table: \"Rex is a dog. Rex barks.\" How many dogs there are that the records never mention",
    "ruling": 6,
    "section": "9.4",

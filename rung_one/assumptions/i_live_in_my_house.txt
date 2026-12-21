@@ -1,0 +1,6 @@
+#name i_live_in_my_house
+#statement `I` lives in `myhouse`.
+# No sentence of an E1 book states this.  The books say "my house is red" and
+# "i am at my door", and never that the narrator lives in the house called "my house".
+#relations livesin/2
+I livesin myhouse .

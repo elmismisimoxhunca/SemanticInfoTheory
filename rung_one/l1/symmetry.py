@@ -177,6 +177,7 @@ class Anchors:
     method: str
 
     def as_json(self) -> dict:
+        """What a result file records of the anchors (section 10; clause 4.2)."""
         return {"anchors": self.value, "exact": self.exact, "at_least": self.at_least,
                 "one_choice_of_tokens": list(self.tokens), "method": self.method}
 

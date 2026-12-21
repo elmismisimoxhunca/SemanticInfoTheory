@@ -1,0 +1,5533 @@
+{
+ "books": {
+  "c1_L_o5": {
+   "book": "E1/books/c1_L_o5.txt",
+   "condition": "c1",
+   "lines": 89384,
+   "owner": 5,
+   "reading_A": {
+    "element_tokens": 3964,
+    "in_conflict": false,
+    "records": 89384,
+    "relations": 50,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 40,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 83,
+     "relations": 20
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 3928,
+    "in_conflict": false,
+    "records": 30445,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 38,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "derivable",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "undecided (assumption refuted: distinct_names)",
+       "gegage": "undecided (assumption refuted: distinct_names)",
+       "nukifu": "undecided (assumption refuted: distinct_names)",
+       "panako": "undecided (assumption refuted: distinct_names)",
+       "sukaga": "undecided (assumption refuted: distinct_names)",
+       "susuza": "undecided (assumption refuted: distinct_names)",
+       "vikoba": "undecided (assumption refuted: distinct_names)",
+       "volugi": "undecided (assumption refuted: distinct_names)"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "derivable",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "ea3d58d478e2988198b1177adfa774e7c361afbfbe540669f868f37d56f148a8",
+   "size": "L"
+  },
+  "c1_M_o5": {
+   "book": "E1/books/c1_M_o5.txt",
+   "condition": "c1",
+   "lines": 22541,
+   "owner": 5,
+   "reading_A": {
+    "element_tokens": 1079,
+    "in_conflict": false,
+    "records": 22541,
+    "relations": 50,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 40,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 83,
+     "relations": 20
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 1043,
+    "in_conflict": false,
+    "records": 7684,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 38,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "derivable",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "undecided (assumption refuted: distinct_names)",
+       "gegage": "undecided (assumption refuted: distinct_names)",
+       "nukifu": "undecided (assumption refuted: distinct_names)",
+       "panako": "undecided (assumption refuted: distinct_names)",
+       "sukaga": "undecided (assumption refuted: distinct_names)",
+       "susuza": "undecided (assumption refuted: distinct_names)",
+       "vikoba": "undecided (assumption refuted: distinct_names)",
+       "volugi": "undecided (assumption refuted: distinct_names)"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "derivable",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "c019d9c25bacfcfa1cb8f9de73b2af51e410cde3d659e82f869b8ff2351ea06f",
+   "size": "M"
+  },
+  "c1_S_o5": {
+   "book": "E1/books/c1_S_o5.txt",
+   "condition": "c1",
+   "lines": 5690,
+   "owner": 5,
+   "reading_A": {
+    "element_tokens": 363,
+    "in_conflict": false,
+    "records": 5690,
+    "relations": 50,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 40,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 83,
+     "relations": 20
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 327,
+    "in_conflict": false,
+    "records": 1947,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 38,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "derivable",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "undecided (assumption refuted: distinct_names)",
+       "gegage": "undecided (assumption refuted: distinct_names)",
+       "nukifu": "undecided (assumption refuted: distinct_names)",
+       "panako": "undecided (assumption refuted: distinct_names)",
+       "sukaga": "undecided (assumption refuted: distinct_names)",
+       "susuza": "undecided (assumption refuted: distinct_names)",
+       "vikoba": "undecided (assumption refuted: distinct_names)",
+       "volugi": "undecided (assumption refuted: distinct_names)"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "derivable",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "91ca91df1d85a91f477e607af543059cdece0df69929849c8c1f37173047154e",
+   "size": "S"
+  },
+  "c2_L_o5": {
+   "book": "E1/books/c2_L_o5.txt",
+   "condition": "c2",
+   "lines": 89381,
+   "owner": 5,
+   "reading_A": {
+    "element_tokens": 3962,
+    "in_conflict": false,
+    "records": 89381,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 38,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "red": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 3929,
+    "in_conflict": false,
+    "records": 30444,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 28,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "item": "I is the same as nukifu",
+     "its_resident": [
+      "nukifu"
+     ],
+     "records": 37,
+     "red_house": [
+      "h6"
+     ],
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "the_six_candidate_assumptions": {
+      "combinations_refuted": 24,
+      "combinations_tried": 64,
+      "combinations_under_which_it_is_derivable": 0,
+      "combinations_under_which_it_is_excluded": 8,
+      "smallest_combinations_under_which_it_is_derivable": [],
+      "smallest_refuted_combinations": [
+       [
+        "distinct_names",
+        "i_is_a_resident"
+       ],
+       [
+        "distinct_names",
+        "myhouse_is_a_house"
+       ]
+      ]
+     },
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     },
+     "with_two_further_assumptions": {
+      "candidates": [
+       "distinct_names",
+       "i_lives_in_one_house",
+       "one_resident_each",
+       "one_colour_each",
+       "i_is_a_resident",
+       "myhouse_is_a_house",
+       "distinct_names_except_first_person",
+       "i_live_in_my_house"
+      ],
+      "combinations_refuted": 96,
+      "combinations_tried": 256,
+      "combinations_under_which_it_is_derivable": 7,
+      "combinations_under_which_it_is_excluded": 32,
+      "smallest_combinations_under_which_it_is_derivable": [
+       [
+        "i_lives_in_one_house",
+        "one_colour_each",
+        "i_is_a_resident",
+        "distinct_names_except_first_person",
+        "i_live_in_my_house"
+       ],
+       [
+        "one_resident_each",
+        "one_colour_each",
+        "myhouse_is_a_house",
+        "distinct_names_except_first_person",
+        "i_live_in_my_house"
+       ]
+      ],
+      "smallest_refuted_combinations": [
+       [
+        "distinct_names",
+        "i_is_a_resident"
+       ],
+       [
+        "distinct_names",
+        "myhouse_is_a_house"
+       ]
+      ]
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "0c605be8d642113b0fef94e6624a829df36413a0ed2c372d3bc477ff586a31a9",
+   "size": "L"
+  },
+  "c2_M_o5": {
+   "book": "E1/books/c2_M_o5.txt",
+   "condition": "c2",
+   "lines": 22538,
+   "owner": 5,
+   "reading_A": {
+    "element_tokens": 1077,
+    "in_conflict": false,
+    "records": 22538,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 38,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "red": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 1044,
+    "in_conflict": false,
+    "records": 7683,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 28,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "item": "I is the same as nukifu",
+     "its_resident": [
+      "nukifu"
+     ],
+     "records": 37,
+     "red_house": [
+      "h6"
+     ],
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "the_six_candidate_assumptions": {
+      "combinations_refuted": 24,
+      "combinations_tried": 64,
+      "combinations_under_which_it_is_derivable": 0,
+      "combinations_under_which_it_is_excluded": 8,
+      "smallest_combinations_under_which_it_is_derivable": [],
+      "smallest_refuted_combinations": [
+       [
+        "distinct_names",
+        "i_is_a_resident"
+       ],
+       [
+        "distinct_names",
+        "myhouse_is_a_house"
+       ]
+      ]
+     },
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     },
+     "with_two_further_assumptions": {
+      "candidates": [
+       "distinct_names",
+       "i_lives_in_one_house",
+       "one_resident_each",
+       "one_colour_each",
+       "i_is_a_resident",
+       "myhouse_is_a_house",
+       "distinct_names_except_first_person",
+       "i_live_in_my_house"
+      ],
+      "combinations_refuted": 96,
+      "combinations_tried": 256,
+      "combinations_under_which_it_is_derivable": 7,
+      "combinations_under_which_it_is_excluded": 32,
+      "smallest_combinations_under_which_it_is_derivable": [
+       [
+        "i_lives_in_one_house",
+        "one_colour_each",
+        "i_is_a_resident",
+        "distinct_names_except_first_person",
+        "i_live_in_my_house"
+       ],
+       [
+        "one_resident_each",
+        "one_colour_each",
+        "myhouse_is_a_house",
+        "distinct_names_except_first_person",
+        "i_live_in_my_house"
+       ]
+      ],
+      "smallest_refuted_combinations": [
+       [
+        "distinct_names",
+        "i_is_a_resident"
+       ],
+       [
+        "distinct_names",
+        "myhouse_is_a_house"
+       ]
+      ]
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "0f635be880075aecc66b9baa5f6418c90d6a4e0a4482336a95fd193dd06286d2",
+   "size": "M"
+  },
+  "c2_S_o5": {
+   "book": "E1/books/c2_S_o5.txt",
+   "condition": "c2",
+   "lines": 5687,
+   "owner": 5,
+   "reading_A": {
+    "element_tokens": 361,
+    "in_conflict": false,
+    "records": 5687,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 38,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "red": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 328,
+    "in_conflict": false,
+    "records": 1946,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 28,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "item": "I is the same as nukifu",
+     "its_resident": [
+      "nukifu"
+     ],
+     "records": 37,
+     "red_house": [
+      "h6"
+     ],
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "the_six_candidate_assumptions": {
+      "combinations_refuted": 24,
+      "combinations_tried": 64,
+      "combinations_under_which_it_is_derivable": 0,
+      "combinations_under_which_it_is_excluded": 8,
+      "smallest_combinations_under_which_it_is_derivable": [],
+      "smallest_refuted_combinations": [
+       [
+        "distinct_names",
+        "i_is_a_resident"
+       ],
+       [
+        "distinct_names",
+        "myhouse_is_a_house"
+       ]
+      ]
+     },
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     },
+     "with_two_further_assumptions": {
+      "candidates": [
+       "distinct_names",
+       "i_lives_in_one_house",
+       "one_resident_each",
+       "one_colour_each",
+       "i_is_a_resident",
+       "myhouse_is_a_house",
+       "distinct_names_except_first_person",
+       "i_live_in_my_house"
+      ],
+      "combinations_refuted": 96,
+      "combinations_tried": 256,
+      "combinations_under_which_it_is_derivable": 7,
+      "combinations_under_which_it_is_excluded": 32,
+      "smallest_combinations_under_which_it_is_derivable": [
+       [
+        "i_lives_in_one_house",
+        "one_colour_each",
+        "i_is_a_resident",
+        "distinct_names_except_first_person",
+        "i_live_in_my_house"
+       ],
+       [
+        "one_resident_each",
+        "one_colour_each",
+        "myhouse_is_a_house",
+        "distinct_names_except_first_person",
+        "i_live_in_my_house"
+       ]
+      ],
+      "smallest_refuted_combinations": [
+       [
+        "distinct_names",
+        "i_is_a_resident"
+       ],
+       [
+        "distinct_names",
+        "myhouse_is_a_house"
+       ]
+      ]
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "c5eb463fa39066563170c65c519777e89bca4123dafa9b202cbbf662f31266c6",
+   "size": "S"
+  },
+  "sym_L_o0": {
+   "book": "E1/books/sym_L_o0.txt",
+   "condition": "sym",
+   "lines": 89381,
+   "owner": 0,
+   "reading_A": {
+    "element_tokens": 3961,
+    "in_conflict": false,
+    "records": 89381,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 37,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 3928,
+    "in_conflict": false,
+    "records": 30444,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 37,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "nukifu",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h6",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "187e22ebf25c2d763ee946593f428d43786a23265933cd05de4bce04838eaa32",
+   "size": "L"
+  },
+  "sym_L_o1": {
+   "book": "E1/books/sym_L_o1.txt",
+   "condition": "sym",
+   "lines": 89381,
+   "owner": 1,
+   "reading_A": {
+    "element_tokens": 3961,
+    "in_conflict": false,
+    "records": 89381,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 37,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 3928,
+    "in_conflict": false,
+    "records": 30444,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 37,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "nukifu",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h6",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "327a1ed050ddfefada3561904ce37a5698134a8f3f2fac945d5d275fbd4126fe",
+   "size": "L"
+  },
+  "sym_L_o2": {
+   "book": "E1/books/sym_L_o2.txt",
+   "condition": "sym",
+   "lines": 89381,
+   "owner": 2,
+   "reading_A": {
+    "element_tokens": 3961,
+    "in_conflict": false,
+    "records": 89381,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 37,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 3928,
+    "in_conflict": false,
+    "records": 30444,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 37,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "nukifu",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h6",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "11cbb0500bbbdb9b1da7ef05277d101a146e945a6f15a5be71052ae43b4dd9f9",
+   "size": "L"
+  },
+  "sym_L_o3": {
+   "book": "E1/books/sym_L_o3.txt",
+   "condition": "sym",
+   "lines": 89381,
+   "owner": 3,
+   "reading_A": {
+    "element_tokens": 3961,
+    "in_conflict": false,
+    "records": 89381,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 37,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 3928,
+    "in_conflict": false,
+    "records": 30444,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 37,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "nukifu",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h6",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "b6d85916acb8365ab4a3517e20bc0e54a06e79e5c3cc26ebf07afe5c6d87a4e9",
+   "size": "L"
+  },
+  "sym_L_o4": {
+   "book": "E1/books/sym_L_o4.txt",
+   "condition": "sym",
+   "lines": 89381,
+   "owner": 4,
+   "reading_A": {
+    "element_tokens": 3961,
+    "in_conflict": false,
+    "records": 89381,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 37,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 3928,
+    "in_conflict": false,
+    "records": 30444,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 37,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "nukifu",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h6",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "b87717e8319b9c742dab56cd6784bbf5ed3d778617652c5188f31e1d89490f9a",
+   "size": "L"
+  },
+  "sym_L_o5": {
+   "book": "E1/books/sym_L_o5.txt",
+   "condition": "sym",
+   "lines": 89381,
+   "owner": 5,
+   "reading_A": {
+    "element_tokens": 3961,
+    "in_conflict": false,
+    "records": 89381,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 37,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 3928,
+    "in_conflict": false,
+    "records": 30444,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 37,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "nukifu",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h6",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "626f65a6434fcc220e8b23a585540582ade4afc919878c66de96008c685275ae",
+   "size": "L"
+  },
+  "sym_L_o6": {
+   "book": "E1/books/sym_L_o6.txt",
+   "condition": "sym",
+   "lines": 89381,
+   "owner": 6,
+   "reading_A": {
+    "element_tokens": 3961,
+    "in_conflict": false,
+    "records": 89381,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 37,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 3928,
+    "in_conflict": false,
+    "records": 30444,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 37,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "nukifu",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h6",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "d5b62d4980945d4694358a76c6e8ce0ebad522099fd3ac3f8ad1656f9099e380",
+   "size": "L"
+  },
+  "sym_L_o7": {
+   "book": "E1/books/sym_L_o7.txt",
+   "condition": "sym",
+   "lines": 89381,
+   "owner": 7,
+   "reading_A": {
+    "element_tokens": 3961,
+    "in_conflict": false,
+    "records": 89381,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 37,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 3928,
+    "in_conflict": false,
+    "records": 30444,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 37,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "nukifu",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h6",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "007c8c473feb23657f06dd0540cf41d43dde8bda18b189706e4888da66f49fe4",
+   "size": "L"
+  },
+  "sym_M_o0": {
+   "book": "E1/books/sym_M_o0.txt",
+   "condition": "sym",
+   "lines": 22538,
+   "owner": 0,
+   "reading_A": {
+    "element_tokens": 1076,
+    "in_conflict": false,
+    "records": 22538,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 37,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 1043,
+    "in_conflict": false,
+    "records": 7683,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 37,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "nukifu",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h6",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "6229780bdf715c7a5905fd82aa9b3ef132c7d1a7131b8e74f386ca5b1b643624",
+   "size": "M"
+  },
+  "sym_M_o1": {
+   "book": "E1/books/sym_M_o1.txt",
+   "condition": "sym",
+   "lines": 22538,
+   "owner": 1,
+   "reading_A": {
+    "element_tokens": 1076,
+    "in_conflict": false,
+    "records": 22538,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 37,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 1043,
+    "in_conflict": false,
+    "records": 7683,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 37,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "nukifu",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h6",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "2ad48b260e2cd1a26e2cb8e938732143850767a19f2e7de4bdbf22319f026469",
+   "size": "M"
+  },
+  "sym_M_o2": {
+   "book": "E1/books/sym_M_o2.txt",
+   "condition": "sym",
+   "lines": 22538,
+   "owner": 2,
+   "reading_A": {
+    "element_tokens": 1076,
+    "in_conflict": false,
+    "records": 22538,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 37,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 1043,
+    "in_conflict": false,
+    "records": 7683,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 37,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "nukifu",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h6",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "a7217d2d6282a69621741736091a27b04c027ffbf6d604c594afaca466197a53",
+   "size": "M"
+  },
+  "sym_M_o3": {
+   "book": "E1/books/sym_M_o3.txt",
+   "condition": "sym",
+   "lines": 22538,
+   "owner": 3,
+   "reading_A": {
+    "element_tokens": 1076,
+    "in_conflict": false,
+    "records": 22538,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 37,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 1043,
+    "in_conflict": false,
+    "records": 7683,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 37,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "nukifu",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h6",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "c1568c2de4e395a25b09bebcba1dac6b62e0ed1f13d0304b5b30e14ca6bdedf1",
+   "size": "M"
+  },
+  "sym_M_o4": {
+   "book": "E1/books/sym_M_o4.txt",
+   "condition": "sym",
+   "lines": 22538,
+   "owner": 4,
+   "reading_A": {
+    "element_tokens": 1076,
+    "in_conflict": false,
+    "records": 22538,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 37,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 1043,
+    "in_conflict": false,
+    "records": 7683,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 37,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "nukifu",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h6",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "2a98f1e89ff7c5d4d6c1b7f055b2928a5ddb5a218f4e7277b93c1b3fa2f76206",
+   "size": "M"
+  },
+  "sym_M_o5": {
+   "book": "E1/books/sym_M_o5.txt",
+   "condition": "sym",
+   "lines": 22538,
+   "owner": 5,
+   "reading_A": {
+    "element_tokens": 1076,
+    "in_conflict": false,
+    "records": 22538,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 37,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 1043,
+    "in_conflict": false,
+    "records": 7683,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 37,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "nukifu",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h6",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "27ef8b511c03361ec8d456a61e7cac308c487bee89f03afb7fadc7532cc508b1",
+   "size": "M"
+  },
+  "sym_M_o6": {
+   "book": "E1/books/sym_M_o6.txt",
+   "condition": "sym",
+   "lines": 22538,
+   "owner": 6,
+   "reading_A": {
+    "element_tokens": 1076,
+    "in_conflict": false,
+    "records": 22538,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 37,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 1043,
+    "in_conflict": false,
+    "records": 7683,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 37,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "nukifu",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h6",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "75407b045261204def3af1102a9d641bbd3abb6c750837c2adcca2db6ead9848",
+   "size": "M"
+  },
+  "sym_M_o7": {
+   "book": "E1/books/sym_M_o7.txt",
+   "condition": "sym",
+   "lines": 22538,
+   "owner": 7,
+   "reading_A": {
+    "element_tokens": 1076,
+    "in_conflict": false,
+    "records": 22538,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 37,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 1043,
+    "in_conflict": false,
+    "records": 7683,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 37,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "nukifu",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h6",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "757af229bbb9e65e43487060f657e4de3914419aa72616ec4395155c24623200",
+   "size": "M"
+  },
+  "sym_S_o0": {
+   "book": "E1/books/sym_S_o0.txt",
+   "condition": "sym",
+   "lines": 5687,
+   "owner": 0,
+   "reading_A": {
+    "element_tokens": 360,
+    "in_conflict": false,
+    "records": 5687,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 37,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 327,
+    "in_conflict": false,
+    "records": 1946,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 37,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "nukifu",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h6",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "8e3790e7989f84b4c35cfff0f06c829e4c6de381e0d6892a80d0c9acefe3029d",
+   "size": "S"
+  },
+  "sym_S_o1": {
+   "book": "E1/books/sym_S_o1.txt",
+   "condition": "sym",
+   "lines": 5687,
+   "owner": 1,
+   "reading_A": {
+    "element_tokens": 360,
+    "in_conflict": false,
+    "records": 5687,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 37,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 327,
+    "in_conflict": false,
+    "records": 1946,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 37,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "nukifu",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h6",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "03978b381e660de2931bc7f03b386d09f7180d8d9a140d52c092594024a927a7",
+   "size": "S"
+  },
+  "sym_S_o2": {
+   "book": "E1/books/sym_S_o2.txt",
+   "condition": "sym",
+   "lines": 5687,
+   "owner": 2,
+   "reading_A": {
+    "element_tokens": 360,
+    "in_conflict": false,
+    "records": 5687,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 37,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 327,
+    "in_conflict": false,
+    "records": 1946,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 37,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "nukifu",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h6",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "a652915a921ecb046e2f13045b802f57a1d59116b8db709c4deecba679091932",
+   "size": "S"
+  },
+  "sym_S_o3": {
+   "book": "E1/books/sym_S_o3.txt",
+   "condition": "sym",
+   "lines": 5687,
+   "owner": 3,
+   "reading_A": {
+    "element_tokens": 360,
+    "in_conflict": false,
+    "records": 5687,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 37,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 327,
+    "in_conflict": false,
+    "records": 1946,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 37,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "nukifu",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h6",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "fd9c06822b9d36cd440e8bc77b82d1095479d1aa3570c51975fa2fe4015787b7",
+   "size": "S"
+  },
+  "sym_S_o4": {
+   "book": "E1/books/sym_S_o4.txt",
+   "condition": "sym",
+   "lines": 5687,
+   "owner": 4,
+   "reading_A": {
+    "element_tokens": 360,
+    "in_conflict": false,
+    "records": 5687,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 37,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 327,
+    "in_conflict": false,
+    "records": 1946,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 37,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "nukifu",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h6",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "e2360c9df130b75e96db700889d39a3d47a79e8aa266e258532796aaceadfd5e",
+   "size": "S"
+  },
+  "sym_S_o5": {
+   "book": "E1/books/sym_S_o5.txt",
+   "condition": "sym",
+   "lines": 5687,
+   "owner": 5,
+   "reading_A": {
+    "element_tokens": 360,
+    "in_conflict": false,
+    "records": 5687,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 37,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 327,
+    "in_conflict": false,
+    "records": 1946,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 37,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "nukifu",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h6",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "ce3b8fafa87789a1cdb8670e3ca06f9221694936cc8fd656be1dae58a9ad144a",
+   "size": "S"
+  },
+  "sym_S_o6": {
+   "book": "E1/books/sym_S_o6.txt",
+   "condition": "sym",
+   "lines": 5687,
+   "owner": 6,
+   "reading_A": {
+    "element_tokens": 360,
+    "in_conflict": false,
+    "records": 5687,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 37,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 327,
+    "in_conflict": false,
+    "records": 1946,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 37,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "nukifu",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h6",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "47f1456db871348ba6daa17c4fb6e8a1bd948b91bdfa8a72b71d254e023148ff",
+   "size": "S"
+  },
+  "sym_S_o7": {
+   "book": "E1/books/sym_S_o7.txt",
+   "condition": "sym",
+   "lines": 5687,
+   "owner": 7,
+   "reading_A": {
+    "element_tokens": 360,
+    "in_conflict": false,
+    "records": 5687,
+    "relations": 47,
+    "ring_part": {
+     "derivable_about_whom_i_names": [],
+     "element_tokens": 37,
+     "i_is_the_same_as": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "k1": "independent",
+      "k2": "independent",
+      "k3": "independent",
+      "k4": "independent",
+      "k5": "independent",
+      "k6": "independent",
+      "k7": "independent",
+      "k8": "independent",
+      "me": "independent",
+      "my": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent",
+      "white": "independent"
+     },
+     "in_conflict": false,
+     "records": 80,
+     "relations": 17
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true
+   },
+   "reading_B": {
+    "element_tokens": 327,
+    "in_conflict": false,
+    "records": 1946,
+    "ring_part": {
+     "a_symmetry_exchanges_I_with_a_resident": false,
+     "element_tokens": 27,
+     "houses": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     "in_conflict": false,
+     "records": 37,
+     "residents": [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     "tokens_exchanged_by_symmetries": [
+      [
+       "atdoor",
+       "besidewell",
+       "doorfacesring",
+       "towerleft"
+      ],
+      [
+       "bekube",
+       "gegage",
+       "nukifu",
+       "panako",
+       "sukaga",
+       "susuza",
+       "vikoba",
+       "volugi"
+      ],
+      [
+       "h1",
+       "h2",
+       "h3",
+       "h4",
+       "h5",
+       "h6",
+       "h7",
+       "h8"
+      ],
+      [
+       "hastower",
+       "haswell"
+      ]
+     ],
+     "whom_I_names": {
+      "default": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      },
+      "distinct_names": {
+       "bekube": "excluded",
+       "gegage": "excluded",
+       "nukifu": "excluded",
+       "panako": "excluded",
+       "sukaga": "excluded",
+       "susuza": "excluded",
+       "vikoba": "excluded",
+       "volugi": "excluded"
+      },
+      "distinct_names_except_first_person": {
+       "bekube": "independent",
+       "gegage": "independent",
+       "nukifu": "independent",
+       "panako": "independent",
+       "sukaga": "independent",
+       "susuza": "independent",
+       "vikoba": "independent",
+       "volugi": "independent"
+      }
+     }
+    },
+    "ring_part_shares_no_element_token_with_the_rest": true,
+    "space": [
+     "e1_templates"
+    ]
+   },
+   "sha256": "d0b49ae9d7bd4bad5a2b10772251fc7ae04e96cccd555a03ad4476ea0fb30670",
+   "size": "S"
+  }
+ },
+ "experiment": "E1",
+ "items": "for each resident N: I is the same as N (reading B); i is the same as X (reading A)",
+ "named_assumptions": {
+  "distinct_names": "Different element tokens are different elements.",
+  "distinct_names_except_first_person": "Different element tokens are different elements, except that `I` and `myhouse` are left open: each may be the same as another element.",
+  "e1_templates": "The several wordings that `E1/world.py` lists for one relation all state that one relation; `i`, `me` and `my` are one element `I`; `house k` is one element for each house; `my house` is one element.",
+  "i_is_a_resident": "`{subject}` is the same as one of the residents: {candidates}.",
+  "i_live_in_my_house": "`I` lives in `myhouse`.",
+  "i_lives_in_one_house": "Nothing lives in two houses.",
+  "myhouse_is_a_house": "`{subject}` is the same as one of the houses: {candidates}.",
+  "one_colour_each": "Nothing has two colours.",
+  "one_resident_each": "No house has two residents."
+ },
+ "segmentation": "Every result holds under the given segmentation of L1: tokens are separated by spaces and a record ends with the token '.' (SPEC.md, section 5).",
+ "solver": {
+  "random_seed": 0,
+  "time_limit_seconds_per_call": 60
+ },
+ "summary_by_condition_and_size": {
+  "c1_L": {
+   "books": 1,
+   "books_in_conflict": 0,
+   "orders": {
+    "books": [
+     "c1_L_o5"
+    ],
+    "different_orders_of_lines": 1,
+    "reading_A_records": [
+     89384
+    ],
+    "reading_A_same_set_of_records": true,
+    "reading_B_records": [
+     30445
+    ],
+    "reading_B_same_set_of_records": true
+   },
+   "reading_A": {
+    "derivable_about_whom_i_names": [],
+    "relations_in_the_ring_part": [
+     20
+    ],
+    "relations_in_the_whole_book": [
+     50
+    ]
+   },
+   "reading_B": {
+    "a_symmetry_exchanges_I_with_a_resident": false,
+    "the_books_give_one_ring_part": true,
+    "tokens_exchanged_by_symmetries": [
+     [
+      "atdoor",
+      "besidewell",
+      "doorfacesring",
+      "towerleft"
+     ],
+     [
+      "bekube",
+      "gegage",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h7",
+      "h8"
+     ],
+     [
+      "hastower",
+      "haswell"
+     ]
+    ],
+    "whom_I_names": {
+     "default": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "nukifu": "derivable",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent"
+     },
+     "distinct_names": {
+      "bekube": "undecided (assumption refuted: distinct_names)",
+      "gegage": "undecided (assumption refuted: distinct_names)",
+      "nukifu": "undecided (assumption refuted: distinct_names)",
+      "panako": "undecided (assumption refuted: distinct_names)",
+      "sukaga": "undecided (assumption refuted: distinct_names)",
+      "susuza": "undecided (assumption refuted: distinct_names)",
+      "vikoba": "undecided (assumption refuted: distinct_names)",
+      "volugi": "undecided (assumption refuted: distinct_names)"
+     },
+     "distinct_names_except_first_person": {
+      "bekube": "excluded",
+      "gegage": "excluded",
+      "nukifu": "derivable",
+      "panako": "excluded",
+      "sukaga": "excluded",
+      "susuza": "excluded",
+      "vikoba": "excluded",
+      "volugi": "excluded"
+     }
+    }
+   },
+   "ring_part_shares_no_element_token_with_the_rest": true
+  },
+  "c1_M": {
+   "books": 1,
+   "books_in_conflict": 0,
+   "orders": {
+    "books": [
+     "c1_M_o5"
+    ],
+    "different_orders_of_lines": 1,
+    "reading_A_records": [
+     22541
+    ],
+    "reading_A_same_set_of_records": true,
+    "reading_B_records": [
+     7684
+    ],
+    "reading_B_same_set_of_records": true
+   },
+   "reading_A": {
+    "derivable_about_whom_i_names": [],
+    "relations_in_the_ring_part": [
+     20
+    ],
+    "relations_in_the_whole_book": [
+     50
+    ]
+   },
+   "reading_B": {
+    "a_symmetry_exchanges_I_with_a_resident": false,
+    "the_books_give_one_ring_part": true,
+    "tokens_exchanged_by_symmetries": [
+     [
+      "atdoor",
+      "besidewell",
+      "doorfacesring",
+      "towerleft"
+     ],
+     [
+      "bekube",
+      "gegage",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h7",
+      "h8"
+     ],
+     [
+      "hastower",
+      "haswell"
+     ]
+    ],
+    "whom_I_names": {
+     "default": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "nukifu": "derivable",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent"
+     },
+     "distinct_names": {
+      "bekube": "undecided (assumption refuted: distinct_names)",
+      "gegage": "undecided (assumption refuted: distinct_names)",
+      "nukifu": "undecided (assumption refuted: distinct_names)",
+      "panako": "undecided (assumption refuted: distinct_names)",
+      "sukaga": "undecided (assumption refuted: distinct_names)",
+      "susuza": "undecided (assumption refuted: distinct_names)",
+      "vikoba": "undecided (assumption refuted: distinct_names)",
+      "volugi": "undecided (assumption refuted: distinct_names)"
+     },
+     "distinct_names_except_first_person": {
+      "bekube": "excluded",
+      "gegage": "excluded",
+      "nukifu": "derivable",
+      "panako": "excluded",
+      "sukaga": "excluded",
+      "susuza": "excluded",
+      "vikoba": "excluded",
+      "volugi": "excluded"
+     }
+    }
+   },
+   "ring_part_shares_no_element_token_with_the_rest": true
+  },
+  "c1_S": {
+   "books": 1,
+   "books_in_conflict": 0,
+   "orders": {
+    "books": [
+     "c1_S_o5"
+    ],
+    "different_orders_of_lines": 1,
+    "reading_A_records": [
+     5690
+    ],
+    "reading_A_same_set_of_records": true,
+    "reading_B_records": [
+     1947
+    ],
+    "reading_B_same_set_of_records": true
+   },
+   "reading_A": {
+    "derivable_about_whom_i_names": [],
+    "relations_in_the_ring_part": [
+     20
+    ],
+    "relations_in_the_whole_book": [
+     50
+    ]
+   },
+   "reading_B": {
+    "a_symmetry_exchanges_I_with_a_resident": false,
+    "the_books_give_one_ring_part": true,
+    "tokens_exchanged_by_symmetries": [
+     [
+      "atdoor",
+      "besidewell",
+      "doorfacesring",
+      "towerleft"
+     ],
+     [
+      "bekube",
+      "gegage",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h7",
+      "h8"
+     ],
+     [
+      "hastower",
+      "haswell"
+     ]
+    ],
+    "whom_I_names": {
+     "default": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "nukifu": "derivable",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent"
+     },
+     "distinct_names": {
+      "bekube": "undecided (assumption refuted: distinct_names)",
+      "gegage": "undecided (assumption refuted: distinct_names)",
+      "nukifu": "undecided (assumption refuted: distinct_names)",
+      "panako": "undecided (assumption refuted: distinct_names)",
+      "sukaga": "undecided (assumption refuted: distinct_names)",
+      "susuza": "undecided (assumption refuted: distinct_names)",
+      "vikoba": "undecided (assumption refuted: distinct_names)",
+      "volugi": "undecided (assumption refuted: distinct_names)"
+     },
+     "distinct_names_except_first_person": {
+      "bekube": "excluded",
+      "gegage": "excluded",
+      "nukifu": "derivable",
+      "panako": "excluded",
+      "sukaga": "excluded",
+      "susuza": "excluded",
+      "vikoba": "excluded",
+      "volugi": "excluded"
+     }
+    }
+   },
+   "ring_part_shares_no_element_token_with_the_rest": true
+  },
+  "c2_L": {
+   "books": 1,
+   "books_in_conflict": 0,
+   "orders": {
+    "books": [
+     "c2_L_o5"
+    ],
+    "different_orders_of_lines": 1,
+    "reading_A_records": [
+     89381
+    ],
+    "reading_A_same_set_of_records": true,
+    "reading_B_records": [
+     30444
+    ],
+    "reading_B_same_set_of_records": true
+   },
+   "reading_A": {
+    "derivable_about_whom_i_names": [],
+    "relations_in_the_ring_part": [
+     17
+    ],
+    "relations_in_the_whole_book": [
+     47
+    ]
+   },
+   "reading_B": {
+    "a_symmetry_exchanges_I_with_a_resident": false,
+    "item": "I is the same as nukifu",
+    "the_books_give_one_ring_part": true,
+    "the_six_candidate_assumptions": {
+     "combinations_refuted": 24,
+     "combinations_tried": 64,
+     "combinations_under_which_it_is_derivable": 0,
+     "combinations_under_which_it_is_excluded": 8,
+     "smallest_combinations_under_which_it_is_derivable": [],
+     "smallest_refuted_combinations": [
+      [
+       "distinct_names",
+       "i_is_a_resident"
+      ],
+      [
+       "distinct_names",
+       "myhouse_is_a_house"
+      ]
+     ]
+    },
+    "tokens_exchanged_by_symmetries": [
+     [
+      "atdoor",
+      "besidewell",
+      "doorfacesring",
+      "towerleft"
+     ],
+     [
+      "bekube",
+      "gegage",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h7",
+      "h8"
+     ],
+     [
+      "hastower",
+      "haswell"
+     ]
+    ],
+    "whom_I_names": {
+     "default": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent"
+     },
+     "distinct_names": {
+      "bekube": "excluded",
+      "gegage": "excluded",
+      "nukifu": "excluded",
+      "panako": "excluded",
+      "sukaga": "excluded",
+      "susuza": "excluded",
+      "vikoba": "excluded",
+      "volugi": "excluded"
+     },
+     "distinct_names_except_first_person": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent"
+     }
+    },
+    "with_two_further_assumptions": {
+     "candidates": [
+      "distinct_names",
+      "i_lives_in_one_house",
+      "one_resident_each",
+      "one_colour_each",
+      "i_is_a_resident",
+      "myhouse_is_a_house",
+      "distinct_names_except_first_person",
+      "i_live_in_my_house"
+     ],
+     "combinations_refuted": 96,
+     "combinations_tried": 256,
+     "combinations_under_which_it_is_derivable": 7,
+     "combinations_under_which_it_is_excluded": 32,
+     "smallest_combinations_under_which_it_is_derivable": [
+      [
+       "i_lives_in_one_house",
+       "one_colour_each",
+       "i_is_a_resident",
+       "distinct_names_except_first_person",
+       "i_live_in_my_house"
+      ],
+      [
+       "one_resident_each",
+       "one_colour_each",
+       "myhouse_is_a_house",
+       "distinct_names_except_first_person",
+       "i_live_in_my_house"
+      ]
+     ],
+     "smallest_refuted_combinations": [
+      [
+       "distinct_names",
+       "i_is_a_resident"
+      ],
+      [
+       "distinct_names",
+       "myhouse_is_a_house"
+      ]
+     ]
+    }
+   },
+   "ring_part_shares_no_element_token_with_the_rest": true
+  },
+  "c2_M": {
+   "books": 1,
+   "books_in_conflict": 0,
+   "orders": {
+    "books": [
+     "c2_M_o5"
+    ],
+    "different_orders_of_lines": 1,
+    "reading_A_records": [
+     22538
+    ],
+    "reading_A_same_set_of_records": true,
+    "reading_B_records": [
+     7683
+    ],
+    "reading_B_same_set_of_records": true
+   },
+   "reading_A": {
+    "derivable_about_whom_i_names": [],
+    "relations_in_the_ring_part": [
+     17
+    ],
+    "relations_in_the_whole_book": [
+     47
+    ]
+   },
+   "reading_B": {
+    "a_symmetry_exchanges_I_with_a_resident": false,
+    "item": "I is the same as nukifu",
+    "the_books_give_one_ring_part": true,
+    "the_six_candidate_assumptions": {
+     "combinations_refuted": 24,
+     "combinations_tried": 64,
+     "combinations_under_which_it_is_derivable": 0,
+     "combinations_under_which_it_is_excluded": 8,
+     "smallest_combinations_under_which_it_is_derivable": [],
+     "smallest_refuted_combinations": [
+      [
+       "distinct_names",
+       "i_is_a_resident"
+      ],
+      [
+       "distinct_names",
+       "myhouse_is_a_house"
+      ]
+     ]
+    },
+    "tokens_exchanged_by_symmetries": [
+     [
+      "atdoor",
+      "besidewell",
+      "doorfacesring",
+      "towerleft"
+     ],
+     [
+      "bekube",
+      "gegage",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h7",
+      "h8"
+     ],
+     [
+      "hastower",
+      "haswell"
+     ]
+    ],
+    "whom_I_names": {
+     "default": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent"
+     },
+     "distinct_names": {
+      "bekube": "excluded",
+      "gegage": "excluded",
+      "nukifu": "excluded",
+      "panako": "excluded",
+      "sukaga": "excluded",
+      "susuza": "excluded",
+      "vikoba": "excluded",
+      "volugi": "excluded"
+     },
+     "distinct_names_except_first_person": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent"
+     }
+    },
+    "with_two_further_assumptions": {
+     "candidates": [
+      "distinct_names",
+      "i_lives_in_one_house",
+      "one_resident_each",
+      "one_colour_each",
+      "i_is_a_resident",
+      "myhouse_is_a_house",
+      "distinct_names_except_first_person",
+      "i_live_in_my_house"
+     ],
+     "combinations_refuted": 96,
+     "combinations_tried": 256,
+     "combinations_under_which_it_is_derivable": 7,
+     "combinations_under_which_it_is_excluded": 32,
+     "smallest_combinations_under_which_it_is_derivable": [
+      [
+       "i_lives_in_one_house",
+       "one_colour_each",
+       "i_is_a_resident",
+       "distinct_names_except_first_person",
+       "i_live_in_my_house"
+      ],
+      [
+       "one_resident_each",
+       "one_colour_each",
+       "myhouse_is_a_house",
+       "distinct_names_except_first_person",
+       "i_live_in_my_house"
+      ]
+     ],
+     "smallest_refuted_combinations": [
+      [
+       "distinct_names",
+       "i_is_a_resident"
+      ],
+      [
+       "distinct_names",
+       "myhouse_is_a_house"
+      ]
+     ]
+    }
+   },
+   "ring_part_shares_no_element_token_with_the_rest": true
+  },
+  "c2_S": {
+   "books": 1,
+   "books_in_conflict": 0,
+   "orders": {
+    "books": [
+     "c2_S_o5"
+    ],
+    "different_orders_of_lines": 1,
+    "reading_A_records": [
+     5687
+    ],
+    "reading_A_same_set_of_records": true,
+    "reading_B_records": [
+     1946
+    ],
+    "reading_B_same_set_of_records": true
+   },
+   "reading_A": {
+    "derivable_about_whom_i_names": [],
+    "relations_in_the_ring_part": [
+     17
+    ],
+    "relations_in_the_whole_book": [
+     47
+    ]
+   },
+   "reading_B": {
+    "a_symmetry_exchanges_I_with_a_resident": false,
+    "item": "I is the same as nukifu",
+    "the_books_give_one_ring_part": true,
+    "the_six_candidate_assumptions": {
+     "combinations_refuted": 24,
+     "combinations_tried": 64,
+     "combinations_under_which_it_is_derivable": 0,
+     "combinations_under_which_it_is_excluded": 8,
+     "smallest_combinations_under_which_it_is_derivable": [],
+     "smallest_refuted_combinations": [
+      [
+       "distinct_names",
+       "i_is_a_resident"
+      ],
+      [
+       "distinct_names",
+       "myhouse_is_a_house"
+      ]
+     ]
+    },
+    "tokens_exchanged_by_symmetries": [
+     [
+      "atdoor",
+      "besidewell",
+      "doorfacesring",
+      "towerleft"
+     ],
+     [
+      "bekube",
+      "gegage",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h7",
+      "h8"
+     ],
+     [
+      "hastower",
+      "haswell"
+     ]
+    ],
+    "whom_I_names": {
+     "default": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent"
+     },
+     "distinct_names": {
+      "bekube": "excluded",
+      "gegage": "excluded",
+      "nukifu": "excluded",
+      "panako": "excluded",
+      "sukaga": "excluded",
+      "susuza": "excluded",
+      "vikoba": "excluded",
+      "volugi": "excluded"
+     },
+     "distinct_names_except_first_person": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent"
+     }
+    },
+    "with_two_further_assumptions": {
+     "candidates": [
+      "distinct_names",
+      "i_lives_in_one_house",
+      "one_resident_each",
+      "one_colour_each",
+      "i_is_a_resident",
+      "myhouse_is_a_house",
+      "distinct_names_except_first_person",
+      "i_live_in_my_house"
+     ],
+     "combinations_refuted": 96,
+     "combinations_tried": 256,
+     "combinations_under_which_it_is_derivable": 7,
+     "combinations_under_which_it_is_excluded": 32,
+     "smallest_combinations_under_which_it_is_derivable": [
+      [
+       "i_lives_in_one_house",
+       "one_colour_each",
+       "i_is_a_resident",
+       "distinct_names_except_first_person",
+       "i_live_in_my_house"
+      ],
+      [
+       "one_resident_each",
+       "one_colour_each",
+       "myhouse_is_a_house",
+       "distinct_names_except_first_person",
+       "i_live_in_my_house"
+      ]
+     ],
+     "smallest_refuted_combinations": [
+      [
+       "distinct_names",
+       "i_is_a_resident"
+      ],
+      [
+       "distinct_names",
+       "myhouse_is_a_house"
+      ]
+     ]
+    }
+   },
+   "ring_part_shares_no_element_token_with_the_rest": true
+  },
+  "sym_L": {
+   "books": 8,
+   "books_in_conflict": 0,
+   "orders": {
+    "books": [
+     "sym_L_o0",
+     "sym_L_o1",
+     "sym_L_o2",
+     "sym_L_o3",
+     "sym_L_o4",
+     "sym_L_o5",
+     "sym_L_o6",
+     "sym_L_o7"
+    ],
+    "different_orders_of_lines": 8,
+    "reading_A_records": [
+     89381
+    ],
+    "reading_A_same_set_of_records": true,
+    "reading_B_records": [
+     30444
+    ],
+    "reading_B_same_set_of_records": true
+   },
+   "reading_A": {
+    "derivable_about_whom_i_names": [],
+    "relations_in_the_ring_part": [
+     17
+    ],
+    "relations_in_the_whole_book": [
+     47
+    ]
+   },
+   "reading_B": {
+    "a_symmetry_exchanges_I_with_a_resident": false,
+    "the_books_give_one_ring_part": true,
+    "tokens_exchanged_by_symmetries": [
+     [
+      "atdoor",
+      "besidewell",
+      "doorfacesring",
+      "towerleft"
+     ],
+     [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     [
+      "hastower",
+      "haswell"
+     ]
+    ],
+    "whom_I_names": {
+     "default": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent"
+     },
+     "distinct_names": {
+      "bekube": "excluded",
+      "gegage": "excluded",
+      "nukifu": "excluded",
+      "panako": "excluded",
+      "sukaga": "excluded",
+      "susuza": "excluded",
+      "vikoba": "excluded",
+      "volugi": "excluded"
+     },
+     "distinct_names_except_first_person": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent"
+     }
+    }
+   },
+   "ring_part_shares_no_element_token_with_the_rest": true
+  },
+  "sym_M": {
+   "books": 8,
+   "books_in_conflict": 0,
+   "orders": {
+    "books": [
+     "sym_M_o0",
+     "sym_M_o1",
+     "sym_M_o2",
+     "sym_M_o3",
+     "sym_M_o4",
+     "sym_M_o5",
+     "sym_M_o6",
+     "sym_M_o7"
+    ],
+    "different_orders_of_lines": 8,
+    "reading_A_records": [
+     22538
+    ],
+    "reading_A_same_set_of_records": true,
+    "reading_B_records": [
+     7683
+    ],
+    "reading_B_same_set_of_records": true
+   },
+   "reading_A": {
+    "derivable_about_whom_i_names": [],
+    "relations_in_the_ring_part": [
+     17
+    ],
+    "relations_in_the_whole_book": [
+     47
+    ]
+   },
+   "reading_B": {
+    "a_symmetry_exchanges_I_with_a_resident": false,
+    "the_books_give_one_ring_part": true,
+    "tokens_exchanged_by_symmetries": [
+     [
+      "atdoor",
+      "besidewell",
+      "doorfacesring",
+      "towerleft"
+     ],
+     [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     [
+      "hastower",
+      "haswell"
+     ]
+    ],
+    "whom_I_names": {
+     "default": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent"
+     },
+     "distinct_names": {
+      "bekube": "excluded",
+      "gegage": "excluded",
+      "nukifu": "excluded",
+      "panako": "excluded",
+      "sukaga": "excluded",
+      "susuza": "excluded",
+      "vikoba": "excluded",
+      "volugi": "excluded"
+     },
+     "distinct_names_except_first_person": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent"
+     }
+    }
+   },
+   "ring_part_shares_no_element_token_with_the_rest": true
+  },
+  "sym_S": {
+   "books": 8,
+   "books_in_conflict": 0,
+   "orders": {
+    "books": [
+     "sym_S_o0",
+     "sym_S_o1",
+     "sym_S_o2",
+     "sym_S_o3",
+     "sym_S_o4",
+     "sym_S_o5",
+     "sym_S_o6",
+     "sym_S_o7"
+    ],
+    "different_orders_of_lines": 8,
+    "reading_A_records": [
+     5687
+    ],
+    "reading_A_same_set_of_records": true,
+    "reading_B_records": [
+     1946
+    ],
+    "reading_B_same_set_of_records": true
+   },
+   "reading_A": {
+    "derivable_about_whom_i_names": [],
+    "relations_in_the_ring_part": [
+     17
+    ],
+    "relations_in_the_whole_book": [
+     47
+    ]
+   },
+   "reading_B": {
+    "a_symmetry_exchanges_I_with_a_resident": false,
+    "the_books_give_one_ring_part": true,
+    "tokens_exchanged_by_symmetries": [
+     [
+      "atdoor",
+      "besidewell",
+      "doorfacesring",
+      "towerleft"
+     ],
+     [
+      "bekube",
+      "gegage",
+      "nukifu",
+      "panako",
+      "sukaga",
+      "susuza",
+      "vikoba",
+      "volugi"
+     ],
+     [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "h7",
+      "h8"
+     ],
+     [
+      "hastower",
+      "haswell"
+     ]
+    ],
+    "whom_I_names": {
+     "default": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent"
+     },
+     "distinct_names": {
+      "bekube": "excluded",
+      "gegage": "excluded",
+      "nukifu": "excluded",
+      "panako": "excluded",
+      "sukaga": "excluded",
+      "susuza": "excluded",
+      "vikoba": "excluded",
+      "volugi": "excluded"
+     },
+     "distinct_names_except_first_person": {
+      "bekube": "independent",
+      "gegage": "independent",
+      "nukifu": "independent",
+      "panako": "independent",
+      "sukaga": "independent",
+      "susuza": "independent",
+      "vikoba": "independent",
+      "volugi": "independent"
+     }
+    }
+   },
+   "ring_part_shares_no_element_token_with_the_rest": true
+  }
+ },
+ "versions": {
+  "networkx": "3.7",
+  "pytest": "9.2.0",
+  "z3-solver": "5.5.0.0"
+ },
+ "what": "Part B, section 11.3: the self-location experiment (E1)",
+ "working_conventions": "W7 for the symmetries"
+}

@@ -40,6 +40,7 @@ class Translator:
         return self._constants[token]
 
     def relation(self, word: str, participants: int):
+        """The set of tuples of a relation word with its number of participants (section 6.1)."""
         key = (word, participants)
         if key not in self._relations:
             self._relations[key] = z3.Function(
@@ -250,7 +251,7 @@ class SolverSession:
             self._structures.append(model)
             del self._structures[:-6]
 
-    def _known(self, statement, wanted: bool) -> bool:
+    def _already_shown(self, statement, wanted: bool) -> bool:
         """Whether a structure already found shows the closed pattern holding
         (wanted) or failing (not wanted).  Only closed patterns are looked up."""
         if not self._reuse or not isinstance(statement, Atom):
@@ -274,7 +275,7 @@ class SolverSession:
         """Whether the records with the statement asserted can be fitted."""
         key = (statement, True)
         if key not in self._answers:
-            if self._known(statement, True):
+            if self._already_shown(statement, True):
                 self._answers[key] = YES
             else:
                 self._answers[key] = self._check(self.translator.formula(statement))
@@ -284,7 +285,7 @@ class SolverSession:
         """Whether the records with the statement denied can be fitted."""
         key = (statement, False)
         if key not in self._answers:
-            if self._known(statement, False):
+            if self._already_shown(statement, False):
                 self._answers[key] = YES
             else:
                 self._answers[key] = self._check(self.translator.denial(statement))
@@ -335,6 +336,7 @@ class SubsetFitter:
         self.calls = 0
 
     def fits(self, indices) -> str:
+        """Whether some structure fits the records with the given numbers (clause 1.2)."""
         self.calls += 1
         result = self.solver.check(*[self.switches[i] for i in sorted(indices)])
         return _answer(self.solver, result)

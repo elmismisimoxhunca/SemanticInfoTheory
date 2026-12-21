@@ -35,6 +35,7 @@ class Threshold:
     why_not: str = ""                  # when no subset settles: what stays open
 
     def as_json(self) -> dict:
+        """What a result file records of the threshold (section 10; clause 8.1)."""
         out = {
             "some_subset_of_the_pool_settles_the_class": self.settles,
             "method": self.method,
@@ -137,7 +138,7 @@ def threshold(pool, items, space_: Space = DEFAULT, given=(), relations=(),
             low = (s & -s).bit_length() - 1
             masks[s] = masks[s & (s - 1)] | parts[low]
         order = sorted(range(1 << n), key=lambda s: (masks[s].bit_count(), s.bit_count(), s))
-        open_under = []          # subsets known to leave an item independent
+        open_under = []          # subsets found to leave an item independent
         full = (1 << n) - 1
         for s in order:
             if s == full:

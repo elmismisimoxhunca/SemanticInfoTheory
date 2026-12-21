@@ -55,6 +55,7 @@ def plain(value):
 
 
 def main() -> None:
+    """Run every case, find which answers depend on which convention, check the properties of section 9.8, and write the file."""
     started = time.time()
     entries, answers = [], {}
     for case in part_a.CASES:

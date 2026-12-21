@@ -21,7 +21,7 @@ from l1.language import make_body, parse_record
 from l1.results import sha256_of
 from l1.status import DEFAULT, Space
 
-from .common import REPO, SEED, book_facts, faster_path_check, import_readonly, statuses_in, tally
+from .common import REPO, SEED, book_counts, faster_path_check, import_readonly, statuses_in, tally
 from .e19 import FAMILY, family_for, layout, read_book
 
 FOLDER = "E19b"
@@ -54,6 +54,7 @@ def read_emoji_book(name: str, mapping: dict):
 
 
 def analyse_world(n: int) -> dict:
+    """One world in both encodings and all three arms, compared item for item (section 11.2; clause 4.2)."""
     reference = import_readonly(FOLDER, "reference")
     world = json.loads((REPO / FOLDER / "oracle" / f"world_{n}.json").read_text())
     roles, marks = world["roles"], world["marks"]
@@ -76,7 +77,7 @@ def analyse_world(n: int) -> dict:
             kind_of, mark, withheld, worked, combination = layout(body, here_roles, has)
             items = [body.item(f"{e} {has} {here_roles[2]} {m}") for e in withheld for m in here_marks[2]]
             family = family_for(here_roles, here_marks, has)
-            block = book_facts(body, path)
+            block = book_counts(body, path)
             block.update(world=n, arm=arm, encoding=encoding, withheld_entities=len(withheld))
             block["default"] = statuses_in(body, DEFAULT, items)
             block[FAMILY] = statuses_in(body, Space((family,)), items)

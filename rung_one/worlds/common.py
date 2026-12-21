@@ -45,7 +45,7 @@ def import_readonly(folder: str, module: str):
     return loaded
 
 
-def book_facts(body: Body, relative_path: str) -> dict:
+def book_counts(body: Body, relative_path: str) -> dict:
     """What section 11 asks of every world: the number of records, of element
     tokens, and whether the body is in conflict."""
     conflict = Analysis(body, DEFAULT, "shown").conflict
@@ -142,6 +142,7 @@ def faster_path_check(body: Body, space_: Space, pool, seed: int, whole: bool = 
 
 
 def tally(statuses: dict) -> dict:
+    """How many items have each status (clause 1.3)."""
     out = {}
     for value in statuses.values():
         out[value] = out.get(value, 0) + 1

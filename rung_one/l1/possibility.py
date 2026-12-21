@@ -100,6 +100,7 @@ class Possibilities:
         return self._kinds[a]
 
     def members(self, kind: str) -> frozenset:
+        """The elements that derivably belong to a kind (W2; clause 1.11)."""
         if kind not in self._members:
             self._members[kind] = frozenset(a for a in self.tokens if self.belongs(a, kind))
         return self._members[kind]
@@ -156,6 +157,7 @@ class Possibilities:
 
 
 def possibilities(world: World, conventions: Conventions = CONVENTIONS) -> Possibilities:
+    """The tables of the possibility layer for one world, made once (section 7.3; clause 1.6)."""
     cache = world.__dict__.setdefault("_possibilities", {})
     if conventions not in cache:
         cache[conventions] = Possibilities(world, conventions)

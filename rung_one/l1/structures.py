@@ -29,6 +29,7 @@ class Structure:
             raise ValueError("a structure has a non-empty set of members")
 
     def member(self, token: str):
+        """The member an element token stands for (clause 9.3)."""
         return self.stands_for[token]
 
 

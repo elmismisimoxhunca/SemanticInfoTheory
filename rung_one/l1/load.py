@@ -68,10 +68,12 @@ class Load:
     value_if_relation_words_also_count_as_elements: object = None
 
     def text(self) -> str:
+        """The load as a number, or `undecided (reason)` (clause 3.3)."""
         return str(self.value) if not self.undecided else f"undecided ({self.undecided})"
 
     def as_json(self) -> dict:
         # A long list of elements is given by its length only.
+        """What a result file records of this load (section 10; clause 3.3)."""
         elements = list(self.elements) if len(self.elements) <= 40 else len(self.elements)
         return {"load_as_written": self.value if not self.undecided else self.text(),
                 "elements_counted": elements,
@@ -223,6 +225,7 @@ class WorldLoad:
     exhaustive_within_class: bool = False
 
     def as_json(self) -> dict:
+        """What a result file records of the load in its world (section 10; clause 3.5)."""
         return {"load_in_its_world_upper_bound":
                     self.upper_bound if not self.undecided else f"undecided ({self.undecided})",
                 "load_as_written": self.as_written,

@@ -408,7 +408,7 @@ class ExhaustiveSession:
 
     # -- the three questions every engine answers ----------------------------
     # A "yes" shows a structure and is always safe.  A "no" is given only
-    # when two further members are known to be enough for the question.
+    # when two further members are shown to be enough for the question.
 
     def _no(self, needed: int) -> str:
         return NO if self._needed + needed <= max(FURTHER_MEMBERS) else TOO_FEW_MEMBERS

@@ -25,7 +25,7 @@ from l1.language import read_body_text
 from l1.results import sha256_of
 from l1.status import DEFAULT, Space, distinct_names, load_assumption
 
-from .common import REPO, SEED, book_facts, faster_path_check, import_readonly, statuses_in, tally
+from .common import REPO, SEED, book_counts, faster_path_check, import_readonly, statuses_in, tally
 
 FOLDER = "E23_pilot"
 WORLDS = list(range(16)) + [-1]
@@ -67,6 +67,7 @@ def families(body):
 
 
 def analyse_book(n: int, condition: str) -> dict:
+    """One book of the pilot: statuses in three spaces, with the comparisons (section 11.4)."""
     name = f"w{n}_{condition}"
     path = f"{FOLDER}/books/{name}.txt"
     text = (REPO / path).read_text(encoding="utf-8")
@@ -84,7 +85,7 @@ def analyse_book(n: int, condition: str) -> dict:
         "pilot_inheritance": Space((inheritance,)),
         "pilot_inheritance+one_mark_each+distinct_names": Space((inheritance, one_mark, distinct)),
     }
-    out = book_facts(body, path)
+    out = book_counts(body, path)
     out.update(world=n, condition=condition, colours=colours,
                entities={"stated": len(stated), "neptune": len(neptune), "independent": len(independent)})
     for label, space_ in spaces.items():
@@ -145,4 +146,5 @@ def analyse_book(n: int, condition: str) -> dict:
 
 
 def analyse_world(n: int) -> dict:
+    """The two conditions of one world (section 11.4)."""
     return {"world": n, "books": {c: analyse_book(n, c) for c in CONDITIONS}}

@@ -33,8 +33,8 @@ def items_over(b, tokens=None, numbers=(1, 2, 3)):
 
 
 def case_params(ruling=None, section=None):
-    """The cases of Part A as pytest parameters.  A case the program is known
-    to answer differently is kept and marked as an expected failure, with its
+    """The cases of Part A as pytest parameters.  A case the program answers
+    differently is kept and marked as an expected failure, with its
     pointer into DISCREPANCIES.md (hard rule 3 of SPEC.md)."""
     import pytest
     import part_a
