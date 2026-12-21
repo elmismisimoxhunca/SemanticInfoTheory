@@ -558,3 +558,112 @@ OUT_OF_SCOPE = [
     ("ruling 9 table: A fable inside a larger corpus (not a separate body; its title is a record like any other)",
      "about which records are given as the body (clause 9.2); nothing to compute once the body is given"),
 ]
+
+
+# ----------------------------------------------------------------------------
+# 9.6 Ruling 8: the threshold, on a small world on the pattern of E19
+# ----------------------------------------------------------------------------
+
+T8 = "ruling 8 table"
+# Withheld entity -> the rc mark of the worked entity with the same combination.
+MINI_WITHHELD = {"e5": "c0", "e6": "c1", "e7": "c1", "e8": "c0"}
+MINI_WORKED = ("e1 has rc c0 .", "e2 has rc c1 .", "e3 has rc c1 .", "e4 has rc c0 .")
+MINI_CLASS = tuple(f"{e} has rc {c}" for e in MINI_WITHHELD for c in ("c0", "c1"))
+
+for entity, mark in MINI_WITHHELD.items():
+    other = "c1" if mark == "c0" else "c0"
+    status_case("9.6", 8, "mini_e19", f"{entity} has rc {mark}", "independent")
+    status_case("9.6", 8, "mini_e19", f"{entity} has rc {other}", "independent")
+    status_case("9.6", 8, "mini_e19", f"{entity} has rc {mark}", "derivable", space=["rule_family"],
+                table_row="ruling 1, first table: The fresh entity's property in E19 (on the small world mini_e19)"
+                if entity == "e5" else "")
+    status_case("9.6", 8, "mini_e19", f"{entity} has rc {other}", None, space=["rule_family"],
+                source="not given in SPEC section 9.6; reported only", supplementary=True)
+status_case("9.6", 8, "mini_e19", "e5 has rc c0", "independent", remove_lines=["e1 has rc c0 ."],
+            space=["rule_family"])
+status_case("9.6", 8, "mini_e19", "e6 has rc c1", "derivable", remove_lines=["e1 has rc c0 ."],
+            space=["rule_family"], source="SPEC section 9.6 (the other combinations are untouched)",
+            supplementary=True)
+
+
+def threshold_case(label, expected, *, pool_lines, space=(), given_without=None, items=MINI_CLASS,
+                   name="mini_e19", **more):
+    space = tuple(space)
+
+    def compute(conventions):
+        from l1.threshold import threshold
+        b = body(name)
+        pool = [b.record(l) for l in pool_lines]
+        out_of_given = [b.record(l) for l in (given_without if given_without is not None else pool_lines)]
+        given = [r for r in b.records if r not in out_of_given]
+        space_ = Space(tuple(assumption_for(b, n) for n in space))
+        result = threshold(pool, [b.item(i) for i in items], space_, given, b.relations, conventions)
+        out = result.as_json()
+        if result.undecided:
+            out["answer"] = "undecided"
+        elif result.settles:
+            out["answer"] = sorted(line_ for line_ in out["subset"]["lines"])
+        else:
+            out["answer"] = "no subset of the pool settles the class"
+        out.update(engine="S", cross_checked=False, space=space_label(space))
+        return out
+
+    suffix = "" if not space else " under " + "+".join(space)
+    return add(id=f"9.6 {name}: threshold, {label}{suffix}", section="9.6", ruling=8, body=name,
+               space=space_label(space),
+               question=f"threshold of the class of withheld items; pool: {label}",
+               expected=expected, compute=compute, **more)
+
+
+threshold_case("pool = the four worked rc records", sorted(MINI_WORKED), pool_lines=MINI_WORKED,
+               space=["rule_family"],
+               table_row=f"{T8}: The named assumption of E19 (four worked examples, one for each combination)")
+for left_out in MINI_WORKED:
+    threshold_case(f"pool = the worked rc records without [{left_out}]",
+                   "no subset of the pool settles the class",
+                   pool_lines=[l for l in MINI_WORKED if l != left_out], given_without=MINI_WORKED,
+                   space=["rule_family"])
+threshold_case("pool = the four worked rc records", "no subset of the pool settles the class",
+               pool_lines=MINI_WORKED,
+               table_row=f"{T8}: The default space (no law joins one entity's property to another's)")
+
+MINI_OUTRIGHT = tuple(l for e, c in MINI_WITHHELD.items()
+                      for l in (f"{e} has rc {c} .", f"not {e} has rc {'c1' if c == 'c0' else 'c0'} ."))
+
+
+def _stated_outright(conventions):
+    from l1.threshold import threshold
+    b = body("mini_e19")
+    pool = [b.record(l) for l in MINI_OUTRIGHT]
+    result = threshold(pool, [b.item(i) for i in MINI_CLASS], DEFAULT, b.records, b.relations, conventions)
+    out = result.as_json()
+    out["answer"] = (sorted(out["subset"]["lines"]) if result.settles
+                     else "no subset of the pool settles the class")
+    out.update(engine="S", cross_checked=False, space="default")
+    return out
+
+
+add(id="9.6 mini_e19: threshold in the default space, pool = every withheld item stated outright",
+    section="9.6", ruling=8, body="mini_e19", space="default",
+    question="threshold of the class of withheld items; pool: each withheld mark stated, and the other mark denied",
+    expected=sorted(MINI_OUTRIGHT), compute=_stated_outright,
+    source="decided table under ruling 8", supplementary=True,
+    table_row=f"{T8}: The default space (every such item stated outright)")
+
+FIFTH = ("e9 belongs to k9 .", "k9 has ra a0 .", "k9 has rb b0 .", "e9 has rc c1 .")
+
+
+def _refuted(conventions):
+    b = body("mini_e19", FIFTH)
+    result = analysis(b, ("rule_family",), conventions).fits_space()
+    out = result.as_json()
+    out["answer"] = "assumption refuted" if result.assumption_refuted else result.text()
+    in_default = analysis(b, (), conventions).fits_space()
+    out["in_the_default_space"] = "no conflict" if in_default.value == "fits" else in_default.text()
+    return out
+
+
+add(id="9.6 mini_e19 with a fifth worked entity: rule_family", section="9.6", ruling=8,
+    body=describe("mini_e19", FIFTH), space=["rule_family"],
+    question="does some structure of the space under rule_family fit the body?",
+    expected="assumption refuted", compute=_refuted)
