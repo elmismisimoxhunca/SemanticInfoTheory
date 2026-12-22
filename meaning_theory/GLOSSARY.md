@@ -106,6 +106,12 @@ Clause 4.2 uses "recoding" and "symmetry of the body" without defining them; the
 | World (within a body) | A largest agreeing set of the body's records. Worlds are set apart by disagreement alone | 9.5 |
 | Title, attribution | A record like any other | 9.5 |
 
+## Adopted by ruling 10 (22 December 2026)
+
+| Term | Meaning | Clause |
+|---|---|---|
+| Pointing at records | Selects the worlds of a body that contain them. An item's status is then taken over those worlds alone. The records pointed at have no privilege in the body | 10.1 |
+
 ## From the theory file, unchanged
 
 | Term | Meaning in the file | Pending |

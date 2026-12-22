@@ -1,6 +1,6 @@
 # Rulings sheet for the formal construction
 
-Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; rulings 2 and 3 adopted on 18 December 2026; rulings 4, 5 and 6 adopted on 21 December 2026. All six rulings are made. Ruling 7, on items, was added and adopted the same day; it settles two points that rulings 1 and 2 had deferred. Rulings 8, on the threshold, and 9, on bodies, were adopted the same day.**
+Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; rulings 2 and 3 adopted on 18 December 2026; rulings 4, 5 and 6 adopted on 21 December 2026. All six rulings are made. Ruling 7, on items, was added and adopted the same day; it settles two points that rulings 1 and 2 had deferred. Rulings 8, on the threshold, and 9, on bodies, were adopted the same day. Ruling 10, on pointing inside a body, was adopted on 22 December 2026.**
 
 Provenance: the theory and every ruling are the owner's. This sheet was drafted by the assistant at the owner's request. It sets out options and their consequences; the recommendations are the assistant's and are marked as such. When the owner adopts a ruling it is entered in `../THEORY.md` directly, replacing what it supersedes, with a dated line in section 9 of that file.
 
@@ -391,6 +391,45 @@ The difference between the two measures what the assumption contributes. The fig
 - *The likely shape of the answer (a direction, not a clause).* Whom "I" names, whether two elements are the same, and how many elements there are each became "an item like any other" (clauses 5.2, 6.2 and 6.3). Segmentation probably goes the same way: which stretches of glyphs are elements is settled where every admissible cutting of the body agrees, and open where they differ. What makes a cutting admissible is not defined, and that is the hard part.
 
 Why it is not solved now: nothing in the next steps needs it, since rung one, the proofs, the re-reading of the archived runs and E20 all work on bodies whose units are given; it cannot be settled by a ruling, since any rule for cutting a text would be a convention and a law the records do not state; and working upward from glyphs is what the first experiment of the project did, with a void result. It becomes a rung of its own after rung one and the proofs, with E8 as its experiment and the ciphers of known languages as calibration, since there the true cutting is known and can be hidden.
+
+---
+
+## Ruling 10. Pointing inside a body
+
+**Status: adopted by the owner, 22 December 2026.** The idea is the owner's; the wording was drafted by the assistant.
+
+> **10.1** Pointing at records of a body selects its worlds that contain them. An item's status is then taken over those worlds alone. The records pointed at have no privilege in the body.
+
+**What it settles.** Whether a law may be set aside by a conflict as a report may. It may: nothing in a body is held fixed, and clause 1.9 stands as it was. The ordinary answer, in which a law stands and a report gives way, is reached by pointing at the law, not by a rank the theory gives it.
+
+**How it decides the case of Genoveva.** The body as rung one and the proofs write it, in which five records take part in the conflict: the two sightings, the anchor, the law that a first sighting has one year only, and the record that 1697 and 1781 are two years.
+
+| Pointed at | Worlds selected | Status |
+|---|---|---|
+| Nothing | All five, each leaving out one of the five records | As decided under clause 1.9 |
+| The novel's sighting | The four that contain it | "First seen in 1697", of the novel's planet: derivable |
+| The astronomers' sighting | The four that contain it | "First seen in 1781", of the astronomers' planet: derivable |
+| The law and the record that the years are two | Three: without the novel's sighting, without the astronomers', without the anchor | "The two years are two": derivable. The two sightings and the anchor: independent |
+| All five | None: they conflict among themselves | Pointing at records that conflict selects no world, and no status is taken |
+
+The five worlds are proved in Lean (`H4_largest_agreeing_sets`). The other rows are read off them by the assistant and not yet checked by machine.
+
+**Consequences that follow from the ruling without being part of it.** They are the assistant's, argued in words.
+
+- Where a body has no conflict it has one world, and pointing changes no status.
+- Where at least one world is selected, pointing can settle an item the conflict left independent, and never unsettles or reverses an item that is settled over all the worlds.
+- A record pointed at is derivable in the worlds selected.
+- Pointing at records selects the same worlds as taking the structures in which those records hold as the space. The proved statements on conflict (C1 to C4 in `../lean/`) hold for any space that has a structure, so they cover pointing whenever the records pointed at agree among themselves.
+
+**Anchors and pointing.** An anchor connects: it is a record that joins elements (clause 9.4), and it lies in the body. Pointing chooses among worlds, and it does not lie in the body. A record that says "this is the actual world" is a record like any other (clause 5.4) and chooses nothing. What does the pointing is outside the records: whoever asks, or, for a machine, whatever ties it to its surroundings.
+
+**What stays open.** Pointing at records does not separate what no record separates: two dogs both written "Rex" stay one element in every world (clause 9.3). How a question in ordinary language points, that is, which records "in the novel" selects, belongs with the structure space of natural language.
+
+**For the programme, outside the theory.** The owner's claim is that an AI learns to discern by pointers and anchors. By clause 4.3 this is a claim of the experimental programme. A proposal of the assistant's for the charter of E20: give the same conflicting body with and without a pointer in the question. What would count against the claim is to be fixed before any run.
+
+**How the ruling was reached.** Rung one and the first stage of the proofs both found that, in a conflict, a law is set aside as easily as a report. The assistant proposed that whoever asks may hold some records fixed. The owner's words: "Nothing held fixed. How the AI learns to discern? by pointers and anchors." The clause was then drafted from that, and the owner adopted it.
+
+**Entered in `../THEORY.md` on 22 December 2026**, in section 6, after the worlds within a body.
 
 ---
 

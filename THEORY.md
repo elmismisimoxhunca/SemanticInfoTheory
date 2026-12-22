@@ -1,4 +1,4 @@
-# SemanticInfoTheory — the theory, as of 28 September 2026, revised 21 December 2026
+# SemanticInfoTheory — the theory, as of 28 September 2026, revised 22 December 2026
 
 This is the authoritative summary. Its companion is the owner's Claude Doc "SemanticInfoTheory — Working Definitions", with an "Experiment charters" tab. Where the two differ, the more recent dated decision governs. Revisions made since 28 September are listed at the end of section 9.
 
@@ -89,6 +89,7 @@ Chillán is excluded, because the span does not contain Bill. The man reaches Ch
 - **Threshold.** The threshold of a class of items, in a structure space, is the least load of text that settles every item of the class, making each derivable or excluded. It is relative to the class and to the space.
 - **Conflict.** Records conflict when no structure of the default space fits them all. No record is discarded and none is preferred. An item is derivable if it is derivable from every largest set of records that agree among themselves, excluded if it is excluded from every one, and independent otherwise. The conflict itself is content, reported under the records' labels.
 - **Worlds within a body.** Inside a body, worlds are set apart by disagreement alone: they are its largest agreeing sets of records. A title or an attribution is a record like any other.
+- **Pointing inside a body.** Pointing at records of a body selects its worlds that contain them. An item's status is then taken over those worlds alone. The records pointed at have no privilege in the body: nothing in a body is held fixed, a law no more than a report.
 - **Scope.** Rules stated outright in the records are the case in which no further assumption is needed. No universal principle of induction is adopted. The structure space of natural language is not known.
 - **Neptune:** derivable and stated in no record (Le Verrier, 1846).
 - Consistent structures are all alike: Gondor, Genoveva's New Granada and Herschel's England. Records conflict, and no record carries a mark of its own authority (the Library of Babel).
@@ -145,6 +146,7 @@ Text contains the structure it makes derivable.
 - **21 December 2026. Ruling 9, on bodies, adopted by the owner** and entered in sections 4 and 6: a body is continuous and has no inner boundaries; which records make it up is given with the span; within a body the same glyphs are the same element; elements of two bodies are distinct until a record joins them; inside a body, worlds are its largest agreeing sets of records. A hypothesis of the programme was recorded with it (E20 in section 13).
 - **21 December 2026.** E21, on the least number of worked examples, was added to the programme table in section 13 at the owner's instruction. The complete instructions for rung one were written to `rung_one/SPEC.md`, and those for the first stage of the proofs to `lean/SPEC.md`.
 - **21 December 2026. Decisions 9 and 10 by the owner**, entered in the decisions log above: the theory in a book, documentation and reproducibility in the repository; and everything open under share-alike licences with attribution, the General Public License for the software and Creative Commons for the rest.
+- **22 December 2026. Ruling 10, on pointing inside a body, adopted by the owner** and entered in section 6: pointing at records of a body selects its worlds that contain them, and an item's status is then taken over those worlds alone; the records pointed at have no privilege in the body. A law can therefore be set aside by a conflict as a report can. That an AI learns to discern by pointers and anchors belongs to the experimental programme.
 
 ## 10. Glossary and retired terms
 
