@@ -1,6 +1,6 @@
 # Rulings sheet for the formal construction
 
-Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; rulings 2 and 3 adopted on 18 December 2026; rulings 4, 5 and 6 adopted on 21 December 2026. All six rulings are made. Ruling 7, on items, was added and adopted the same day; it settles two points that rulings 1 and 2 had deferred. Rulings 8, on the threshold, and 9, on bodies, were adopted the same day. Ruling 10, on pointing inside a body, was adopted on 22 December 2026.**
+Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; rulings 2 and 3 adopted on 18 December 2026; rulings 4, 5 and 6 adopted on 21 December 2026. All six rulings are made. Ruling 7, on items, was added and adopted the same day; it settles two points that rulings 1 and 2 had deferred. Rulings 8, on the threshold, and 9, on bodies, were adopted the same day. Ruling 10, on pointing inside a body, was adopted on 22 December 2026. Four corollaries, derived by the assistant from the rulings, were entered the same day.**
 
 Provenance: the theory and every ruling are the owner's. This sheet was drafted by the assistant at the owner's request. It sets out options and their consequences; the recommendations are the assistant's and are marked as such. When the owner adopts a ruling it is entered in `../THEORY.md` directly, replacing what it supersedes, with a dated line in section 9 of that file.
 
@@ -430,6 +430,53 @@ The five worlds are proved in Lean (`H4_largest_agreeing_sets`). The other rows 
 **How the ruling was reached.** Rung one and the first stage of the proofs both found that, in a conflict, a law is set aside as easily as a report. The assistant proposed that whoever asks may hold some records fixed. The owner's words: "Nothing held fixed. How the AI learns to discern? by pointers and anchors." The clause was then drafted from that, and the owner adopted it.
 
 **Entered in `../THEORY.md` on 22 December 2026**, in section 6, after the worlds within a body.
+
+---
+
+## Corollaries
+
+**Status: derived by the assistant from the rulings, 22 December 2026, and entered at the owner's word.** They are not rulings: each follows from clauses already adopted, and stands or falls with them. They are argued in words and not yet checked by machine.
+
+### Corollary 1. What one record is
+
+> A record states one relation or one law. What states several is several records, however it is written. A law is not divided into its cases.
+
+*From clauses 1.2, 1.9, 7.1, 7.2 and 9.1.*
+
+1. "Rex is a dog and barks" and "Rex is a dog. Rex barks." hold in the same structures, so they state the same. What states the same has to receive the same statuses.
+2. Under conflict it would not, if the cutting were left free. Add "Rex is not a dog". Cut as one record, the first sentence is set aside whole and "Rex barks" is independent. Cut as two, "Rex barks" is untouched and derivable. So the cutting has to be fixed.
+3. It is not the whole body as one record. Any conflict would then leave nothing, and clause 1.9 was decided with "there is such a planet" derivable.
+4. It is not anything between, since that would need a mark in the text, and such marks are conventions (9.1).
+5. So it is the smallest: what receives a status, one relation among elements (7.1).
+6. "Every" is a relation (7.2), so "every dog barks" is one already. "Every brown dog barks" follows from it and is not stated by it. A law of the form "if A then B", or "A or B", states neither part alone, so it stays whole.
+
+*The step it rests on* is the first: that bodies which state the same receive the same statuses. *What it does not give* is how the pieces are found in a text, which is segmentation. The bodies of rung one and of the proofs are already cut this way.
+
+### Corollary 2. A relation goes with its element, not with its word
+
+> If two kinds of occurrence are the same element, whatever stands in the one stands in the other.
+
+*From clauses 6.2 and 7.1.* Kinds of occurrence are elements like any other, and two elements may be the same. From "`bit` is the same as `chomped`" and "Rex bit Bill" it follows that Rex chomped Bill.
+
+*What it changes.* The instructions for rung one and for the first stage of the proofs, both written by the assistant, gave each relation to its word. In both, that item comes out independent. The definition of a structure is to be corrected in the two before the second stage, and what rests on it proved and run again. It answers question 7 of the proofs and question 9 of rung one.
+
+### Corollary 3. Different names are not thereby different elements
+
+> That two elements written differently are two is an item like any other, open unless the records settle it.
+
+*From clauses 1.5, 6.2 and 6.3.* A law that different names are different elements would be one the records do not state.
+
+*What it changes.* In the decided tables, "Eight" for the positions of the symmetric world (ruling 6) and "Two elements" for the planet and the woman (ruling 9) hold where records state the differences, or under the named assumption that different names are different elements. That assumption has to leave "I" out, or "I" could name no one who is also named otherwise. That naming does not make two elements one (2.4) stands as it was. It answers question 4 of rung one.
+
+### Corollary 4. A possibility with no witness is independent
+
+> A possibility the records neither yield nor exclude is independent. It is therefore no part of what a span says, and that is what "not content" means.
+
+*From clauses 1.3, 1.6, 2.2 and 7.2.* "May" is a relation, so "Luna could fly" is an item and has one of the three statuses. In some structure that fits the body Luna flies, and in some nothing does, so it is independent. What a span says holds only what is derivable. "Not content" in the decided tables is thus not a fourth status.
+
+### Not a corollary
+
+Whether "Fido did not bite Tom" excludes "Fido could bite Tom" does not follow from the clauses. It turns on how an occurrence with a time is written, which ruling 7 deferred. The answer "excluded" expected by `../rung_one/SPEC.md` was the assistant's and not a decision of the owner's.
 
 ---
 
