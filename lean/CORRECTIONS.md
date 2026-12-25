@@ -1,6 +1,6 @@
 # Lean, corrections to the first stage: complete instructions for doing them unattended
 
-Written 25 December 2026 by the assistant at the owner's request, and corrected the same day after a pass for errors and the adoption of ruling 12. This document is the complete brief for correcting the first stage of the proofs. Follow it exactly. Where it says MUST, there is no discretion. Where something here is impossible or ambiguous, do what section 9 says. Never improvise a ruling, and never weaken a statement silently.
+Written 25 December 2026 by the assistant at the owner's request. This document is the complete brief for correcting the first stage of the proofs. Follow it exactly. Where it says MUST, there is no discretion. Where something here is impossible or ambiguous, do what section 9 says. Never improvise a ruling, and never weaken a statement silently.
 
 You are an AI agent working alone in this repository. You have no memory of the conversations in which the theory was decided. Everything you need is in this file and in the files it tells you to read.
 
@@ -20,8 +20,6 @@ This brief corrects the definitions, proves everything again on the corrected on
 | 2 | Occurrences have a time and a place; records may leave them out; records about an element they do not name | Ruling 11; corollary 1 |
 | 3 | Everything in `L1/` and `Examples/` proved again on the corrected definitions | |
 | 4 | Pointing, in the abstract layer, and new decided cases | Rulings 10 and 11 |
-
-Ruling 12 (the mesh) bears on L1 only in one way. L1 has no words that move the knot, so a body of L1 stands at one knot, and the tokens `I`, `here` and `now` stand for its speaker, place and time, as they do now. Nothing else of ruling 12 is in this work.
 
 The program of rung one is being corrected at the same time, to `rung_one/CORRECTIONS.md`. **Your corrected definitions MUST say the same thing as section 4 of that file.** The program and the proofs are two writings of one set of definitions.
 
@@ -53,14 +51,14 @@ An L1 structure consists of:
 - a non-empty type of members;
 - the member each token stands for (relation words included, as before);
 - a belonging relation between members;
-- **`occurs : Member → List Member → Option Member → Option Member → Prop`**. `occurs v l t p` says that `l` occurs as the participants of the member `v`, with the time `t` and the place `p`, each of which may be `none`. An occurrence need not have a time or a place: giving every occurrence one would be a law that no record states (clause 11.2).
+- **`occurs : Member → List Member → Member → Member → Prop`**. `occurs v l t p` says that `l` occurs as the participants of the member `v`, at the time `t`, in the place `p`.
 
 This replaces `rel : T → List Member → Prop`. The first argument is now a member, not a token. That is choice L1-c of the first stage's report, reversed by corollary 2.
 
 ### 4.2 Atoms and records
 
 - **The relation atom** becomes `rel : T → List (Term T) → Option (Term T) → Option (Term T) → Atom T`: a relation word, its participants, and a time and a place, each of which may be absent.
-- **It holds**, under a choice of members for the variables, when there are `t p : Option Member` such that `occurs (standsFor V) (the participants' members) t p` holds, with `t = some m` where `m` is the time's member if a time is given, and likewise for `p`. With no time given, `t` may be anything, `none` included.
+- **It holds**, under a choice of members for the variables, when there are `t` and `p` such that `occurs (standsFor V) (the participants' members) t p` holds, `t` is the time's member if a time is given, and `p` is the place's member if a place is given.
 - **Belonging and sameness atoms** are unchanged.
 - **A new record form**, `some : List (Literal T) → Record T`, holds when there is a choice of members for the variables under which every literal holds. This is R8 of `rung_one/CORRECTIONS.md`. Clauses still read their variables as "for every member".
 
@@ -76,7 +74,7 @@ Every theorem in `L1/` and `Examples/` of the first stage MUST be proved again o
 
 **F1 to F5.** As before. F1 now includes the reading of each new form.
 
-**G1 to G5.** Restate the hypothesis on relations in G1 as: for all `v l t p`, `occurs v l t p` holds in the first structure exactly when `occurs (f v) (l.map f) (t.map f) (p.map f)` holds in the second. Restate "not told apart" (G4, G5) to cover the relation member, the participants, the time and the place. A record is still plain if it is a clause with no sameness atom.
+**G1 to G5.** Restate the hypothesis on relations in G1 as: for all `v l t p`, `occurs v l t p` holds in the first structure exactly when `occurs (f v) (l.map f) (f t) (f p)` holds in the second. Restate "not told apart" (G4, G5) to cover the relation member, the participants, the time and the place. A record is still plain if it is a clause with no sameness atom.
 
 - Proving G1 to G5 for plain clauses is required.
 - Extending "plain" to records of the form `some` with no sameness atom is to be attempted.
@@ -100,7 +98,6 @@ Statements marked "required" are the purpose of this work. Statements marked "at
 
 - **T1. What holds with a participant holds also without it** (clause 11.3). If a relation atom with a time, a place or both holds, the same atom with either or both left out holds.
 - **T2. A denial with no time excludes every time.** If `not S V O …` (no time, no place) holds, then for every time and place the atom with them fails.
-- **T2b. A time is not supplied.** From the record "Rex bit Bill" and the rule "for every `t`, not Rex bit Bill at `t`", the body agrees: an occurrence with no time fits both.
 - **T3. The two gods stay two.** H2's statements hold on the corrected definitions. This is H2 proved again; name it in the report as T3 as well.
 - **T4. The door.** The body of the two R8 records "some `t` before now, door open at `t`" and "some `t` before now, not door open at `t`" agrees. The body "door open", "not door open" does not agree.
 - **T5. Tuesday.** From "Rex bit Bill at tuesday":
