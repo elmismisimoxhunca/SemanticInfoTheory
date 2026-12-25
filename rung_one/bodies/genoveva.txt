@@ -1,0 +1,7 @@
+# Clause 1.9: the case of Genoveva, as section 9.1 of SPEC.md writes it.
+#relations firstseen/2
+P1 belongs to planet .
+P2 belongs to planet .
+P1 firstseen y1697 .
+P2 firstseen y1781 .
+P1 is the same as P2 .

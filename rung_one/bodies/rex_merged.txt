@@ -1,0 +1,5 @@
+# Ruling 9: two histories written under one name are one element's.
+#relations bornin/2 diedin/2
+Rex belongs to dog .
+Rex bornin Chillan .
+Rex diedin Lima .

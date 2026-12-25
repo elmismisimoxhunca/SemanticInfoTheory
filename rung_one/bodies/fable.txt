@@ -1,0 +1,5 @@
+# Ruling 9: a fable in which a dog talks and a zoology that states that no dog talks.
+#relations talks/1
+d1 belongs to dog .
+d1 talks .
+no dog talks .

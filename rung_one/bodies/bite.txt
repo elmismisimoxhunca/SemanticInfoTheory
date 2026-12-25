@@ -1,0 +1,7 @@
+# Ruling 7: the body of the table under clause 7.3.
+#relations bit/2
+Rex belongs to dog .
+Fido belongs to dog .
+Bill belongs to man .
+Tom belongs to man .
+Rex bit Bill .

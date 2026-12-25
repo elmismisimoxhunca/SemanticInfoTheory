@@ -1,0 +1,5 @@
+#name myhouse_is_a_house
+#statement `{subject}` is the same as one of the houses: {candidates}.
+# The condition "{subject} is the same as {subject}" holds in every structure;
+# it is there only because a rule of L1 begins with a condition.
+if {subject} is the same as {subject} then {alternatives} .

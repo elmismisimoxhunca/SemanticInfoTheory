@@ -1,0 +1,4 @@
+#name one_mark_each
+#statement Nothing has two marks.
+#relations has/3
+if ?x has mark ?c and ?x has mark ?d then ?c is the same as ?d .

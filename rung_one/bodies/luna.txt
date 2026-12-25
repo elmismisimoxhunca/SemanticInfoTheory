@@ -1,0 +1,9 @@
+# Ruling 1: the body of the first decided table.
+#relations barks/1 flies/1
+Rex belongs to dog .
+Rex barks .
+Fido belongs to dog .
+Fido barks .
+Toby belongs to dog .
+Toby barks .
+Luna belongs to dog .

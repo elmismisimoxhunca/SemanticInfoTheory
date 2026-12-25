@@ -1,0 +1,8 @@
+# Ruling 7: a dog bit a mouse and a cat bit a man.
+#relations bit/2
+d1 belongs to dog .
+m1 belongs to man .
+c1 belongs to cat .
+s1 belongs to mouse .
+d1 bit s1 .
+c1 bit m1 .

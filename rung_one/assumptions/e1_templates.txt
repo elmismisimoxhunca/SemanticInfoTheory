@@ -1,0 +1,23 @@
+#name e1_templates
+#statement The several wordings that `E1/world.py` lists for one relation all state that one relation; `i`, `me` and `my` are one element `I`; `house k` is one element for each house; `my house` is one element.
+# This assumption is a reading taken from outside the records.  It has no
+# records of its own in L1: it is applied when a book of E1 is read into a
+# body (rung_one/worlds/e1.py, reading B).  Nothing in the books states that
+# two wordings state one relation, or that `i`, `me` and `my` are one element.
+#
+# Under it the ring part of a book is read as follows.
+#   {n} lives in house {k} / the house of {n} is house {k} / house {k} is where {n} lives
+#                                                      ->  n livesin hk .
+#   house {k} has a well by the door / by the door of house {k} is a well
+#                                                      ->  hk haswell .
+#   house {k} has a tower to the left / to the left of house {k} stands a tower
+#                                                      ->  hk hastower .
+#   house {k} is {col} / the walls of house {k} are {col}
+#                                                      ->  hk colour col .
+#   my house is {col} / the walls of my house are {col}
+#                                                      ->  myhouse colour col .
+#   i stand beside a well / beside me is a well        ->  I besidewell .
+#   to my left is a tower / a tower stands to my left  ->  I towerleft .
+#   i am at my door                                    ->  I atdoor .
+#   my door faces the ring                             ->  I doorfacesring .
+#   i am {n} / my name is {n} / {n} is who i am        ->  I is the same as n .

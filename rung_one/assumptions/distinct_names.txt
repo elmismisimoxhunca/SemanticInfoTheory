@@ -1,0 +1,6 @@
+#name distinct_names
+#statement Different element tokens are different elements.
+# Generated per body: the tokens listed are all the element tokens of the body
+# that stand for a member.  The line below stands for the records
+# "X is not the same as Y ." over every two of them.
+#all_different {tokens}

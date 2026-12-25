@@ -1,0 +1,5 @@
+#name wife_husband
+#statement If x is the wife of y then y is the husband of x, and the other way round.
+#relations wifeof/2 husbandof/2
+if ?x wifeof ?y then ?y husbandof ?x .
+if ?y husbandof ?x then ?x wifeof ?y .

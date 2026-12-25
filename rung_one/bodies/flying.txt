@@ -1,0 +1,6 @@
+# Ruling 2, note on weak possibilities: a dog is an animal and some animal flies.
+#relations flies/1
+Rex belongs to dog .
+Rex belongs to animal .
+Tweety belongs to animal .
+Tweety flies .

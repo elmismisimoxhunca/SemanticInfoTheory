@@ -1,0 +1,4 @@
+#name one_resident_each
+#statement No house has two residents.
+#relations livesin/2
+if ?x livesin ?h and ?y livesin ?h then ?x is the same as ?y .

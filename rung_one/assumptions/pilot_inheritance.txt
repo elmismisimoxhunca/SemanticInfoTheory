@@ -1,0 +1,4 @@
+#name pilot_inheritance
+#statement What has a mark as a kind passes it to whatever belongs to it: if e belongs to k and k has mark c, then e has mark c.
+#relations has/3
+if ?e belongs to ?k and ?k has mark ?c then ?e has mark ?c .

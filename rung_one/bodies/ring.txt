@@ -1,0 +1,29 @@
+# Rulings 4 to 6: eight residents in eight houses alike, and a narrator.
+#relations livesin/2 haswell/1 colour/2
+n1 livesin h1 .
+h1 haswell .
+h1 colour white .
+n2 livesin h2 .
+h2 haswell .
+h2 colour white .
+n3 livesin h3 .
+h3 haswell .
+h3 colour white .
+n4 livesin h4 .
+h4 haswell .
+h4 colour white .
+n5 livesin h5 .
+h5 haswell .
+h5 colour white .
+n6 livesin h6 .
+h6 haswell .
+h6 colour white .
+n7 livesin h7 .
+h7 haswell .
+h7 colour white .
+n8 livesin h8 .
+h8 haswell .
+h8 colour white .
+I livesin myhouse .
+myhouse haswell .
+myhouse colour white .

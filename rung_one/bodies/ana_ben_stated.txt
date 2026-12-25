@@ -1,0 +1,5 @@
+# Ruling 5: the records state whom "I" names.
+#relations livesin/2
+Ana livesin h1 .
+Ben livesin h2 .
+I is the same as Ana .

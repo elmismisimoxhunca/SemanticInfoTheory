@@ -1,0 +1,7 @@
+# Ruling 9: two dogs both called Rex, and a record stating that they are two.
+#relations called/2 bornin/2 diedin/2
+d1 called Rex .
+d1 bornin Chillan .
+d2 called Rex .
+d2 diedin Lima .
+d1 is not the same as d2 .

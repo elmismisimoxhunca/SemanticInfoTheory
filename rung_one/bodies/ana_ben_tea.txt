@@ -1,0 +1,7 @@
+# Ruling 5: the records say too little to settle whom "I" names.
+#relations livesin/2 colour/2 likes/2
+Ana livesin h1 .
+h1 colour red .
+Ben livesin h2 .
+h2 colour white .
+I likes tea .

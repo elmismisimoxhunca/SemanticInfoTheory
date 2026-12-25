@@ -1,0 +1,6 @@
+# Ruling 5: as ana_ben_tea without the colour of h2.
+#relations livesin/2 colour/2 likes/2
+Ana livesin h1 .
+h1 colour red .
+Ben livesin h2 .
+I likes tea .
