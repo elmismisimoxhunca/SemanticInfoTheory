@@ -149,7 +149,6 @@ Text contains the structure it makes derivable.
 - **21 December 2026. Decisions 9 and 10 by the owner**, entered in the decisions log above: the theory in a book, documentation and reproducibility in the repository; and everything open under share-alike licences with attribution, the General Public License for the software and Creative Commons for the rest.
 - **22 December 2026. Ruling 10, on pointing inside a body, adopted by the owner** and entered in section 6: pointing at records of a body selects its worlds that contain them, and an item's status is then taken over those worlds alone; the records pointed at have no privilege in the body. A law can therefore be set aside by a conflict as a report can. That an AI learns to discern by pointers and anchors belongs to the experimental programme.
 - **25 December 2026. Ruling 11, on time and place, adopted by the owner** and entered in sections 5 and 6: moments and places are elements, and the time and place of an occurrence are participants like any other; an occurrence has the participants its records state; what holds with a participant holds also without it. No time is supplied where the records state none, and nothing continues by itself.
-- **25 December 2026. Corollaries 5, 6 and 7, at the owner's word**, entered in `meaning_theory/RULINGS.md`: how load counts, with cases proposed for the owner on whether a record whose elements are counted already adds load; what records of single cases cannot confirm, which is how the second sentence of clause 1.5 is read; and the instrument, defined by computation from the records. Section 15 was rewritten for the last.
 
 ## 10. Glossary and retired terms
 
@@ -263,7 +262,7 @@ Since ruling 4, endings 2 and 3 are outcomes of the experimental programme. The 
 - **Trunk:**
   - E1 (done);
   - the core (E2, E3, E7, E8, E17, E19);
-  - Rung 2, the instrument: a mechanical measure of what a text says, computed from the records as rulings 1 to 3 define it. Learners are measured against it; agreement across learners and encodings is a finding of the programme (E7), not its definition (corollary 7 in `meaning_theory/RULINGS.md`). The program of rung one is its first form, for a controlled language; for natural text it waits on segmentation and on the structure space of natural language.
+  - Rung 2, the instrument: a mechanical measure of what a text says, defined operationally by convergence across learners and encodings.
 - **Branch 1:** a learner needing far fewer records. Rung 3 is the target and the gap to the theoretical minimum. Rung 4 is the efficient learner (skeleton deduplication, structural curriculum, a search for an algorithm at Marr's second level), tested in toy worlds and then on BabyLM with mechanical BLiMP scoring. Its gate is the same content from about ten times fewer records at equal compute. Rung 5 is scale.
 - **Branch 2:** the instrument as a tool, to value training data and to measure structural fidelity.
 - **Branch 3:** closed corpora: a feasibility calculator, Voynich, Linear A.

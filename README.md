@@ -8,14 +8,13 @@ Its postulate, in the words of the theory file:
 
 The theory states what a body of records fixes: which items are derivable from it, which are excluded and which are independent; what a span says; how much load it carries; and how much text settles a class of items. It also states what no reader can obtain from the records. That readers do extract what the records fix is not a claim of the theory. It is the claim of the experimental programme, and each experiment says in advance what would count against it.
 
-## Where things stand (25 December 2026)
+## Where things stand (21 December 2026)
 
 - **The theory** is in [`THEORY.md`](THEORY.md). It is the authoritative summary.
 - **Eleven rulings** fix its definitions. They were adopted by the author between 17 and 25 December 2026 and are in [`meaning_theory/RULINGS.md`](meaning_theory/RULINGS.md), each with the cases it decides and how it was reached. The terms are in [`meaning_theory/GLOSSARY.md`](meaning_theory/GLOSSARY.md).
-- **Seven corollaries**, derived from the rulings and entered at the author's word, are in the same file.
-- **The proofs, first stage**, are in [`lean/`](lean/): the statuses, conflict, the limit, recoding, symmetry and counting, checked by machine. Their report is [`lean/REPORT.md`](lean/REPORT.md).
-- **Rung one**, a program that computes what the rulings define for a small controlled language and re-examines the finished experiments, has run. It is on the branch `rung-one` and not yet merged.
-- **Corrections** to both, for the rulings and corollaries adopted since they ran and for three errors in their instructions, are written out and have not been run: [`rung_one/CORRECTIONS.md`](rung_one/CORRECTIONS.md) and [`lean/CORRECTIONS.md`](lean/CORRECTIONS.md).
+- **No program and no proof stands behind the rulings yet.** The next two pieces of work are written out as complete instructions and have not been run:
+  - *Rung one*, a program that computes what the rulings define for a small controlled language and re-examines the finished experiments: [`rung_one/SPEC.md`](rung_one/SPEC.md).
+  - *The proofs, first stage*, in Lean: [`lean/SPEC.md`](lean/SPEC.md).
 - **Experiments** completed so far are listed below. Two more are proposed and will be chartered after rung one: E20, on merged elements and hallucination, and E21, on the least number of worked examples a learner needs. Both are described in the programme table of the theory file.
 
 ## How the work is made public
@@ -33,8 +32,8 @@ Everything is open, including any learner built on the theory and any recipe for
 | The theory | `THEORY.md` |
 | The rulings, the decided cases, the consequences awaiting proof, the hypothesis on hallucination | `meaning_theory/RULINGS.md` |
 | The terms | `meaning_theory/GLOSSARY.md` |
-| The instructions for rung one, and their corrections | `rung_one/SPEC.md`, `rung_one/CORRECTIONS.md` |
-| The proofs, their instructions and their corrections | `lean/`, `lean/SPEC.md`, `lean/CORRECTIONS.md` |
+| The instructions for rung one | `rung_one/SPEC.md` |
+| The instructions for the first stage of the proofs | `lean/SPEC.md` |
 | The notes on the literature | `research_notes/`, `reports/` |
 | Each experiment, with its frozen inputs, runs and report | `E1/`, `E1a/`, `E1a_long/`, `E23_pilot/`, `E19/`, `E19b/` |
 | The first experiment, Block 01 | the `REVB_*` files, `PROTOCOL.md`, `DESIGN.md`, `revb_run/`, and the last section of this file |
@@ -50,14 +49,14 @@ Every measurement is mechanical, and every experiment was frozen before it ran. 
 - **E19, body-dependent rule extraction (completed).** In [`E19/`](E19/). Recovery with premises in context was 89.844% under one rule, 87.256% under the opposing rule, and about 50% in the unstructured control. This supports body-dependent extraction within the declared four-input finite family. An early preview at 5 of 48 runs was authorized and is [documented](E19/EARLY_UNBLINDING_EXCEPTION.md).
 - **E19b, E19 across two encodings (completed).** In [`E19b/`](E19b/). The full conjunction was not established: recovery was about 91% in prose against 67% and 58% in the second encoding, with stated items recovered almost perfectly in both. See [`E19b/report.md`](E19b/report.md).
 
-Rung one has re-examined these against what the rulings say the books fix. Its report, on the branch `rung-one`, finds for instance that the narrator of E1's red-house condition is not derivable from the books as written, and that the pilot's derivable items are derivable only under an assumption no record states.
+Rung one will re-examine these against what the rulings say the books fix. Some of what the experiments counted as derivable may prove derivable only under an assumption that has to be named.
 
 ## Working in this repository
 
 - The experiment folders and the `REVB_*` files are frozen and bound by recorded hashes. Do not change them.
 - The theory and every ruling are the author's. Wording drafted by an assistant is marked as such where it occurs.
 - The theory uses no truth terms. Its documents speak of what is derivable, excluded or independent, and of what holds or fails in a structure.
-- Agents working unattended follow the instructions in `rung_one/` or `lean/` (`SPEC.md`, then `CORRECTIONS.md`), each in its own folder and on its own branch. `.bb/AGENTS.md` concerns Block 01 only.
+- Agents working unattended follow the instructions in `rung_one/SPEC.md` or `lean/SPEC.md`, each in its own folder and on its own branch. `.bb/AGENTS.md` concerns Block 01 only.
 
 ## The first experiment: Block 01, the availability surface
 
