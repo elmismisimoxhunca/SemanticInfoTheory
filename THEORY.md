@@ -1,4 +1,4 @@
-# SemanticInfoTheory — the theory, as of 28 September 2026, revised 22 December 2026
+# SemanticInfoTheory — the theory, as of 28 September 2026, revised 25 December 2026
 
 This is the authoritative summary. Its companion is the owner's Claude Doc "SemanticInfoTheory — Working Definitions", with an "Experiment charters" tab. Where the two differ, the more recent dated decision governs. Revisions made since 28 September are listed at the end of section 9.
 
@@ -69,7 +69,7 @@ Chillán is excluded, because the span does not contain Bill. The man reaches Ch
 - Consequences: a span said twice has the load of the span said once; affect and force count where a separate choice carries them.
 - Difference is not quantity. "Rex bit the man" and "the dog bit the man" say different things, not more. "The man bit the dog" says no more than "the dog bit the man"; it only surprises more, and surprise is excluded.
 - Consequence (derived by Claude, not stated by the owner): the equivalence of first-order sentences is undecidable (Church, 1936), so load in its world is well defined but not computable in general, only approximable, like Kolmogorov complexity. Load as written can be counted from the body.
-- Open: the logic in which skeletons are written; whether "semantic charge" names the same quantity; and how to count choices that have no glyph of their own, such as present against past.
+- Open: the logic in which skeletons are written; whether "semantic charge" names the same quantity; and how to count choices, other than tense, that have no glyph of their own. Tense is a statement of time (section 6) and counts as one choice where the body shows it could have been otherwise.
 
 ## 6. Derivable, independent, and the exact limit
 
@@ -82,6 +82,7 @@ Chillán is excluded, because the span does not contain Bill. The man reaches Ch
 - **The default space.** By default the structure space admits no law that the records do not state. A narrower space is an assumption and must be named as one. The records can refute it and can never confirm it.
 - **Possibility.** From an occurrence, a possibility for its kind. From a possibility for a kind, a possibility for each member, unless the records exclude it. A possibility with no witness in the records is not content.
 - **Several participants.** An occurrence with several participants yields a possibility for their kinds together: from "Rex bit Bill", a dog can bite a man. The possibilities for each participant alone follow from it. No exception is made that the records do not state.
+- **Time and place.** Moments and places are elements, and the time and place of an occurrence are participants like any other. An occurrence has the participants its records state. What holds with a participant holds also without it: if Rex bit Bill on Tuesday, Rex bit Bill. Tense is a statement of time: the past says that the moment is before now, and "now" is a name like "I".
 - **Elements the records do not mention.** A structure may contain elements the records never mention. A possibility for a kind holds for them as for any member: from a dog that barks, every dog may bark. That is not the law that every dog barks, which the records do not state.
 - **Kinds.** A possibility passes through every kind the records state for an element. If Rex is a dog and an animal and Rex barks, and Tom is a cat and an animal, then Tom may bark: the records contain nothing that excludes it.
 - **Sameness.** Whether two elements are the same is an item like any other. The records may state it, make it derivable, or leave it open.
@@ -147,6 +148,7 @@ Text contains the structure it makes derivable.
 - **21 December 2026.** E21, on the least number of worked examples, was added to the programme table in section 13 at the owner's instruction. The complete instructions for rung one were written to `rung_one/SPEC.md`, and those for the first stage of the proofs to `lean/SPEC.md`.
 - **21 December 2026. Decisions 9 and 10 by the owner**, entered in the decisions log above: the theory in a book, documentation and reproducibility in the repository; and everything open under share-alike licences with attribution, the General Public License for the software and Creative Commons for the rest.
 - **22 December 2026. Ruling 10, on pointing inside a body, adopted by the owner** and entered in section 6: pointing at records of a body selects its worlds that contain them, and an item's status is then taken over those worlds alone; the records pointed at have no privilege in the body. A law can therefore be set aside by a conflict as a report can. That an AI learns to discern by pointers and anchors belongs to the experimental programme.
+- **25 December 2026. Ruling 11, on time and place, adopted by the owner** and entered in sections 5 and 6: moments and places are elements, and the time and place of an occurrence are participants like any other; an occurrence has the participants its records state; what holds with a participant holds also without it. No time is supplied where the records state none, and nothing continues by itself.
 
 ## 10. Glossary and retired terms
 

@@ -1,6 +1,6 @@
 # Rulings sheet for the formal construction
 
-Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; rulings 2 and 3 adopted on 18 December 2026; rulings 4, 5 and 6 adopted on 21 December 2026. All six rulings are made. Ruling 7, on items, was added and adopted the same day; it settles two points that rulings 1 and 2 had deferred. Rulings 8, on the threshold, and 9, on bodies, were adopted the same day. Ruling 10, on pointing inside a body, was adopted on 22 December 2026. Four corollaries, derived by the assistant from the rulings, were entered the same day.**
+Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; rulings 2 and 3 adopted on 18 December 2026; rulings 4, 5 and 6 adopted on 21 December 2026. All six rulings are made. Ruling 7, on items, was added and adopted the same day; it settles two points that rulings 1 and 2 had deferred. Rulings 8, on the threshold, and 9, on bodies, were adopted the same day. Ruling 10, on pointing inside a body, was adopted on 22 December 2026. Four corollaries, derived by the assistant from the rulings, were entered the same day. Ruling 11, on time and place, was adopted on 25 December 2026, and corollary 1 was amended.**
 
 Provenance: the theory and every ruling are the owner's. This sheet was drafted by the assistant at the owner's request. It sets out options and their consequences; the recommendations are the assistant's and are marked as such. When the owner adopts a ruling it is entered in `../THEORY.md` directly, replacing what it supersedes, with a dated line in section 9 of that file.
 
@@ -144,7 +144,7 @@ The sentence "Adaly Arcia is my wife and I love her very much" has six independe
 
 **How the ruling was reached.** The owner ruled: "One unit per independent choice" and "Load of the phrase in its world, that is what i rule". The theory file had said both that load belongs to the span alone and that two differently built sentences about primes have the same load; the second holds only given arithmetic, so the first was given up. One qualification came out of defining the unit: "the body makes them say the same" cannot mean given everything the body states, since every sentence in the body follows from the body and all loads would collapse. It means given the rules the body states, as distinguished in clause 1.7.
 
-**Deferred to the formal work.** Choices with no glyph of their own, such as present against past.
+**Deferred to the formal work.** Choices with no glyph of their own, such as present against past. Settled for tense by ruling 11.
 
 ---
 
@@ -318,7 +318,7 @@ Two bodies that differ only in who does what to whom stay different. "A dog bit 
 
 **How the ruling was reached.** For clause 7.1 two options were put. On the first, kinds are elements, and an item is always one relation among elements. On the second, only individuals are elements, kinds are what is said of them, and an item is any statement built with "every", "some", "and", "or" and "not". The owner ruled for the first: "A is the most normal." It is built on ordinary structures, whose inventory includes kinds and whose relations include belonging, so the theorems cited under rulings 4 to 6 are kept. For clause 7.3 two options were put: generalise each participant separately, or all together. The owner replied: "I think this is already covered by the theory as it stands." It is. The records contain a witness of a dog biting a man and nothing that excludes Fido biting Tom, and to deny that Rex biting Bill witnesses a dog biting a man would be a restriction no record states.
 
-**Deferred to rung one.** The rules of the relations named in clause 7.2, for instance that if every dog barks and Rex belongs to dog then Rex barks; how one kind being a kind of another ("a dog is an animal") is written, as distinct from an element belonging to a kind; and how an occurrence with a place and a time is written.
+**Deferred to rung one.** The rules of the relations named in clause 7.2, for instance that if every dog barks and Rex belongs to dog then Rex barks; how one kind being a kind of another ("a dog is an animal") is written, as distinct from an element belonging to a kind; and how an occurrence with a place and a time is written. The last is settled by ruling 11.
 
 ---
 
@@ -433,15 +433,62 @@ The five worlds are proved in Lean (`H4_largest_agreeing_sets`). The other rows 
 
 ---
 
+## Ruling 11. Time and place
+
+**Status: adopted by the owner, 25 December 2026.** The wording was drafted by the assistant in discussion with the owner; the ruling is the owner's. It settles two points deferred to the formal work: how an occurrence with a place and a time is written (ruling 7), and choices with no glyph of their own, such as present against past (ruling 3).
+
+> **11.1** Moments and places are elements, and the time and place of an occurrence are participants like any other.
+>
+> **11.2** An occurrence has the participants its records state.
+>
+> **11.3** What holds with a participant holds also without it.
+
+**How it decides the cases discussed.**
+
+| Case | Verdict | Clause |
+|---|---|---|
+| "Rex bit Bill on Tuesday" | One relation among Rex, Bill, Tuesday and biting. That Rex bit Bill follows | 11.1, 11.3 |
+| "The door was open" and "the door was not open" | No conflict. Each states a moment before now, and nothing states that the two moments are one | 11.1, 6.2 |
+| The same two with no mark of time | A conflict, as before. Nothing states a time, so none is supplied | 11.2, 1.9 |
+| Two gods, each on a mountain the other is not on | Still two, as decided under clause 6.2. The records state no time, so the two cannot be one god at two moments | 11.2 |
+| "Ana was a child" | Belonging may have a time where the records state one. It is a relation like any other (7.2) | 11.1 |
+| "Fido does not bite Tom", no time stated: could Fido bite Tom? | Excluded. If he does not without a time, he does not at any (11.3) | 1.6 |
+| "Fido did not bite Tom": could Fido bite Tom? | Derivable, as before. The record speaks of some moment before now, and the possibility is not of that moment | 1.6, 7.3 |
+| "Fido has never bitten Tom": could Fido bite Tom? | Derivable. The record speaks of moments before now | 1.6 |
+| "No dog ever bites" | "Fido could bite Tom" is excluded | 1.6 |
+
+**Consequences that follow from the ruling without being part of it.** They are the assistant's, argued in words.
+
+- *Tense is a statement of time.* The past says that the moment is before now. It is one choice in the load as written, where the body shows it could have been otherwise (3.2).
+- *"Now" is a name like any other,* as ruling 5 says. Which moment it names is settled or left open by the one limit. Within a body it is one element (9.3), so "today" in two diaries taken as one body is one day unless a record says otherwise; dates tell them apart.
+- *Possibilities carry no time unless one is asked for.* By clause 7.3 a participant may be left out of a possibility, and the time is a participant. This is what section 4 of the theory file means by "modal, not episodic".
+- *Sameness has no time.* If two are one, they are one thing (6.1).
+- *A structure holds all its moments,* which agrees with the second axiom: nothing in it passes.
+
+**The price.**
+
+- A denial in the past says little: it covers some earlier moment, and not all, unless the records say "never" or fix the occasion.
+- Nothing continues by itself. That Ana lives in Santiago in one chapter does not make it derivable in a later one. That things stay as they are until something changes them, that events happened in the order in which they are told, and that A is before C when A is before B and B before C, are laws. The records state them or an assumption names them (1.5).
+
+**What stays open.** The present tense serves both for what is general ("dogs bark") and for now ("Rex is barking"). Which of the two a sentence states belongs with the structure space of natural language.
+
+**What it changes in the formal work.** The general theorems of the first stage hold in any space and are untouched. The second stage has to add participants that can be left out, with clause 11.3, and records about an element that is not named. The language of rung one states no times, so its expected answer for Fido, "excluded", is right by this ruling. The program answered "derivable" for another reason: its convention lets a place that holds Fido reach whatever belongs to Fido. That convention is to be corrected with it.
+
+**How the ruling was reached.** Three ways of writing time were put: leaving it out; making moments elements; making each happening an element. The owner ruled that the second "is the most coherent" and asked that its standing be reviewed against the rest of the theory. The review found two faults in the clause the assistant had first drafted. It gave every occurrence a moment, open where the records were silent, which is a law the records do not state (1.5) and would have undone the decided case of the two gods. And it listed relations that have no moment, which is another such law and was not needed. The clauses above replaced it, and the owner approved them.
+
+**Entered in `../THEORY.md` on 25 December 2026**, in section 6, after the rule for several participants; the open point on tense in section 5 was closed.
+
+---
+
 ## Corollaries
 
 **Status: derived by the assistant from the rulings, 22 December 2026, and entered at the owner's word.** They are not rulings: each follows from clauses already adopted, and stands or falls with them. They are argued in words and not yet checked by machine.
 
 ### Corollary 1. What one record is
 
-> A record states one relation or one law. What states several is several records, however it is written. A law is not divided into its cases.
+> A record states one relation or one law. What states several is several records, however it is written. A law is not divided into its cases. Pieces that share an element the text does not name are not cut apart.
 
-*From clauses 1.2, 1.9, 7.1, 7.2 and 9.1.*
+*From clauses 1.2, 1.9, 7.1, 7.2 and 9.1.* The last sentence was added on 25 December 2026, at the owner's word.
 
 1. "Rex is a dog and barks" and "Rex is a dog. Rex barks." hold in the same structures, so they state the same. What states the same has to receive the same statuses.
 2. Under conflict it would not, if the cutting were left free. Add "Rex is not a dog". Cut as one record, the first sentence is set aside whole and "Rex barks" is independent. Cut as two, "Rex barks" is untouched and derivable. So the cutting has to be fixed.
@@ -449,6 +496,7 @@ The five worlds are proved in Lean (`H4_largest_agreeing_sets`). The other rows 
 4. It is not anything between, since that would need a mark in the text, and such marks are conventions (9.1).
 5. So it is the smallest: what receives a status, one relation among elements (7.1).
 6. "Every" is a relation (7.2), so "every dog barks" is one already. "Every brown dog barks" follows from it and is not stated by it. A law of the form "if A then B", or "A or B", states neither part alone, so it stays whole.
+7. "A dog bit Bill" says that one thing is a dog and bit Bill. Cut into "something is a dog" and "something bit Bill" it no longer says that the two are one, so the pieces together state less than the text. Tense is a case of this: "Rex bit Bill" says that the moment of the bite is before now, and the moment has no name.
 
 *The step it rests on* is the first: that bodies which state the same receive the same statuses. *What it does not give* is how the pieces are found in a text, which is segmentation. The bodies of rung one and of the proofs are already cut this way.
 
@@ -474,9 +522,9 @@ The five worlds are proved in Lean (`H4_largest_agreeing_sets`). The other rows 
 
 *From clauses 1.3, 1.6, 2.2 and 7.2.* "May" is a relation, so "Luna could fly" is an item and has one of the three statuses. In some structure that fits the body Luna flies, and in some nothing does, so it is independent. What a span says holds only what is derivable. "Not content" in the decided tables is thus not a fourth status.
 
-### Not a corollary
+### Not a corollary, and settled since
 
-Whether "Fido did not bite Tom" excludes "Fido could bite Tom" does not follow from the clauses. It turns on how an occurrence with a time is written, which ruling 7 deferred. The answer "excluded" expected by `../rung_one/SPEC.md` was the assistant's and not a decision of the owner's.
+Whether "Fido did not bite Tom" excludes "Fido could bite Tom" did not follow from the clauses as they stood on 22 December 2026, since it turned on how an occurrence with a time is written. Ruling 11 settles it: in the past tense it does not, and with no time stated it does.
 
 ---
 
@@ -544,8 +592,8 @@ Two readings were put for something no record holds, such as whether Caesar snee
 
 1. All six rulings were entered in `../THEORY.md` by 21 December 2026.
 2. Rung one: the definitions written as a program, built on the existing reference solvers, and run on the Rex example and the current synthetic worlds. **The complete instructions are in `../rung_one/SPEC.md`**, written on 21 December 2026 for an agent working unattended; they include working conventions for the points below, which are the assistant's and provisional. It has to settle the points the rulings deferred to it:
-   - the rules of the relations named in clause 7.2, how one kind being a kind of another is written, and how an occurrence with a place and a time is written (ruling 7);
-   - choices with no glyph of their own, such as present against past (ruling 3);
+   - the rules of the relations named in clause 7.2, how one kind being a kind of another is written, and how an occurrence with a place and a time is written (ruling 7; the last settled by ruling 11);
+   - choices with no glyph of their own, such as present against past (ruling 3; settled for tense by ruling 11);
    - the exact statement of "symmetry of the body" and of "recoding" (ruling 4);
    - whether the red-house control of E1 is derivable in the default space or only under a named assumption (ruling 5);
    - whether the language of a body meets the conditions of the results on counting and merging (ruling 6);

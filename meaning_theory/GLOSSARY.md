@@ -112,6 +112,13 @@ Clause 4.2 uses "recoding" and "symmetry of the body" without defining them; the
 |---|---|---|
 | Pointing at records | Selects the worlds of a body that contain them. An item's status is then taken over those worlds alone. The records pointed at have no privilege in the body | 10.1 |
 
+## Adopted by ruling 11 (25 December 2026)
+
+| Term | Meaning | Clause |
+|---|---|---|
+| Moment, place | Elements like any other. The time and place of an occurrence are participants in it, where the records state them | 11.1, 11.2 |
+| Leaving out a participant | What holds with a participant holds also without it | 11.3 |
+
 ## From the theory file, unchanged
 
 | Term | Meaning in the file | Pending |

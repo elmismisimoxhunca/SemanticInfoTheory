@@ -11,7 +11,7 @@ The theory states what a body of records fixes: which items are derivable from i
 ## Where things stand (21 December 2026)
 
 - **The theory** is in [`THEORY.md`](THEORY.md). It is the authoritative summary.
-- **Ten rulings** fix its definitions. They were adopted by the author between 17 and 22 December 2026 and are in [`meaning_theory/RULINGS.md`](meaning_theory/RULINGS.md), each with the cases it decides and how it was reached. The terms are in [`meaning_theory/GLOSSARY.md`](meaning_theory/GLOSSARY.md).
+- **Eleven rulings** fix its definitions. They were adopted by the author between 17 and 25 December 2026 and are in [`meaning_theory/RULINGS.md`](meaning_theory/RULINGS.md), each with the cases it decides and how it was reached. The terms are in [`meaning_theory/GLOSSARY.md`](meaning_theory/GLOSSARY.md).
 - **No program and no proof stands behind the rulings yet.** The next two pieces of work are written out as complete instructions and have not been run:
   - *Rung one*, a program that computes what the rulings define for a small controlled language and re-examines the finished experiments: [`rung_one/SPEC.md`](rung_one/SPEC.md).
   - *The proofs, first stage*, in Lean: [`lean/SPEC.md`](lean/SPEC.md).
