@@ -1,6 +1,6 @@
 # Rulings sheet for the formal construction
 
-Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; rulings 2 and 3 adopted on 18 December 2026; rulings 4, 5 and 6 adopted on 21 December 2026. All six rulings are made. Ruling 7, on items, was added and adopted the same day; it settles two points that rulings 1 and 2 had deferred. Rulings 8, on the threshold, and 9, on bodies, were adopted the same day. Ruling 10, on pointing inside a body, was adopted on 22 December 2026. Four corollaries, derived by the assistant from the rulings, were entered the same day. Ruling 11, on time and place, was adopted on 25 December 2026, corollary 1 was amended, and corollaries 5, 6 and 7 were added.**
+Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; rulings 2 and 3 adopted on 18 December 2026; rulings 4, 5 and 6 adopted on 21 December 2026. All six rulings are made. Ruling 7, on items, was added and adopted the same day; it settles two points that rulings 1 and 2 had deferred. Rulings 8, on the threshold, and 9, on bodies, were adopted the same day. Ruling 10, on pointing inside a body, was adopted on 22 December 2026. Four corollaries, derived by the assistant from the rulings, were entered the same day. Ruling 11, on time and place, was adopted on 25 December 2026, corollary 1 was amended, and corollaries 5, 6 and 7 were added. Ruling 12, on the mesh, was adopted the same day, clause 5.2 was amended with it, and a consistency pass was made.**
 
 Provenance: the theory and every ruling are the owner's. This sheet was drafted by the assistant at the owner's request. It sets out options and their consequences; the recommendations are the assistant's and are marked as such. When the owner adopts a ruling it is entered in `../THEORY.md` directly, replacing what it supersedes, with a dated line in section 9 of that file.
 
@@ -187,13 +187,15 @@ The sentence "Adaly Arcia is my wife and I love her very much" has six independe
 
 > **5.1** Nothing independent in the structure space can be obtained from the records with a guarantee. New records can move an item from independent to derivable or excluded.
 >
-> **5.2** "I" is a name like any other. The records settle whom it names when every structure that fits them agrees, and leave it open otherwise. They always leave it open among elements that a symmetry of the body exchanges.
+> **5.2** "I" reaches the speaker of the knot where the text stands. The records settle whom it reaches when every structure that fits them agrees, and leave it open otherwise. They always leave it open among elements that a symmetry of the body exchanges.
 >
 > **5.3** There is one limit, and self-location is a case of it.
 >
-> **5.4** A record that states whom "I" names is a record like any other. Pointing remains what the third axiom says: it supplies actuality.
+> **5.4** A record that states whom "I" reaches is a record like any other. Pointing remains what the third axiom says: it supplies actuality.
 
 "I" stands here for every term by which the records speak from inside, such as "my", "here" and "now".
+
+**Amended 25 December 2026, at the owner's word, with ruling 12.** The first sentence of clause 5.2 read: "'I' is a name like any other." Clauses 5.2 and 5.4 said "names" where they now say "reaches". In the table below, "names" is to be read as "reaches".
 
 **How it decides the cases discussed.**
 
@@ -460,7 +462,7 @@ The five worlds are proved in Lean (`H4_largest_agreeing_sets`). The other rows 
 **Consequences that follow from the ruling without being part of it.** They are the assistant's, argued in words.
 
 - *Tense is a statement of time.* The past says that the moment is before now. It is one choice in the load as written, where the body shows it could have been otherwise (3.2).
-- *"Now" is a name like any other,* as ruling 5 says. Which moment it names is settled or left open by the one limit. Within a body it is one element (9.3), so "today" in two diaries taken as one body is one day unless a record says otherwise; dates tell them apart.
+- *"Now" is a name like any other,* as ruling 5 says. Which moment it names is settled or left open by the one limit. Within a body it is one element (9.3), so "today" in two diaries taken as one body is one day unless a record says otherwise; dates tell them apart. **Superseded on 25 December 2026 by ruling 12:** "now" reaches the time of the knot where the text stands, so "today" in two diaries reaches two days unless the text joins their knots.
 - *Possibilities carry no time unless one is asked for.* By clause 7.3 a participant may be left out of a possibility, and the time is a participant. This is what section 4 of the theory file means by "modal, not episodic".
 - *Sameness has no time.* If two are one, they are one thing (6.1).
 - *A structure holds all its moments,* which agrees with the second axiom: nothing in it passes.
@@ -477,6 +479,97 @@ The five worlds are proved in Lean (`H4_largest_agreeing_sets`). The other rows 
 **How the ruling was reached.** Three ways of writing time were put: leaving it out; making moments elements; making each happening an element. The owner ruled that the second "is the most coherent" and asked that its standing be reviewed against the rest of the theory. The review found two faults in the clause the assistant had first drafted. It gave every occurrence a moment, open where the records were silent, which is a law the records do not state (1.5) and would have undone the decided case of the two gods. And it listed relations that have no moment, which is another such law and was not needed. The clauses above replaced it, and the owner approved them.
 
 **Entered in `../THEORY.md` on 25 December 2026**, in section 6, after the rule for several participants; the open point on tense in section 5 was closed.
+
+---
+
+## Ruling 12. The mesh
+
+**Status: adopted by the owner, 25 December 2026.** The idea is the owner's: time works as a mesh that advances through a text, and words such as "today", "and", "then" and "tomorrow" serve as pointers; speaker, time and place are constitutive of it. The wording was drafted by the assistant in discussion with the owner; the ruling is the owner's.
+
+> **12.1** Where a text has words that point, it has a mesh. Each knot is a speaker, a time and a place.
+>
+> **12.2** The text stands at a knot. Some words move it to another; others only reach from it.
+>
+> **12.3** "I", "here", "now", the tenses and words like them are relations to the knot where the text stands. Each is one element wherever it occurs; what it reaches depends on the knot.
+>
+> **12.4** Who speaks at a knot, when and where, and how two knots are ordered or joined, are items like any other.
+>
+> **12.5** What is said takes from the knot only what its words take.
+
+**How it decides the cases discussed.**
+
+| Case | Verdict | Clause |
+|---|---|---|
+| A diary: "Monday. Today it rained. Tomorrow I travel." and "Tuesday. Today I travelled." | Two knots. "Today" is one element reaching two days, so the rain and the journey are not on one day. Where the text orders the knots, Monday's "tomorrow" and Tuesday's "today" reach one day, and the journey announced and the journey made meet there | 12.2, 12.3, 12.4 |
+| A dialogue in which Ana and then Ben say "I" | One element, "I", reaching two speakers. They are not merged | 12.3 |
+| "Adaly Arcia is my wife and I love her very much", the decided count of ruling 3 | "My" and "I" reach one knot, so the speaker is one choice | 12.3, 3.2 |
+| "Tomorrow I travel. I am tired." | "Tomorrow" reaches the next day without moving the text, so the tiredness is today's | 12.2 |
+| "Once upon a time, in a faraway land" | The time and place of the knot are left open: independent | 12.4 |
+| A text with no words that point, such as a list of records in a controlled language | No mesh. Nothing changes | 12.1 |
+| The books of E1, whose first-person sentences never move the text | One knot. "I" reaches its speaker as a name would, and every result about whom "I" reaches stands | 12.1, 12.3 |
+| Two gods, each on a mountain the other is not on | One knot. Still two, as decided under clause 6.2 | 12.1 |
+
+**What it repairs.**
+
+1. **Days and speakers merged.** By clause 9.3, "today" in two diary entries, or "I" in the mouths of two speakers, was one element, and with it one day or one person. As a relation to the knot it stays one element and reaches two.
+2. **A decided count without a reason.** The count of six choices under ruling 3 groups "my" and "I" as one choice. Nothing explained why. Both reach one knot.
+3. **Tense.** Tense is one word that reaches from the knot, and so one choice. The assistant had counted the past as two choices in corollary 5; that count is withdrawn.
+4. **Clause 5.2 and the named assumption that different names are different elements.** That assumption had to exempt "I" by hand (corollary 3). "I" is no longer a name, so the exemption follows.
+5. **Axiom 3.** To point at a world as one's own is to stand on one of its knots. No record states which knot is the reader's own.
+6. **An open point of ruling 10.** How "according to the novel" points was left open. It points at what hangs from the knots whose speaker is the novel.
+
+**What it changes.**
+
+- The first sentence of clause 5.2, "'I' is a name like any other", is replaced, at the owner's word, by: "'I' reaches the speaker of the knot where the text stands." Clause 5.4 now says "reaches" in place of "names". The rest of ruling 5 stands: whom "I" reaches is settled or left open by the one limit.
+- The consequence of ruling 11 that "now" is a name like any other is superseded.
+
+**Consequences that follow from the ruling without being part of it.** They are the assistant's, argued in words.
+
+- *Order.* Where a text has words that move the knot, the order of the text counts: "then" means nothing without what came before it. Once each pointer has been followed, every record carries its knot, and the order plays no part. No ruling had said that order plays no part; the instructions for rung one and the proofs had.
+- *What is said and the saying.* The three sides of a knot belong to the saying, not to what is said. "Two is less than three", said at some moment, states nothing about that moment (12.5). So the knot supplies no participant that clause 11.2 forbids.
+- *Disagreement across speakers.* Knots are not boundaries. If Ana says the door is open and Ben says it is not, and nothing places them at different times, they disagree, and the body has two worlds (9.5).
+- *For the programme, outside the theory.* A reader that takes "I" or "today" for names will merge people and days. This extends the hypothesis recorded with ruling 9 and can be tested in E20.
+
+**What stays open.**
+
+- Which words point, which side each reaches, and which move the knot. A controlled text can state it; for natural language it belongs with the structure space of natural language (1.8). See item 1 of the consistency pass below.
+- Whether what a character says, as when a character lies, is stated by the body. By clause 9.1 quotation marks are a convention, so it would be a record like any other, hanging from the character's knot, and it may conflict with the rest. It is not ruled.
+
+**How the ruling was reached.** The owner proposed that time works as a mesh that advances through the texts, with words such as "today", "and", "then" and "tomorrow" serving as pointers. The assistant developed it: knots and threads, words that move and words that reach, and a mesh where a line would order what the text leaves unordered. The assistant asked whether the mesh should hold only time, or place and speaker as well. The owner replied that time, place and speaker are constitutive of the mesh. The clauses were drafted from that, and the owner adopted them.
+
+**Entered in `../THEORY.md` on 25 December 2026**, in section 6, before pointing inside a body; the self-location and pointing entries of section 6 now say "reaches".
+
+---
+
+## Consistency pass, 25 December 2026
+
+At the owner's request, every clause was read against every other after ruling 12 was adopted. The findings are the assistant's.
+
+**Consistent.** Ruling 12 was checked against clauses 1.5, 4.2, 5.3, 6.2, 9.1, 9.3, 9.5, 10.1 and 11.2. Under the first two readings below it conflicts with none of them. One statement of ruling 10 was checked by argument and holds: when the records pointed at agree among themselves, the worlds they select are the largest agreeing sets of the body in the space of structures that fit them.
+
+**Awaiting the owner's word.** Each item gives the conflict, then a proposed reading.
+
+1. **Words and glyphs.** Clause 12.3 names English words. The postulate says glyphs and words have no meaning in themselves, and clause 4.2 says recoding changes nothing the records fix. Read literally, writing "zork" for "I" would change what a text says. *Proposed:* which words point, which side of the knot each reaches, and which move it, are not in the glyphs. The records state it, or an assumption names it (1.5). The words named in clause 12.3 are the English ones. The same holds for what a letter's heading does: it fixes the knot only under the convention of the letter form (9.1).
+2. **Knots and records.** By the last sentence of corollary 1, pieces that share an element the text does not name are not cut apart. A knot is such an element, and every sentence of a story hangs from one. A whole story would then be one record, and one conflict anywhere in it would leave nothing of it, which step 3 of corollary 1 excludes. *Proposed:* knots belong to the saying and not to what is said (12.5). A record is formed at its knot, and a knot does not join records into one.
+3. **"May" (clauses 7.2 and 1.6), found before ruling 12.** Clause 7.2 makes "may" a relation. If it held or failed in each structure, its statuses would follow clause 1.3, and then, while the records agree, a derivable item could never become excluded. That is the first statement awaiting proof, and it is proved (B1 in `../lean/`). Yet "Fido could bite Tom" is derivable in a body where a dog bit a man, and excluded once "Fido does not bite Tom" is added, with no conflict; the second statement awaiting proof says the same. So possibility has statuses of its own, computed by clause 1.6 from the statuses of occurrences. *Proposed:* "may" is a relation of that second level, and its statuses are those of clause 1.6. The argument of corollary 4 is withdrawn. Its conclusion stands as a name given within that level.
+4. **Axiom 3** says actuality is supplied by pointing "as 'here' and 'now' are". Under ruling 12 the words "here" and "now" in a text supply no actuality; standing on a knot does. *Proposed:* "as saying 'here' and 'now' does". The axiom is the owner's.
+5. **One word for three things.** "Pointing" names the supply of actuality (axiom 3, clause 5.4), the choice of worlds by records (ruling 10), and words that point (ruling 12). Each use is correct where it stands, but the book will need three words.
+6. **Clause 9.4** says that elements of two bodies are "distinct until a record joins them". Clause 6.2 and corollary 3 leave their sameness open. *Proposed:* "are not the same unless a record makes them so; whether they are is open (6.2)".
+
+**Known and still awaiting wording.** These were listed before and are not new:
+
+- "always leave it open" (5.2), since the records can exclude both candidates;
+- "reopened exactly when" (third statement awaiting proof);
+- "whatever the conflict does not touch keeps its ordinary status" (table under clause 1.9);
+- "no structure fits all three", in the table of Genoveva under clause 1.9, which needs the two further records;
+- "no symmetry is involved", in the table under ruling 5.
+
+**Corrected the same day, at the owner's word.** Eleven errors in what the assistant had written:
+
+- in corollaries 5, 6 and 7, and in the count of tense;
+- in the two instruction files of corrections: times and places made obligatory, witnesses that the records do not name, records joined by an unnamed element, a property that must fail under conflict, the count of "belongs to", and a claim stated too widely.
+
+Each is corrected where it stood, with a dated note.
 
 ---
 
@@ -522,47 +615,41 @@ The five worlds are proved in Lean (`H4_largest_agreeing_sets`). The other rows 
 
 *From clauses 1.3, 1.6, 2.2 and 7.2.* "May" is a relation, so "Luna could fly" is an item and has one of the three statuses. In some structure that fits the body Luna flies, and in some nothing does, so it is independent. What a span says holds only what is derivable. "Not content" in the decided tables is thus not a fourth status.
 
+*Corrected 25 December 2026.* The argument above treats "may" as a relation that holds or fails in each structure. It cannot be one under clause 1.3 (item 3 of the consistency pass, after ruling 12). Possibility has statuses of its own, computed by clause 1.6 from the statuses of occurrences. Within that level, a possibility with neither a witness nor an exclusion is called independent, and it is no part of what a span says. The conclusion stands as that name, pending the owner's word on item 3.
+
 ### Corollary 5. How load counts
 
-**Added 25 December 2026, at the owner's word.**
+**Added 25 December 2026, at the owner's word; rewritten the same day, at the owner's word, after a pass for errors.**
 
-> An element counts once in a span, however many places it fills, and a relation word is an element like any other. A variable carries no choice: it points back, as a pronoun does. A number is one choice. The mark of a record (plain, denied, "every", "no", "at least", "at most", the "if" of a rule, the "some" of a record about an element it does not name) is one choice for each distinct mark. Each part counts only where the body shows that it could have been otherwise.
+> Every part of a span counts once for each place it fills, unless its change is forced by another part. A pronoun, or a variable, that points back is forced by what it points to. Words that reach the same knot are forced by it (ruling 12). A relation word is one element (corollary 2), so each use of it is one choice, not two. A number is one choice. The denial or quantifier of a record is one choice. Force and affect count where a separate choice carries them. Each part counts only where the body shows that it could have been otherwise.
 
-*From clauses 3.2 and 3.3, clause 7.1 and corollary 2, and the decided count of six choices under ruling 3.*
+*From clauses 3.2 and 3.3, the count of six choices decided under ruling 3, corollary 2 and ruling 12.*
 
-1. In "Adaly Arcia is my wife and I love her very much" the speaker fills two places, "my" and "I", and is counted once. Adaly fills two, the name and "her", and is counted once; "her" carries no choice, because changing the name forces it. So an element counts once however many places it fills.
-2. A relation word is an element (7.1, corollary 2), so it is not counted twice, once as a relation and once as an element. This answers question 5 of rung one.
-3. A variable is filled by whatever the rest of the record fixes, as "her" is. Changing it alone changes nothing the body shows could have been otherwise, so it carries no choice. The kinds and relations in a rule are counted as elements.
-4. In "there are at least 3 dogs", the 3 could have been otherwise and forces nothing: one choice. "At least" is a mark, and "dog" an element. This answers question 6 of rung one.
-5. "Could have been otherwise" is read as convention W5 of `../rung_one/SPEC.md` reads it: the body has another part of the same sort. That reading is the assistant's and stays provisional.
+1. Clause 3.2 says the unit is a part "whose change forces no other part to change". In "Adaly Arcia is my wife and I love her very much", "her" is forced by the name, and "my" and "I" reach one knot, so the speaker is one choice. The decided count of six is reached in this way.
+2. In "Rex barks. Rex bites." nothing forces the second "Rex" to follow the first: "Rex barks. Fido bites." is another text. So, as written, "Rex" is two choices.
+3. Load in its world (3.5), which is the load the owner ruled, is the least load as written among the spans that say the same. "Rex barks and he bites" says the same as "Rex barks. Rex bites.", so in its world the repeated name counts as a pronoun would. A span said twice says the same as the span said once, as decided under ruling 3.
+4. A relation word is an element (7.1, corollary 2), so a use of it is not counted once as a relation and again as an element. This answers question 5 of rung one.
+5. In "there are at least 3 dogs" the 3 could have been otherwise and forces nothing: one choice. This answers question 6 of rung one.
+6. Tense is one word that reaches from the knot (ruling 12): one choice.
+7. "Could have been otherwise" is read as convention W5 of `../rung_one/SPEC.md` reads it: the body has another part of the same sort. That reading is the assistant's and stays provisional.
 
-*A correction.* On 25 December 2026 the assistant told the owner that load counts each use of an element separately, unless something forces it, and that the load of 7 reported for E19 was therefore too low. The decided count of six contradicts this, as step 1 shows, and the statement is withdrawn. The load of 7 stands.
+**What it gives** in the body `load_cases` of `../rung_one/CORRECTIONS.md`, in which every part could have been otherwise. The figures are load as written; the program is to compute them, and the load in its world beside them.
 
-*What it does not settle.* Whether a record whose elements are all counted already adds load: whether "Rex bit Bill. Bill bit Rex." carries more than "Rex bit Bill." The decided count of six cannot tell, because its two relation words differ. Two readings fit everything decided so far:
+| Span | Load as written |
+|---|---|
+| "Rex bit Bill." | 4: Rex, bit, Bill, that it is not denied |
+| "Rex bit Bill. Bill bit Rex." | 8 |
+| "Rex barks. Fido barks. Toby barks." | 9 |
+| "Rex bit Bill." said twice | 8 as written; 4 in its world |
+| "There are at least 3 dogs." | 3 |
+| "Every dog barks." | 3 |
+| "If something is a dog and bit something, that is a man." (written as a rule) | 6 |
+| "Rex bit Bill", in the past tense | 5 |
+| The four worked examples of E19 | 12 |
 
-- **Reading A**, as the program counts now: a relation word counts once in a span, like any element.
-- **Reading B**: a relation word counts once for each record that uses it.
+In E19's books every record is plain, and `has` is the only relation with three participants, so neither the mark nor `has` is counted. Each worked record counts its entity, its role and its mark.
 
-**Cases proposed for the owner to decide.** The loads are counted in the body `load_cases` of `../rung_one/CORRECTIONS.md`, in which every part could have been otherwise.
-
-| Span | Reading A | Reading B |
-|---|---|---|
-| "Rex bit Bill." | 4 | 4 |
-| "Rex bit Bill. Bill bit Rex." | 4 | 5 |
-| "Rex barks. Fido barks. Toby barks." | 5 | 7 |
-| "Rex bit Bill. Rex bit Tom." | 5 | 6 |
-| "Rex bit Bill." said twice | 4 | 4 |
-| "There are at least 3 dogs." | 3 | 3 |
-| "Every dog barks." | 3 | 3 |
-| "If something is a dog and bit something, that is a man." (written as a rule) | 5 | 5 |
-| "Rex bit Bill", in the past tense | 6 | 6 |
-| The four worked examples of E19 | 7 | 7 |
-
-The four worked examples of E19 come out the same under both readings, because no relation in E19's books could have been otherwise: each is the only one with its number of participants.
-
-The past tense adds two choices to "Rex bit Bill", `now` and the relation "before", where the consequences of ruling 11 counted it as one. That consequence was the assistant's; the owner's answer to these cases decides which count stands.
-
-*Recommendation of the assistant.* Reading B, because under reading A a text weighs little more than its vocabulary, and "Bill bit Rex" says something "Rex bit Bill" does not. It is a recommendation and no part of the corollary.
+*Withdrawn.* The first version of this corollary, entered earlier the same day, said that an element counts once in a span however many places it fills, and gave the four worked examples of E19 a load of 7. It also put two readings to the owner. That version took the decided grouping of "my" and "I" for a rule about every element, and so contradicted clause 3.2. It is withdrawn, with its two readings and its table.
 
 ### Corollary 6. What the records cannot confirm
 
@@ -574,10 +661,10 @@ The past tense adds two choices to "Rex bit Bill", `now` and the relation "befor
 
 1. Read word for word, the sentence does not hold. A body that states a law makes it derivable, and clause 1.7 says that rules stated outright need no further assumption.
 2. What remains is the case of single cases. A thousand dogs that bark do not make "every dog barks" derivable, because a structure may hold one more dog that the records never mention (1.10).
-3. A record that limits the number of members closes that door: if the records state that there are only three dogs, and all three bark, the law is derivable. So does a record that makes two kinds one: from "dog is the same as hound", "every dog belongs to hound" is derivable.
+3. A record that limits the number of members closes that door: if the records state that there are at most three dogs, that Rex, Fido and Toby are dogs and that no two of them are the same, and that all three bark, the law is derivable. Without the last of these, the three names could be one dog (corollary 3), and the law stays independent. So does a record that makes two kinds one: from "dog is the same as hound", "every dog belongs to hound" is derivable.
 4. A law about every member is one that such a further member could fail. That is the condition under which the proofs can state it.
 
-*What it changes.* It answers question 1 of the proofs with reading (a). The exact statements, R1, R2 and N1 to N3 in `../lean/QUESTIONS_FOR_OWNER.md`, are to be proved in the second stage, with the corrected structures.
+*What it changes.* It answers question 1 of the proofs with reading (a). The exact statements, R1, R2 and N1 to N3 in `../lean/QUESTIONS_FOR_OWNER.md`, are to be proved in the second stage, with the corrected structures. Once occurrences have times (ruling 11), N1 and N2 do not hold as written: an added time can make "Rex does not bark" fail. They are to be restated with enlargements in which the added members take part in no occurrence. N3 stands, and so does this corollary. *Corrected 25 December 2026:* the example of the three dogs first omitted that they are different.
 
 ### Corollary 7. The instrument
 
@@ -585,7 +672,7 @@ The past tense adds two choices to "Rex bit Bill", `now` and the relation "befor
 
 > What a text says is computed from the records, as rulings 1, 2 and 3 define it. A learner is measured against that computation. Agreement among learners, or across encodings, is a finding of the programme and does not define what a text says.
 
-*From clauses 2.2, 4.1 and 4.3.* What a span says is everything derivable from its body (2.2). That readers extract it is no part of the theory (4.3). If agreement among learners defined the instrument, what a text says would depend on who reads it. E19b shows the danger: its two encodings fix the same items, and the learner recovered 91% of them in one and 67% and 58% in the other.
+*From clauses 2.2, 4.1 and 4.3.* What a span says is everything derivable from its body that is a single relation one of the span's own elements takes part in (2.2). *Corrected 25 December 2026:* this sentence first omitted the condition, which would have let Chillán back in. That readers extract it is no part of the theory (4.3). If agreement among learners defined the instrument, what a text says would depend on who reads it. E19b shows the danger: its two encodings fix the same items, and the learner recovered 91% of them in one and 67% and 58% in the other.
 
 *What it changes.* The line on rung 2 in section 15 of the theory file was rewritten. The program of rung one is the instrument's first form, for the controlled language L1. For natural text it waits on segmentation and on the structure space of natural language; until then learners can give an estimate of what a text says, never its definition.
 
@@ -671,4 +758,4 @@ Two readings were put for something no record holds, such as whether Caesar snee
 4. After rung one: the charter of E20, on merged elements (see the hypothesis of the programme above).
    Also after rung one: the charter of E21, on the least number of worked examples. It measures the smallest number of worked examples at which a learner recovers the rule of an E19 world, with and without one added record stating the rule outright, for an ordinary learner and for a looped one. E19's threshold under its named assumption is four; the learner was given 128. Added at the owner's instruction on 21 December 2026.
 5. After rung one and the proofs: segmentation, as a rung of its own (see the notes under ruling 9).
-6. Corrections, written 25 December 2026 for agents working unattended: `../rung_one/CORRECTIONS.md` for the program and `../lean/CORRECTIONS.md` for the proofs. They carry corollaries 2, 4 and 5 and rulings 10 and 11 into both, and correct the reading of a name in a possibility. Awaiting the owner's word: the cases on load under corollary 5.
+6. Corrections, written 25 December 2026 for agents working unattended: `../rung_one/CORRECTIONS.md` for the program and `../lean/CORRECTIONS.md` for the proofs. They carry corollaries 2, 4 and 5 and rulings 10, 11 and 12 into both, and correct the reading of a name in a possibility. Corrected the same day after a pass for errors. Awaiting the owner's word: the six readings of the consistency pass.

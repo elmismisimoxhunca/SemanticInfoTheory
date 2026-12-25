@@ -1,6 +1,6 @@
 # Rung one, corrections: complete instructions for doing them unattended
 
-Written 25 December 2026 by the assistant at the owner's request. This document is the complete brief for correcting the program of rung one. Follow it exactly. Where it says MUST, there is no discretion. Where something here is impossible or ambiguous, do what section 11 says. Never improvise a ruling.
+Written 25 December 2026 by the assistant at the owner's request, and corrected the same day after a pass for errors and the adoption of ruling 12. This document is the complete brief for correcting the program of rung one. Follow it exactly. Where it says MUST, there is no discretion. Where something here is impossible or ambiguous, do what section 11 says. Never improvise a ruling.
 
 You are an AI agent working alone in this repository. You have no memory of the conversations in which the theory was decided. Everything you need is in this file and in the files it tells you to read.
 
@@ -18,8 +18,10 @@ This brief corrects the program, runs it again, and reports exactly what changed
 | 2 | Time and place, and records about an element they do not name | Ruling 11; corollary 1 |
 | 3 | A place in a may-item names one element, or a member of a kind | Ruling 11 (the case of Fido); clauses 1.6 and 1.11 |
 | 4 | A possibility with no witness is independent | Corollary 4 |
-| 5 | Load: relation words, numbers, rules, and two readings computed side by side | Corollary 5 |
+| 5 | Load: every part counted for each place it fills unless forced; relation words, numbers, rules and tense | Corollary 5, as rewritten |
 | 6 | Pointing at records | Ruling 10 |
+
+Ruling 12 (the mesh) bears on L1 only in one way. L1 has no words that move the knot, so a body of L1 stands at one knot: `I`, `here` and `now` stand for its speaker, place and time, as element tokens do now. Nothing else of ruling 12 is in scope.
 
 Everything `SPEC.md` says and this file does not change still holds.
 
@@ -39,7 +41,7 @@ All the hard rules of section 3 of `SPEC.md` hold, with these changes to the rul
 2. **Write only inside `rung_one/`.** Do not change `SPEC.md` or this file.
 3. **Never push to `main`**, never force-push, never rewrite history, never open a pull request. Push the branch `rung-one-corrections`. The owner merges.
 4. **The expected answers in section 8 are fixed in advance.** They are the assistant's reading of the rulings and corollaries. Never change one to make a test pass. A difference is a finding: look first for an error in the program, and if there is none, write it up as `SPEC.md` section 13 says.
-5. **The cases on load are not decided.** Corollary 5 proposes them to the owner. Compute both readings, report both, and choose neither.
+5. **Load follows corollary 5 as rewritten on 25 December 2026.** The values in section 8.6 are what its count gives. A difference is a finding, to be reported.
 
 ## 4. The corrected structure
 
@@ -52,9 +54,9 @@ A structure consists of:
 - a non-empty set of members;
 - for every element token, the member it stands for. **Relation words are element tokens and always stand for a member** (clause 7.1). Two tokens may stand for the same member;
 - a belonging relation between members;
-- for every member `v` and every number `n`, a set of **occurrences of `v` with `n` participants**. An occurrence is a tuple `(a1, …, an, t, p)` of members: `a1` to `an` are its participants in order, `t` its time and `p` its place.
+- for every member `v` and every number `n`, a set of **occurrences of `v` with `n` participants**. An occurrence has its participants `a1` to `an`, in order, and **may** have a time `t` and a place `p`, each a member. An occurrence with neither, with one, or with both is allowed. Giving every occurrence a time or a place would be a law that no record states (clause 11.2).
 
-There may be members no token stands for (clause 1.10). The time and the place of an occurrence are members like any other. No law makes them moments or places, or makes them differ from the participants.
+There may be members no token stands for (clause 1.10). The time and the place of an occurrence, where it has them, are members like any other. No law makes them moments or places, or makes them differ from the participants.
 
 ### 4.2 Relation words
 
@@ -66,7 +68,7 @@ There may be members no token stands for (clause 1.10). The time and the place o
 
 As in `SPEC.md` section 6.1, with these changes. Write `[V]` for the member the token `V` stands for.
 
-- **R2, with no time or place**: `S V O … .` holds when some occurrence of `[V]` has the participants `[S], [O], …`, whatever its time and place.
+- **R2, with no time or place**: `S V O … .` holds when some occurrence of `[V]` has the participants `[S], [O], …`, with or without a time and a place.
 - **R2 with a time, a place or both**: `S V O … at T in P .` holds when some occurrence of `[V]` has those participants, the time `[T]` and the place `[P]`. Either part may be written without the other.
 - **R3**: `not S V O … .` holds when no such occurrence exists. With no time written, that covers every time. With `at T`, it covers only `[T]`.
 - **R4**: `every K V O … .` holds when, for every member `m` that belongs to `[K]`, the R2 record with `m` in the first place holds; likewise `no K …` with R3. `at` and `in` may be written as in R2.
@@ -81,6 +83,8 @@ Two consequences follow, and the tests check both:
 ### 4.4 Records about an element they do not name
 
 An R8 record is one record, however many patterns it has. Corollary 1 says that pieces sharing an element the text does not name are not cut apart. When conflict is computed (clause 1.9), an R8 record is kept or left out whole.
+
+**Its patterns MUST be connected through its variables.** Corollary 1 joins only the pieces that share the unnamed element. A record whose patterns fall into groups that share no variable is refused by the reader, with a message to write it as several records, one for each group.
 
 **Tense is written with R8.** "Rex bit Bill", in the past tense, is:
 
@@ -105,9 +109,9 @@ An item of form R2 or R3 may carry `at` and `in`. An R8 record is accepted as an
 ### 5.1 Engine S
 
 - One sort of members.
-- For each number `n` that a body uses, one function `occurs_n(v, a1, …, an, t, p)`, from members to yes or no.
+- For each number `n` that a body uses, four functions from members to yes or no: occurrences with a time and a place, `occ_tp_n(v, a1, …, an, t, p)`; with a time only, `occ_t_n(v, a1, …, an, t)`; with a place only, `occ_p_n(v, a1, …, an, p)`; and with neither, `occ_n(v, a1, …, an)`.
 - Relation words are constants of the sort like any other token.
-- An R2 record with no time is `∃ t p. occurs_n([V], …, t, p)`; with a time, `t` is fixed; and so on.
+- An R2 record with no time and no place holds when any of the four has the participants. With a time `T`, when `occ_tp_n` has them with some place, or `occ_t_n` has them, at `[T]`. With a place, likewise. With both, when `occ_tp_n` has them at `[T]` and `[P]`.
 - An R8 record is an existential formula.
 
 ### 5.2 Engine E
@@ -144,17 +148,21 @@ So:
 
 Convention W4 is replaced by the plain place.
 
-### 6.2 Matching a witness
+### 6.2 Witnesses
 
-A witness is still a closed occurrence that is derivable in the space, without its time or place (W1). By clause 11.3, `Rex bit Bill at tuesday` and the past-tense R8 record each make the timeless `Rex bit Bill` derivable.
+A may-item is **witnessed** when, for some choice of what each place allows, it is derivable in the space that **some members so allowed stand in `V`**, with or without a time and place. What a place allows:
 
-- **A plain place `p`** matches the participant `x` if `p` and `x` are derivably the same, or if they share a kind. The second is clauses 1.6 and 1.11: a possibility for a kind passes to each of its members.
-- **A kind place `a K`** matches `x` if `x` derivably belongs to `K`, or if some element that derivably belongs to `K` shares a kind with `x` (W8).
-- **`*`** matches anything.
+- **a plain place `p`**: the member `[p]` itself, or any member of a kind that `p` derivably belongs to. The second is clauses 1.6 and 1.11: a possibility for a kind passes to each of its members;
+- **a kind place `a K`**: any member of `K`, or any member of a kind that some element derivably belonging to `K` also derivably belongs to (W8);
+- **`*`**: any member.
+
+This covers witnesses the records name (`Rex bit Bill .`) and witnesses they do not (`some ?x : ?x belongs to dog and ?x bit Bill .`). By clause 11.3, `Rex bit Bill at tuesday .` and the past-tense R8 record each witness `may a dog bit a man` as well.
+
+*Corrected 25 December 2026.* The first version of this section admitted only named witnesses, so "A dog bit Bill" witnessed nothing.
 
 ### 6.3 Exclusion
 
-A may-item is excluded when "some elements, taken as the places say, stand in `V` at some time and place" is excluded in the space. Taken as the places say means:
+A may-item is excluded when "some elements, taken as the places say, stand in `V`, with or without a time and place," is excluded in the space. Taken as the places say means:
 
 - for a plain place `p`: `[p]` itself, and nothing else;
 - for `a K`: some member that belongs to `[K]`;
@@ -178,26 +186,23 @@ As `SPEC.md` section 7.4 says, with may-items built from plain places, kind plac
 
 ## 7. Load and pointing (changes 5 and 6)
 
-### 7.1 Load as written, corrected (corollary 5)
+### 7.1 Load as written, corrected (corollary 5, as rewritten)
 
-Count, for a span made of records:
+For a span made of records, count these parts. Each counts only where the body shows it could have been otherwise, by W5's test: the body has another part of the same sort (another element token; another relation word or built-in relation with the same number of participants; another numeral; another mark; another tense, or a record with none).
 
-1. **Each distinct element token once**, however many places it fills. Relation words are element tokens, so a relation word is never counted twice in one record.
-2. **Variables count nothing.**
-3. **Each numeral counts once.**
-4. **Each distinct mark counts once.** The marks are `plain`, `not`, `every`, `no`, `at least`, `at most`, `if` (a rule) and `some` (an R8 record).
-5. **A part counts only where the body shows it could have been otherwise**, by W5's test: the body has another part of the same sort. That means another element token; another relation word, or a built-in relation, with the same number of participants; another numeral; another mark.
+1. **Each occurrence of an element token** in a participant or kind place: 1. A name repeated in a span counts each time it occurs.
+2. **Each occurrence of a relation word or of a built-in relation** (`belongs to`, `is the same as`): 1.
+3. **Variables**: 0. They point back.
+4. **Each numeral**: 1.
+5. **The mark of each record**: 1. The marks are `plain`, `not`, `every`, `no`, `at least`, `at most`, `if` and `some`.
+6. **`I`, `here` and `now`**: once each in a span, however often they occur. They reach the one knot of an L1 body (ruling 12), as "my" and "I" do in the decided count of ruling 3.
+7. **Tense.** A record of the form `some ?t : ?t before now and P at ?t .` (or `after`) is `P` in the past (or the future). Its tense counts 1, in place of the mark `some`, the relation `before` and the token `now`. The parts of `P` count as usual, with `P`'s own mark.
 
 Remove `load_if_relation_words_also_count_as_elements`. Question 5 of the previous report is answered by corollary 5.
 
-### 7.2 Two readings, side by side
+### 7.2 Load in its world
 
-Corollary 5 leaves one question to the owner: whether a relation word counts once in a span, or once for each record that uses it.
-
-- **Reading A**: once in a span. This is the count of section 7.1.
-- **Reading B**: once for each record that uses it, and once within one record however often it occurs there.
-
-Every load the program reports MUST carry both values, under the names `load_reading_A` and `load_reading_B`. The threshold (`SPEC.md` section 7.6) is computed under each reading and reported under each. Neither is adopted.
+As `SPEC.md` section 7.5 says: the smallest load as written among spans that say the same, searched within a stated bound and reported as an upper bound. Report it beside every load as written. A span said twice MUST have the same load in its world as the span said once.
 
 ### 7.3 The body of the proposed cases
 
@@ -221,7 +226,7 @@ if ?x bit ?y then ?y belongs to man .
 some ?t : ?t before now and Toby sees Bill at ?t .
 ```
 
-In this body every part of the spans below could have been otherwise.
+In this body every part of the spans below could have been otherwise. It has untimed records, so the tense of a past-tense span could have been otherwise too.
 
 ### 7.4 Pointing (ruling 10)
 
@@ -296,27 +301,27 @@ The rows "eight" (ruling 6) and "two elements" (ruling 9) of the decided tables 
 
 ### 8.6 New: load (corollary 5)
 
-These spans are computed in the body `load_cases` of section 7.3. The values are what the definitions of section 7 give; a difference means an error in the program or in this table, and is to be reported.
+These spans are computed in the body `load_cases` of section 7.3. The values are what the count of section 7.1 gives; a difference means an error in the program or in this table, and is to be reported.
 
-| Span | Reading A | Reading B |
-|---|---|---|
-| `Rex bit Bill .` | 4 | 4 |
-| `Rex bit Bill . Bill bit Rex .` | 4 | 5 |
-| `Rex barks . Fido barks . Toby barks .` | 5 | 7 |
-| `Rex bit Bill . Rex bit Tom .` | 5 | 6 |
-| `Rex bit Bill . Rex bit Bill .` | 4 | 4 |
-| `there are at least 3 dog .` | 3 | 3 |
-| `every dog barks .` | 3 | 3 |
-| `if ?x belongs to dog and ?x bit ?y then ?y belongs to man .` | 5 | 5 |
-| `some ?t : ?t before now and Rex bit Bill at ?t .` | 6 | 6 |
+| Span | Load as written |
+|---|---|
+| `Rex bit Bill .` | 4 |
+| `Rex bit Bill . Bill bit Rex .` | 8 |
+| `Rex barks . Fido barks . Toby barks .` | 9 |
+| `Rex bit Bill . Rex bit Tom .` | 8 |
+| `Rex bit Bill . Rex bit Bill .` | 8 as written; 4 in its world |
+| `there are at least 3 dog .` | 3 |
+| `every dog barks .` | 3 |
+| `if ?x belongs to dog and ?x bit ?y then ?y belongs to man .` | 6 |
+| `some ?t : ?t before now and Rex bit Bill at ?t .` | 5 |
 
-Also report, under both readings:
+Also report, for E19:
 
-- the four worked records of E19 (previously 7);
-- the premises of their entities (previously 14);
-- the 768 records in hand (previously 518).
+- the four worked records (previously 7). **Expected: 12.** Each counts its entity, its role and its mark. Every record of the book is plain, and `has` is the only relation with three participants, so neither the mark of a record nor `has` counts;
+- the premises of their entities, 12 records (previously 14). **Expected: 32**, that is 2 for each `E belongs to K .` and 3 for each `K has ROLE MARK .`;
+- the 768 records in hand (previously 518). No value is predicted; report it.
 
-The assistant expects all three to be unchanged under both readings, because no relation in E19's books could have been otherwise.
+The threshold of section 11.1 of `SPEC.md` keeps its subset of four records; only its load changes.
 
 ### 8.7 New properties, on random small bodies
 
@@ -325,7 +330,7 @@ Add these to `SPEC.md` section 9.8, with bodies that may carry times and places:
 8. **Clause 11.3.** Whenever an occurrence with a time or place is derivable, the same occurrence without it is derivable.
 9. **Pointing in a body without conflict changes no status.**
 10. **Pointing never reverses.** An item that is derivable under conflict is never excluded when a world is selected, and the reverse.
-11. **Two relation words stated to be the same have the same occurrences.** For every item, replacing one by the other changes no status.
+11. **Two relation words stated to be the same have the same occurrences.** In a body **without conflict** that states that two relation words are the same, replacing one by the other in any item changes no status. Under conflict a largest agreeing set may leave the statement out, so the property is not to be checked there.
 
 The seven properties already in section 9.8 MUST still hold.
 
@@ -335,7 +340,7 @@ Run `run_worlds.py` on all four experiments.
 
 **Expected: every status in Part B is unchanged.** No book states that two relation words are the same, none has a time or a place, and relation words occur in them only as relation words. Report any status that changes, with the world, the item and both values, at the head of the report.
 
-Report the loads of section 8.6 for E19 under both readings.
+Report the loads of section 8.6 for E19.
 
 Results go to `results/`, overwriting the old files. The report gives the difference against the previous results, computed from git.
 
@@ -347,7 +352,7 @@ Results go to `results/`, overwriting the old files. The report gives the differ
 4. The faster path and conflict, with R8 records kept whole.
 5. The possibility layer: sections 6.1 to 6.4.
 6. What a span says.
-7. Load: section 7.1, then the two readings.
+7. Load: sections 7.1 and 7.2.
 8. Pointing.
 9. The tests of section 8, then the full suite, then the properties.
 10. Part B.
@@ -374,7 +379,7 @@ As `SPEC.md` section 13 says, with one addition. **If a change of this file cann
 2. **Section 8, row by row.** The expected answer, the program's answer, and one of *agrees*, *disagrees* (with a pointer into `DISCREPANCIES.md`) or *undecided*.
 3. **Every other row of `SPEC.md` section 9.** Whether its answer stayed the same.
 4. **Part B.** Unchanged, or every change.
-5. **Load.** The table of section 8.6 as computed, and the E19 figures under both readings.
+5. **Load.** The table of section 8.6 as computed, and the E19 figures.
 6. **The working conventions now in force.** W1 to W11, with W4 replaced and W5 corrected, and which results depend on each.
 7. **What could not be done**, and why.
 8. **How to reproduce.**
@@ -384,7 +389,8 @@ As `SPEC.md` section 13 says, with one addition. **If a change of this file cann
 In `LEAN_NOTES.md`, list at least:
 
 - that one occurrence per tuple is enough when nothing mentions a time, a place or an R8 record (section 5.2);
-- that, for bodies whose relation words occur only as relation words, giving relation words members changes no status.
+- that, for bodies whose relation words occur only as relation words and in which no sameness between two relation words is derivable, giving relation words members changes no status. A body whose rules make every two elements the same is a case where it does;
+- that finite structures are enough for L1 with times and places that may be absent.
 
 **`REPORT.md`.** Add one line at its head: "Superseded where `CORRECTIONS_REPORT.md` says otherwise."
 

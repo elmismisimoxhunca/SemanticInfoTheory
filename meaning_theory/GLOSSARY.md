@@ -68,9 +68,9 @@ Clause 4.2 uses "recoding" and "symmetry of the body" without defining them; the
 | Term | Meaning | Clause |
 |---|---|---|
 | The limit | Nothing independent in the structure space can be obtained from the records with a guarantee. There is one limit | 5.1, 5.3 |
-| "I" | A name like any other, standing for every term by which the records speak from inside. The records settle whom it names when every structure that fits them agrees, and leave it open otherwise | 5.2 |
-| Self-location | Whom "I" names. A case of the limit: always left open among elements that a symmetry of the body exchanges | 5.2, 5.3 |
-| Pointing | What supplies actuality, as the third axiom says. A record that states whom "I" names is a record like any other | 5.4 |
+| "I" | Reaches the speaker of the knot where the text stands (amended with ruling 12; it had read "a name like any other"). It stands for every term by which the records speak from inside. The records settle whom it reaches when every structure that fits them agrees, and leave it open otherwise | 5.2 |
+| Self-location | Whom "I" reaches. A case of the limit: always left open among elements that a symmetry of the body exchanges | 5.2, 5.3 |
+| Pointing | What supplies actuality, as the third axiom says. A record that states whom "I" reaches is a record like any other | 5.4 |
 
 ## Adopted by ruling 6 (21 December 2026)
 
@@ -118,6 +118,15 @@ Clause 4.2 uses "recoding" and "symmetry of the body" without defining them; the
 |---|---|---|
 | Moment, place | Elements like any other. The time and place of an occurrence are participants in it, where the records state them | 11.1, 11.2 |
 | Leaving out a participant | What holds with a participant holds also without it | 11.3 |
+
+## Adopted by ruling 12 (25 December 2026)
+
+| Term | Meaning | Clause |
+|---|---|---|
+| Mesh | What a text has where it has words that point | 12.1 |
+| Knot | A speaker, a time and a place, as the mesh joins them | 12.1 |
+| Where the text stands | The knot from which its words that point reach. Some words move it to another knot; others only reach from it | 12.2 |
+| "I", "here", "now", the tenses | Relations to the knot where the text stands. Each is one element wherever it occurs; what it reaches depends on the knot | 12.3 |
 
 ## From the theory file, unchanged
 
