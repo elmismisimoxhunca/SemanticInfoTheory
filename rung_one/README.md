@@ -1,5 +1,13 @@
 # Rung one
 
+> **Note added 25 December 2026 by an assistant, at the author's request, when this folder was merged into `main`.** Three things here are known to be wrong or unsettled, and have not been corrected:
+>
+> 1. A relation is tied to its word, not to the element the word stands for (corollary 2 in `../meaning_theory/RULINGS.md` says the opposite). No book of the experiments turns on it.
+> 2. A name in a possibility is read as if it could be a kind, so `not Fido bit Tom .` does not exclude `may Fido bit Tom` (discrepancy D1).
+> 3. The load figures, the 7 for the four worked examples of E19 included, rest on a way of counting that the author has not decided.
+>
+> The statuses reported for the books of E1, E19, E19b and the pilot do not depend on these. The folder speaks of nine rulings; rulings 10 and 11 were adopted after it was written.
+
 Rung one is a program that computes what the nine rulings define, for the simplest case: a small controlled language, L1, whose units are given by construction.
 
 Every result here holds under that given segmentation. In L1, tokens are separated by spaces and a record ends with the token `.`.
