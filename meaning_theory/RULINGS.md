@@ -1,6 +1,6 @@
 # Rulings sheet for the formal construction
 
-Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; rulings 2 and 3 adopted on 18 December 2026; rulings 4, 5 and 6 adopted on 21 December 2026. All six rulings are made. Ruling 7, on items, was added and adopted the same day; it settles two points that rulings 1 and 2 had deferred. Rulings 8, on the threshold, and 9, on bodies, were adopted the same day. Ruling 10, on pointing inside a body, was adopted on 22 December 2026. Four corollaries, derived by the assistant from the rulings, were entered the same day. Ruling 11, on time and place, was adopted on 25 December 2026, and corollary 1 was amended.**
+Prepared 17 December 2026. **Status: ruling 1 adopted by the owner on 17 December 2026, with clauses 1.9 to 1.11 added on 18 December; rulings 2 and 3 adopted on 18 December 2026; rulings 4, 5 and 6 adopted on 21 December 2026. All six rulings are made. Ruling 7, on items, was added and adopted the same day; it settles two points that rulings 1 and 2 had deferred. Rulings 8, on the threshold, and 9, on bodies, were adopted the same day. Ruling 10, on pointing inside a body, was adopted on 22 December 2026. Four corollaries, derived by the assistant from the rulings, were entered the same day. Ruling 11, on time and place, was adopted on 25 December 2026, corollary 1 was amended, and corollaries 5, 6 and 7 were added.**
 
 Provenance: the theory and every ruling are the owner's. This sheet was drafted by the assistant at the owner's request. It sets out options and their consequences; the recommendations are the assistant's and are marked as such. When the owner adopts a ruling it is entered in `../THEORY.md` directly, replacing what it supersedes, with a dated line in section 9 of that file.
 
@@ -175,7 +175,7 @@ The sentence "Adaly Arcia is my wife and I love her very much" has six independe
 
 **How the ruling was reached.** Three options were put: keep the sentence as written, which survives the evidence only by attributing every failure to capacity; keep two tiers inside the theory, which makes the theory answer for how learners behave; or keep only the first tier. The owner ruled "4c", adding that another experiment may be designed to settle the claim about readers, which clause 4.3 provides for. The second sentence of clause 4.2 was added the same day after a literature search, and the owner adopted it. Its occasion was a report that two encodings of one body came to share structure while elements exchanged by a symmetry could not be matched across them (Riemenschneider and Frank, arXiv 2610.38509, known here from a summary of the page and not from a full reading). The full options are in this file's history.
 
-**Not entered, awaiting the owner's word.** Section 15 of the theory file still defines rung 2, the instrument, by convergence across learners and encodings. Under this ruling the instrument could instead be defined by computation from the records, with learners measured against it.
+**Entered on 25 December 2026, at the owner's word.** Section 15 of the theory file had defined rung 2, the instrument, by convergence across learners and encodings. It now defines it by computation from the records, with learners measured against it (corollary 7).
 
 **Deferred to the formal work.** The exact statement of "symmetry of the body" and of "recoding" inside the structure space.
 
@@ -506,7 +506,7 @@ The five worlds are proved in Lean (`H4_largest_agreeing_sets`). The other rows 
 
 *From clauses 6.2 and 7.1.* Kinds of occurrence are elements like any other, and two elements may be the same. From "`bit` is the same as `chomped`" and "Rex bit Bill" it follows that Rex chomped Bill.
 
-*What it changes.* The instructions for rung one and for the first stage of the proofs, both written by the assistant, gave each relation to its word. In both, that item comes out independent. The definition of a structure is to be corrected in the two before the second stage, and what rests on it proved and run again. It answers question 7 of the proofs and question 9 of rung one.
+*What it changes.* The instructions for rung one and for the first stage of the proofs, both written by the assistant, gave each relation to its word. In both, that item comes out independent. The definition of a structure is to be corrected in the two before the second stage, and what rests on it proved and run again: `../rung_one/CORRECTIONS.md` and `../lean/CORRECTIONS.md`. It answers question 7 of the proofs and question 9 of rung one.
 
 ### Corollary 3. Different names are not thereby different elements
 
@@ -521,6 +521,73 @@ The five worlds are proved in Lean (`H4_largest_agreeing_sets`). The other rows 
 > A possibility the records neither yield nor exclude is independent. It is therefore no part of what a span says, and that is what "not content" means.
 
 *From clauses 1.3, 1.6, 2.2 and 7.2.* "May" is a relation, so "Luna could fly" is an item and has one of the three statuses. In some structure that fits the body Luna flies, and in some nothing does, so it is independent. What a span says holds only what is derivable. "Not content" in the decided tables is thus not a fourth status.
+
+### Corollary 5. How load counts
+
+**Added 25 December 2026, at the owner's word.**
+
+> An element counts once in a span, however many places it fills, and a relation word is an element like any other. A variable carries no choice: it points back, as a pronoun does. A number is one choice. The mark of a record (plain, denied, "every", "no", "at least", "at most", the "if" of a rule, the "some" of a record about an element it does not name) is one choice for each distinct mark. Each part counts only where the body shows that it could have been otherwise.
+
+*From clauses 3.2 and 3.3, clause 7.1 and corollary 2, and the decided count of six choices under ruling 3.*
+
+1. In "Adaly Arcia is my wife and I love her very much" the speaker fills two places, "my" and "I", and is counted once. Adaly fills two, the name and "her", and is counted once; "her" carries no choice, because changing the name forces it. So an element counts once however many places it fills.
+2. A relation word is an element (7.1, corollary 2), so it is not counted twice, once as a relation and once as an element. This answers question 5 of rung one.
+3. A variable is filled by whatever the rest of the record fixes, as "her" is. Changing it alone changes nothing the body shows could have been otherwise, so it carries no choice. The kinds and relations in a rule are counted as elements.
+4. In "there are at least 3 dogs", the 3 could have been otherwise and forces nothing: one choice. "At least" is a mark, and "dog" an element. This answers question 6 of rung one.
+5. "Could have been otherwise" is read as convention W5 of `../rung_one/SPEC.md` reads it: the body has another part of the same sort. That reading is the assistant's and stays provisional.
+
+*A correction.* On 25 December 2026 the assistant told the owner that load counts each use of an element separately, unless something forces it, and that the load of 7 reported for E19 was therefore too low. The decided count of six contradicts this, as step 1 shows, and the statement is withdrawn. The load of 7 stands.
+
+*What it does not settle.* Whether a record whose elements are all counted already adds load: whether "Rex bit Bill. Bill bit Rex." carries more than "Rex bit Bill." The decided count of six cannot tell, because its two relation words differ. Two readings fit everything decided so far:
+
+- **Reading A**, as the program counts now: a relation word counts once in a span, like any element.
+- **Reading B**: a relation word counts once for each record that uses it.
+
+**Cases proposed for the owner to decide.** The loads are counted in the body `load_cases` of `../rung_one/CORRECTIONS.md`, in which every part could have been otherwise.
+
+| Span | Reading A | Reading B |
+|---|---|---|
+| "Rex bit Bill." | 4 | 4 |
+| "Rex bit Bill. Bill bit Rex." | 4 | 5 |
+| "Rex barks. Fido barks. Toby barks." | 5 | 7 |
+| "Rex bit Bill. Rex bit Tom." | 5 | 6 |
+| "Rex bit Bill." said twice | 4 | 4 |
+| "There are at least 3 dogs." | 3 | 3 |
+| "Every dog barks." | 3 | 3 |
+| "If something is a dog and bit something, that is a man." (written as a rule) | 5 | 5 |
+| "Rex bit Bill", in the past tense | 6 | 6 |
+| The four worked examples of E19 | 7 | 7 |
+
+The four worked examples of E19 come out the same under both readings, because no relation in E19's books could have been otherwise: each is the only one with its number of participants.
+
+The past tense adds two choices to "Rex bit Bill", `now` and the relation "before", where the consequences of ruling 11 counted it as one. That consequence was the assistant's; the owner's answer to these cases decides which count stands.
+
+*Recommendation of the assistant.* Reading B, because under reading A a text weighs little more than its vocabulary, and "Bill bit Rex" says something "Rex bit Bill" does not. It is a recommendation and no part of the corollary.
+
+### Corollary 6. What the records cannot confirm
+
+**Added 25 December 2026, at the owner's word.**
+
+> Records of single cases never confirm a law about every member of a kind. A structure may always hold a further member that the records never mention, and the law can fail of it. Records that state the law, that limit how many members there are, or that make two kinds one, are not records of single cases.
+
+*From clauses 1.5, 1.7 and 1.10.* This is how the second sentence of clause 1.5, "the records can refute it and can never confirm it", is to be read.
+
+1. Read word for word, the sentence does not hold. A body that states a law makes it derivable, and clause 1.7 says that rules stated outright need no further assumption.
+2. What remains is the case of single cases. A thousand dogs that bark do not make "every dog barks" derivable, because a structure may hold one more dog that the records never mention (1.10).
+3. A record that limits the number of members closes that door: if the records state that there are only three dogs, and all three bark, the law is derivable. So does a record that makes two kinds one: from "dog is the same as hound", "every dog belongs to hound" is derivable.
+4. A law about every member is one that such a further member could fail. That is the condition under which the proofs can state it.
+
+*What it changes.* It answers question 1 of the proofs with reading (a). The exact statements, R1, R2 and N1 to N3 in `../lean/QUESTIONS_FOR_OWNER.md`, are to be proved in the second stage, with the corrected structures.
+
+### Corollary 7. The instrument
+
+**Added 25 December 2026, at the owner's word.**
+
+> What a text says is computed from the records, as rulings 1, 2 and 3 define it. A learner is measured against that computation. Agreement among learners, or across encodings, is a finding of the programme and does not define what a text says.
+
+*From clauses 2.2, 4.1 and 4.3.* What a span says is everything derivable from its body (2.2). That readers extract it is no part of the theory (4.3). If agreement among learners defined the instrument, what a text says would depend on who reads it. E19b shows the danger: its two encodings fix the same items, and the learner recovered 91% of them in one and 67% and 58% in the other.
+
+*What it changes.* The line on rung 2 in section 15 of the theory file was rewritten. The program of rung one is the instrument's first form, for the controlled language L1. For natural text it waits on segmentation and on the structure space of natural language; until then learners can give an estimate of what a text says, never its definition.
 
 ### Not a corollary, and settled since
 
@@ -600,7 +667,8 @@ Two readings were put for something no record holds, such as whether Caesar snee
    - whether a text's load is counted in its own world or as written when thresholds are compared, and the load of the four worked examples of E19 (ruling 8);
    - proofs of the four statements on how statuses change as records are added.
    The proofs, first stage: **the complete instructions are in `../lean/SPEC.md`**, written on 21 December 2026 for an agent working unattended. This stage covers what rests on ordinary structures (rulings 1, 4, 5 and 6: the statuses, how they change, conflict, the limit, recoding, symmetry and counting). It does not depend on rung one and can run at the same time. The second stage (possibility, what a span says, load, the threshold) waits for rung one's report and for the owner's word on what it finds.
-3. Awaiting the owner's word: the definition of rung 2 in section 15 of the theory file (see ruling 4).
+3. The definition of rung 2 in section 15 of the theory file: rewritten on 25 December 2026 (corollary 7).
 4. After rung one: the charter of E20, on merged elements (see the hypothesis of the programme above).
    Also after rung one: the charter of E21, on the least number of worked examples. It measures the smallest number of worked examples at which a learner recovers the rule of an E19 world, with and without one added record stating the rule outright, for an ordinary learner and for a looped one. E19's threshold under its named assumption is four; the learner was given 128. Added at the owner's instruction on 21 December 2026.
 5. After rung one and the proofs: segmentation, as a rung of its own (see the notes under ruling 9).
+6. Corrections, written 25 December 2026 for agents working unattended: `../rung_one/CORRECTIONS.md` for the program and `../lean/CORRECTIONS.md` for the proofs. They carry corollaries 2, 4 and 5 and rulings 10 and 11 into both, and correct the reading of a name in a possibility. Awaiting the owner's word: the cases on load under corollary 5.
